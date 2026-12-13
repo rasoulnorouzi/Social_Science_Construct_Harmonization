@@ -1,3 +1,518 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fa9a3f561f8d0ed1a8935f45b8db0ff2131bd6e9f9b47e823d34a4b3803b2cba
-size 35272
+term1,term2,similarity,model,technique
+TRUCKS,LORRIES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE EDUCATION,OPEN COLLEGE COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE EDUCATION,OPEN UNIVERSITY COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE EDUCATION,REMOTE LEARNING,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE EDUCATION,REMOTE TEACHING,0.0,Character 3-gram (baseline),Pairwise
+CORRESPONDENCE COURSES,REMOTE LEARNING,0.0,Character 3-gram (baseline),Pairwise
+CORRESPONDENCE COURSES,REMOTE TEACHING,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE COURSES,REMOTE LEARNING,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE COURSES,REMOTE TEACHING,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE LEARNING,OPEN COLLEGE COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE LEARNING,OPEN UNIVERSITY COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE STUDY,OPEN COLLEGE COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE STUDY,OPEN UNIVERSITY COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE STUDY,REMOTE LEARNING,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE STUDY,REMOTE TEACHING,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE TEACHING,OPEN COLLEGE COURSES,0.0,Character 3-gram (baseline),Pairwise
+DISTANCE TEACHING,OPEN UNIVERSITY COURSES,0.0,Character 3-gram (baseline),Pairwise
+OPEN COLLEGE COURSES,REMOTE LEARNING,0.0,Character 3-gram (baseline),Pairwise
+OPEN COLLEGE COURSES,REMOTE TEACHING,0.0,Character 3-gram (baseline),Pairwise
+OPEN UNIVERSITY COURSES,REMOTE LEARNING,0.0,Character 3-gram (baseline),Pairwise
+OPEN UNIVERSITY COURSES,REMOTE TEACHING,0.0,Character 3-gram (baseline),Pairwise
+HEROIN,SMACK (DRUG),0.0,Character 3-gram (baseline),Pairwise
+STUDENT UNIONS,NUS,0.0,Character 3-gram (baseline),Pairwise
+NATIONAL UNION OF STUDENTS,NUS,0.0,Character 3-gram (baseline),Pairwise
+ADMINISTRATION OF JUSTICE,JUDICIAL SYSTEMS,0.0,Character 3-gram (baseline),Pairwise
+JUDICIAL SYSTEMS,LEGAL ADMINISTRATION,0.0,Character 3-gram (baseline),Pairwise
+OFFICE WORKERS,RECEPTIONISTS,0.0,Character 3-gram (baseline),Pairwise
+OFFICE WORKERS,TYPISTS,0.0,Character 3-gram (baseline),Pairwise
+CLERICAL WORKERS,RECEPTIONISTS,0.0,Character 3-gram (baseline),Pairwise
+CLERICAL WORKERS,TYPISTS,0.0,Character 3-gram (baseline),Pairwise
+RECEPTIONISTS,SECRETARIAL WORKERS,0.0,Character 3-gram (baseline),Pairwise
+SECRETARIAL WORKERS,TYPISTS,0.0,Character 3-gram (baseline),Pairwise
+BIRDS,WILDFOWL,0.0,Character 3-gram (baseline),Pairwise
+PHYSICIANS,DOCTORS,0.0,Character 3-gram (baseline),Pairwise
+EARLY CHILDHOOD,INFANCY,0.0,Character 3-gram (baseline),Pairwise
+LSD (DRUG),LYSERGIC ACID,0.0,Character 3-gram (baseline),Pairwise
+LSD (DRUG),LYSERGIC DIETHYLAMIDE,0.0,Character 3-gram (baseline),Pairwise
+ACID (DRUG),LYSERGIC DIETHYLAMIDE,0.0,Character 3-gram (baseline),Pairwise
+LABOUR FORCE,MANPOWER,0.0,Character 3-gram (baseline),Pairwise
+LABOUR FORCE,WORKING POPULATION,0.0,Character 3-gram (baseline),Pairwise
+MANPOWER,WORKFORCE,0.0,Character 3-gram (baseline),Pairwise
+MANPOWER,WORKING POPULATION,0.0,Character 3-gram (baseline),Pairwise
+OFFENCES,CRIMES,0.0,Character 3-gram (baseline),Pairwise
+DEBTS,ARREARS,0.0,Character 3-gram (baseline),Pairwise
+CEREBRAL PALSY,SPASTIC DISORDERS,0.0,Character 3-gram (baseline),Pairwise
+CYBERCRIME,FRAUDULENT EMAIL,0.0,Character 3-gram (baseline),Pairwise
+CYBERCRIME,HACKING,0.0,Character 3-gram (baseline),Pairwise
+CYBERCRIME,PHISHING,0.0,Character 3-gram (baseline),Pairwise
+COMPUTER CRIMES,FRAUDULENT EMAIL,0.0,Character 3-gram (baseline),Pairwise
+COMPUTER CRIMES,HACKING,0.0,Character 3-gram (baseline),Pairwise
+COMPUTER CRIMES,PHISHING,0.0,Character 3-gram (baseline),Pairwise
+CYBER CRIMES,FRAUDULENT EMAIL,0.0,Character 3-gram (baseline),Pairwise
+CYBER CRIMES,HACKING,0.0,Character 3-gram (baseline),Pairwise
+CYBER CRIMES,PHISHING,0.0,Character 3-gram (baseline),Pairwise
+FRAUDULENT EMAIL,HACKING,0.0,Character 3-gram (baseline),Pairwise
+FRAUDULENT EMAIL,PHISHING,0.0,Character 3-gram (baseline),Pairwise
+MAGIC MUSHROOMS,PSILOCYBIN,0.0,Character 3-gram (baseline),Pairwise
+SPORTSPERSONS,ATHLETES,0.0,Character 3-gram (baseline),Pairwise
+ATHLETES,SPORTSMEN,0.0,Character 3-gram (baseline),Pairwise
+UNIDENTIFIED FLYING OBJECTS,UFOS,0.0,Character 3-gram (baseline),Pairwise
+FLYING SAUCERS,UFOS,0.0,Character 3-gram (baseline),Pairwise
+PERIODICALS,MAGAZINE PRESS,0.0,Character 3-gram (baseline),Pairwise
+PERIODICALS,MAGAZINES,0.0,Character 3-gram (baseline),Pairwise
+MAGAZINES,PERIODICAL PRESS,0.0,Character 3-gram (baseline),Pairwise
+MEASLES,RUBEOLA,0.0,Character 3-gram (baseline),Pairwise
+CRIMINAL DAMAGE,GRAFFITI,0.0,Character 3-gram (baseline),Pairwise
+CRIMINAL DAMAGE,VANDALISM,0.0,Character 3-gram (baseline),Pairwise
+GRAFFITI,MALICIOUS DAMAGE,0.0,Character 3-gram (baseline),Pairwise
+GRAFFITI,VANDALISM,0.0,Character 3-gram (baseline),Pairwise
+EMPLOYMENT HISTORY,LENGTH OF SERVICE,0.0,Character 3-gram (baseline),Pairwise
+EMPLOYMENT HISTORY,WORKING EXPERIENCE,0.0,Character 3-gram (baseline),Pairwise
+LENGTH OF SERVICE,WORK HISTORY,0.0,Character 3-gram (baseline),Pairwise
+LENGTH OF SERVICE,WORKING EXPERIENCE,0.0,Character 3-gram (baseline),Pairwise
+FREE WILL,CHOICE,0.0,Character 3-gram (baseline),Pairwise
+FREE WILL,VOLITION,0.0,Character 3-gram (baseline),Pairwise
+CHOICE,FREE-WILL,0.0,Character 3-gram (baseline),Pairwise
+CHOICE,VOLITION,0.0,Character 3-gram (baseline),Pairwise
+CHOICE,WILL,0.0,Character 3-gram (baseline),Pairwise
+FREE-WILL,VOLITION,0.0,Character 3-gram (baseline),Pairwise
+VOLITION,WILL,0.0,Character 3-gram (baseline),Pairwise
+CATHOLIC GROUPS,RELIGIOUS CULTS,0.0,Character 3-gram (baseline),Pairwise
+CHRISTIAN GROUPS,RELIGIOUS CULTS,0.0,Character 3-gram (baseline),Pairwise
+JEWISH GROUPS,RELIGIOUS CULTS,0.0,Character 3-gram (baseline),Pairwise
+MUSLIM GROUPS,RELIGIOUS CULTS,0.0,Character 3-gram (baseline),Pairwise
+ACADEMIC EVALUATION,STUDENT APPRAISAL,0.0,Character 3-gram (baseline),Pairwise
+EDUCATIONAL RATING,STUDENT APPRAISAL,0.0,Character 3-gram (baseline),Pairwise
+OCULAR IMPAIRMENTS,VISION DEFECTS,0.0,Character 3-gram (baseline),Pairwise
+OCULAR IMPAIRMENTS,VISUAL DISABILITIES,0.0,Character 3-gram (baseline),Pairwise
+LEGAL ACTIONS,LAW SUITS,0.0,Character 3-gram (baseline),Pairwise
+LAW SUITS,LITIGATION,0.0,Character 3-gram (baseline),Pairwise
+HIV INFECTIONS,HUMAN IMMUNODEFICIENCY VIRUS,0.0,Character 3-gram (baseline),Pairwise
+HIV INFECTIONS,HUMAN IMMUNODEFICIENCY VIRUSES,0.0,Character 3-gram (baseline),Pairwise
+HIV,HUMAN IMMUNODEFICIENCY VIRUS,0.0,Character 3-gram (baseline),Pairwise
+HIV,HUMAN IMMUNODEFICIENCY VIRUSES,0.0,Character 3-gram (baseline),Pairwise
+INFORMATION AND COMMUNICATIONS TECHNOLOGY,ICT,0.0,Character 3-gram (baseline),Pairwise
+INFORMATION AND COMMUNICATIONS TECHNOLOGY,IT,0.0,Character 3-gram (baseline),Pairwise
+ICT,INFORMATION TECHNOLOGY,0.0,Character 3-gram (baseline),Pairwise
+ICT,IT,0.0,Character 3-gram (baseline),Pairwise
+INFORMATION TECHNOLOGY,IT,0.0,Character 3-gram (baseline),Pairwise
+HORMONE REPLACEMENT THERAPY,HRT,0.0,Character 3-gram (baseline),Pairwise
+WEDDINGS,MARRIAGE CEREMONIES,0.0,Character 3-gram (baseline),Pairwise
+LOCAL EDUCATION AUTHORITIES,LEAS,0.0,Character 3-gram (baseline),Pairwise
+LEAS,LOCAL GOVERNMENT EDUCATION AUTHORITIES,0.0,Character 3-gram (baseline),Pairwise
+LEAS,LOCAL GOVERNMENT EDUCATION BODIES,0.0,Character 3-gram (baseline),Pairwise
+BEREAVEMENT ALLOWANCES,DEATH BENEFITS,0.0,Character 3-gram (baseline),Pairwise
+BEREAVEMENT ALLOWANCES,DEATH GRANTS,0.0,Character 3-gram (baseline),Pairwise
+CANNABIS,DOPE,0.0,Character 3-gram (baseline),Pairwise
+CANNABIS,GANJA,0.0,Character 3-gram (baseline),Pairwise
+CANNABIS,HASH,0.0,Character 3-gram (baseline),Pairwise
+CANNABIS,MARIJUANA,0.0,Character 3-gram (baseline),Pairwise
+CANNABIS,POT,0.0,Character 3-gram (baseline),Pairwise
+DOPE,GANJA,0.0,Character 3-gram (baseline),Pairwise
+DOPE,HASH,0.0,Character 3-gram (baseline),Pairwise
+DOPE,MARIJUANA,0.0,Character 3-gram (baseline),Pairwise
+DOPE,POT,0.0,Character 3-gram (baseline),Pairwise
+GANJA,HASH,0.0,Character 3-gram (baseline),Pairwise
+GANJA,MARIJUANA,0.0,Character 3-gram (baseline),Pairwise
+GANJA,POT,0.0,Character 3-gram (baseline),Pairwise
+HASH,MARIJUANA,0.0,Character 3-gram (baseline),Pairwise
+HASH,POT,0.0,Character 3-gram (baseline),Pairwise
+MARIJUANA,POT,0.0,Character 3-gram (baseline),Pairwise
+CHILD DEVELOPMENT,INFANT PSYCHOLOGY,0.0,Character 3-gram (baseline),Pairwise
+LABOUR DISPUTES,INDUSTRIAL ACTION,0.0,Character 3-gram (baseline),Pairwise
+INDUSTRIAL ACTION,LABOUR CONFLICT,0.0,Character 3-gram (baseline),Pairwise
+INDUSTRIAL DISPUTES,LABOUR CONFLICT,0.0,Character 3-gram (baseline),Pairwise
+LAW ENFORCEMENT,INTERNAL SECURITY,0.0,Character 3-gram (baseline),Pairwise
+LAW ENFORCEMENT,PUBLIC ORDER,0.0,Character 3-gram (baseline),Pairwise
+INTERNAL SECURITY,LAW AND ORDER,0.0,Character 3-gram (baseline),Pairwise
+INTERNAL SECURITY,PUBLIC ORDER,0.0,Character 3-gram (baseline),Pairwise
+EMPLOYMENT SCHEMES,NEW DEAL PROGRAMME,0.0,Character 3-gram (baseline),Pairwise
+NEW DEAL PROGRAMME,YOUTH OPPORTUNITY SCHEMES,0.0,Character 3-gram (baseline),Pairwise
+NEW DEAL PROGRAMME,YOUTH TRAINING SCHEMES,0.0,Character 3-gram (baseline),Pairwise
+RESIDENTIAL MOBILITY,HOUSING HISTORY,0.0,Character 3-gram (baseline),Pairwise
+RESIDENTIAL MOBILITY,MOVING HOUSE,0.0,Character 3-gram (baseline),Pairwise
+HOUSING HISTORY,LENGTH OF RESIDENCE,0.0,Character 3-gram (baseline),Pairwise
+LENGTH OF RESIDENCE,MOVING HOUSE,0.0,Character 3-gram (baseline),Pairwise
+FAMINE,STARVATION,0.0,Character 3-gram (baseline),Pairwise
+FREE TRADE,EFTA,0.0,Character 3-gram (baseline),Pairwise
+EFTA,EUROPEAN FREE TRADE ASSOCIATION,0.0,Character 3-gram (baseline),Pairwise
+SHOPS,STORES,0.0,Character 3-gram (baseline),Pairwise
+SHOPPING FACILITIES,STORES,0.0,Character 3-gram (baseline),Pairwise
+COMMUTING,JOURNEY TO WORK,0.0,Character 3-gram (baseline),Pairwise
+COMMUTING,TRAVEL TO WORK,0.0,Character 3-gram (baseline),Pairwise
+COMMUTING DISTANCE,JOURNEY TO WORK,0.0,Character 3-gram (baseline),Pairwise
+COMMUTING DISTANCE,TRAVEL TO WORK,0.0,Character 3-gram (baseline),Pairwise
+PERSONALITY,CHARACTER,0.0,Character 3-gram (baseline),Pairwise
+FARM VEHICLES,TRACTORS,0.0,Character 3-gram (baseline),Pairwise
+RETAIL PRICE INDEX,RPI,0.0,Character 3-gram (baseline),Pairwise
+COST OF LIVING INDEX,RPI,0.0,Character 3-gram (baseline),Pairwise
+ELDERLY,AGED,0.0,Character 3-gram (baseline),Pairwise
+ELDERLY,OLD PEOPLE,0.0,Character 3-gram (baseline),Pairwise
+ELDERLY,OLD PERSONS,0.0,Character 3-gram (baseline),Pairwise
+ELDERLY,PENSIONERS,0.0,Character 3-gram (baseline),Pairwise
+AGED,ELDERLY PERSONS,0.0,Character 3-gram (baseline),Pairwise
+AGED,OLD PEOPLE,0.0,Character 3-gram (baseline),Pairwise
+AGED,OLD PERSONS,0.0,Character 3-gram (baseline),Pairwise
+AGED,PENSIONERS,0.0,Character 3-gram (baseline),Pairwise
+ELDERLY PERSONS,OLD PEOPLE,0.0,Character 3-gram (baseline),Pairwise
+OLD PEOPLE,PENSIONERS,0.0,Character 3-gram (baseline),Pairwise
+SIBLINGS,BROTHERS,0.0,Character 3-gram (baseline),Pairwise
+SIBLINGS,SISTERS,0.0,Character 3-gram (baseline),Pairwise
+AUDIENCES,LISTENERS,0.0,Character 3-gram (baseline),Pairwise
+AUDIENCES,SPECTATORS,0.0,Character 3-gram (baseline),Pairwise
+LISTENERS,SPECTATORS,0.0,Character 3-gram (baseline),Pairwise
+BLACK ECONOMY,INFORMAL SECTOR,0.0,Character 3-gram (baseline),Pairwise
+HIDDEN ECONOMY,INFORMAL SECTOR,0.0,Character 3-gram (baseline),Pairwise
+INFORMAL SECTOR,UNDERGROUND ECONOMY,0.0,Character 3-gram (baseline),Pairwise
+INFORMAL SECTOR,UNOFFICIAL ECONOMY,0.0,Character 3-gram (baseline),Pairwise
+SECURITY SURVEILLANCE SYSTEMS,CCTV,0.0,Character 3-gram (baseline),Pairwise
+SECURITY SURVEILLANCE SYSTEMS,CLOSED-CIRCUIT TELEVISION,0.0,Character 3-gram (baseline),Pairwise
+CCTV,CLOSED-CIRCUIT TELEVISION,0.0,Character 3-gram (baseline),Pairwise
+CCTV,VIDEO SURVEILLANCE,0.0,Character 3-gram (baseline),Pairwise
+CCTV,WEBCAM SURVEILLANCE,0.0,Character 3-gram (baseline),Pairwise
+CLOSED-CIRCUIT TELEVISION,VIDEO SURVEILLANCE,0.0,Character 3-gram (baseline),Pairwise
+CLOSED-CIRCUIT TELEVISION,WEBCAM SURVEILLANCE,0.0,Character 3-gram (baseline),Pairwise
+PHYTOPATHOLOGY,PLANT DISEASES,0.0,Character 3-gram (baseline),Pairwise
+BOVINE SPONGIFORM ENCEPHALOPATHY,BSE,0.0,Character 3-gram (baseline),Pairwise
+BOVINE SPONGIFORM ENCEPHALOPATHY,MAD COW DISEASE,0.0,Character 3-gram (baseline),Pairwise
+BOVINE SPONGIFORM ENCEPHALITIS,BSE,0.0,Character 3-gram (baseline),Pairwise
+BOVINE SPONGIFORM ENCEPHALITIS,MAD COW DISEASE,0.0,Character 3-gram (baseline),Pairwise
+BSE,MAD COW DISEASE,0.0,Character 3-gram (baseline),Pairwise
+METHOD STUDY,WORK MEASUREMENT,0.0,Character 3-gram (baseline),Pairwise
+TIME STUDY,WORK MEASUREMENT,0.0,Character 3-gram (baseline),Pairwise
+APARTMENTS,FLATS,0.0,Character 3-gram (baseline),Pairwise
+INDUSTRIAL SAFETY,OCCUPATIONAL HEALTH,0.0,Character 3-gram (baseline),Pairwise
+HOSPITALIZED CHILDREN,SPECIAL CARE BABY UNITS,0.0,Character 3-gram (baseline),Pairwise
+LEAVE,TIME OFF WORK,0.0,Character 3-gram (baseline),Pairwise
+INHERITANCE,LEGATEES,0.0,Character 3-gram (baseline),Pairwise
+EUROPEAN ECONOMIC AND MONETARY UNION,EMU,0.0,Character 3-gram (baseline),Pairwise
+MODERN HISTORY,ELIZABETHAN AGE,0.0,Character 3-gram (baseline),Pairwise
+DROPPING OUT (EDUCATION),SCHOOL WASTAGE,0.0,Character 3-gram (baseline),Pairwise
+DANCE,BALLET,0.0,Character 3-gram (baseline),Pairwise
+BALLET,DANCING (PERFORMING ARTS),0.0,Character 3-gram (baseline),Pairwise
+INSOLVENCIES,BANKRUPTCY,0.0,Character 3-gram (baseline),Pairwise
+GOVERNMENT MINISTERS,SECRETARIES OF STATE,0.0,Character 3-gram (baseline),Pairwise
+COOKERY,DEEP FAT FRYING,0.0,Character 3-gram (baseline),Pairwise
+CEREALS,BARLEY,0.0,Character 3-gram (baseline),Pairwise
+CEREALS,MALT,0.0,Character 3-gram (baseline),Pairwise
+CEREALS,OATS,0.0,Character 3-gram (baseline),Pairwise
+CEREALS,RICE,0.0,Character 3-gram (baseline),Pairwise
+CEREALS,RYE,0.0,Character 3-gram (baseline),Pairwise
+CEREALS,WHEAT,0.0,Character 3-gram (baseline),Pairwise
+BARLEY,MALT,0.0,Character 3-gram (baseline),Pairwise
+BARLEY,OATS,0.0,Character 3-gram (baseline),Pairwise
+BARLEY,RICE,0.0,Character 3-gram (baseline),Pairwise
+BARLEY,RYE,0.0,Character 3-gram (baseline),Pairwise
+BARLEY,WHEAT,0.0,Character 3-gram (baseline),Pairwise
+MALT,OATS,0.0,Character 3-gram (baseline),Pairwise
+MALT,RICE,0.0,Character 3-gram (baseline),Pairwise
+MALT,RYE,0.0,Character 3-gram (baseline),Pairwise
+MALT,WHEAT,0.0,Character 3-gram (baseline),Pairwise
+OATS,RICE,0.0,Character 3-gram (baseline),Pairwise
+OATS,RYE,0.0,Character 3-gram (baseline),Pairwise
+OATS,WHEAT,0.0,Character 3-gram (baseline),Pairwise
+RICE,RYE,0.0,Character 3-gram (baseline),Pairwise
+RICE,WHEAT,0.0,Character 3-gram (baseline),Pairwise
+RYE,WHEAT,0.0,Character 3-gram (baseline),Pairwise
+PUBLIC HOUSES,BARS,0.0,Character 3-gram (baseline),Pairwise
+PUBLIC HOUSES,INNS,0.0,Character 3-gram (baseline),Pairwise
+PUBLIC HOUSES,TAVERNS,0.0,Character 3-gram (baseline),Pairwise
+BARS,INNS,0.0,Character 3-gram (baseline),Pairwise
+BARS,PUBS,0.0,Character 3-gram (baseline),Pairwise
+BARS,TAVERNS,0.0,Character 3-gram (baseline),Pairwise
+INNS,PUBS,0.0,Character 3-gram (baseline),Pairwise
+INNS,TAVERNS,0.0,Character 3-gram (baseline),Pairwise
+PUBS,TAVERNS,0.0,Character 3-gram (baseline),Pairwise
+ENERGY TARIFFS,FUEL PRICES,0.0,Character 3-gram (baseline),Pairwise
+COMPUTER LITERACY,DIGITAL SKILLS,0.0,Character 3-gram (baseline),Pairwise
+MARKET ECONOMY,FREE ENTERPRISE,0.0,Character 3-gram (baseline),Pairwise
+FREE ENTERPRISE,MARKET FORCES,0.0,Character 3-gram (baseline),Pairwise
+ANIMAL TESTING,VIVISECTION,0.0,Character 3-gram (baseline),Pairwise
+LABORATORY ANIMALS,VIVISECTION,0.0,Character 3-gram (baseline),Pairwise
+AIRCRAFT,AEROPLANES,0.0,Character 3-gram (baseline),Pairwise
+AIRCRAFT,HELICOPTERS,0.0,Character 3-gram (baseline),Pairwise
+AEROPLANES,HELICOPTERS,0.0,Character 3-gram (baseline),Pairwise
+RELIGIOUS DOCTRINES,DEVILS,0.0,Character 3-gram (baseline),Pairwise
+RELIGIOUS DOCTRINES,GODS,0.0,Character 3-gram (baseline),Pairwise
+RELIGIOUS DOCTRINES,HEAVEN,0.0,Character 3-gram (baseline),Pairwise
+RELIGIOUS DOCTRINES,HELL,0.0,Character 3-gram (baseline),Pairwise
+DEVILS,GODS,0.0,Character 3-gram (baseline),Pairwise
+DEVILS,HEAVEN,0.0,Character 3-gram (baseline),Pairwise
+DEVILS,HELL,0.0,Character 3-gram (baseline),Pairwise
+DEVILS,RELIGIOUS CONCEPTS,0.0,Character 3-gram (baseline),Pairwise
+GODS,HEAVEN,0.0,Character 3-gram (baseline),Pairwise
+GODS,HELL,0.0,Character 3-gram (baseline),Pairwise
+GODS,RELIGIOUS CONCEPTS,0.0,Character 3-gram (baseline),Pairwise
+HEAVEN,HELL,0.0,Character 3-gram (baseline),Pairwise
+HEAVEN,RELIGIOUS CONCEPTS,0.0,Character 3-gram (baseline),Pairwise
+HELL,RELIGIOUS CONCEPTS,0.0,Character 3-gram (baseline),Pairwise
+FRINGE BENEFITS,PAYMENTS IN KIND,0.0,Character 3-gram (baseline),Pairwise
+FRINGE BENEFITS,PERKS,0.0,Character 3-gram (baseline),Pairwise
+EMPLOYEES' BENEFITS,PAYMENTS IN KIND,0.0,Character 3-gram (baseline),Pairwise
+EMPLOYEES' BENEFITS,PERKS,0.0,Character 3-gram (baseline),Pairwise
+PAYMENTS IN KIND,PERKS,0.0,Character 3-gram (baseline),Pairwise
+ASTROLOGY,BIRTH SIGNS,0.0,Character 3-gram (baseline),Pairwise
+ASTROLOGY,HOROSCOPY,0.0,Character 3-gram (baseline),Pairwise
+BIRTH SIGNS,HOROSCOPY,0.0,Character 3-gram (baseline),Pairwise
+PARENT RESPONSIBILITY,GUARDIANSHIP,0.0,Character 3-gram (baseline),Pairwise
+BOOKMOBILES,TRAVELLING LIBRARIES,0.0,Character 3-gram (baseline),Pairwise
+BUILDING MAINTENANCE,D.I.Y.,0.0,Character 3-gram (baseline),Pairwise
+BUILDING MAINTENANCE,DO-IT-YOURSELF,0.0,Character 3-gram (baseline),Pairwise
+D.I.Y.,DO-IT-YOURSELF,0.0,Character 3-gram (baseline),Pairwise
+D.I.Y.,HOME DECORATING,0.0,Character 3-gram (baseline),Pairwise
+D.I.Y.,HOUSING MAINTENANCE,0.0,Character 3-gram (baseline),Pairwise
+D.I.Y.,HOUSING REPAIR,0.0,Character 3-gram (baseline),Pairwise
+DO-IT-YOURSELF,HOME DECORATING,0.0,Character 3-gram (baseline),Pairwise
+DO-IT-YOURSELF,HOUSING MAINTENANCE,0.0,Character 3-gram (baseline),Pairwise
+DO-IT-YOURSELF,HOUSING REPAIR,0.0,Character 3-gram (baseline),Pairwise
+GRANTS,ALLOWANCES,0.0,Character 3-gram (baseline),Pairwise
+SEASONS,AUTUMN,0.0,Character 3-gram (baseline),Pairwise
+SEASONS,SPRING,0.0,Character 3-gram (baseline),Pairwise
+SEASONS,SUMMER,0.0,Character 3-gram (baseline),Pairwise
+SEASONS,WINTER,0.0,Character 3-gram (baseline),Pairwise
+AUTUMN,SEASONAL ACTIVITIES,0.0,Character 3-gram (baseline),Pairwise
+AUTUMN,SPRING,0.0,Character 3-gram (baseline),Pairwise
+AUTUMN,SUMMER,0.0,Character 3-gram (baseline),Pairwise
+AUTUMN,WINTER,0.0,Character 3-gram (baseline),Pairwise
+SEASONAL ACTIVITIES,SPRING,0.0,Character 3-gram (baseline),Pairwise
+SEASONAL ACTIVITIES,SUMMER,0.0,Character 3-gram (baseline),Pairwise
+SEASONAL ACTIVITIES,WINTER,0.0,Character 3-gram (baseline),Pairwise
+SPRING,SUMMER,0.0,Character 3-gram (baseline),Pairwise
+SPRING,WINTER,0.0,Character 3-gram (baseline),Pairwise
+SUMMER,WINTER,0.0,Character 3-gram (baseline),Pairwise
+AGRICULTURAL POLICY,CAP,0.0,Character 3-gram (baseline),Pairwise
+CAP,COMMON AGRICULTURAL POLICY,0.0,Character 3-gram (baseline),Pairwise
+GOVERNMENT POWER,POLITICAL AUTHORITY,0.0,Character 3-gram (baseline),Pairwise
+IN-VITRO FERTILIZATION,IVF,0.0,Character 3-gram (baseline),Pairwise
+IN-VITRO FERTILIZATION,TEST-TUBE BABIES,0.0,Character 3-gram (baseline),Pairwise
+IVF,TEST-TUBE BABIES,0.0,Character 3-gram (baseline),Pairwise
+SUPERSTITION,LUCKY CHARMS,0.0,Character 3-gram (baseline),Pairwise
+SUPERSTITION,LUCKY MASCOTS,0.0,Character 3-gram (baseline),Pairwise
+COMMUNITY EDUCATION CENTRES,EVENING SCHOOLS,0.0,Character 3-gram (baseline),Pairwise
+INDUSTRIAL PLANTS,FACTORIES,0.0,Character 3-gram (baseline),Pairwise
+OFFSPRING,ADULT CHILDREN,0.0,Character 3-gram (baseline),Pairwise
+OFFSPRING,DAUGHTERS,0.0,Character 3-gram (baseline),Pairwise
+OFFSPRING,SONS,0.0,Character 3-gram (baseline),Pairwise
+ADULT CHILDREN,DAUGHTERS,0.0,Character 3-gram (baseline),Pairwise
+ADULT CHILDREN,SONS,0.0,Character 3-gram (baseline),Pairwise
+DAUGHTERS,SONS,0.0,Character 3-gram (baseline),Pairwise
+ABSENT PARENT,MATERNAL DEPRIVATION,0.0,Character 3-gram (baseline),Pairwise
+ABSENT PARENT,PATERNAL DEPRIVATION,0.0,Character 3-gram (baseline),Pairwise
+ABSENT PARENTS,MATERNAL DEPRIVATION,0.0,Character 3-gram (baseline),Pairwise
+ABSENT PARENTS,PATERNAL DEPRIVATION,0.0,Character 3-gram (baseline),Pairwise
+PATHOLOGY,CAUSES OF DISEASE,0.0,Character 3-gram (baseline),Pairwise
+CAUSES OF DISEASE,HUMAN PATHOLOGY,0.0,Character 3-gram (baseline),Pairwise
+TRADE ASSOCIATIONS,GUILDS,0.0,Character 3-gram (baseline),Pairwise
+GUILDS,SHOPKEEPERS ASSOCIATIONS,0.0,Character 3-gram (baseline),Pairwise
+PROTECTIVE HEADWEAR,CRASH HELMETS,0.0,Character 3-gram (baseline),Pairwise
+TRADE,COMMERCE,0.0,Character 3-gram (baseline),Pairwise
+ACADEMIC FACILITIES,INTERPRETATION CENTRES,0.0,Character 3-gram (baseline),Pairwise
+COLLEGE FACILITIES,INTERPRETATION CENTRES,0.0,Character 3-gram (baseline),Pairwise
+INTERPRETATION CENTRES,SCHOOL FACILITIES,0.0,Character 3-gram (baseline),Pairwise
+DERMATITIS,ECZEMA,0.0,Character 3-gram (baseline),Pairwise
+WAGES,EARNINGS,0.0,Character 3-gram (baseline),Pairwise
+WAGES,REMUNERATION,0.0,Character 3-gram (baseline),Pairwise
+WAGES,SALARIES,0.0,Character 3-gram (baseline),Pairwise
+EARNINGS,PAY (WAGES),0.0,Character 3-gram (baseline),Pairwise
+EARNINGS,REMUNERATION,0.0,Character 3-gram (baseline),Pairwise
+EARNINGS,REWARDS (WAGES),0.0,Character 3-gram (baseline),Pairwise
+EARNINGS,SALARIES,0.0,Character 3-gram (baseline),Pairwise
+PAY (WAGES),REMUNERATION,0.0,Character 3-gram (baseline),Pairwise
+PAY (WAGES),SALARIES,0.0,Character 3-gram (baseline),Pairwise
+REMUNERATION,REWARDS (WAGES),0.0,Character 3-gram (baseline),Pairwise
+REMUNERATION,SALARIES,0.0,Character 3-gram (baseline),Pairwise
+REWARDS (WAGES),SALARIES,0.0,Character 3-gram (baseline),Pairwise
+LEISURE TIME,RECREATION,0.0,Character 3-gram (baseline),Pairwise
+FREE TIME,LEISURE,0.0,Character 3-gram (baseline),Pairwise
+FREE TIME,RECREATION,0.0,Character 3-gram (baseline),Pairwise
+LEISURE,RECREATION,0.0,Character 3-gram (baseline),Pairwise
+LEISURE,SPARE TIME,0.0,Character 3-gram (baseline),Pairwise
+RECREATION,SPARE TIME,0.0,Character 3-gram (baseline),Pairwise
+EUROPEAN COURT OF JUSTICE,CJEU,0.0,Character 3-gram (baseline),Pairwise
+EUROPEAN COURT OF JUSTICE,ECJ,0.0,Character 3-gram (baseline),Pairwise
+CJEU,COURT OF JUSTICE OF THE EUROPEAN COMMUNITIES,0.0,Character 3-gram (baseline),Pairwise
+CJEU,COURT OF JUSTICE OF THE EUROPEAN UNION,0.0,Character 3-gram (baseline),Pairwise
+CJEU,ECJ,0.0,Character 3-gram (baseline),Pairwise
+COURT OF JUSTICE OF THE EUROPEAN COMMUNITIES,ECJ,0.0,Character 3-gram (baseline),Pairwise
+COURT OF JUSTICE OF THE EUROPEAN UNION,ECJ,0.0,Character 3-gram (baseline),Pairwise
+BUSINESSES,FIRMS,0.0,Character 3-gram (baseline),Pairwise
+ENTERPRISES,FIRMS,0.0,Character 3-gram (baseline),Pairwise
+INVESTMENT RETURN,ANNUITIES,0.0,Character 3-gram (baseline),Pairwise
+INVESTMENT RETURN,DIVIDENDS,0.0,Character 3-gram (baseline),Pairwise
+ANNUITIES,DIVIDENDS,0.0,Character 3-gram (baseline),Pairwise
+ANNUITIES,INVESTMENT INCOME,0.0,Character 3-gram (baseline),Pairwise
+DIVIDENDS,INVESTMENT INCOME,0.0,Character 3-gram (baseline),Pairwise
+SHORTAGES,AVAILABILITY,0.0,Character 3-gram (baseline),Pairwise
+SHORTAGES,SCARCITY,0.0,Character 3-gram (baseline),Pairwise
+PARENTAL BENEFITS,CHILDBIRTH ALLOWANCES,0.0,Character 3-gram (baseline),Pairwise
+PARENTAL BENEFITS,MATERNITY ALLOWANCES,0.0,Character 3-gram (baseline),Pairwise
+CHILDBIRTH ALLOWANCES,MATERNITY BENEFITS,0.0,Character 3-gram (baseline),Pairwise
+CHILDBIRTH ALLOWANCES,PATERNITY BENEFITS,0.0,Character 3-gram (baseline),Pairwise
+MATERNITY BENEFITS,PARENTAL ALLOWANCES,0.0,Character 3-gram (baseline),Pairwise
+PARENTAL ALLOWANCES,PATERNITY BENEFITS,0.0,Character 3-gram (baseline),Pairwise
+PHYTOGEOGRAPHY,DISTRIBUTION OF PLANTS,0.0,Character 3-gram (baseline),Pairwise
+RIGHT TO INFORMATION,STATE SECRECY,0.0,Character 3-gram (baseline),Pairwise
+FREEDOM OF INFORMATION,STATE SECRECY,0.0,Character 3-gram (baseline),Pairwise
+CRIMINALS,OFFENDERS,0.0,Character 3-gram (baseline),Pairwise
+COMPREHENSION,UNDERSTANDING,0.0,Character 3-gram (baseline),Pairwise
+PROSECUTION SERVICE,CPS,0.0,Character 3-gram (baseline),Pairwise
+CPS,CROWN PROSECUTION SERVICE,0.0,Character 3-gram (baseline),Pairwise
+CPS,PROCURATOR FISCAL,0.0,Character 3-gram (baseline),Pairwise
+ALTERNATIVE THERAPIES,COMPLEMENTARY MEDICINE,0.0,Character 3-gram (baseline),Pairwise
+ALTERNATIVE THERAPIES,FRINGE MEDICINE,0.0,Character 3-gram (baseline),Pairwise
+ANOXIA,OXYGEN DEFICIENCY,0.0,Character 3-gram (baseline),Pairwise
+HYPOXIA,OXYGEN DEFICIENCY,0.0,Character 3-gram (baseline),Pairwise
+HEALTH ADVICE,DISEASE PREVENTION,0.0,Character 3-gram (baseline),Pairwise
+DISEASE PREVENTION,MEDICAL ADVICE,0.0,Character 3-gram (baseline),Pairwise
+HEALTH INFORMATION,MEDICAL ADVICE,0.0,Character 3-gram (baseline),Pairwise
+DETENTION,REMAND IN CUSTODY,0.0,Character 3-gram (baseline),Pairwise
+DETENTION AWAITING TRIAL,REMAND IN CUSTODY,0.0,Character 3-gram (baseline),Pairwise
+PREVENTIVE DETENTION,REMAND IN CUSTODY,0.0,Character 3-gram (baseline),Pairwise
+PREDESTINATION,FATE,0.0,Character 3-gram (baseline),Pairwise
+DESTINY,FATE,0.0,Character 3-gram (baseline),Pairwise
+DAY NURSERIES,CRECHES,0.0,Character 3-gram (baseline),Pairwise
+CRECHES,WORKPLACE NURSERIES,0.0,Character 3-gram (baseline),Pairwise
+MARRIAGE CUSTOMS,EXOGAMY,0.0,Character 3-gram (baseline),Pairwise
+MARRIAGE CUSTOMS,POLYGAMY,0.0,Character 3-gram (baseline),Pairwise
+COUSIN MARRIAGE,EXOGAMY,0.0,Character 3-gram (baseline),Pairwise
+COUSIN MARRIAGE,POLYGAMY,0.0,Character 3-gram (baseline),Pairwise
+PEDESTRIAN INFRASTRUCTURE,PAVEMENTS,0.0,Character 3-gram (baseline),Pairwise
+PAVEMENTS,PEDESTRIAN CROSSINGS,0.0,Character 3-gram (baseline),Pairwise
+PAVEMENTS,PEDESTRIAN FACILITIES,0.0,Character 3-gram (baseline),Pairwise
+PAVEMENTS,WALKING INFRASTRUCTURE,0.0,Character 3-gram (baseline),Pairwise
+ANNIVERSARIES,BIRTHDAYS,0.0,Character 3-gram (baseline),Pairwise
+ANNIVERSARY CELEBRATIONS,BIRTHDAYS,0.0,Character 3-gram (baseline),Pairwise
+BIRTHDAYS,WEDDING ANNIVERSARIES,0.0,Character 3-gram (baseline),Pairwise
+AIDS (DISEASE),ACQUIRED IMMUNE DEFICIENCY SYNDROME,0.0,Character 3-gram (baseline),Pairwise
+AIDS (DISEASE),ACQUIRED IMMUNODEFICIENCY SYNDROME,0.0,Character 3-gram (baseline),Pairwise
+ACQUIRED IMMUNE DEFICIENCY SYNDROME,AIDS VICTIMS,0.0,Character 3-gram (baseline),Pairwise
+ACQUIRED IMMUNODEFICIENCY SYNDROME,AIDS VICTIMS,0.0,Character 3-gram (baseline),Pairwise
+EDUCATION,PEDAGOGY,0.0,Character 3-gram (baseline),Pairwise
+EDUCATION,SCHOOLING,0.0,Character 3-gram (baseline),Pairwise
+EDUCATIONAL SCIENCES,PEDAGOGY,0.0,Character 3-gram (baseline),Pairwise
+EDUCATIONAL SCIENCES,SCHOOLING,0.0,Character 3-gram (baseline),Pairwise
+PEDAGOGY,SCHOOLING,0.0,Character 3-gram (baseline),Pairwise
+OWNERSHIP,PROPERTY,0.0,Character 3-gram (baseline),Pairwise
+OWNERSHIP,TENURE,0.0,Character 3-gram (baseline),Pairwise
+PROPERTY,TENURE,0.0,Character 3-gram (baseline),Pairwise
+HEALTH CONSULTATIONS,VISITS TO THE DOCTOR,0.0,Character 3-gram (baseline),Pairwise
+HEALTH CONSULTATIONS,VISITS TO THE GP,0.0,Character 3-gram (baseline),Pairwise
+MEDICAL CONSULTATIONS,VISITS TO HEALTH CENTRES,0.0,Character 3-gram (baseline),Pairwise
+MEDICAL CONSULTATIONS,VISITS TO THE DOCTOR,0.0,Character 3-gram (baseline),Pairwise
+MEDICAL CONSULTATIONS,VISITS TO THE GP,0.0,Character 3-gram (baseline),Pairwise
+LARGE SHOPS,SUPERMARKETS,0.0,Character 3-gram (baseline),Pairwise
+RELIGIOUS EXPERIENCE,ABJURATION OF FAITH,0.0,Character 3-gram (baseline),Pairwise
+EVALUATION,ASSESSMENT,0.0,Character 3-gram (baseline),Pairwise
+ASSESSMENT,PERFORMANCE EVALUATION,0.0,Character 3-gram (baseline),Pairwise
+COVID-19,NOVEL CORONAVIRUS,0.0,Character 3-gram (baseline),Pairwise
+COVID-19,SEVERE ACUTE RESPIRATORY SYNDROME CORONAVIRUS-2,0.0,Character 3-gram (baseline),Pairwise
+NOVEL CORONAVIRUS,SARS-COV-2,0.0,Character 3-gram (baseline),Pairwise
+SARS-COV-2,SEVERE ACUTE RESPIRATORY SYNDROME CORONAVIRUS-2,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,CVA,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,HAEMORRHOIDS,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,HIGH BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,HYPERTENSION,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,HYPOTENSION,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,LOW BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+VASCULAR DISEASES,STROKES,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,CVA,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,HAEMORRHOIDS,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,HIGH BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,HYPERTENSION,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,HYPOTENSION,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,LOW BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+CEREBROVASCULAR ACCIDENTS,STROKES,0.0,Character 3-gram (baseline),Pairwise
+CVA,HAEMORRHOIDS,0.0,Character 3-gram (baseline),Pairwise
+CVA,HIGH BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+CVA,HYPERTENSION,0.0,Character 3-gram (baseline),Pairwise
+CVA,HYPOTENSION,0.0,Character 3-gram (baseline),Pairwise
+CVA,LOW BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+CVA,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+CVA,STROKES,0.0,Character 3-gram (baseline),Pairwise
+HAEMORRHOIDS,HIGH BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+HAEMORRHOIDS,HYPERTENSION,0.0,Character 3-gram (baseline),Pairwise
+HAEMORRHOIDS,HYPOTENSION,0.0,Character 3-gram (baseline),Pairwise
+HAEMORRHOIDS,LOW BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+HAEMORRHOIDS,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+HAEMORRHOIDS,STROKES,0.0,Character 3-gram (baseline),Pairwise
+HIGH BLOOD PRESSURE,HYPERTENSION,0.0,Character 3-gram (baseline),Pairwise
+HIGH BLOOD PRESSURE,HYPOTENSION,0.0,Character 3-gram (baseline),Pairwise
+HIGH BLOOD PRESSURE,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+HIGH BLOOD PRESSURE,STROKES,0.0,Character 3-gram (baseline),Pairwise
+HYPERTENSION,LOW BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+HYPERTENSION,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+HYPERTENSION,STROKES,0.0,Character 3-gram (baseline),Pairwise
+HYPOTENSION,LOW BLOOD PRESSURE,0.0,Character 3-gram (baseline),Pairwise
+HYPOTENSION,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+HYPOTENSION,STROKES,0.0,Character 3-gram (baseline),Pairwise
+LOW BLOOD PRESSURE,PHLEBITIS,0.0,Character 3-gram (baseline),Pairwise
+LOW BLOOD PRESSURE,STROKES,0.0,Character 3-gram (baseline),Pairwise
+PHLEBITIS,STROKES,0.0,Character 3-gram (baseline),Pairwise
+HIGHER EDUCATION INSTITUTIONS,COLLEGES,0.0,Character 3-gram (baseline),Pairwise
+HIGHER EDUCATION INSTITUTIONS,UNIVERSITIES,0.0,Character 3-gram (baseline),Pairwise
+COLLEGES,UNIVERSITIES,0.0,Character 3-gram (baseline),Pairwise
+SPECIALISTS,CONSULTANTS,0.0,Character 3-gram (baseline),Pairwise
+SPECIALISTS,EXPERTS,0.0,Character 3-gram (baseline),Pairwise
+CONSULTANTS,EXPERTS,0.0,Character 3-gram (baseline),Pairwise
+FOOD CONTAMINATION,LISTERIA,0.0,Character 3-gram (baseline),Pairwise
+FOOD CONTAMINATION,SALMONELLA,0.0,Character 3-gram (baseline),Pairwise
+LISTERIA,SALMONELLA,0.0,Character 3-gram (baseline),Pairwise
+HOME SELLING,HOUSE SALES,0.0,Character 3-gram (baseline),Pairwise
+MEDICAL EXAMINATIONS,HEALTH CHECKS,0.0,Character 3-gram (baseline),Pairwise
+HEALTH CHECKS,MEDICAL SCREENING,0.0,Character 3-gram (baseline),Pairwise
+RESIDENTIAL CARE OF THE SICK,HOSPICES,0.0,Character 3-gram (baseline),Pairwise
+RESIDENTIAL CARE OF THE SICK,NURSING HOMES,0.0,Character 3-gram (baseline),Pairwise
+HOSPICES,NURSING HOMES,0.0,Character 3-gram (baseline),Pairwise
+HOSPICES,RESIDENTIAL CARE OF THE TERMINALLY ILL,0.0,Character 3-gram (baseline),Pairwise
+NURSING HOMES,RESIDENTIAL CARE OF THE TERMINALLY ILL,0.0,Character 3-gram (baseline),Pairwise
+ROADS,MOTORWAYS,0.0,Character 3-gram (baseline),Pairwise
+ROADS,STREETS,0.0,Character 3-gram (baseline),Pairwise
+MOTORWAYS,STREETS,0.0,Character 3-gram (baseline),Pairwise
+ETHNIC CONFLICT,BLACK MILITANCY,0.0,Character 3-gram (baseline),Pairwise
+ETHNIC CONFLICT,RACIAL TENSION,0.0,Character 3-gram (baseline),Pairwise
+ETHNIC CONFLICT,RACIAL VIOLENCE,0.0,Character 3-gram (baseline),Pairwise
+BLACK MILITANCY,ETHNIC TENSION,0.0,Character 3-gram (baseline),Pairwise
+BLACK MILITANCY,RACIAL TENSION,0.0,Character 3-gram (baseline),Pairwise
+BLACK MILITANCY,RACIAL VIOLENCE,0.0,Character 3-gram (baseline),Pairwise
+ETHNIC TENSION,RACIAL VIOLENCE,0.0,Character 3-gram (baseline),Pairwise
+VILLAGES,HAMLETS,0.0,Character 3-gram (baseline),Pairwise
+FEAR,PANIC,0.0,Character 3-gram (baseline),Pairwise
+LOBBYING,POLITICAL PERSUASION,0.0,Character 3-gram (baseline),Pairwise
+TEXTILES,CANVAS,0.0,Character 3-gram (baseline),Pairwise
+TEXTILES,CLOTH,0.0,Character 3-gram (baseline),Pairwise
+CANVAS,CLOTH,0.0,Character 3-gram (baseline),Pairwise
+BOARDING SCHOOLS,RESIDENTIAL EDUCATION,0.0,Character 3-gram (baseline),Pairwise
+ANIMAL REPRODUCTION,BIRD BREEDING,0.0,Character 3-gram (baseline),Pairwise
+CONSUMPTION TAX,ALCOHOL DUTY,0.0,Character 3-gram (baseline),Pairwise
+CONSUMPTION TAX,TOBACCO DUTY,0.0,Character 3-gram (baseline),Pairwise
+CONSUMPTION TAX,VAT,0.0,Character 3-gram (baseline),Pairwise
+ALCOHOL DUTY,TOBACCO TAX,0.0,Character 3-gram (baseline),Pairwise
+ALCOHOL DUTY,VALUE ADDED TAX,0.0,Character 3-gram (baseline),Pairwise
+ALCOHOL DUTY,VAT,0.0,Character 3-gram (baseline),Pairwise
+ALCOHOL TAX,TOBACCO DUTY,0.0,Character 3-gram (baseline),Pairwise
+ALCOHOL TAX,VAT,0.0,Character 3-gram (baseline),Pairwise
+TOBACCO DUTY,VALUE ADDED TAX,0.0,Character 3-gram (baseline),Pairwise
+TOBACCO DUTY,VAT,0.0,Character 3-gram (baseline),Pairwise
+TOBACCO TAX,VAT,0.0,Character 3-gram (baseline),Pairwise
+VALUE ADDED TAX,VAT,0.0,Character 3-gram (baseline),Pairwise
+ZOOLOGICAL GARDENS,SAFARI PARKS,0.0,Character 3-gram (baseline),Pairwise
+SAFARI PARKS,ZOOS,0.0,Character 3-gram (baseline),Pairwise
+GENERAL PRACTITIONERS,GPS,0.0,Character 3-gram (baseline),Pairwise
+NUPTIALITY,NUMBER OF MARRIAGES,0.0,Character 3-gram (baseline),Pairwise
+PUBLIC ENTERPRISES,STATE CORPORATIONS,0.0,Character 3-gram (baseline),Pairwise
+PUBLIC CORPORATIONS,STATE ENTERPRISES,0.0,Character 3-gram (baseline),Pairwise
+ROBBERY,MUGGING,0.0,Character 3-gram (baseline),Pairwise
+INTERNATIONAL EQUILIBRIUM,BALANCE OF POWER,0.0,Character 3-gram (baseline),Pairwise
+GENETIC DEFECTS,HEREDITARY DISEASES,0.0,Character 3-gram (baseline),Pairwise
+GENETIC DEFECTS,HEREDITARY DISORDERS,0.0,Character 3-gram (baseline),Pairwise
+CONSUMER INFORMATION,FOOD LABELLING,0.0,Character 3-gram (baseline),Pairwise
+FOOD LABELLING,PRODUCT INFORMATION,0.0,Character 3-gram (baseline),Pairwise
+ENROLMENT,EDUCATIONAL REGISTRATION,0.0,Character 3-gram (baseline),Pairwise
+EDUCATIONAL REGISTRATION,SCHOOL ENROLMENT,0.0,Character 3-gram (baseline),Pairwise
+EDUCATIONAL REGISTRATION,SCHOOL ROLLS,0.0,Character 3-gram (baseline),Pairwise
+ACADEMIC SUCCESS,EDUCATIONAL ACHIEVEMENT,0.0,Character 3-gram (baseline),Pairwise
+ACADEMIC SUCCESS,SCHOOL ACHIEVEMENT,0.0,Character 3-gram (baseline),Pairwise

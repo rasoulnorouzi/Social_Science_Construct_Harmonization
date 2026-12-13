@@ -1,3 +1,130 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:00b18ab89c8917cd2de6ff25407bb9f5110795dbc16218cf0836ae4d7f379c80
-size 7036
+term1,term2,model,technique
+DISTANCE EDUCATION,REMOTE LEARNING,MPNet-Personality,Clustering
+DISTANCE EDUCATION,REMOTE TEACHING,MPNet-Personality,Clustering
+DISTANCE COURSES,REMOTE LEARNING,MPNet-Personality,Clustering
+DISTANCE COURSES,REMOTE TEACHING,MPNet-Personality,Clustering
+DISTANCE STUDY,REMOTE LEARNING,MPNet-Personality,Clustering
+DISTANCE STUDY,REMOTE TEACHING,MPNet-Personality,Clustering
+PHYSICIANS,DOCTORS,MPNet-Personality,Clustering
+EARLY CHILDHOOD,INFANCY,MPNet-Personality,Clustering
+LSD (DRUG),LYSERGIC ACID,MPNet-Personality,Clustering
+FRAUDULENT EMAIL,PHISHING,MPNet-Personality,Clustering
+MAGIC MUSHROOMS,PSILOCYBIN,MPNet-Personality,Clustering
+SPORTSPERSONS,ATHLETES,MPNet-Personality,Clustering
+ATHLETES,SPORTSMEN,MPNet-Personality,Clustering
+UNIDENTIFIED FLYING OBJECTS,UFOS,MPNet-Personality,Clustering
+FLYING SAUCERS,UFOS,MPNet-Personality,Clustering
+PERIODICALS,MAGAZINE PRESS,MPNet-Personality,Clustering
+PERIODICALS,MAGAZINES,MPNet-Personality,Clustering
+MAGAZINES,PERIODICAL PRESS,MPNet-Personality,Clustering
+CRIMINAL DAMAGE,VANDALISM,MPNet-Personality,Clustering
+FREE WILL,VOLITION,MPNet-Personality,Clustering
+FREE-WILL,VOLITION,MPNet-Personality,Clustering
+ACADEMIC EVALUATION,STUDENT APPRAISAL,MPNet-Personality,Clustering
+OCULAR IMPAIRMENTS,VISION DEFECTS,MPNet-Personality,Clustering
+OCULAR IMPAIRMENTS,VISUAL DISABILITIES,MPNet-Personality,Clustering
+LEGAL ACTIONS,LAW SUITS,MPNet-Personality,Clustering
+LAW SUITS,LITIGATION,MPNet-Personality,Clustering
+INFORMATION AND COMMUNICATIONS TECHNOLOGY,ICT,MPNet-Personality,Clustering
+ICT,INFORMATION TECHNOLOGY,MPNet-Personality,Clustering
+HORMONE REPLACEMENT THERAPY,HRT,MPNet-Personality,Clustering
+BEREAVEMENT ALLOWANCES,DEATH BENEFITS,MPNet-Personality,Clustering
+BEREAVEMENT ALLOWANCES,DEATH GRANTS,MPNet-Personality,Clustering
+CANNABIS,MARIJUANA,MPNet-Personality,Clustering
+CANNABIS,POT,MPNet-Personality,Clustering
+MARIJUANA,POT,MPNet-Personality,Clustering
+FAMINE,STARVATION,MPNet-Personality,Clustering
+SHOPS,STORES,MPNet-Personality,Clustering
+SHOPPING FACILITIES,STORES,MPNet-Personality,Clustering
+PERSONALITY,CHARACTER,MPNet-Personality,Clustering
+FARM VEHICLES,TRACTORS,MPNet-Personality,Clustering
+ELDERLY,AGED,MPNet-Personality,Clustering
+ELDERLY,OLD PEOPLE,MPNet-Personality,Clustering
+ELDERLY,OLD PERSONS,MPNet-Personality,Clustering
+AGED,ELDERLY PERSONS,MPNet-Personality,Clustering
+AGED,OLD PEOPLE,MPNet-Personality,Clustering
+AGED,OLD PERSONS,MPNet-Personality,Clustering
+ELDERLY PERSONS,OLD PEOPLE,MPNet-Personality,Clustering
+SIBLINGS,BROTHERS,MPNet-Personality,Clustering
+SIBLINGS,SISTERS,MPNet-Personality,Clustering
+AUDIENCES,SPECTATORS,MPNet-Personality,Clustering
+INFORMAL SECTOR,UNOFFICIAL ECONOMY,MPNet-Personality,Clustering
+SECURITY SURVEILLANCE SYSTEMS,CCTV,MPNet-Personality,Clustering
+CCTV,VIDEO SURVEILLANCE,MPNet-Personality,Clustering
+CCTV,WEBCAM SURVEILLANCE,MPNet-Personality,Clustering
+BOVINE SPONGIFORM ENCEPHALOPATHY,MAD COW DISEASE,MPNet-Personality,Clustering
+BOVINE SPONGIFORM ENCEPHALITIS,MAD COW DISEASE,MPNet-Personality,Clustering
+DANCE,BALLET,MPNet-Personality,Clustering
+BALLET,DANCING (PERFORMING ARTS),MPNet-Personality,Clustering
+INSOLVENCIES,BANKRUPTCY,MPNet-Personality,Clustering
+CEREALS,OATS,MPNet-Personality,Clustering
+BARLEY,RYE,MPNet-Personality,Clustering
+BARLEY,WHEAT,MPNet-Personality,Clustering
+RYE,WHEAT,MPNet-Personality,Clustering
+BARS,PUBS,MPNet-Personality,Clustering
+BARS,TAVERNS,MPNet-Personality,Clustering
+PUBS,TAVERNS,MPNet-Personality,Clustering
+ENERGY TARIFFS,FUEL PRICES,MPNet-Personality,Clustering
+COMPUTER LITERACY,DIGITAL SKILLS,MPNet-Personality,Clustering
+MARKET ECONOMY,FREE ENTERPRISE,MPNet-Personality,Clustering
+FREE ENTERPRISE,MARKET FORCES,MPNet-Personality,Clustering
+AIRCRAFT,AEROPLANES,MPNet-Personality,Clustering
+AIRCRAFT,HELICOPTERS,MPNet-Personality,Clustering
+AEROPLANES,HELICOPTERS,MPNet-Personality,Clustering
+HEAVEN,HELL,MPNet-Personality,Clustering
+ASTROLOGY,BIRTH SIGNS,MPNet-Personality,Clustering
+ASTROLOGY,HOROSCOPY,MPNet-Personality,Clustering
+BIRTH SIGNS,HOROSCOPY,MPNet-Personality,Clustering
+SEASONS,AUTUMN,MPNet-Personality,Clustering
+SEASONS,SPRING,MPNet-Personality,Clustering
+SEASONS,SUMMER,MPNet-Personality,Clustering
+SEASONS,WINTER,MPNet-Personality,Clustering
+AUTUMN,SPRING,MPNet-Personality,Clustering
+AUTUMN,SUMMER,MPNet-Personality,Clustering
+AUTUMN,WINTER,MPNet-Personality,Clustering
+SPRING,SUMMER,MPNet-Personality,Clustering
+SPRING,WINTER,MPNet-Personality,Clustering
+SUMMER,WINTER,MPNet-Personality,Clustering
+GOVERNMENT POWER,POLITICAL AUTHORITY,MPNet-Personality,Clustering
+IN-VITRO FERTILIZATION,IVF,MPNet-Personality,Clustering
+INDUSTRIAL PLANTS,FACTORIES,MPNet-Personality,Clustering
+DAUGHTERS,SONS,MPNet-Personality,Clustering
+DERMATITIS,ECZEMA,MPNet-Personality,Clustering
+WAGES,SALARIES,MPNet-Personality,Clustering
+CJEU,ECJ,MPNet-Personality,Clustering
+CHILDBIRTH ALLOWANCES,MATERNITY BENEFITS,MPNet-Personality,Clustering
+PARENTAL ALLOWANCES,PATERNITY BENEFITS,MPNet-Personality,Clustering
+PHYTOGEOGRAPHY,DISTRIBUTION OF PLANTS,MPNet-Personality,Clustering
+CRIMINALS,OFFENDERS,MPNet-Personality,Clustering
+COMPREHENSION,UNDERSTANDING,MPNet-Personality,Clustering
+ALTERNATIVE THERAPIES,COMPLEMENTARY MEDICINE,MPNet-Personality,Clustering
+DESTINY,FATE,MPNet-Personality,Clustering
+EDUCATION,SCHOOLING,MPNet-Personality,Clustering
+HEALTH CONSULTATIONS,VISITS TO THE DOCTOR,MPNet-Personality,Clustering
+HEALTH CONSULTATIONS,VISITS TO THE GP,MPNet-Personality,Clustering
+MEDICAL CONSULTATIONS,VISITS TO HEALTH CENTRES,MPNet-Personality,Clustering
+MEDICAL CONSULTATIONS,VISITS TO THE DOCTOR,MPNet-Personality,Clustering
+MEDICAL CONSULTATIONS,VISITS TO THE GP,MPNet-Personality,Clustering
+LARGE SHOPS,SUPERMARKETS,MPNet-Personality,Clustering
+COVID-19,NOVEL CORONAVIRUS,MPNet-Personality,Clustering
+COVID-19,SEVERE ACUTE RESPIRATORY SYNDROME CORONAVIRUS-2,MPNet-Personality,Clustering
+NOVEL CORONAVIRUS,SARS-COV-2,MPNet-Personality,Clustering
+SARS-COV-2,SEVERE ACUTE RESPIRATORY SYNDROME CORONAVIRUS-2,MPNet-Personality,Clustering
+HIGH BLOOD PRESSURE,HYPERTENSION,MPNet-Personality,Clustering
+HYPERTENSION,LOW BLOOD PRESSURE,MPNet-Personality,Clustering
+HIGHER EDUCATION INSTITUTIONS,UNIVERSITIES,MPNet-Personality,Clustering
+SPECIALISTS,EXPERTS,MPNet-Personality,Clustering
+LISTERIA,SALMONELLA,MPNet-Personality,Clustering
+HOME SELLING,HOUSE SALES,MPNet-Personality,Clustering
+ROADS,MOTORWAYS,MPNet-Personality,Clustering
+ROADS,STREETS,MPNet-Personality,Clustering
+MOTORWAYS,STREETS,MPNet-Personality,Clustering
+ETHNIC CONFLICT,RACIAL TENSION,MPNet-Personality,Clustering
+TEXTILES,CLOTH,MPNet-Personality,Clustering
+ANIMAL REPRODUCTION,BIRD BREEDING,MPNet-Personality,Clustering
+CONSUMPTION TAX,VAT,MPNet-Personality,Clustering
+VALUE ADDED TAX,VAT,MPNet-Personality,Clustering
+ZOOLOGICAL GARDENS,SAFARI PARKS,MPNet-Personality,Clustering
+SAFARI PARKS,ZOOS,MPNet-Personality,Clustering
+ACADEMIC SUCCESS,EDUCATIONAL ACHIEVEMENT,MPNet-Personality,Clustering
+ACADEMIC SUCCESS,SCHOOL ACHIEVEMENT,MPNet-Personality,Clustering

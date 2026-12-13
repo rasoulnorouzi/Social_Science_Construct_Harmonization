@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1806f8a58852918d8a16b61dcebf69efff013971ef2355772b6749e21ca71b8c
-size 261
+model,spearman_rho,n_pairs
+All-MPNet-Base-v2,-0.22139959916617105,819534
+MPNet-Personality,-0.13441742879098828,819534
+SciBERT (SciVocab),-0.14985749659500353,819534
+BERT Base,-0.17952552919630105,819534
+Character 3-gram (baseline),-0.029273496588482443,819534

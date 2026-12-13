@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d6c45cdf7f57d8226d7650da8709dc6ac1660acad6232f0c03397fabb76c5435
-size 649
+Technique,Model,Precision,Recall,F1
+Clustering,All-MPNet-Base-v2,0.5131,0.5029,0.5079
+Clustering,MPNet-Personality,0.4815,0.4920,0.4867
+Clustering,SciBERT (SciVocab),0.3717,0.2922,0.3272
+Clustering,BERT Base,0.2896,0.2832,0.2864
+Pairwise,All-MPNet-Base-v2,0.6948,0.3699,0.4828
+Pairwise,MPNet-Personality,0.6526,0.3475,0.4535
+Pairwise,SciBERT (SciVocab),0.3540,0.2203,0.2716
+Pairwise,BERT Base,0.2731,0.1137,0.1605
+Pairwise,Character 3-gram (baseline),0.3944,0.1368,0.2031
+Seeded,All-MPNet-Base-v2,0.6852,0.3356,0.4505
+Seeded,MPNet-Personality,0.6727,0.2748,0.3901
+Seeded,SciBERT (SciVocab),0.2406,0.1873,0.2088
+Seeded,BERT Base,0.1896,0.1383,0.1588
