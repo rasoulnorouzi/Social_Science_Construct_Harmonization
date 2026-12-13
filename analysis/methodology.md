@@ -96,7 +96,7 @@ If the best `n_components` parameter is smaller than 768, the embedding matrix i
 
 $$E' = \text{UMAP}(E,\ n\_components)$$
 
-UMAP preserves local topological structure while reducing dimensionality, which helps HDBSCAN discover more coherent clusters.
+UMAP preserves local topological structure while reducing dimensionality, which helps HDBSCAN discover more coherent clusters. Calibration selected no reduction for any of the four models (`n_components` = 768 in `scripts/config.py`), so in the final runs HDBSCAN works on the full 768-dimensional embeddings.
 
 **Step 2 — Density-Based Clustering (HDBSCAN)**
 
@@ -133,7 +133,7 @@ Because embeddings are L2-normalised, this equals the standard cosine similarity
 
 $$\hat{y}_{ij} = \mathbb{1}[\text{sim}(t_i, t_j) > \tau]$$
 
-where $\tau \in (0, 1)$ is the **best threshold**, determined during grid-search calibration on ELSST. The calibrated thresholds are notably high (0.66–0.90), reflecting the conservative nature of synonym detection.
+where $\tau \in (0, 1)$ is the **best threshold**, determined during grid-search calibration on ELSST. The calibrated thresholds are notably high (0.71–0.91), reflecting the conservative nature of synonym detection.
 
 **Matthews Correlation Coefficient (MCC):**
 
@@ -145,7 +145,7 @@ MCC = 1 is perfect prediction, MCC = 0 is random, MCC = −1 is complete inversi
 
 ### 3.3 Technique 3 — Seeded Clustering
 
-**Concept:** Begin with a small number of "seed" terms whose thematic identity is known; expand clusters by adding any unassigned term whose embedding is sufficiently close to the seed embedding.
+**Concept:** Begin with $K$ seed terms drawn at random; expand clusters by adding each remaining term to the cluster whose centre is closest to it, or let it start a new cluster when no centre is close enough.
 
 **Pipeline:**
 
@@ -155,13 +155,13 @@ $K$ seed terms are drawn uniformly at random from all unique terms (`sample_init
 
 **Step 2 — Cluster Expansion**
 
-For each remaining (non-seed) term $t$, compute cosine similarity to each seed $s_k$:
+For each remaining (non-seed) term $t$, compute cosine similarity to the centre $m_k$ of each cluster (at the start, each cluster holds only its seed):
 
-$$\text{sim}(t, s_k) = \hat{e}_t \cdot \hat{e}_{s_k}$$
+$$\text{sim}(t, m_k) = \hat{e}_t \cdot \hat{m}_k$$
 
-Assign $t$ to the cluster of seed $s_k^*$ if:
+Assign $t$ to cluster $k^*$ if:
 
-$$s_k^* = \arg\max_{k} \text{sim}(t, s_k) \quad \text{and} \quad \text{sim}(t, s_k^*) > \theta$$
+$$k^* = \arg\max_{k} \text{sim}(t, m_k) \quad \text{and} \quad \text{sim}(t, m_{k^*}) > \theta$$
 
 The cluster centre is then updated to the running mean of its members. If no centre exceeds threshold $\theta$, the term starts a new cluster. The remaining terms are processed in a random order drawn with the same random state as the seeds, so that synonyms of one concept do not follow each other.
 
@@ -279,7 +279,7 @@ $$\text{Retention Rate} = \frac{\text{Recall}_{\text{Rare}}}{\text{Recall}_{\tex
 
 A scale-free complement to $\Delta\text{Recall}$: answers "what fraction of the model's common-word recall survives on rare words?" independently of the model's absolute performance level. Values close to **1.0** indicate low bias; values close to **0** indicate strong rare-word penalty. $\text{NaN}$ when $\text{Recall}_{\text{Common}} = 0$.
 
-**Rare-word gap within overlap bands.** Rare terms may share fewer letters with their synonyms. To separate frequency from lexical overlap, the positive pairs are split into three character 3-gram bands ($J = 0$, $0 < J \le 0.5$, $J > 0.5$) and $\Delta\text{Recall}$ is computed inside each band with the same frequency cut-offs. The pooled gap is the average of the band gaps weighted by $1/(1/n_{\text{rare}} + 1/n_{\text{common}})$.
+**Rare-word gap within overlap bands.** Rare terms may share fewer letters with their synonyms. To separate frequency from lexical overlap, the positive pairs are split into three character 3-gram bands ($J = 0$, $0 < J \le 0.5$, $J > 0.5$) and $\Delta\text{Recall}$ is computed inside each band with the same frequency cut-offs. The pooled gap is the average of the band gaps weighted by $1/(1/n_{\text{rare}} + 1/n_{\text{common}})$, that is, Mantel-Haenszel weights for a difference between two proportions (Mantel & Haenszel, 1959).
 
 ### 5.4 Semantic decay test
 
@@ -324,10 +324,11 @@ The test has two parts. Neither of them uses a correlation with the binary synon
 
 All stochastic operations use a fixed global seed (`SEED = 42`), including:
 - UMAP dimensionality reduction.
-- HDBSCAN (stochastic aspects).
 - Seeded clustering's random seed sampling (draw d uses seed 42 + d).
 - Noise injection in the Embedding stability test (seeds are offset by run index and noise level to ensure non-overlapping random states).
 - The concept-level bootstrap.
+
+HDBSCAN itself is deterministic: the same input gives the same clusters.
 
 The GPU, when available, is only used to encode the terms. Similarity matrices, clustering and all metrics are computed on the CPU, so the results do not depend on the device beyond the rounding of the encoder itself.
 
