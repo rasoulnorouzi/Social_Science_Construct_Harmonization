@@ -1,3 +1,701 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bf892cbfc447be130e0518cc200e034dd93dcb7dc8bafd5476deea74359ae672
-size 56839
+term1,term2,jaccard,model,technique
+Cycling,Recycling,0.71428573,SciBERT (SciVocab),Seeded
+Mental Health Attitude Measures,Attitude Measures,0.53846157,SciBERT (SciVocab),Seeded
+Psychoeducational Assessment,Psychoeducation,0.52,SciBERT (SciVocab),Seeded
+School Based Behavioral Health Services,Behavioral Health Services,0.6666667,SciBERT (SciVocab),Seeded
+North African Cultural Groups,North American Cultural Groups,0.75,SciBERT (SciVocab),Seeded
+North African Cultural Groups,South American Cultural Groups,0.58064514,SciBERT (SciVocab),Seeded
+North African Cultural Groups,Central American Cultural Groups,0.5151515,SciBERT (SciVocab),Seeded
+North African Cultural Groups,African Cultural Groups,0.7916667,SciBERT (SciVocab),Seeded
+North African Cultural Groups,South African Cultural Groups,0.7777778,SciBERT (SciVocab),Seeded
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,SciBERT (SciVocab),Seeded
+Caribbean Cultural Groups,European Cultural Groups,0.5769231,SciBERT (SciVocab),Seeded
+Caribbean Cultural Groups,Korean Cultural Groups,0.625,SciBERT (SciVocab),Seeded
+Orthorexia Nervosa,Anorexia Nervosa,0.64705884,SciBERT (SciVocab),Seeded
+High School Sports,High Schools,0.64285713,SciBERT (SciVocab),Seeded
+Female Employees,Male Employees,0.84615386,SciBERT (SciVocab),Seeded
+Cannabis Use,Cannabis Use Disorder,0.5294118,SciBERT (SciVocab),Seeded
+Civil Commitment,Commitment,0.61538464,SciBERT (SciVocab),Seeded
+DOPA,DOPAC,0.6666667,SciBERT (SciVocab),Seeded
+Tape Recorders,Videotape Recorders,0.6875,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status,Upper Socioeconomic Status,0.76,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status,Family Socioeconomic Status,0.60714287,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,SciBERT (SciVocab),Seeded
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,SciBERT (SciVocab),Seeded
+Lower Class Attitudes,Upper Class Attitudes,0.7,SciBERT (SciVocab),Seeded
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,SciBERT (SciVocab),Seeded
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,SciBERT (SciVocab),Seeded
+Upper Socioeconomic Status,Family Socioeconomic Status,0.60714287,SciBERT (SciVocab),Seeded
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,SciBERT (SciVocab),Seeded
+Tic Disorders,Panic Disorder,0.61538464,SciBERT (SciVocab),Seeded
+Tic Disorders,Psychotic Disorders,0.625,SciBERT (SciVocab),Seeded
+Global Mental Health,Mental Health,0.625,SciBERT (SciVocab),Seeded
+College Mental Health Services,Community Mental Health Services,0.5294118,SciBERT (SciVocab),Seeded
+College Mental Health Services,Mental Health Service Needs,0.56666666,SciBERT (SciVocab),Seeded
+College Mental Health Services,Preventive Mental Health Services,0.57575756,SciBERT (SciVocab),Seeded
+Facial Recognition (Artificial Intelligence),Emotion Detection (Artificial Intelligence),0.53333336,SciBERT (SciVocab),Seeded
+Facial Recognition (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.75609756,SciBERT (SciVocab),Seeded
+Supervised Learning,Unsupervised Learning,0.8888889,SciBERT (SciVocab),Seeded
+Regression (Machine Learning),Classification (Machine Learning),0.5151515,SciBERT (SciVocab),Seeded
+Emotion Detection (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.5106383,SciBERT (SciVocab),Seeded
+Compassion Focused Therapy,Emotion Focused Therapy,0.5769231,SciBERT (SciVocab),Seeded
+Positive Psychotherapy,Integrative Psychotherapy,0.5769231,SciBERT (SciVocab),Seeded
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,SciBERT (SciVocab),Seeded
+Computer Assisted Surgery,Computer Assisted Design,0.5185185,SciBERT (SciVocab),Seeded
+Computer Assisted Surgery,Computer Assisted Therapy,0.5185185,SciBERT (SciVocab),Seeded
+Indigenous Peoples in Canada,Indigenous Peoples in Australia,0.53125,SciBERT (SciVocab),Seeded
+North American Cultural Groups,South American Cultural Groups,0.78571427,SciBERT (SciVocab),Seeded
+North American Cultural Groups,African Cultural Groups,0.6296296,SciBERT (SciVocab),Seeded
+North American Cultural Groups,South African Cultural Groups,0.58064514,SciBERT (SciVocab),Seeded
+South American Cultural Groups,Central American Cultural Groups,0.6451613,SciBERT (SciVocab),Seeded
+South American Cultural Groups,African Cultural Groups,0.6296296,SciBERT (SciVocab),Seeded
+South American Cultural Groups,South African Cultural Groups,0.75,SciBERT (SciVocab),Seeded
+South American Cultural Groups,South Asian Cultural Groups,0.62068963,SciBERT (SciVocab),Seeded
+Central American Cultural Groups,Central Asian Cultural Groups,0.6333333,SciBERT (SciVocab),Seeded
+Central American Cultural Groups,African Cultural Groups,0.60714287,SciBERT (SciVocab),Seeded
+Central American Cultural Groups,South African Cultural Groups,0.5151515,SciBERT (SciVocab),Seeded
+Australian Cultural Groups,Central Asian Cultural Groups,0.5714286,SciBERT (SciVocab),Seeded
+Australian Cultural Groups,African Cultural Groups,0.53846157,SciBERT (SciVocab),Seeded
+Australian Cultural Groups,European Cultural Groups,0.5185185,SciBERT (SciVocab),Seeded
+Australian Cultural Groups,Korean Cultural Groups,0.56,SciBERT (SciVocab),Seeded
+Australian Cultural Groups,South Asian Cultural Groups,0.53571427,SciBERT (SciVocab),Seeded
+Immigration (Attitudes Toward),Addiction (Attitudes Toward),0.5862069,SciBERT (SciVocab),Seeded
+Immigration (Attitudes Toward),Abortion (Attitudes Toward),0.60714287,SciBERT (SciVocab),Seeded
+Immigration (Attitudes Toward),Mental Retardation (Attitudes Toward),0.51428574,SciBERT (SciVocab),Seeded
+Central Asian Cultural Groups,Korean Cultural Groups,0.5185185,SciBERT (SciVocab),Seeded
+Central Asian Cultural Groups,South Asian Cultural Groups,0.60714287,SciBERT (SciVocab),Seeded
+Central Asian Cultural Groups,Southeast Asian Cultural Groups,0.53125,SciBERT (SciVocab),Seeded
+Central Asian Cultural Groups,South East Asian Cultural Groups,0.53125,SciBERT (SciVocab),Seeded
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,SciBERT (SciVocab),Seeded
+Addiction (Attitudes Toward),Abortion (Attitudes Toward),0.65384614,SciBERT (SciVocab),Seeded
+Peripartum Period,Antepartum Period,0.625,SciBERT (SciVocab),Seeded
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,SciBERT (SciVocab),Seeded
+Type 1 Diabetes,Type II Diabetes,0.53333336,SciBERT (SciVocab),Seeded
+Office Personnel,Police Personnel,0.625,SciBERT (SciVocab),Seeded
+Office Personnel,Service Personnel,0.5882353,SciBERT (SciVocab),Seeded
+HR Personnel,IT Personnel,0.6363636,SciBERT (SciVocab),Seeded
+HR Personnel,Army Personnel,0.53846157,SciBERT (SciVocab),Seeded
+HR Personnel,Navy Personnel,0.53846157,SciBERT (SciVocab),Seeded
+IT Personnel,Army Personnel,0.53846157,SciBERT (SciVocab),Seeded
+IT Personnel,Navy Personnel,0.53846157,SciBERT (SciVocab),Seeded
+Business Personnel Attitudes,Health Personnel Attitudes,0.53333336,SciBERT (SciVocab),Seeded
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,SciBERT (SciVocab),Seeded
+Military Personnel Attitudes,Health Personnel Attitudes,0.53333336,SciBERT (SciVocab),Seeded
+Organizational Inclusion,Organizational Innovation,0.56,SciBERT (SciVocab),Seeded
+Organizational Leadership,Organizational Learning,0.5555556,SciBERT (SciVocab),Seeded
+Workplace Policy,Workplace Politics,0.64705884,SciBERT (SciVocab),Seeded
+Psychological Flexibility,Psychological Flow,0.5416667,SciBERT (SciVocab),Seeded
+Flexibility (Personality),Adaptability (Personality),0.5416667,SciBERT (SciVocab),Seeded
+African Americans,Asian Americans,0.64285713,SciBERT (SciVocab),Seeded
+African Americans,Mexican Americans,0.64285713,SciBERT (SciVocab),Seeded
+Data Privacy,Privacy,0.5555556,SciBERT (SciVocab),Seeded
+Shared Decision Making,Group Decision Making,0.5217391,SciBERT (SciVocab),Seeded
+Police (Attitudes Toward),Aged (Attitudes Toward),0.5652174,SciBERT (SciVocab),Seeded
+Police (Attitudes Toward),Aging (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+Police (Attitudes Toward),AIDS (Attitudes Toward),0.5652174,SciBERT (SciVocab),Seeded
+Police (Attitudes Toward),LGBTQ (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+Police (Attitudes Toward),Sports (Attitudes Toward),0.52,SciBERT (SciVocab),Seeded
+Police (Attitudes Toward),Work (Attitudes Toward),0.5652174,SciBERT (SciVocab),Seeded
+Psychological Ownership,Psychological Flow,0.5217391,SciBERT (SciVocab),Seeded
+Early Onset (Disorders),Adult Onset (Disorders),0.54545456,SciBERT (SciVocab),Seeded
+Sensory Processing,Auditory Processing,0.55,SciBERT (SciVocab),Seeded
+Self-Determination Theory,Self-Determination,0.71428573,SciBERT (SciVocab),Seeded
+Computational Thinking,Rational Thinking,0.65,SciBERT (SciVocab),Seeded
+Patient Monitoring,Monitoring,0.53333336,SciBERT (SciVocab),Seeded
+Type C Personality,Type D Personality,0.64705884,SciBERT (SciVocab),Seeded
+Type C Personality,Type A Personality,0.64705884,SciBERT (SciVocab),Seeded
+Type C Personality,Type B Personality,0.64705884,SciBERT (SciVocab),Seeded
+Type D Personality,Type A Personality,0.64705884,SciBERT (SciVocab),Seeded
+Type D Personality,Type B Personality,0.64705884,SciBERT (SciVocab),Seeded
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,SciBERT (SciVocab),Seeded
+Substance Use Disorder Medications,Substance Use Disorder,0.64285713,SciBERT (SciVocab),Seeded
+Addiction Treatment Medications,Addiction Treatment,0.6956522,SciBERT (SciVocab),Seeded
+Tobacco Use Disorder Medications,Tobacco Use Disorder,0.61538464,SciBERT (SciVocab),Seeded
+Smoking Cessation Medications,Smoking Cessation,0.6363636,SciBERT (SciVocab),Seeded
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,SciBERT (SciVocab),Seeded
+Public Mental Health,Mental Health,0.625,SciBERT (SciVocab),Seeded
+Nerve Stimulation,Vestibular Stimulation,0.55,SciBERT (SciVocab),Seeded
+Internal Validity,External Validity,0.75,SciBERT (SciVocab),Seeded
+Discriminative Validity,Discriminant Validity,0.5833333,SciBERT (SciVocab),Seeded
+Patient Care,Patient Care Planning,0.5294118,SciBERT (SciVocab),Seeded
+Economically Disadvantaged,Socially Disadvantaged,0.5555556,SciBERT (SciVocab),Seeded
+Economically Disadvantaged,Culturally Disadvantaged,0.51724136,SciBERT (SciVocab),Seeded
+Socially Disadvantaged,Culturally Disadvantaged,0.6,SciBERT (SciVocab),Seeded
+Socially Disadvantaged,Disadvantaged,0.57894737,SciBERT (SciVocab),Seeded
+Applied Behavior Analysis,Behavior Analysis,0.6666667,SciBERT (SciVocab),Seeded
+Behavioral Health Services,Behavioral Health,0.6363636,SciBERT (SciVocab),Seeded
+Virtual Violence,Sexual Violence,0.5625,SciBERT (SciVocab),Seeded
+Family Work Conflict,Family Conflict,0.5555556,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),Aged (Attitudes Toward),0.52,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),AIDS (Attitudes Toward),0.52,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),Mental Retardation (Attitudes Toward),0.5151515,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),Sports (Attitudes Toward),0.53846157,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),Work (Attitudes Toward),0.52,SciBERT (SciVocab),Seeded
+Absorption (Physiological),Excitation (Physiological),0.5555556,SciBERT (SciVocab),Seeded
+Academic Overachievement,Academic Underachievement,0.65384614,SciBERT (SciVocab),Seeded
+Overachievement (Academic),Underachievement (Academic),0.7916667,SciBERT (SciVocab),Seeded
+Accommodation (Cognitive Process),Assimilation (Cognitive Process),0.5588235,SciBERT (SciVocab),Seeded
+Accommodation (Cognitive Process),Classification (Cognitive Process),0.5277778,SciBERT (SciVocab),Seeded
+Accommodation (Cognitive Process),Rumination (Cognitive Process),0.59375,SciBERT (SciVocab),Seeded
+Acetylcholinesterase,Cholinesterase,0.6666667,SciBERT (SciVocab),Seeded
+Action Potentials,Postactivation Potentials,0.6363636,SciBERT (SciVocab),Seeded
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,SciBERT (SciVocab),Seeded
+Brief Psychotic Disorder,Shared Psychotic Disorder,0.5769231,SciBERT (SciVocab),Seeded
+Brief Reactive Psychosis,Reactive Psychosis,0.75,SciBERT (SciVocab),Seeded
+Adlerian Psychotherapy,Ericksonian Psychotherapy,0.5769231,SciBERT (SciVocab),Seeded
+Adolescent Attitudes,Student Attitudes,0.5263158,SciBERT (SciVocab),Seeded
+Adolescent Fathers,Adolescent Mothers,0.57894737,SciBERT (SciVocab),Seeded
+Adrenal Gland Secretion,Adrenal Glands,0.57894737,SciBERT (SciVocab),Seeded
+Adrenergic Blocking Drugs,Cholinergic Blocking Drugs,0.65384614,SciBERT (SciVocab),Seeded
+Adult Education,Art Education,0.5714286,SciBERT (SciVocab),Seeded
+Adventitious Disorders,Factitious Disorders,0.6363636,SciBERT (SciVocab),Seeded
+Affective Disorders,Psychotic Affective Disorders,0.64,SciBERT (SciVocab),Seeded
+Affective Psychosis,Reactive Psychosis,0.6315789,SciBERT (SciVocab),Seeded
+Afferent Pathways,Efferent Pathways,0.8666667,SciBERT (SciVocab),Seeded
+African Cultural Groups,Arab Cultural Groups,0.5217391,SciBERT (SciVocab),Seeded
+African Cultural Groups,European Cultural Groups,0.56,SciBERT (SciVocab),Seeded
+African Cultural Groups,Korean Cultural Groups,0.6086956,SciBERT (SciVocab),Seeded
+African Cultural Groups,South Asian Cultural Groups,0.5185185,SciBERT (SciVocab),Seeded
+South African Cultural Groups,South Asian Cultural Groups,0.64285713,SciBERT (SciVocab),Seeded
+South African Cultural Groups,Southeast Asian Cultural Groups,0.5151515,SciBERT (SciVocab),Seeded
+South African Cultural Groups,South East Asian Cultural Groups,0.5151515,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),AIDS (Attitudes Toward),0.61904764,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),Handicapped (Attitudes Toward),0.5769231,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),LGBTQ (Attitudes Toward),0.59090906,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),Sports (Attitudes Toward),0.5652174,SciBERT (SciVocab),Seeded
+Aged (Attitudes Toward),Work (Attitudes Toward),0.61904764,SciBERT (SciVocab),Seeded
+Aggressiveness,Passiveness,0.53846157,SciBERT (SciVocab),Seeded
+Aging (Attitudes Toward),AIDS (Attitudes Toward),0.59090906,SciBERT (SciVocab),Seeded
+Aging (Attitudes Toward),LGBTQ (Attitudes Toward),0.5652174,SciBERT (SciVocab),Seeded
+Aging (Attitudes Toward),Obesity (Attitudes Toward),0.52,SciBERT (SciVocab),Seeded
+Aging (Attitudes Toward),Sports (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+Aging (Attitudes Toward),Work (Attitudes Toward),0.59090906,SciBERT (SciVocab),Seeded
+AIDS (Attitudes Toward),LGBTQ (Attitudes Toward),0.59090906,SciBERT (SciVocab),Seeded
+AIDS (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+AIDS (Attitudes Toward),Sports (Attitudes Toward),0.6363636,SciBERT (SciVocab),Seeded
+AIDS (Attitudes Toward),Work (Attitudes Toward),0.61904764,SciBERT (SciVocab),Seeded
+Air Traffic Accidents,Motor Traffic Accidents,0.71428573,SciBERT (SciVocab),Seeded
+Air Transportation,Ground Transportation,0.5714286,SciBERT (SciVocab),Seeded
+Air Transportation,Public Transportation,0.5714286,SciBERT (SciVocab),Seeded
+Air Transportation,Water Transportation,0.68421054,SciBERT (SciVocab),Seeded
+Alcohol Intoxication,Intoxication,0.5882353,SciBERT (SciVocab),Seeded
+Amenorrhea,Dysmenorrhea,0.6363636,SciBERT (SciVocab),Seeded
+Amine Oxidase Inhibitors,Monoamine Oxidase Inhibitors,0.8333333,SciBERT (SciVocab),Seeded
+Amitriptyline,Nortriptyline,0.5714286,SciBERT (SciVocab),Seeded
+Amobarbital,Hexobarbital,0.5833333,SciBERT (SciVocab),Seeded
+Amobarbital,Pentobarbital,0.53846157,SciBERT (SciVocab),Seeded
+Amobarbital,Phenobarbital,0.53846157,SciBERT (SciVocab),Seeded
+Amobarbital,Secobarbital,0.5833333,SciBERT (SciVocab),Seeded
+Amobarbital Sodium,Sodium Pentobarbital,0.52380955,SciBERT (SciVocab),Seeded
+Analeptic Drugs,Neuroleptic Drugs,0.5294118,SciBERT (SciVocab),Seeded
+Analysis of Covariance,Analysis of Variance,0.7,SciBERT (SciVocab),Seeded
+Animal Biological Rhythms,Human Biological Rhythms,0.5769231,SciBERT (SciVocab),Seeded
+Circadian Rhythms (Animal),Circadian Rhythms (Human),0.56,SciBERT (SciVocab),Seeded
+Drinking Behavior (Animal),Feeding Behavior (Animal),0.625,SciBERT (SciVocab),Seeded
+Drinking Behavior (Animal),Grooming Behavior (Animal),0.6,SciBERT (SciVocab),Seeded
+Drinking Behavior (Animal),Hoarding Behavior (Animal),0.6,SciBERT (SciVocab),Seeded
+Drinking Behavior (Animal),Mating Behavior (Animal),0.65217394,SciBERT (SciVocab),Seeded
+Escape Behavior (Animal),Innate Behavior (Animal),0.5652174,SciBERT (SciVocab),Seeded
+Feeding Behavior (Animal),Grooming Behavior (Animal),0.625,SciBERT (SciVocab),Seeded
+Feeding Behavior (Animal),Hoarding Behavior (Animal),0.6956522,SciBERT (SciVocab),Seeded
+Feeding Behavior (Animal),Mating Behavior (Animal),0.6818182,SciBERT (SciVocab),Seeded
+Grooming Behavior (Animal),Hoarding Behavior (Animal),0.6,SciBERT (SciVocab),Seeded
+Grooming Behavior (Animal),Mating Behavior (Animal),0.65217394,SciBERT (SciVocab),Seeded
+Hoarding Behavior (Animal),Mating Behavior (Animal),0.65217394,SciBERT (SciVocab),Seeded
+Animal Mate Selection,Mate Selection,0.64705884,SciBERT (SciVocab),Seeded
+Animal Maternal Behavior,Animal Nocturnal Behavior,0.5185185,SciBERT (SciVocab),Seeded
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,SciBERT (SciVocab),Seeded
+Maternal Behavior (Animal),Mating Behavior (Animal),0.52,SciBERT (SciVocab),Seeded
+Maternal Behavior (Animal),Nocturnal Behavior (Animal),0.64,SciBERT (SciVocab),Seeded
+Maternal Behavior (Animal),Innate Behavior (Animal),0.52,SciBERT (SciVocab),Seeded
+Maternal Behavior (Animal),Maternal Behavior (Human),0.56,SciBERT (SciVocab),Seeded
+Migratory Behavior (Animal),Predatory Behavior (Animal),0.68,SciBERT (SciVocab),Seeded
+Animal Nocturnal Behavior,Animal Paternal Behavior,0.5185185,SciBERT (SciVocab),Seeded
+Nocturnal Behavior (Animal),Parental Behavior (Animal),0.5185185,SciBERT (SciVocab),Seeded
+Sex Differences (Animal),Strain Differences (Animal),0.625,SciBERT (SciVocab),Seeded
+Animal Sexual Behavior,Animal Social Behavior,0.5652174,SciBERT (SciVocab),Seeded
+Animal Social Networks,Social Networks,0.6666667,SciBERT (SciVocab),Seeded
+Antepartum Period,Intrapartum Period,0.5263158,SciBERT (SciVocab),Seeded
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,SciBERT (SciVocab),Seeded
+Androgen Antagonists,Estrogen Antagonists,0.7,SciBERT (SciVocab),Seeded
+Antiemetic Drugs,Emetic Drugs,0.6923077,SciBERT (SciVocab),Seeded
+Antiestrogens,Estrogens,0.6363636,SciBERT (SciVocab),Seeded
+Parasympatholytic Drugs,Parasympathomimetic Drugs,0.61538464,SciBERT (SciVocab),Seeded
+Parasympatholytic Drugs,Sympatholytic Drugs,0.8,SciBERT (SciVocab),Seeded
+Word Deafness,Deafness,0.6,SciBERT (SciVocab),Seeded
+Arab Cultural Groups,Chinese Cultural Groups,0.5217391,SciBERT (SciVocab),Seeded
+Arab Cultural Groups,Korean Cultural Groups,0.54545456,SciBERT (SciVocab),Seeded
+Army Personnel,Navy Personnel,0.5714286,SciBERT (SciVocab),Seeded
+Asian Americans,Mexican Americans,0.6,SciBERT (SciVocab),Seeded
+Assimilation (Cognitive Process),Classification (Cognitive Process),0.6363636,SciBERT (SciVocab),Seeded
+Assimilation (Cognitive Process),Rumination (Cognitive Process),0.61290324,SciBERT (SciVocab),Seeded
+Asthenia,Neurasthenia,0.6,SciBERT (SciVocab),Seeded
+Attention,Attentional Bias,0.53846157,SciBERT (SciVocab),Seeded
+Attitude Measures,Health Attitude Measures,0.7,SciBERT (SciVocab),Seeded
+Beliefs (Nonreligious),Rites (Nonreligious),0.55,SciBERT (SciVocab),Seeded
+Audiometers,Audiometry,0.54545456,SciBERT (SciVocab),Seeded
+Audiovisual Communications Media,Telecommunications Media,0.53125,SciBERT (SciVocab),Seeded
+Auditory Evoked Potentials,Olfactory Evoked Potentials,0.6666667,SciBERT (SciVocab),Seeded
+Auditory Evoked Potentials,Somatosensory Evoked Potentials,0.53125,SciBERT (SciVocab),Seeded
+Auditory Evoked Potentials,Motor Evoked Potentials,0.5769231,SciBERT (SciVocab),Seeded
+Authoritarian Parenting,Authoritative Parenting,0.53846157,SciBERT (SciVocab),Seeded
+Parental Authoritarianism,Authoritarianism,0.6363636,SciBERT (SciVocab),Seeded
+Automated Information Coding,Automated Information Retrieval,0.5483871,SciBERT (SciVocab),Seeded
+Automated Information Coding,Automated Information Storage,0.5862069,SciBERT (SciVocab),Seeded
+Automated Information Retrieval,Automated Information Storage,0.5151515,SciBERT (SciVocab),Seeded
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,SciBERT (SciVocab),Seeded
+Autonomic Nervous System Disorders,Central Nervous System Disorders,0.5555556,SciBERT (SciVocab),Seeded
+Avoidance Conditioning,Place Conditioning,0.54545456,SciBERT (SciVocab),Seeded
+Avoidant Personality Disorder,Borderline Personality Disorder,0.53125,SciBERT (SciVocab),Seeded
+Avoidant Personality Disorder,Dependent Personality Disorder,0.59375,SciBERT (SciVocab),Seeded
+Avoidant Personality Disorder,Paranoid Personality Disorder,0.5625,SciBERT (SciVocab),Seeded
+Avoidant Personality Disorder,Schizoid Personality Disorder,0.5625,SciBERT (SciVocab),Seeded
+Back (Anatomy),Neck (Anatomy),0.6363636,SciBERT (SciVocab),Seeded
+Baroreceptors,Chemoreceptors,0.53333336,SciBERT (SciVocab),Seeded
+Disruptive Behavior,Disruptive Behavior Disorders,0.6956522,SciBERT (SciVocab),Seeded
+Behavioral Disinhibition,Behavioral Inhibition,0.6956522,SciBERT (SciVocab),Seeded
+Biological Psychology,Ecological Psychology,0.7777778,SciBERT (SciVocab),Seeded
+Biological Psychology,Medical Psychology,0.6315789,SciBERT (SciVocab),Seeded
+Biological Psychology,Physiological Psychology,0.75,SciBERT (SciVocab),Seeded
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,SciBERT (SciVocab),Seeded
+Beta Rhythm,Delta Rhythm,0.54545456,SciBERT (SciVocab),Seeded
+Beta Rhythm,Theta Rhythm,0.7,SciBERT (SciVocab),Seeded
+Between Subjects Design,Within Subjects Design,0.5416667,SciBERT (SciVocab),Seeded
+Bilingual Education,Equal Education,0.5555556,SciBERT (SciVocab),Seeded
+Bilingualism,Monolingualism,0.5714286,SciBERT (SciVocab),Seeded
+Binocular Vision,Monocular Vision,0.73333335,SciBERT (SciVocab),Seeded
+Binomial Distribution,Normal Distribution,0.54545456,SciBERT (SciVocab),Seeded
+Bipolar I Disorder,Bipolar II Disorder,0.8125,SciBERT (SciVocab),Seeded
+Lymphatic Disorders,Hepatic Disorders,0.57894737,SciBERT (SciVocab),Seeded
+Blue Collar Workers,White Collar Workers,0.6315789,SciBERT (SciVocab),Seeded
+Height (Body),Weight (Body),0.7777778,SciBERT (SciVocab),Seeded
+Pygmy Chimpanzees,Chimpanzees,0.64285713,SciBERT (SciVocab),Seeded
+Borderline Personality Disorder,Dependent Personality Disorder,0.5625,SciBERT (SciVocab),Seeded
+Borderline Personality Disorder,Compulsive Personality Disorder,0.54545456,SciBERT (SciVocab),Seeded
+Borderline Personality Disorder,Paranoid Personality Disorder,0.53125,SciBERT (SciVocab),Seeded
+Borderline Personality Disorder,Schizoid Personality Disorder,0.53125,SciBERT (SciVocab),Seeded
+Buddhism,Buddhists,0.625,SciBERT (SciVocab),Seeded
+Organizational Ethics,Organizational Politics,0.52,SciBERT (SciVocab),Seeded
+Calcium Channel,Sodium Channel,0.53333336,SciBERT (SciVocab),Seeded
+Cancer Screening,Screening,0.53846157,SciBERT (SciVocab),Seeded
+Capital Punishment,Punishment,0.53333336,SciBERT (SciVocab),Seeded
+Vascular Disorders,Muscular Disorders,0.7647059,SciBERT (SciVocab),Seeded
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,SciBERT (SciVocab),Seeded
+Central Nervous System,Peripheral Nervous System,0.56,SciBERT (SciVocab),Seeded
+Cerebral Vascular Disorders,Muscular Disorders,0.52,SciBERT (SciVocab),Seeded
+Telencephalon,Diencephalon,0.61538464,SciBERT (SciVocab),Seeded
+Chemical Brain Stimulation,Deep Brain Stimulation,0.53846157,SciBERT (SciVocab),Seeded
+Chemical Brain Stimulation,Electrical Brain Stimulation,0.64285713,SciBERT (SciVocab),Seeded
+Nonmetallic Elements,Metallic Elements,0.8235294,SciBERT (SciVocab),Seeded
+Child Guidance,Child Guidance Clinics,0.6111111,SciBERT (SciVocab),Seeded
+Infantile Psychosis,Senile Psychosis,0.5263158,SciBERT (SciVocab),Seeded
+Childrens Manifest Anxiety Scale,Taylor Manifest Anxiety Scale,0.54545456,SciBERT (SciVocab),Seeded
+Chinese Cultural Groups,Japanese Cultural Groups,0.6956522,SciBERT (SciVocab),Seeded
+Chinese Cultural Groups,Vietnamese Cultural Groups,0.5769231,SciBERT (SciVocab),Seeded
+Parasympathomimetic Drugs,Sympathomimetic Drugs,0.8181818,SciBERT (SciVocab),Seeded
+Classification (Cognitive Process),Rumination (Cognitive Process),0.57575756,SciBERT (SciVocab),Seeded
+Clerical Personnel,Medical Personnel,0.6111111,SciBERT (SciVocab),Seeded
+Clerical Personnel,Technical Personnel,0.55,SciBERT (SciVocab),Seeded
+Person Centered Psychotherapy,Interpersonal Psychotherapy,0.53125,SciBERT (SciVocab),Seeded
+Client Characteristics,Therapist Characteristics,0.53846157,SciBERT (SciVocab),Seeded
+Client Records,Student Records,0.53333336,SciBERT (SciVocab),Seeded
+Client Satisfaction,Satisfaction,0.625,SciBERT (SciVocab),Seeded
+Patient Satisfaction,Satisfaction,0.625,SciBERT (SciVocab),Seeded
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,SciBERT (SciVocab),Seeded
+Clinical Psychologists,School Psychologists,0.5217391,SciBERT (SciVocab),Seeded
+Cognitive Functioning,Neurocognitive Functioning,0.7826087,SciBERT (SciVocab),Seeded
+Cognitive Behavior Therapy,Rational Emotive Behavior Therapy,0.5151515,SciBERT (SciVocab),Seeded
+College Environment,Home Environment,0.5263158,SciBERT (SciVocab),Seeded
+Colon Disorders,Skin Disorders,0.53333336,SciBERT (SciVocab),Seeded
+Officers (Commissioned),Officers (Noncommissioned),0.6956522,SciBERT (SciVocab),Seeded
+Communication Skills,Communication Skills Training,0.68,SciBERT (SciVocab),Seeded
+Community College Students,Junior College Students,0.5185185,SciBERT (SciVocab),Seeded
+Community Mental Health,Mental Health,0.5263158,SciBERT (SciVocab),Seeded
+Community Mental Health Centers,Community Mental Health Services,0.57575756,SciBERT (SciVocab),Seeded
+Community Mental Health Centers,Community Mental Health Training,0.57575756,SciBERT (SciVocab),Seeded
+Community Mental Health Services,Community Mental Health Training,0.54285717,SciBERT (SciVocab),Seeded
+Community Mental Health Services,Mental Health Service Needs,0.53125,SciBERT (SciVocab),Seeded
+Public Welfare Services,Social Welfare Services,0.52,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Identification (Defense Mechanism),0.5588235,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Isolation (Defense Mechanism),0.6551724,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Projection (Defense Mechanism),0.58064514,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Rationalization (Defense Mechanism),0.59375,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Regression (Defense Mechanism),0.53125,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Repression (Defense Mechanism),0.53125,SciBERT (SciVocab),Seeded
+Compensation (Defense Mechanism),Suppression (Defense Mechanism),0.5151515,SciBERT (SciVocab),Seeded
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,SciBERT (SciVocab),Seeded
+CRPS-I,CRPS-II,0.75,SciBERT (SciVocab),Seeded
+Computer Assisted Design,Computer Assisted Diagnosis,0.5555556,SciBERT (SciVocab),Seeded
+Computer Assisted Design,Computer Assisted Therapy,0.53846157,SciBERT (SciVocab),Seeded
+Computer Assisted Design,Computer Assisted Testing,0.5185185,SciBERT (SciVocab),Seeded
+Computer Based Training,Computer Training,0.5714286,SciBERT (SciVocab),Seeded
+Computer Assisted Therapy,Computer Assisted Testing,0.5769231,SciBERT (SciVocab),Seeded
+Computer Programming,Computer Programs,0.7222222,SciBERT (SciVocab),Seeded
+Concurrent Validity,Content Validity,0.5263158,SciBERT (SciVocab),Seeded
+Conditioned Emotional Responses,Unconditioned Responses,0.55172414,SciBERT (SciVocab),Seeded
+Conditioned Responses,Unconditioned Responses,0.9,SciBERT (SciVocab),Seeded
+Conditioned Reflex,Unconditioned Reflex,0.88235295,SciBERT (SciVocab),Seeded
+Conditioned Stimulus,Unconditioned Stimulus,0.8947368,SciBERT (SciVocab),Seeded
+Confirmatory Factor Analysis,Exploratory Factor Analysis,0.5714286,SciBERT (SciVocab),Seeded
+Conformity (Personality),Nonconformity (Personality),0.85714287,SciBERT (SciVocab),Seeded
+Congenitally Handicapped,Aurally Handicapped,0.5416667,SciBERT (SciVocab),Seeded
+Congenitally Handicapped,Visually Handicapped,0.52,SciBERT (SciVocab),Seeded
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,SciBERT (SciVocab),Seeded
+Consumer Satisfaction,Satisfaction,0.5555556,SciBERT (SciVocab),Seeded
+Customer Satisfaction,Satisfaction,0.5555556,SciBERT (SciVocab),Seeded
+Crime Prevention,Fire Prevention,0.5625,SciBERT (SciVocab),Seeded
+Cross Cultural Counseling,Multicultural Counseling,0.64,SciBERT (SciVocab),Seeded
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,SciBERT (SciVocab),Seeded
+Cultural Differences,Racial Differences,0.52380955,SciBERT (SciVocab),Seeded
+Culturally Disadvantaged,Disadvantaged,0.52380955,SciBERT (SciVocab),Seeded
+Debriefing (Experimental),Sampling (Experimental),0.52,SciBERT (SciVocab),Seeded
+Dental Students,Medical Students,0.53333336,SciBERT (SciVocab),Seeded
+Dependency (Personality),Independence (Personality),0.72727275,SciBERT (SciVocab),Seeded
+Dependent Personality Disorder,Compulsive Personality Disorder,0.51428574,SciBERT (SciVocab),Seeded
+Dependent Variables,Independent Variables,0.9411765,SciBERT (SciVocab),Seeded
+Depersonalization,Depersonalization/Derealization Disorder,0.5555556,SciBERT (SciVocab),Seeded
+Depersonalization,Depersonalization Disorder,0.65217394,SciBERT (SciVocab),Seeded
+Depth Perception,Face Perception,0.53333336,SciBERT (SciVocab),Seeded
+Depth Perception,Pitch Perception,0.5625,SciBERT (SciVocab),Seeded
+Desipramine,Imipramine,0.54545456,SciBERT (SciVocab),Seeded
+Developed Countries,Developing Countries,0.5714286,SciBERT (SciVocab),Seeded
+Developed Countries,Underdeveloped Countries,0.7619048,SciBERT (SciVocab),Seeded
+Dexamphetamine,Methamphetamine,0.5625,SciBERT (SciVocab),Seeded
+Diastolic Pressure,Systolic Pressure,0.7058824,SciBERT (SciVocab),Seeded
+Dichoptic Stimulation,Dichotic Stimulation,0.75,SciBERT (SciVocab),Seeded
+Dichoptic Stimulation,Prismatic Stimulation,0.5217391,SciBERT (SciVocab),Seeded
+Dichotic Stimulation,Photopic Stimulation,0.54545456,SciBERT (SciVocab),Seeded
+Dichotic Stimulation,Prismatic Stimulation,0.54545456,SciBERT (SciVocab),Seeded
+Differential Reinforcement,Partial Reinforcement,0.6,SciBERT (SciVocab),Seeded
+Digestion,Ingestion,0.5555556,SciBERT (SciVocab),Seeded
+Web-Based Interventions,Video-Based Interventions,0.6666667,SciBERT (SciVocab),Seeded
+Direction Perception,Motion Perception,0.5882353,SciBERT (SciVocab),Seeded
+Discrimination,Spatial Discrimination,0.6666667,SciBERT (SciVocab),Seeded
+Disease Management,Management,0.53333336,SciBERT (SciVocab),Seeded
+Dissocial Disorders,Dissociative Disorders,0.5714286,SciBERT (SciVocab),Seeded
+Distance Perception,Face Perception,0.5294118,SciBERT (SciVocab),Seeded
+Distance Discrimination,Size Discrimination,0.59090906,SciBERT (SciVocab),Seeded
+Divergent Thinking,Convergent Thinking,0.7222222,SciBERT (SciVocab),Seeded
+Deoxyribonucleic Acid,Ribonucleic Acid,0.7222222,SciBERT (SciVocab),Seeded
+Domestic Service Personnel,Service Personnel,0.6363636,SciBERT (SciVocab),Seeded
+Dopamine Agonists,Dopamine Antagonists,0.7222222,SciBERT (SciVocab),Seeded
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,SciBERT (SciVocab),Seeded
+Ear Disorders,Eye Disorders,0.53846157,SciBERT (SciVocab),Seeded
+Early Intervention,Family Intervention,0.6315789,SciBERT (SciVocab),Seeded
+Ecological Psychology,Medical Psychology,0.6315789,SciBERT (SciVocab),Seeded
+Ecological Psychology,Physiological Psychology,0.6666667,SciBERT (SciVocab),Seeded
+Ecopsychology,Metapsychology,0.53333336,SciBERT (SciVocab),Seeded
+Education Students,Special Education Students,0.6818182,SciBERT (SciVocab),Seeded
+Educational Aspirations,Occupational Aspirations,0.59090906,SciBERT (SciVocab),Seeded
+Educational Counseling,Vocational Counseling,0.7619048,SciBERT (SciVocab),Seeded
+School Accreditation,Hospital Accreditation,0.5217391,SciBERT (SciVocab),Seeded
+Educational Program Evaluation,Educational Program Planning,0.516129,SciBERT (SciVocab),Seeded
+Photographic Memory,Photographic Art,0.5263158,SciBERT (SciVocab),Seeded
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,SciBERT (SciVocab),Seeded
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,SciBERT (SciVocab),Seeded
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,SciBERT (SciVocab),Seeded
+EOG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Seeded
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,SciBERT (SciVocab),Seeded
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,SciBERT (SciVocab),Seeded
+EKG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Seeded
+Electroencephalography,Air Encephalography,0.5652174,SciBERT (SciVocab),Seeded
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,SciBERT (SciVocab),Seeded
+EEG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Seeded
+EMG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Seeded
+Elementary School Students,Elementary Schools,0.71428573,SciBERT (SciVocab),Seeded
+Elementary School Teachers,Elementary Schools,0.6086956,SciBERT (SciVocab),Seeded
+Primary Schools,Primary School Students,0.6315789,SciBERT (SciVocab),Seeded
+Vomit Inducing Drugs,Sleep Inducing Drugs,0.52380955,SciBERT (SciVocab),Seeded
+Emotional Maladjustment,Social Maladjustment,0.5416667,SciBERT (SciVocab),Seeded
+Emotional Inferiority,Emotional Superiority,0.5652174,SciBERT (SciVocab),Seeded
+Inferiority (Emotional),Superiority (Emotional),0.71428573,SciBERT (SciVocab),Seeded
+Emotional Instability,Emotional Stability,0.7,SciBERT (SciVocab),Seeded
+Maturity (Emotional),Security (Emotional),0.6666667,SciBERT (SciVocab),Seeded
+Emotional Stability,Emotional States,0.5263158,SciBERT (SciVocab),Seeded
+Emotionality (Personality),Rigidity (Personality),0.52380955,SciBERT (SciVocab),Seeded
+Employee Attitudes,Employer Attitudes,0.6666667,SciBERT (SciVocab),Seeded
+Job Discrimination,Ethnic Discrimination,0.5714286,SciBERT (SciVocab),Seeded
+Job Discrimination,Racial Discrimination,0.5714286,SciBERT (SciVocab),Seeded
+Job Discrimination,Sex Discrimination,0.6666667,SciBERT (SciVocab),Seeded
+Ovary Disorders,Pulmonary Disorders,0.5555556,SciBERT (SciVocab),Seeded
+Epinephrine,Norepinephrine,0.72727275,SciBERT (SciVocab),Seeded
+Escape Conditioning,Place Conditioning,0.55,SciBERT (SciVocab),Seeded
+Conditioning (Escape),Conditioning (Eyelid),0.52380955,SciBERT (SciVocab),Seeded
+Ethyl Alcohol,Methyl Alcohol,0.90909094,SciBERT (SciVocab),Seeded
+European Cultural Groups,Korean Cultural Groups,0.65217394,SciBERT (SciVocab),Seeded
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,SciBERT (SciVocab),Seeded
+Expectant Fathers,Expectant Mothers,0.5555556,SciBERT (SciVocab),Seeded
+Explicit Memory,Implicit Memory,0.71428573,SciBERT (SciVocab),Seeded
+External Rewards,Internal Rewards,0.73333335,SciBERT (SciVocab),Seeded
+Extrinsic Rewards,Intrinsic Rewards,0.75,SciBERT (SciVocab),Seeded
+Externalizing Problems,Internalizing Problems,0.8095238,SciBERT (SciVocab),Seeded
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,SciBERT (SciVocab),Seeded
+Extrinsic Motivation,Intrinsic Motivation,0.7894737,SciBERT (SciVocab),Seeded
+Face Perception,Shape Perception,0.6,SciBERT (SciVocab),Seeded
+Face Perception,Motion Perception,0.53333336,SciBERT (SciVocab),Seeded
+Face Perception,Texture Perception,0.5294118,SciBERT (SciVocab),Seeded
+Father Absence,Mother Absence,0.6923077,SciBERT (SciVocab),Seeded
+Father Child Communication,Mother Child Communication,0.8333333,SciBERT (SciVocab),Seeded
+Father Child Relations,Mother Child Relations,0.8,SciBERT (SciVocab),Seeded
+Psychological Feedback,Psychological Flow,0.54545456,SciBERT (SciVocab),Seeded
+Female Animals,Male Animals,0.8,SciBERT (SciVocab),Seeded
+Female Attitudes,Male Attitudes,0.84615386,SciBERT (SciVocab),Seeded
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,SciBERT (SciVocab),Seeded
+Female Criminals,Male Criminals,0.84615386,SciBERT (SciVocab),Seeded
+Female Delinquency,Male Delinquency,0.8666667,SciBERT (SciVocab),Seeded
+Female Genitalia,Male Genitalia,0.84615386,SciBERT (SciVocab),Seeded
+Genitalia (Female),Genitalia (Male),0.6,SciBERT (SciVocab),Seeded
+Female Orgasm,Male Orgasm,0.8,SciBERT (SciVocab),Seeded
+Fertility,Infertility,0.7777778,SciBERT (SciVocab),Seeded
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,SciBERT (SciVocab),Seeded
+Fixation (Psychological),Incorporation (Psychological),0.5925926,SciBERT (SciVocab),Seeded
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,SciBERT (SciVocab),Seeded
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,SciBERT (SciVocab),Seeded
+Psychological Flow,Psychological Autopsy,0.52380955,SciBERT (SciVocab),Seeded
+Fluphenazine,Perphenazine,0.53846157,SciBERT (SciVocab),Seeded
+Follicle Stimulating Hormone,Thyroid Stimulating Hormone,0.516129,SciBERT (SciVocab),Seeded
+Forced Choice (Testing Method),Multiple Choice (Testing Method),0.5483871,SciBERT (SciVocab),Seeded
+Prosencephalon,Mesencephalon,0.64285713,SciBERT (SciVocab),Seeded
+Gamma Aminobutyric Acid,Gamma Aminobutyric Acid Antagonists,0.6333333,SciBERT (SciVocab),Seeded
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,SciBERT (SciVocab),Seeded
+GABA Agonists,GABA Antagonists,0.64285713,SciBERT (SciVocab),Seeded
+Gender Dysphoria,Dysphoria,0.53846157,SciBERT (SciVocab),Seeded
+Gender Identity Disorder,Gender Identity,0.6315789,SciBERT (SciVocab),Seeded
+Gender Role Attitudes,Sex Role Attitudes,0.55,SciBERT (SciVocab),Seeded
+General Anesthetics,Local Anesthetics,0.57894737,SciBERT (SciVocab),Seeded
+Generators (Apparatus),Incubators (Apparatus),0.5714286,SciBERT (SciVocab),Seeded
+Generators (Apparatus),Stimulators (Apparatus),0.54545456,SciBERT (SciVocab),Seeded
+Generators (Apparatus),Vibrators (Apparatus),0.6315789,SciBERT (SciVocab),Seeded
+Genetic Transcription,Genetic Translation,0.54545456,SciBERT (SciVocab),Seeded
+Astrocytoma,Astrocytosis,0.5833333,SciBERT (SciVocab),Seeded
+Graduate Education,Undergraduate Education,0.75,SciBERT (SciVocab),Seeded
+Graduate Students,Postgraduate Students,0.7777778,SciBERT (SciVocab),Seeded
+Ground Transportation,Water Transportation,0.5217391,SciBERT (SciVocab),Seeded
+Health Screening,Screening,0.53846157,SciBERT (SciVocab),Seeded
+Mental Health Service Needs,Mental Health Services,0.73913044,SciBERT (SciVocab),Seeded
+Mental Health Service Needs,Preventive Mental Health Services,0.53125,SciBERT (SciVocab),Seeded
+Aurally Handicapped,Visually Handicapped,0.65,SciBERT (SciVocab),Seeded
+Auricles (Heart),Ventricles (Heart),0.6,SciBERT (SciVocab),Seeded
+Heterozygotic Twins,Monozygotic Twins,0.57894737,SciBERT (SciVocab),Seeded
+Dizygotic Twins,Monozygotic Twins,0.625,SciBERT (SciVocab),Seeded
+Hexobarbital,Secobarbital,0.53846157,SciBERT (SciVocab),Seeded
+High School Students,High Schools,0.5625,SciBERT (SciVocab),Seeded
+High School Students,Junior High School Students,0.72727275,SciBERT (SciVocab),Seeded
+High School Students,Middle School Students,0.54545456,SciBERT (SciVocab),Seeded
+High School Students,Preschool Students,0.6315789,SciBERT (SciVocab),Seeded
+High School Students,Primary School Students,0.5217391,SciBERT (SciVocab),Seeded
+High School Teachers,Junior High School Teachers,0.72727275,SciBERT (SciVocab),Seeded
+High School Teachers,Middle School Teachers,0.54545456,SciBERT (SciVocab),Seeded
+High Schools,Junior High Schools,0.6,SciBERT (SciVocab),Seeded
+Histochemistry,Immunohistochemistry,0.64705884,SciBERT (SciVocab),Seeded
+Histrionic Personality Disorder,Narcissistic Personality Disorder,0.5555556,SciBERT (SciVocab),Seeded
+Histrionic Personality Disorder,Negativistic Personality Disorder,0.5555556,SciBERT (SciVocab),Seeded
+Homosexual Liberation Movement,Women's Liberation Movement,0.516129,SciBERT (SciVocab),Seeded
+Gay Liberation Movement,Women's Liberation Movement,0.6666667,SciBERT (SciVocab),Seeded
+LGBTQ (Attitudes Toward),Obesity (Attitudes Toward),0.52,SciBERT (SciVocab),Seeded
+LGBTQ (Attitudes Toward),Sports (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+LGBTQ (Attitudes Toward),Work (Attitudes Toward),0.59090906,SciBERT (SciVocab),Seeded
+Diurnal Variations,Seasonal Variations,0.55,SciBERT (SciVocab),Seeded
+Females (Human),Males (Human),0.8,SciBERT (SciVocab),Seeded
+High Blood Sugar,Low Blood Sugar,0.53333336,SciBERT (SciVocab),Seeded
+Hyperthyroidism,Hyperparathyroidism,0.57894737,SciBERT (SciVocab),Seeded
+Hypnotherapists,Hypnotherapy,0.64285713,SciBERT (SciVocab),Seeded
+Identification (Defense Mechanism),Isolation (Defense Mechanism),0.59375,SciBERT (SciVocab),Seeded
+Identification (Defense Mechanism),Projection (Defense Mechanism),0.5294118,SciBERT (SciVocab),Seeded
+Identification (Defense Mechanism),Rationalization (Defense Mechanism),0.54285717,SciBERT (SciVocab),Seeded
+Incubators (Apparatus),Stimulators (Apparatus),0.5217391,SciBERT (SciVocab),Seeded
+Incubators (Apparatus),Vibrators (Apparatus),0.6,SciBERT (SciVocab),Seeded
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,SciBERT (SciVocab),Seeded
+Organizational Psychology,Industrial and Organizational Psychologists,0.53846157,SciBERT (SciVocab),Seeded
+Inferior Colliculus,Superior Colliculus,0.68421054,SciBERT (SciVocab),Seeded
+International Organizations,Multinational Organizations,0.61538464,SciBERT (SciVocab),Seeded
+Interresponse Time,Response Time,0.6666667,SciBERT (SciVocab),Seeded
+Invertebrates,Vertebrates,0.8181818,SciBERT (SciVocab),Seeded
+Isolation (Defense Mechanism),Projection (Defense Mechanism),0.62068963,SciBERT (SciVocab),Seeded
+Isolation (Defense Mechanism),Rationalization (Defense Mechanism),0.6333333,SciBERT (SciVocab),Seeded
+Isolation (Defense Mechanism),Regression (Defense Mechanism),0.56666666,SciBERT (SciVocab),Seeded
+Isolation (Defense Mechanism),Repression (Defense Mechanism),0.56666666,SciBERT (SciVocab),Seeded
+Isolation (Defense Mechanism),Suppression (Defense Mechanism),0.5483871,SciBERT (SciVocab),Seeded
+Japanese Cultural Groups,Vietnamese Cultural Groups,0.5555556,SciBERT (SciVocab),Seeded
+Junior High School Students,Junior High Schools,0.6818182,SciBERT (SciVocab),Seeded
+Junior High School Teachers,Junior High Schools,0.6086956,SciBERT (SciVocab),Seeded
+Keyboards,Keyboarding,0.6,SciBERT (SciVocab),Seeded
+Korean Cultural Groups,South Asian Cultural Groups,0.53846157,SciBERT (SciVocab),Seeded
+Left Hemisphere,Right Hemisphere,0.5625,SciBERT (SciVocab),Seeded
+Legal Personnel,Medical Personnel,0.5294118,SciBERT (SciVocab),Seeded
+Female Homosexuality,Male Homosexuality,0.88235295,SciBERT (SciVocab),Seeded
+Linear Regression,Nonlinear Regression,0.8235294,SciBERT (SciVocab),Seeded
+Hepatic Disorders,Toxic Disorders,0.5294118,SciBERT (SciVocab),Seeded
+Logical Thinking,Magical Thinking,0.73333335,SciBERT (SciVocab),Seeded
+Long Term Potentiation,Short Term Potentiation,0.6086956,SciBERT (SciVocab),Seeded
+Lower Income Level,Upper Income Level,0.64705884,SciBERT (SciVocab),Seeded
+Magnetoencephalography,Pneumoencephalography,0.56,SciBERT (SciVocab),Seeded
+Magnetoencephalography,Rheoencephalography,0.6086956,SciBERT (SciVocab),Seeded
+Melancholia,Melancholy,0.7,SciBERT (SciVocab),Seeded
+Male Attitudes,Race Attitudes,0.5714286,SciBERT (SciVocab),Seeded
+Masochism,Sexual Masochism,0.53846157,SciBERT (SciVocab),Seeded
+Materialism (Philosophy),Realism (Philosophy),0.61904764,SciBERT (SciVocab),Seeded
+Matriarchy,Patriarchy,0.7777778,SciBERT (SciVocab),Seeded
+Meaning,Weaning,0.6666667,SciBERT (SciVocab),Seeded
+Medical Personnel,Paramedical Personnel,0.7777778,SciBERT (SciVocab),Seeded
+Medical Personnel,Technical Personnel,0.57894737,SciBERT (SciVocab),Seeded
+Medical Psychology,Physiological Psychology,0.54545456,SciBERT (SciVocab),Seeded
+Mental Health Services,Preventive Mental Health Services,0.6666667,SciBERT (SciVocab),Seeded
+Mental Illness (Attitudes Toward),Physical Illness (Attitudes Toward),0.6875,SciBERT (SciVocab),Seeded
+Mesencephalon,Rhinencephalon,0.53333336,SciBERT (SciVocab),Seeded
+Mesoridazine,Thioridazine,0.53846157,SciBERT (SciVocab),Seeded
+Middle Level Managers,Top Level Managers,0.55,SciBERT (SciVocab),Seeded
+Middle School Students,Preschool Students,0.65,SciBERT (SciVocab),Seeded
+Military Medical Personnel,Paramedical Personnel,0.53846157,SciBERT (SciVocab),Seeded
+Minor Tranquilizers,Major Tranquilizers,0.68421054,SciBERT (SciVocab),Seeded
+Motor Processes,Psychomotor Processes,0.6666667,SciBERT (SciVocab),Seeded
+Motor Processes,Sensorimotor Processes,0.6315789,SciBERT (SciVocab),Seeded
+Muscle Relaxation,Progressive Muscle Relaxation,0.56,SciBERT (SciVocab),Seeded
+Muscle Relaxation,Muscle Relaxation Therapy,0.6666667,SciBERT (SciVocab),Seeded
+Storytelling Technique,Storytelling,0.5263158,SciBERT (SciVocab),Seeded
+Myasthenia,Myasthenia Gravis,0.5714286,SciBERT (SciVocab),Seeded
+Narcissistic Personality Disorder,Negativistic Personality Disorder,0.6111111,SciBERT (SciVocab),Seeded
+Narcotic Agonists,Narcotic Antagonists,0.7222222,SciBERT (SciVocab),Seeded
+Opiate Agonists,Opiate Antagonists,0.6875,SciBERT (SciVocab),Seeded
+Negative Emotions,Positive Emotions,0.5555556,SciBERT (SciVocab),Seeded
+Negative Reinforcement,Positive Reinforcement,0.65217394,SciBERT (SciVocab),Seeded
+Negative Transfer,Positive Transfer,0.5555556,SciBERT (SciVocab),Seeded
+Neonatal Period,Perinatal Period,0.64285713,SciBERT (SciVocab),Seeded
+Neonatal Period,Postnatal Period,0.5625,SciBERT (SciVocab),Seeded
+Neurodegeneration,Neurodegenerative Diseases,0.52,SciBERT (SciVocab),Seeded
+Neuroimmunology,Psychoneuroimmunology,0.68421054,SciBERT (SciVocab),Seeded
+Neurolinguistics,Psycholinguistics,0.5263158,SciBERT (SciVocab),Seeded
+Neurorehabilitation,Telerehabilitation,0.5714286,SciBERT (SciVocab),Seeded
+Nicotinic Acid Amide,Nicotinic Acid,0.6666667,SciBERT (SciVocab),Seeded
+Nonparametric Statistical Tests,Parametric Statistical Tests,0.8888889,SciBERT (SciVocab),Seeded
+Nonprofessional Personnel,Professional Personnel,0.8636364,SciBERT (SciVocab),Seeded
+Nonprojective Personality Measures,Projective Personality Measures,0.9,SciBERT (SciVocab),Seeded
+Nonverbal Ability,Verbal Ability,0.78571427,SciBERT (SciVocab),Seeded
+Nonverbal Communication,Verbal Communication,0.85,SciBERT (SciVocab),Seeded
+Nonverbal Learning,Verbal Learning,0.8,SciBERT (SciVocab),Seeded
+Nonverbal Meaning,Verbal Meaning,0.78571427,SciBERT (SciVocab),Seeded
+Nonverbal Reinforcement,Verbal Reinforcement,0.85,SciBERT (SciVocab),Seeded
+Nootropic Drugs,Psychotropic Drugs,0.5882353,SciBERT (SciVocab),Seeded
+NREM Sleep,REM Sleep,0.85714287,SciBERT (SciVocab),Seeded
+Nonrapid Eye Movement Sleep,Rapid Eye Movement Sleep,0.8636364,SciBERT (SciVocab),Seeded
+Nursery School Students,Nursery Schools,0.6315789,SciBERT (SciVocab),Seeded
+Obesity (Attitudes Toward),Work (Attitudes Toward),0.5416667,SciBERT (SciVocab),Seeded
+Objectivity,Subjectivity,0.72727275,SciBERT (SciVocab),Seeded
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,SciBERT (SciVocab),Seeded
+Compulsive Personality Disorder,Passive Aggressive Personality Disorder,0.5675676,SciBERT (SciVocab),Seeded
+Career Counseling,Peer Counseling,0.73333335,SciBERT (SciVocab),Seeded
+Occupational Therapists,Occupational Therapy,0.7619048,SciBERT (SciVocab),Seeded
+Odor Discrimination,Spatial Discrimination,0.54545456,SciBERT (SciVocab),Seeded
+Olfactory Evoked Potentials,Somatosensory Evoked Potentials,0.5151515,SciBERT (SciVocab),Seeded
+Olfactory Evoked Potentials,Motor Evoked Potentials,0.5555556,SciBERT (SciVocab),Seeded
+Olfactory Perception,Gustatory Perception,0.54545456,SciBERT (SciVocab),Seeded
+Organizational Change,Organizational Culture,0.5416667,SciBERT (SciVocab),Seeded
+Organizational Change,Organizational Crises,0.5652174,SciBERT (SciVocab),Seeded
+Change (Organizational),Climate (Organizational),0.5416667,SciBERT (SciVocab),Seeded
+Organizational Culture,Organizational Crises,0.5416667,SciBERT (SciVocab),Seeded
+Organizational Goals,Organizational Structure,0.52,SciBERT (SciVocab),Seeded
+Organizational Politics,Organizational Policy Making,0.5714286,SciBERT (SciVocab),Seeded
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,SciBERT (SciVocab),Seeded
+Paranoid Personality Disorder,Schizoid Personality Disorder,0.6666667,SciBERT (SciVocab),Seeded
+Paraplegia,Tetraplegia,0.54545456,SciBERT (SciVocab),Seeded
+Parathyroid Disorders,Thyroid Disorders,0.7777778,SciBERT (SciVocab),Seeded
+Parathyroid Hormone,Thyroid Hormones,0.7058824,SciBERT (SciVocab),Seeded
+Pattern Discrimination,Size Discrimination,0.5217391,SciBERT (SciVocab),Seeded
+Perceptual Measures,Perceptual Motor Measures,0.6818182,SciBERT (SciVocab),Seeded
+Perinatal Period,Postnatal Period,0.6,SciBERT (SciVocab),Seeded
+Personality Factors,Psychoanalytic Personality Factors,0.55172414,SciBERT (SciVocab),Seeded
+Photopic Stimulation,Scotopic Stimulation,0.7894737,SciBERT (SciVocab),Seeded
+Dexterity (Physical),Maturity (Physical),0.5263158,SciBERT (SciVocab),Seeded
+Physical Disabilities (Attitudes Toward),Sensory Disabilities (Attitudes Toward),0.625,SciBERT (SciVocab),Seeded
+Physical Handicaps (Attitudes Toward),Physical Illness (Attitudes Toward),0.5405405,SciBERT (SciVocab),Seeded
+Physical Handicaps (Attitudes Toward),Sensory Handicaps (Attitudes Toward),0.6111111,SciBERT (SciVocab),Seeded
+Physical Therapists,Physical Therapy,0.7058824,SciBERT (SciVocab),Seeded
+Place Disorientation,Time Disorientation,0.65,SciBERT (SciVocab),Seeded
+Pneumoencephalography,Rheoencephalography,0.6363636,SciBERT (SciVocab),Seeded
+Police Personnel,Service Personnel,0.5882353,SciBERT (SciVocab),Seeded
+Elections (Political),Revolutions (Political),0.54545456,SciBERT (SciVocab),Seeded
+Liberalism (Political),Radicalism (Political),0.6,SciBERT (SciVocab),Seeded
+Political Participation,Political Parties,0.5714286,SciBERT (SciVocab),Seeded
+Preschool Students,Primary School Students,0.54545456,SciBERT (SciVocab),Seeded
+Dementia (Presenile),Dementia (Senile),0.5882353,SciBERT (SciVocab),Seeded
+Early Onset Dementia,Late Onset Dementia,0.55,SciBERT (SciVocab),Seeded
+Primary Reinforcement,Secondary Reinforcement,0.5833333,SciBERT (SciVocab),Seeded
+Projection (Defense Mechanism),Rationalization (Defense Mechanism),0.5625,SciBERT (SciVocab),Seeded
+Projection (Defense Mechanism),Regression (Defense Mechanism),0.5483871,SciBERT (SciVocab),Seeded
+Projection (Defense Mechanism),Repression (Defense Mechanism),0.5483871,SciBERT (SciVocab),Seeded
+Projection (Defense Mechanism),Suppression (Defense Mechanism),0.53125,SciBERT (SciVocab),Seeded
+Projective Techniques,Projective Testing Technique,0.68,SciBERT (SciVocab),Seeded
+Prospective Memory,Retrospective Memory,0.7777778,SciBERT (SciVocab),Seeded
+Prospective Studies,Retrospective Studies,0.7894737,SciBERT (SciVocab),Seeded
+Protein Deficiency Disorders,Vitamin Deficiency Disorders,0.6551724,SciBERT (SciVocab),Seeded
+Psychiatric Hospital Programs,Psychiatric Hospital Staff,0.56666666,SciBERT (SciVocab),Seeded
+Psychology of Men,Psychology of Women,0.64705884,SciBERT (SciVocab),Seeded
+Psychophysics,Psychophysiology,0.5625,SciBERT (SciVocab),Seeded
+Psychophysiology,Systemic Psychophysiology,0.6363636,SciBERT (SciVocab),Seeded
+Resistance (Psychotherapeutic),Transference (Psychotherapeutic),0.5294118,SciBERT (SciVocab),Seeded
+Psychotherapy,Psychotherapy Training,0.57894737,SciBERT (SciVocab),Seeded
+Public Transportation,Water Transportation,0.5217391,SciBERT (SciVocab),Seeded
+Qualitative Research,Quantitative Research,0.6666667,SciBERT (SciVocab),Seeded
+Quality of Life,Quality of Life Measures,0.57894737,SciBERT (SciVocab),Seeded
+Ethnic Discrimination,Sex Discrimination,0.5714286,SciBERT (SciVocab),Seeded
+Racial Discrimination,Sex Discrimination,0.5714286,SciBERT (SciVocab),Seeded
+Racial Differences,Regional Differences,0.52380955,SciBERT (SciVocab),Seeded
+Rationalization (Defense Mechanism),Regression (Defense Mechanism),0.5151515,SciBERT (SciVocab),Seeded
+Rationalization (Defense Mechanism),Repression (Defense Mechanism),0.5151515,SciBERT (SciVocab),Seeded
+Raven Coloured Progressive Matrices,Raven Progressive Matrices,0.625,SciBERT (SciVocab),Seeded
+RT (Response),Set (Response),0.7,SciBERT (SciVocab),Seeded
+Realism (Philosophy),Stoicism (Philosophy),0.55,SciBERT (SciVocab),Seeded
+Unconditioned Reflex,Unconditioned Responses,0.5416667,SciBERT (SciVocab),Seeded
+Regression (Defense Mechanism),Repression (Defense Mechanism),0.7777778,SciBERT (SciVocab),Seeded
+Regression (Defense Mechanism),Suppression (Defense Mechanism),0.75,SciBERT (SciVocab),Seeded
+Rehabilitation,Rehabilitation Education,0.6666667,SciBERT (SciVocab),Seeded
+Reinforcement Delay,Token Reinforcement,0.52380955,SciBERT (SciVocab),Seeded
+Ratio Reinforcement,Token Reinforcement,0.52380955,SciBERT (SciVocab),Seeded
+Relaxation,Taxation,0.5555556,SciBERT (SciVocab),Seeded
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,SciBERT (SciVocab),Seeded
+Hardiness,Tardiness,0.75,SciBERT (SciVocab),Seeded
+Frequency (Response),Latency (Response),0.5555556,SciBERT (SciVocab),Seeded
+Role Satisfaction,Satisfaction,0.71428573,SciBERT (SciVocab),Seeded
+Same Sex Education,Sex Education,0.71428573,SciBERT (SciVocab),Seeded
+Single Sex Education,Sex Education,0.625,SciBERT (SciVocab),Seeded
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,SciBERT (SciVocab),Seeded
+Screening,Trauma Screening,0.53846157,SciBERT (SciVocab),Seeded
+Self-Reinforcement,Social Reinforcement,0.52380955,SciBERT (SciVocab),Seeded
+Self-Reinforcement,Verbal Reinforcement,0.52380955,SciBERT (SciVocab),Seeded
+Serial Learning,Spatial Learning,0.5625,SciBERT (SciVocab),Seeded
+Serotonin Agonists,Serotonin Antagonists,0.7222222,SciBERT (SciVocab),Seeded
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,SciBERT (SciVocab),Seeded
+Dual Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.55172414,SciBERT (SciVocab),Seeded
+Service Personnel,Technical Service Personnel,0.6086956,SciBERT (SciVocab),Seeded
+Sexual Masochism Disorder,Sexual Sadism Disorder,0.52,SciBERT (SciVocab),Seeded
+Virtual Reality Assessment,Virtual Reality,0.54545456,SciBERT (SciVocab),Seeded
+Size Discrimination,Visual Discrimination,0.54545456,SciBERT (SciVocab),Seeded
+Desirability (Social),Mobility (Social),0.5555556,SciBERT (SciVocab),Seeded
+Social Emotional Learning,Social Learning,0.5714286,SciBERT (SciVocab),Seeded
+Social Psychologists,Social Psychology,0.7222222,SciBERT (SciVocab),Seeded
+Social Competence,Social Emotional Competence,0.6086956,SciBERT (SciVocab),Seeded
+Motor Evoked Potentials,Visual Evoked Potentials,0.56,SciBERT (SciVocab),Seeded
+South Asian Cultural Groups,Southeast Asian Cultural Groups,0.71428573,SciBERT (SciVocab),Seeded
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,SciBERT (SciVocab),Seeded
+Spatial Perception,Visual Perception,0.5263158,SciBERT (SciVocab),Seeded
+Special Education Teachers,Vocational Education Teachers,0.65384614,SciBERT (SciVocab),Seeded
+Special Education Teachers,Technical Education Teachers,0.5862069,SciBERT (SciVocab),Seeded
+Sports (Attitudes Toward),Work (Attitudes Toward),0.5652174,SciBERT (SciVocab),Seeded
+Norms (Statistical),Tests (Statistical),0.5555556,SciBERT (SciVocab),Seeded
+Stereotyping,Stereotypy,0.6363636,SciBERT (SciVocab),Seeded
+Stimulators (Apparatus),Vibrators (Apparatus),0.5714286,SciBERT (SciVocab),Seeded
+Stimulus Offset,Stimulus Onset,0.53333336,SciBERT (SciVocab),Seeded
+Suburban Environments,Urban Environments,0.8333333,SciBERT (SciVocab),Seeded
+Sympatholytic Drugs,Sympathomimetic Drugs,0.54545456,SciBERT (SciVocab),Seeded
+Tactual Stimulation,Visual Stimulation,0.6315789,SciBERT (SciVocab),Seeded
+Taurine,Urine,0.6,SciBERT (SciVocab),Seeded
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,SciBERT (SciVocab),Seeded
+Transactional Leadership,Transformational Leadership,0.60714287,SciBERT (SciVocab),Seeded
+Type A Personality,Type B Personality,0.64705884,SciBERT (SciVocab),Seeded
+Type I Errors,Type II Errors,0.72727275,SciBERT (SciVocab),Seeded
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,SciBERT (SciVocab),Seeded
+Variable Interval Reinforcement,Variable Ratio Reinforcement,0.5151515,SciBERT (SciVocab),Seeded
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,SciBERT (SciVocab),Seeded

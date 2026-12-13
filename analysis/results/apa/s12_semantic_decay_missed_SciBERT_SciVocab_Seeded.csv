@@ -1,3 +1,1419 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8af70c48a70daf512b849822181e87834de5e13c6e6075b4f2c8956f2b9460fc
-size 81103
+term1,term2,model,technique
+Middle Eastern and North African Cultural Groups,MENA,SciBERT (SciVocab),Seeded
+Middle Eastern and North African Cultural Groups,Palestinians,SciBERT (SciVocab),Seeded
+MENA,North African Cultural Groups,SciBERT (SciVocab),Seeded
+MENA,Palestinians,SciBERT (SciVocab),Seeded
+North African Cultural Groups,Palestinians,SciBERT (SciVocab),Seeded
+Illness Anxiety Disorder,Hypochondriasis,SciBERT (SciVocab),Seeded
+Extreme Weather,Hurricanes,SciBERT (SciVocab),Seeded
+Extreme Weather,Tornadoes,SciBERT (SciVocab),Seeded
+Hurricanes,Tornadoes,SciBERT (SciVocab),Seeded
+Human Displacement,Eviction,SciBERT (SciVocab),Seeded
+Human Displacement,Forced Migration,SciBERT (SciVocab),Seeded
+Disaster Displacement,Eviction,SciBERT (SciVocab),Seeded
+Disaster Displacement,Forced Migration,SciBERT (SciVocab),Seeded
+Displaced People,Eviction,SciBERT (SciVocab),Seeded
+Displacement (Human),Eviction,SciBERT (SciVocab),Seeded
+Displacement (Human),Forced Migration,SciBERT (SciVocab),Seeded
+Pathological Grief,Persistent Complex Bereavement Disorder,SciBERT (SciVocab),Seeded
+C-Reactive Protein,CRP,SciBERT (SciVocab),Seeded
+C-Reactive Protein,hs-CRP,SciBERT (SciVocab),Seeded
+Alcohol Withdrawal Syndrome,Delirium Tremens,SciBERT (SciVocab),Seeded
+Alcoholic Hallucinosis,Delirium Tremens,SciBERT (SciVocab),Seeded
+Incarcerated,Prisoners,SciBERT (SciVocab),Seeded
+Cannabis Use,Marijuana Usage,SciBERT (SciVocab),Seeded
+Hepatotoxicity,Drug Induced Liver Injury,SciBERT (SciVocab),Seeded
+Drug Induced Liver Injury,Toxic Hepatitis,SciBERT (SciVocab),Seeded
+Dihydroxyphenylalanine,DOPA,SciBERT (SciVocab),Seeded
+Low Vision,Partially Sighted,SciBERT (SciVocab),Seeded
+Prion Diseases,Transmissible Spongiform Encephalopathies,SciBERT (SciVocab),Seeded
+Olfactory Disorders,Hyposmia,SciBERT (SciVocab),Seeded
+Hyposmia,Olfactory Dysfunction,SciBERT (SciVocab),Seeded
+Hyposmia,Olfactory Impairment,SciBERT (SciVocab),Seeded
+Americans with Disabilities Act,ADA,SciBERT (SciVocab),Seeded
+Dental Disorders,Gingivitis,SciBERT (SciVocab),Seeded
+Gingivitis,Periodontal Disease,SciBERT (SciVocab),Seeded
+Gingivitis,Tooth Disease,SciBERT (SciVocab),Seeded
+Decision Tree Algorithms,Random Forest,SciBERT (SciVocab),Seeded
+Nature-Based Interventions,Ecotherapy,SciBERT (SciVocab),Seeded
+Indigenous Peoples in Canada,First Nations,SciBERT (SciVocab),Seeded
+Indigenous Peoples in Canada,Métis,SciBERT (SciVocab),Seeded
+First Nations,Métis,SciBERT (SciVocab),Seeded
+Childhood Neoplasms,Pediatric Cancer,SciBERT (SciVocab),Seeded
+Childhood Malignant Neoplasms,Pediatric Cancer,SciBERT (SciVocab),Seeded
+"Equity, Diversity, and Inclusion",DEI,SciBERT (SciVocab),Seeded
+"Equity, Diversity, and Inclusion",EDI,SciBERT (SciVocab),Seeded
+DEI,EDI,SciBERT (SciVocab),Seeded
+Weight-Based Discrimination,Sizeism,SciBERT (SciVocab),Seeded
+Sizeism,Weight Bias,SciBERT (SciVocab),Seeded
+Digestive System Neoplasms,Gastric Cancer,SciBERT (SciVocab),Seeded
+Digestive System Neoplasms,Pancreatic Cancer,SciBERT (SciVocab),Seeded
+Administrators,Office Personnel,SciBERT (SciVocab),Seeded
+Emergency Medical Technicians,EMT,SciBERT (SciVocab),Seeded
+Direct Care Workers,Certified Nursing Assistants,SciBERT (SciVocab),Seeded
+Certified Nursing Assistants,Residential Care Aides,SciBERT (SciVocab),Seeded
+Massive Open Online Courses,MOOC,SciBERT (SciVocab),Seeded
+Black People,African Americans,SciBERT (SciVocab),Seeded
+African Americans,Blacks,SciBERT (SciVocab),Seeded
+White People,Caucasians,SciBERT (SciVocab),Seeded
+Caucasians,Whites,SciBERT (SciVocab),Seeded
+Measures,Tests,SciBERT (SciVocab),Seeded
+Computed Tomography,CAT Scan,SciBERT (SciVocab),Seeded
+Computed Tomography,CT Scan,SciBERT (SciVocab),Seeded
+Fear of Failure,Atychiphobia,SciBERT (SciVocab),Seeded
+Brain Fitness,Cognitive Health,SciBERT (SciVocab),Seeded
+Macular Degeneration,Geographic Atrophy,SciBERT (SciVocab),Seeded
+Age-Related Macular Degeneration,Geographic Atrophy,SciBERT (SciVocab),Seeded
+Dry Macular Degeneration,Geographic Atrophy,SciBERT (SciVocab),Seeded
+Geographic Atrophy,Wet Macular Degeneration,SciBERT (SciVocab),Seeded
+Online Fraud,Phishing,SciBERT (SciVocab),Seeded
+Tobacco Use Disorder Medications,Nicotine Replacement Therapy,SciBERT (SciVocab),Seeded
+Tobacco Use Disorder Medications,Varenicline,SciBERT (SciVocab),Seeded
+Nicotine Replacement Therapy,Smoking Cessation Medications,SciBERT (SciVocab),Seeded
+Smoking Cessation Medications,Varenicline,SciBERT (SciVocab),Seeded
+Late Adulthood,Old Age,SciBERT (SciVocab),Seeded
+Middle East Respiratory Syndrome,MERS,SciBERT (SciVocab),Seeded
+Affordable Care Act,ACA,SciBERT (SciVocab),Seeded
+Severe Acute Respiratory Syndrome,SARS,SciBERT (SciVocab),Seeded
+Employee Health,Workplace Well Being,SciBERT (SciVocab),Seeded
+Generational Cohorts,Baby Boomers,SciBERT (SciVocab),Seeded
+Baby Boomers,Generation X,SciBERT (SciVocab),Seeded
+Baby Boomers,Generation Y,SciBERT (SciVocab),Seeded
+Abandonment,Desertion,SciBERT (SciVocab),Seeded
+Ability,Aptitude,SciBERT (SciVocab),Seeded
+Ability,Skills,SciBERT (SciVocab),Seeded
+Ability,Talent,SciBERT (SciVocab),Seeded
+Aptitude,Skills,SciBERT (SciVocab),Seeded
+Aptitude,Talent,SciBERT (SciVocab),Seeded
+Skills,Talent,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),Pro Choice,SciBERT (SciVocab),Seeded
+Abortion (Attitudes Toward),Pro Life,SciBERT (SciVocab),Seeded
+Gradepoint Average,Scholastic Achievement,SciBERT (SciVocab),Seeded
+Gradepoint Average,School Achievement,SciBERT (SciVocab),Seeded
+Academia,Educational Environment,SciBERT (SciVocab),Seeded
+Academic Specialization,College Major,SciBERT (SciVocab),Seeded
+College Major,Specialization (Academic),SciBERT (SciVocab),Seeded
+Acceptance and Commitment Therapy,ACT,SciBERT (SciVocab),Seeded
+Acetaldehyde,Ethanal,SciBERT (SciVocab),Seeded
+Acetic Aldehyde,Ethanal,SciBERT (SciVocab),Seeded
+Achievement,Success,SciBERT (SciVocab),Seeded
+Accomplishment,Success,SciBERT (SciVocab),Seeded
+Attainment (Achievement),Success,SciBERT (SciVocab),Seeded
+Acoustics,Sound Waves,SciBERT (SciVocab),Seeded
+Adipocytes,Fat Cells,SciBERT (SciVocab),Seeded
+Fat Cells,Lipocytes,SciBERT (SciVocab),Seeded
+Adjudication,Sentencing,SciBERT (SciVocab),Seeded
+Sentencing,Verdict Determination,SciBERT (SciVocab),Seeded
+Adult Education,High School Equivalency,SciBERT (SciVocab),Seeded
+Adult Offspring,Grown Children,SciBERT (SciVocab),Seeded
+Advance Directives,DNR,SciBERT (SciVocab),Seeded
+Advance Directives,Do Not Resuscitate,SciBERT (SciVocab),Seeded
+Advance Directives,Living Wills,SciBERT (SciVocab),Seeded
+DNR,Do Not Resuscitate,SciBERT (SciVocab),Seeded
+DNR,Living Wills,SciBERT (SciVocab),Seeded
+Do Not Resuscitate,Living Wills,SciBERT (SciVocab),Seeded
+Advance Organizers,Structured Overview,SciBERT (SciVocab),Seeded
+Affection,Liking,SciBERT (SciVocab),Seeded
+Affective Computing,Emotion AI,SciBERT (SciVocab),Seeded
+Afterimage,Successive Contrast,SciBERT (SciVocab),Seeded
+Aggressive Behavior,Fighting,SciBERT (SciVocab),Seeded
+Agonistic Behavior,Fighting,SciBERT (SciVocab),Seeded
+Aggressive Driving Behavior,Road Rage,SciBERT (SciVocab),Seeded
+Agriculture,Farming,SciBERT (SciVocab),Seeded
+Agricultural Science,Farming,SciBERT (SciVocab),Seeded
+Farming,Industrial Agriculture,SciBERT (SciVocab),Seeded
+Farming,Organic Agriculture,SciBERT (SciVocab),Seeded
+Farming,Sustainable Agriculture,SciBERT (SciVocab),Seeded
+AIDS,Acquired Immune Deficiency Syndrome,SciBERT (SciVocab),Seeded
+AIDS Dementia Complex,HIV-Associated Neurocognitive Disorder,SciBERT (SciVocab),Seeded
+Aviators,Pilots (Aircraft),SciBERT (SciVocab),Seeded
+Alcohol Abuse,Problem Drinking,SciBERT (SciVocab),Seeded
+Alcohol Intoxication,Drunkenness,SciBERT (SciVocab),Seeded
+Drunkenness,Intoxication (Alcohol),SciBERT (SciVocab),Seeded
+Alcohol Treatment,Alanon,SciBERT (SciVocab),Seeded
+Alcohol Treatment,Alateen,SciBERT (SciVocab),Seeded
+Alanon,Alcohol Rehabilitation,SciBERT (SciVocab),Seeded
+Alateen,Alcohol Rehabilitation,SciBERT (SciVocab),Seeded
+Alexia,Word Blindness,SciBERT (SciVocab),Seeded
+Acquired Dyslexia,Word Blindness,SciBERT (SciVocab),Seeded
+Alkaloids,Homatropine,SciBERT (SciVocab),Seeded
+Alkaloids,Quinidine,SciBERT (SciVocab),Seeded
+Alkaloids,Rauwolfia,SciBERT (SciVocab),Seeded
+Homatropine,Rauwolfia,SciBERT (SciVocab),Seeded
+Quinidine,Rauwolfia,SciBERT (SciVocab),Seeded
+Alopecia,Baldness,SciBERT (SciVocab),Seeded
+Alopecia,Hair Loss,SciBERT (SciVocab),Seeded
+Baldness,Hair Loss,SciBERT (SciVocab),Seeded
+American Psychological Association,APA,SciBERT (SciVocab),Seeded
+Amitriptyline,Elavil,SciBERT (SciVocab),Seeded
+AMPA,Alpha-Amino-3-Hydroxy-5-Methyl-4-Isoxazolepropionic Acid,SciBERT (SciVocab),Seeded
+Amyloid Precursor Protein,ABPP,SciBERT (SciVocab),Seeded
+Amyloid Precursor Protein,APP,SciBERT (SciVocab),Seeded
+ABPP,APP,SciBERT (SciVocab),Seeded
+ABPP,Amyloid-beta Precusor Protein,SciBERT (SciVocab),Seeded
+ABPP,Beta-amyloid Precursor Protein,SciBERT (SciVocab),Seeded
+APP,Amyloid-beta Precusor Protein,SciBERT (SciVocab),Seeded
+APP,Beta-amyloid Precursor Protein,SciBERT (SciVocab),Seeded
+Amyotrophic Lateral Sclerosis,Lou Gehrig's Disease,SciBERT (SciVocab),Seeded
+ALS,Lou Gehrig's Disease,SciBERT (SciVocab),Seeded
+Analgesic Drugs,Anodynes,SciBERT (SciVocab),Seeded
+Anodynes,Pain Relieving Drugs,SciBERT (SciVocab),Seeded
+Analysis of Variance,ANOVA (Statistics),SciBERT (SciVocab),Seeded
+Anaphylactic Shock,Protein Sensitization,SciBERT (SciVocab),Seeded
+Anaphylactic Shock,Sensitization (Protein),SciBERT (SciVocab),Seeded
+Anaphylaxis,Protein Sensitization,SciBERT (SciVocab),Seeded
+Anaphylaxis,Sensitization (Protein),SciBERT (SciVocab),Seeded
+Ancestors,Great Grandparents,SciBERT (SciVocab),Seeded
+Anger,Rage,SciBERT (SciVocab),Seeded
+Animal Captivity,Zoo Environment,SciBERT (SciVocab),Seeded
+Captivity (Animal),Zoo Environment,SciBERT (SciVocab),Seeded
+Animal Dominance,Pecking Order,SciBERT (SciVocab),Seeded
+Dominance (Animal),Pecking Order,SciBERT (SciVocab),Seeded
+Animal Limb,Paw,SciBERT (SciVocab),Seeded
+Animal Limb,Wing,SciBERT (SciVocab),Seeded
+Paw,Wing,SciBERT (SciVocab),Seeded
+Anoxia,Suffocation,SciBERT (SciVocab),Seeded
+Asphyxia,Suffocation,SciBERT (SciVocab),Seeded
+Hypoxia,Suffocation,SciBERT (SciVocab),Seeded
+Anticonvulsive Drugs,Paraldehyde,SciBERT (SciVocab),Seeded
+Antiepileptic Drugs,Paraldehyde,SciBERT (SciVocab),Seeded
+Antidepressant Drugs,Deanol,SciBERT (SciVocab),Seeded
+Antihypertensive Drugs,Hydralazine,SciBERT (SciVocab),Seeded
+Deviant Behavior,Sociopathology,SciBERT (SciVocab),Seeded
+Antisocial Personality Disorder,Psychopath,SciBERT (SciVocab),Seeded
+Anxiety,Angst,SciBERT (SciVocab),Seeded
+Anxiety,Apprehension,SciBERT (SciVocab),Seeded
+Anxiety,Worry,SciBERT (SciVocab),Seeded
+Angst,Anxiousness,SciBERT (SciVocab),Seeded
+Angst,Apprehension,SciBERT (SciVocab),Seeded
+Angst,Worry,SciBERT (SciVocab),Seeded
+Anxiousness,Apprehension,SciBERT (SciVocab),Seeded
+Anxiousness,Worry,SciBERT (SciVocab),Seeded
+Apprehension,Worry,SciBERT (SciVocab),Seeded
+Apathy,Indifference,SciBERT (SciVocab),Seeded
+Aphasia,Agrammatism,SciBERT (SciVocab),Seeded
+Aphasia,Word Deafness,SciBERT (SciVocab),Seeded
+Agrammatism,Word Deafness,SciBERT (SciVocab),Seeded
+Apoptosis,Programmed Cell Death,SciBERT (SciVocab),Seeded
+Apparatus,Devices (Experimental),SciBERT (SciVocab),Seeded
+Apparatus,Equipment,SciBERT (SciVocab),Seeded
+Apparatus,Volt Meters,SciBERT (SciVocab),Seeded
+Devices (Experimental),Volt Meters,SciBERT (SciVocab),Seeded
+Equipment,Transistors (Apparatus),SciBERT (SciVocab),Seeded
+Equipment,Volt Meters,SciBERT (SciVocab),Seeded
+Experimental Apparatus,Volt Meters,SciBERT (SciVocab),Seeded
+Transistors (Apparatus),Volt Meters,SciBERT (SciVocab),Seeded
+Apraxia,Akinesia,SciBERT (SciVocab),Seeded
+Arachnida,Spiders,SciBERT (SciVocab),Seeded
+Armed Services Vocational Aptitude Battery,ASVAB,SciBERT (SciVocab),Seeded
+Arteries (Anatomy),Coronary Vessels,SciBERT (SciVocab),Seeded
+Arteries (Anatomy),Retinal Vessels,SciBERT (SciVocab),Seeded
+Artificial Respiration,Mechanical Ventilators,SciBERT (SciVocab),Seeded
+Ascorbic Acid,Vitamin C,SciBERT (SciVocab),Seeded
+Aspirin,Acetylsalicylic Acid,SciBERT (SciVocab),Seeded
+Ataxia,Dysmetria,SciBERT (SciVocab),Seeded
+Atmospheric Conditions,Wind Speed,SciBERT (SciVocab),Seeded
+Barometric Pressure,Weather,SciBERT (SciVocab),Seeded
+Barometric Pressure,Wind Speed,SciBERT (SciVocab),Seeded
+Weather,Wind Speed,SciBERT (SciVocab),Seeded
+Attention Deficit Disorder with Hyperactivity,ADHD,SciBERT (SciVocab),Seeded
+ADHD,Minimal Brain Disorders,SciBERT (SciVocab),Seeded
+Allport Vernon Lindzey Study Values,Wilson Patterson Conservatism Scale,SciBERT (SciVocab),Seeded
+Attitude Measurement,Opinion Questionnaires,SciBERT (SciVocab),Seeded
+Minnesota Teacher Attitude Inventory,Opinion Questionnaires,SciBERT (SciVocab),Seeded
+Minnesota Teacher Attitude Inventory,Opinion Surveys,SciBERT (SciVocab),Seeded
+Opinion Questionnaires,Wilson Patterson Conservatism Scale,SciBERT (SciVocab),Seeded
+Attitudes,Beliefs (Nonreligious),SciBERT (SciVocab),Seeded
+Attitudes,Opinions,SciBERT (SciVocab),Seeded
+Beliefs (Nonreligious),Opinions,SciBERT (SciVocab),Seeded
+Attorneys,Lawyers,SciBERT (SciVocab),Seeded
+Auditory Perception,Listening,SciBERT (SciVocab),Seeded
+Audition,Listening,SciBERT (SciVocab),Seeded
+Auditory Stimulation,Noise (Sound),SciBERT (SciVocab),Seeded
+Auditory Stimulation,Sound,SciBERT (SciVocab),Seeded
+Acoustic Stimuli,Noise (Sound),SciBERT (SciVocab),Seeded
+Acoustic Stimuli,Sound,SciBERT (SciVocab),Seeded
+Authoritarianism,Domination,SciBERT (SciVocab),Seeded
+Aspergers Syndrome,Autism,SciBERT (SciVocab),Seeded
+Aspergers Syndrome,Autistic Children,SciBERT (SciVocab),Seeded
+Aspergers Syndrome,Autistic Psychopathy,SciBERT (SciVocab),Seeded
+Aspergers Syndrome,Early Infantile Autism,SciBERT (SciVocab),Seeded
+Autism,Pervasive Developmental Disorders,SciBERT (SciVocab),Seeded
+Autistic Children,Pervasive Developmental Disorders,SciBERT (SciVocab),Seeded
+Autistic Psychopathy,Pervasive Developmental Disorders,SciBERT (SciVocab),Seeded
+Early Infantile Autism,Pervasive Developmental Disorders,SciBERT (SciVocab),Seeded
+Autonomic Ganglia,Hypogastric Plexus,SciBERT (SciVocab),Seeded
+Autonomic Ganglia,Myenteric Plexus,SciBERT (SciVocab),Seeded
+Autonomic Ganglia,Submucous Plexus,SciBERT (SciVocab),Seeded
+Celiac Plexus,Postganglionic Autonomic Fibers,SciBERT (SciVocab),Seeded
+Celiac Plexus,Preganglionic Autonomic Fibers,SciBERT (SciVocab),Seeded
+Celiac Plexus,Stellate Ganglion,SciBERT (SciVocab),Seeded
+Hypogastric Plexus,Postganglionic Autonomic Fibers,SciBERT (SciVocab),Seeded
+Hypogastric Plexus,Preganglionic Autonomic Fibers,SciBERT (SciVocab),Seeded
+Hypogastric Plexus,Stellate Ganglion,SciBERT (SciVocab),Seeded
+Myenteric Plexus,Postganglionic Autonomic Fibers,SciBERT (SciVocab),Seeded
+Myenteric Plexus,Preganglionic Autonomic Fibers,SciBERT (SciVocab),Seeded
+Myenteric Plexus,Stellate Ganglion,SciBERT (SciVocab),Seeded
+Postganglionic Autonomic Fibers,Submucous Plexus,SciBERT (SciVocab),Seeded
+Preganglionic Autonomic Fibers,Submucous Plexus,SciBERT (SciVocab),Seeded
+Stellate Ganglion,Submucous Plexus,SciBERT (SciVocab),Seeded
+Aversion,Antipathy,SciBERT (SciVocab),Seeded
+Aversion,Dislike,SciBERT (SciVocab),Seeded
+Antipathy,Dislike,SciBERT (SciVocab),Seeded
+Aviation Personnel,Aircraft Crew,SciBERT (SciVocab),Seeded
+Aviation Personnel,Flight Attendants,SciBERT (SciVocab),Seeded
+Aircraft Crew,Flight Attendants,SciBERT (SciVocab),Seeded
+Flight Attendants,Navigators (Aircraft),SciBERT (SciVocab),Seeded
+Awards (Merit),Honors,SciBERT (SciVocab),Seeded
+Awareness,Sentience,SciBERT (SciVocab),Seeded
+Basal Ganglia,Corpus Striatum,SciBERT (SciVocab),Seeded
+Basal Ganglia,Ventral Striatum,SciBERT (SciVocab),Seeded
+Bats,Chiroptera,SciBERT (SciVocab),Seeded
+Behavior Problems,Misconduct,SciBERT (SciVocab),Seeded
+Disruptive Behavior,Misconduct,SciBERT (SciVocab),Seeded
+Behavioral Neuroscience,Biological Psychology,SciBERT (SciVocab),Seeded
+Behavioral Neuroscience,Biopsychology,SciBERT (SciVocab),Seeded
+Bereavement,Mourning,SciBERT (SciVocab),Seeded
+Beverages (Nonalcoholic),Coffee,SciBERT (SciVocab),Seeded
+Beverages (Nonalcoholic),Tea,SciBERT (SciVocab),Seeded
+Coffee,Tea,SciBERT (SciVocab),Seeded
+Biological Family,Birth Parents,SciBERT (SciVocab),Seeded
+Birth Parents,Natural Family,SciBERT (SciVocab),Seeded
+Biological Symbiosis,Parasitism,SciBERT (SciVocab),Seeded
+Parasitism,Symbiosis (Biological),SciBERT (SciVocab),Seeded
+Biosynthesis,Anabolism,SciBERT (SciVocab),Seeded
+Bipolar Disorder,Manic Depression,SciBERT (SciVocab),Seeded
+Bipolar Disorder,Manic Depressive Psychosis,SciBERT (SciVocab),Seeded
+Bipolar Affective Disorder,Manic Depression,SciBERT (SciVocab),Seeded
+Bipolar Mood Disorder,Manic Depression,SciBERT (SciVocab),Seeded
+Bipolar Mood Disorder,Manic Depressive Psychosis,SciBERT (SciVocab),Seeded
+Birds,Fowl,SciBERT (SciVocab),Seeded
+Birth,Parturition,SciBERT (SciVocab),Seeded
+Childbirth,Parturition,SciBERT (SciVocab),Seeded
+Birth Control,Rhythm Method,SciBERT (SciVocab),Seeded
+Contraception,Rhythm Method,SciBERT (SciVocab),Seeded
+Population Control,Rhythm Method,SciBERT (SciVocab),Seeded
+Body Fat,Adipose Tissue,SciBERT (SciVocab),Seeded
+Body Language,Kinesics,SciBERT (SciVocab),Seeded
+Body Modification,Piercings,SciBERT (SciVocab),Seeded
+Body Modification,Tattoos,SciBERT (SciVocab),Seeded
+Body Art,Piercings,SciBERT (SciVocab),Seeded
+Body Art,Tattoos,SciBERT (SciVocab),Seeded
+Piercings,Tattoos,SciBERT (SciVocab),Seeded
+Bonobos,Pygmy Chimpanzees,SciBERT (SciVocab),Seeded
+Brain Derived Neurotrophic Factor,BDNF,SciBERT (SciVocab),Seeded
+Bruxism,Nocturnal Teeth Grinding,SciBERT (SciVocab),Seeded
+Bruxism,Teeth Grinding,SciBERT (SciVocab),Seeded
+Bruxism,Temporomandibular Disorder,SciBERT (SciVocab),Seeded
+Business,Industry,SciBERT (SciVocab),Seeded
+Industry,Manufacturing,SciBERT (SciVocab),Seeded
+Companies,Corporations,SciBERT (SciVocab),Seeded
+Cabaser,Dostinex,SciBERT (SciVocab),Seeded
+Cachexia,Wasting Syndrome,SciBERT (SciVocab),Seeded
+Caesarean Birth,C-Section,SciBERT (SciVocab),Seeded
+Canids,Coyotes,SciBERT (SciVocab),Seeded
+Capital Punishment,Death Penalty,SciBERT (SciVocab),Seeded
+Death Penalty,Punishment (Capital),SciBERT (SciVocab),Seeded
+Coronary Disorders,Vasculitis,SciBERT (SciVocab),Seeded
+Raynauds Disease,Vasculitis,SciBERT (SciVocab),Seeded
+Career Transitions,Management Development,SciBERT (SciVocab),Seeded
+Catharsis,Abreaction,SciBERT (SciVocab),Seeded
+Cattle,Bulls,SciBERT (SciVocab),Seeded
+Bulls,Cows,SciBERT (SciVocab),Seeded
+Celiac Disease,Gluten Enteropathy,SciBERT (SciVocab),Seeded
+Celiac Disease,Gluten-Sensitive Enteropathy,SciBERT (SciVocab),Seeded
+Celiac Disease,Nontropical Sprue,SciBERT (SciVocab),Seeded
+Celiac Disease,Sprue,SciBERT (SciVocab),Seeded
+Celiac Sprue,Gluten Enteropathy,SciBERT (SciVocab),Seeded
+Celiac Sprue,Gluten-Sensitive Enteropathy,SciBERT (SciVocab),Seeded
+Gluten Enteropathy,Sprue,SciBERT (SciVocab),Seeded
+Gluten-Sensitive Enteropathy,Sprue,SciBERT (SciVocab),Seeded
+Central Pattern Generator,CPG,SciBERT (SciVocab),Seeded
+Cerebral Ventricles,Choroid Plexus,SciBERT (SciVocab),Seeded
+Cerebral Ventricles,Ependyma,SciBERT (SciVocab),Seeded
+Cerebral Aqueduct,Choroid Plexus,SciBERT (SciVocab),Seeded
+Cerebral Aqueduct,Ependyma,SciBERT (SciVocab),Seeded
+Choroid Plexus,Ependyma,SciBERT (SciVocab),Seeded
+Choroid Plexus,Ventricles (Cerebral),SciBERT (SciVocab),Seeded
+Ependyma,Ventricles (Cerebral),SciBERT (SciVocab),Seeded
+Cerebrovascular Accidents,Apoplexy,SciBERT (SciVocab),Seeded
+Apoplexy,Stroke (Cerebrum),SciBERT (SciVocab),Seeded
+Cerebrum,Telencephalon,SciBERT (SciVocab),Seeded
+Chance (Fortune),Luck,SciBERT (SciVocab),Seeded
+Charcot-Marie-Tooth Disease,Hereditary Motor and Sensory Neuropathy,SciBERT (SciVocab),Seeded
+Charcot-Marie-Tooth Disease,Peroneal Muscular Atrophy,SciBERT (SciVocab),Seeded
+Charitable Behavior,Donations,SciBERT (SciVocab),Seeded
+Charitable Behavior,Generosity,SciBERT (SciVocab),Seeded
+Charitable Behavior,Philanthropy,SciBERT (SciVocab),Seeded
+Donations,Generosity,SciBERT (SciVocab),Seeded
+Donations,Philanthropy,SciBERT (SciVocab),Seeded
+Generosity,Philanthropy,SciBERT (SciVocab),Seeded
+Chewing,Mastication,SciBERT (SciVocab),Seeded
+Child Care,Babysitting,SciBERT (SciVocab),Seeded
+Chlordiazepoxide,Librium,SciBERT (SciVocab),Seeded
+Cholecystokinin,Pancreozymin,SciBERT (SciVocab),Seeded
+Karyotype Disorders,Mosaicism,SciBERT (SciVocab),Seeded
+Chronic Obstructive Pulmonary Disease,COPD,SciBERT (SciVocab),Seeded
+Clerical Personnel,Typists,SciBERT (SciVocab),Seeded
+Keypunch Operators,Typists,SciBERT (SciVocab),Seeded
+Client Education,Pretraining (Therapy),SciBERT (SciVocab),Seeded
+Patient Education,Pretraining (Therapy),SciBERT (SciVocab),Seeded
+Client Records,HIPAA,SciBERT (SciVocab),Seeded
+HIPAA,Patient Records,SciBERT (SciVocab),Seeded
+Clients,Counselees,SciBERT (SciVocab),Seeded
+CNS Stimulating Drugs,Pipradrol,SciBERT (SciVocab),Seeded
+Pipradrol,Psychostimulant Drugs,SciBERT (SciVocab),Seeded
+Pipradrol,Stimulants of CNS,SciBERT (SciVocab),Seeded
+Cochlea,Organ of Corti,SciBERT (SciVocab),Seeded
+Code Switching,Language Alternation,SciBERT (SciVocab),Seeded
+Cognitions,Thought Content,SciBERT (SciVocab),Seeded
+College Entrance Examination Board Scholastic Aptitude Test,SAT,SciBERT (SciVocab),Seeded
+Preliminary Scholastic Aptitude Test,SAT,SciBERT (SciVocab),Seeded
+SAT,Scholastic Aptitude Test,SciBERT (SciVocab),Seeded
+College Students,Coeds,SciBERT (SciVocab),Seeded
+College Students,Undergraduates,SciBERT (SciVocab),Seeded
+Coeds,Undergraduates,SciBERT (SciVocab),Seeded
+College Teachers,Professors,SciBERT (SciVocab),Seeded
+Color Perception,Spectral Sensitivity,SciBERT (SciVocab),Seeded
+Coma,Persistent Vegetative State,SciBERT (SciVocab),Seeded
+Commerce,Exchange (Business),SciBERT (SciVocab),Seeded
+Commerce,Trade (Business),SciBERT (SciVocab),Seeded
+Corpus Callosotomy,Split Brain,SciBERT (SciVocab),Seeded
+Community Involvement,Citizen Participation,SciBERT (SciVocab),Seeded
+Community Involvement,Civic Behavior,SciBERT (SciVocab),Seeded
+Citizen Participation,Civic Behavior,SciBERT (SciVocab),Seeded
+Complex Regional Pain Syndrome (Type I),CRPS-I,SciBERT (SciVocab),Seeded
+CRPS-I,Reflex Sympathetic Dystrophy,SciBERT (SciVocab),Seeded
+Comprehension,Understanding,SciBERT (SciVocab),Seeded
+Compulsive Shopping,Oniomania,SciBERT (SciVocab),Seeded
+Compulsive Buying,Oniomania,SciBERT (SciVocab),Seeded
+Compulsive Buying,Shopaholism,SciBERT (SciVocab),Seeded
+Oniomania,Pathological Shopping,SciBERT (SciVocab),Seeded
+Oniomania,Shopaholism,SciBERT (SciVocab),Seeded
+Oniomania,Shopping Addiction,SciBERT (SciVocab),Seeded
+Computer Assisted Language Learning,CALL,SciBERT (SciVocab),Seeded
+Computer Mediated Communication,Email,SciBERT (SciVocab),Seeded
+Computer Programming Languages,FORTRAN,SciBERT (SciVocab),Seeded
+FORTRAN,Programming Languages (Computer),SciBERT (SciVocab),Seeded
+Congenital Disorders,Birth Defects,SciBERT (SciVocab),Seeded
+Birth Defects,Congenital Abnormalities,SciBERT (SciVocab),Seeded
+Birth Defects,Congenitally Handicapped,SciBERT (SciVocab),Seeded
+Conservation (Ecological Behavior),Recycling,SciBERT (SciVocab),Seeded
+Consumer Behavior,Buying,SciBERT (SciVocab),Seeded
+Ethical Shopping,Green Consumerism,SciBERT (SciVocab),Seeded
+Cornelia De Lange Syndrome,Amsterdam Dwarfism,SciBERT (SciVocab),Seeded
+Amsterdam Dwarfism,Bushy Syndrome,SciBERT (SciVocab),Seeded
+Corticobasal Degeneration,CBD,SciBERT (SciVocab),Seeded
+CBD,Corticobasal Ganglia Degeneration,SciBERT (SciVocab),Seeded
+CBD,Corticobasal Ganglionic Degeneration,SciBERT (SciVocab),Seeded
+Corticotropin,ACTH (Hormone),SciBERT (SciVocab),Seeded
+ACTH (Hormone),Adrenocorticotropin,SciBERT (SciVocab),Seeded
+Costs and Cost Analysis,Price,SciBERT (SciVocab),Seeded
+Cost Effectiveness,Price,SciBERT (SciVocab),Seeded
+Couples Therapy,Relationship Education,SciBERT (SciVocab),Seeded
+Courage,Bravery,SciBERT (SciVocab),Seeded
+CPR,Cardiopulmonary Resuscitation,SciBERT (SciVocab),Seeded
+Innovativeness,Originality,SciBERT (SciVocab),Seeded
+CREB Activation,cAMP-response Element Binding Protein,SciBERT (SciVocab),Seeded
+CREB Pathway,cAMP-response Element Binding Protein,SciBERT (SciVocab),Seeded
+Crime,Felonies,SciBERT (SciVocab),Seeded
+Crime,Misdemeanors,SciBERT (SciVocab),Seeded
+Felonies,Misdemeanors,SciBERT (SciVocab),Seeded
+Criminals,Offenders (Adult),SciBERT (SciVocab),Seeded
+Criminal History,Prison Record,SciBERT (SciVocab),Seeded
+Crocodilians,Alligators,SciBERT (SciVocab),Seeded
+Cushings Syndrome,Hypercortisolism,SciBERT (SciVocab),Seeded
+Customer Relationship Management,CRM,SciBERT (SciVocab),Seeded
+Cutaneous Receptive Fields,Dermatomes,SciBERT (SciVocab),Seeded
+Cutaneous Sense,Haptic Perception,SciBERT (SciVocab),Seeded
+Dance,Ballet,SciBERT (SciVocab),Seeded
+Death and Dying,Mortality,SciBERT (SciVocab),Seeded
+Dying,Mortality,SciBERT (SciVocab),Seeded
+Death Education,Thanatology,SciBERT (SciVocab),Seeded
+Death Instinct,Thanatos,SciBERT (SciVocab),Seeded
+Death Rites,Funerals,SciBERT (SciVocab),Seeded
+Deception,Lying,SciBERT (SciVocab),Seeded
+Deep Neural Networks,Multilayer Perceptron,SciBERT (SciVocab),Seeded
+Deep Learning,Multilayer Perceptron,SciBERT (SciVocab),Seeded
+Dementia,Major Neurocognitive Disorder,SciBERT (SciVocab),Seeded
+Development,Growth,SciBERT (SciVocab),Seeded
+Development,Ontogeny,SciBERT (SciVocab),Seeded
+Growth,Ontogeny,SciBERT (SciVocab),Seeded
+Developmental Coordination Disorder,Clumsy Child Syndrome,SciBERT (SciVocab),Seeded
+Developmental Coordination Disorder,Dyspraxia,SciBERT (SciVocab),Seeded
+Clumsy Child Syndrome,Developmental Dyspraxia,SciBERT (SciVocab),Seeded
+Clumsy Child Syndrome,Dyspraxia,SciBERT (SciVocab),Seeded
+Diagnosis Related Groups,DRGs,SciBERT (SciVocab),Seeded
+Diagnostic and Statistical Manual,DSM,SciBERT (SciVocab),Seeded
+Diazepam,Valium,SciBERT (SciVocab),Seeded
+Diffusion Tensor Imaging,DTI,SciBERT (SciVocab),Seeded
+Digital Images,Selfie,SciBERT (SciVocab),Seeded
+Digital Health Services,Internet-Based Treatment,SciBERT (SciVocab),Seeded
+Digital Therapeutics,Internet-Based Treatment,SciBERT (SciVocab),Seeded
+Digital Therapeutics,Web-Based Interventions,SciBERT (SciVocab),Seeded
+Dihydroxyphenylacetic Acid,DOPAC,SciBERT (SciVocab),Seeded
+Diphenhydramine,Benadryl,SciBERT (SciVocab),Seeded
+Dilantin,Phenytoin,SciBERT (SciVocab),Seeded
+Diptera,Flies,SciBERT (SciVocab),Seeded
+Disabilities,Exceptional Children (Handicapped),SciBERT (SciVocab),Seeded
+Disabilities,Handicaps,SciBERT (SciVocab),Seeded
+Disability Discrimination,Ableism,SciBERT (SciVocab),Seeded
+Dissociative Neurosis,Ganser Syndrome,SciBERT (SciVocab),Seeded
+Dissociative Patterns,Ganser Syndrome,SciBERT (SciVocab),Seeded
+Ganser Syndrome,Hysterical Neurosis (Dissociation),SciBERT (SciVocab),Seeded
+Distress,Anguish,SciBERT (SciVocab),Seeded
+Disulfiram,Antabuse,SciBERT (SciVocab),Seeded
+DNA,Deoxyribonucleic Acid,SciBERT (SciVocab),Seeded
+Domestic Service Personnel,Maids,SciBERT (SciVocab),Seeded
+Dormitories,Residence Halls,SciBERT (SciVocab),Seeded
+Down's Syndrome,Mongolism,SciBERT (SciVocab),Seeded
+Down's Syndrome,Trisomy 21,SciBERT (SciVocab),Seeded
+Down Syndrome,Mongolism,SciBERT (SciVocab),Seeded
+Down Syndrome,Trisomy 21,SciBERT (SciVocab),Seeded
+Downs Syndrome,Mongolism,SciBERT (SciVocab),Seeded
+Downs Syndrome,Trisomy 21,SciBERT (SciVocab),Seeded
+Mongolism,Trisomy 21,SciBERT (SciVocab),Seeded
+Drosophila,Fruit Fly,SciBERT (SciVocab),Seeded
+Drug Dependency,Toxicomania,SciBERT (SciVocab),Seeded
+Dependency (Drug),Toxicomania,SciBERT (SciVocab),Seeded
+Drug Therapy,Medication,SciBERT (SciVocab),Seeded
+Medication,Pharmacotherapy,SciBERT (SciVocab),Seeded
+Medication,Therapy (Drug),SciBERT (SciVocab),Seeded
+Dualism,Mind Body,SciBERT (SciVocab),Seeded
+Dysexecutive Syndrome,Frontal Lobe Disorder,SciBERT (SciVocab),Seeded
+Dyspepsia,Indigestion,SciBERT (SciVocab),Seeded
+Dysphonia,Voice Disorders,SciBERT (SciVocab),Seeded
+Ear Disorders,Otosclerosis,SciBERT (SciVocab),Seeded
+Echinodermata,Starfish,SciBERT (SciVocab),Seeded
+Ecological Momentary Assessment,Experience Sampling,SciBERT (SciVocab),Seeded
+Edema,Dropsy,SciBERT (SciVocab),Seeded
+Educational Financial Assistance,Scholarships,SciBERT (SciVocab),Seeded
+Educational Financial Assistance,Stipends,SciBERT (SciVocab),Seeded
+Financial Assistance (Educational),Scholarships,SciBERT (SciVocab),Seeded
+Financial Assistance (Educational),Stipends,SciBERT (SciVocab),Seeded
+Scholarships,Stipends,SciBERT (SciVocab),Seeded
+School Federal Aid,Stipends,SciBERT (SciVocab),Seeded
+School Financial Assistance,Stipends,SciBERT (SciVocab),Seeded
+Educational Measures,School and College Ability Test,SciBERT (SciVocab),Seeded
+Educational Personnel,Faculty,SciBERT (SciVocab),Seeded
+Eidetic Imagery,Photographic Memory,SciBERT (SciVocab),Seeded
+Electrolytes,Ions,SciBERT (SciVocab),Seeded
+Electronic Cigarettes,Personal Vaporizer,SciBERT (SciVocab),Seeded
+Electronic Nicotine Delivery System,Personal Vaporizer,SciBERT (SciVocab),Seeded
+Electronic Nicotine Delivery System,e-Cig,SciBERT (SciVocab),Seeded
+Electronic Nicotine Delivery System,e-Cigarette,SciBERT (SciVocab),Seeded
+Personal Vaporizer,e-Cig,SciBERT (SciVocab),Seeded
+Personal Vaporizer,e-Cigarette,SciBERT (SciVocab),Seeded
+Electronic Commerce,Internet Shopping,SciBERT (SciVocab),Seeded
+Electronic Commerce,Online Shopping,SciBERT (SciVocab),Seeded
+Electronic Commerce,Virtual Markets,SciBERT (SciVocab),Seeded
+E-Commerce,Internet Shopping,SciBERT (SciVocab),Seeded
+E-Commerce,Online Shopping,SciBERT (SciVocab),Seeded
+E-Commerce,Virtual Markets,SciBERT (SciVocab),Seeded
+Online Shopping,Virtual Markets,SciBERT (SciVocab),Seeded
+Electronic Learning,Online Education,SciBERT (SciVocab),Seeded
+Online Education,Web-Based Learning,SciBERT (SciVocab),Seeded
+Online Education,e-Learning,SciBERT (SciVocab),Seeded
+Emergency Dispatchers,9-1-1 Telecommunicators,SciBERT (SciVocab),Seeded
+Emergency Dispatchers,Public Safety Telecommunicators,SciBERT (SciVocab),Seeded
+Emotional States,Moods,SciBERT (SciVocab),Seeded
+Emotions,Feelings,SciBERT (SciVocab),Seeded
+Annual Leave,Vacation Benefits,SciBERT (SciVocab),Seeded
+Sick Leave,Vacation Benefits,SciBERT (SciVocab),Seeded
+Empty Nest,Return to Home,SciBERT (SciVocab),Seeded
+Energy Expenditure,Effort,SciBERT (SciVocab),Seeded
+English as Second Language,ESL,SciBERT (SciVocab),Seeded
+Enthusiasm,Eagerness,SciBERT (SciVocab),Seeded
+Enzymes,Aldolases,SciBERT (SciVocab),Seeded
+Enzymes,Carbonic Anhydrase,SciBERT (SciVocab),Seeded
+Equilibrium,Balance (Motor Processes),SciBERT (SciVocab),Seeded
+Erectile Dysfunction,Impotence,SciBERT (SciVocab),Seeded
+Errors,Mistakes,SciBERT (SciVocab),Seeded
+Erythrocytes,Red Blood Cells,SciBERT (SciVocab),Seeded
+Ethanol,Alcohol (Grain),SciBERT (SciVocab),Seeded
+Aetiology,Pathogenesis,SciBERT (SciVocab),Seeded
+Etymology,Word Origins,SciBERT (SciVocab),Seeded
+Euthanasia,Mercy Killing,SciBERT (SciVocab),Seeded
+Excitatory Postsynaptic Potentials,EPSPs,SciBERT (SciVocab),Seeded
+Executive Function,Higher Order Processes,SciBERT (SciVocab),Seeded
+Executive Functioning,Higher Order Processes,SciBERT (SciVocab),Seeded
+Expatriates,Foreign Nationals,SciBERT (SciVocab),Seeded
+Experimental Attrition,Research Dropouts,SciBERT (SciVocab),Seeded
+Attrition (Experimental),Research Dropouts,SciBERT (SciVocab),Seeded
+Experiment Volunteers,Research Subjects,SciBERT (SciVocab),Seeded
+Research Subjects,Volunteers (Experiment),SciBERT (SciVocab),Seeded
+Experimentation,Research,SciBERT (SciVocab),Seeded
+Investigation,Research,SciBERT (SciVocab),Seeded
+Extramarital Intercourse,Affairs (Sexual),SciBERT (SciVocab),Seeded
+Extramarital Intercourse,Mate Swapping,SciBERT (SciVocab),Seeded
+Adultery,Affairs (Sexual),SciBERT (SciVocab),Seeded
+Adultery,Mate Swapping,SciBERT (SciVocab),Seeded
+Affairs (Sexual),Mate Swapping,SciBERT (SciVocab),Seeded
+Extrasensory Perception,ESP (Parapsychology),SciBERT (SciVocab),Seeded
+Eye (Anatomy),Choroid,SciBERT (SciVocab),Seeded
+Eye (Anatomy),Sclera,SciBERT (SciVocab),Seeded
+Choroid,Sclera,SciBERT (SciVocab),Seeded
+Eye Fixation,Gazing,SciBERT (SciVocab),Seeded
+Gazing,Ocular Fixation,SciBERT (SciVocab),Seeded
+Gazing,Visual Fixation,SciBERT (SciVocab),Seeded
+Eye Movement Desensitization Therapy,EMDR,SciBERT (SciVocab),Seeded
+Eye Movements,Oculomotor Response,SciBERT (SciVocab),Seeded
+Oculomotor Response,Saccadic Eye Movements,SciBERT (SciVocab),Seeded
+Facilities,Buildings,SciBERT (SciVocab),Seeded
+Fame,Celebrity,SciBERT (SciVocab),Seeded
+Fatigue,Exhaustion,SciBERT (SciVocab),Seeded
+Fatigue,Tiredness,SciBERT (SciVocab),Seeded
+Exhaustion,Tiredness,SciBERT (SciVocab),Seeded
+Felids,Lions,SciBERT (SciVocab),Seeded
+Felids,Tigers,SciBERT (SciVocab),Seeded
+Lions,Tigers,SciBERT (SciVocab),Seeded
+Female Sexual Dysfunction,Frigidity,SciBERT (SciVocab),Seeded
+Figurative Language,Simile,SciBERT (SciVocab),Seeded
+Figures of Speech,Simile,SciBERT (SciVocab),Seeded
+Films,Cinema,SciBERT (SciVocab),Seeded
+Films,Motion Pictures,SciBERT (SciVocab),Seeded
+Films,Movies,SciBERT (SciVocab),Seeded
+Cinema,Motion Pictures,SciBERT (SciVocab),Seeded
+Cinema,Movies,SciBERT (SciVocab),Seeded
+Motion Pictures,Movies,SciBERT (SciVocab),Seeded
+Financial Strain,Debt,SciBERT (SciVocab),Seeded
+Debt,Financial Instability,SciBERT (SciVocab),Seeded
+Debt,Financial Problems,SciBERT (SciVocab),Seeded
+Debt,Financial Stress,SciBERT (SciVocab),Seeded
+Firearms,Guns,SciBERT (SciVocab),Seeded
+Flunitrazepam,Rohypnol,SciBERT (SciVocab),Seeded
+Fluoxetine,Prozac,SciBERT (SciVocab),Seeded
+Fluphenazine,Prolixin,SciBERT (SciVocab),Seeded
+Folklore,Fairy Tales,SciBERT (SciVocab),Seeded
+Food Preparation,Cooking,SciBERT (SciVocab),Seeded
+Cooking,Meal Preparation,SciBERT (SciVocab),Seeded
+Forebrain,Prosencephalon,SciBERT (SciVocab),Seeded
+Form and Shape Perception,Contour,SciBERT (SciVocab),Seeded
+Contour,Form Perception,SciBERT (SciVocab),Seeded
+Contour,Shape Perception,SciBERT (SciVocab),Seeded
+Fornix,Hippocampal Commissure,SciBERT (SciVocab),Seeded
+Fornix,Trigonum Cerebrale,SciBERT (SciVocab),Seeded
+Hippocampal Commissure,Trigonum Cerebrale,SciBERT (SciVocab),Seeded
+Functional Magnetic Resonance Imaging,fMRI,SciBERT (SciVocab),Seeded
+Fundamental Interpersonal Relation Orientation Behavior Ques,FIRO-B,SciBERT (SciVocab),Seeded
+Funding,Grants,SciBERT (SciVocab),Seeded
+Fundraising,Monetary Contributions,SciBERT (SciVocab),Seeded
+Galvanic Skin Response,GSR (Electrophysiology),SciBERT (SciVocab),Seeded
+Electrodermal Response,Psychogalvanic Reflex,SciBERT (SciVocab),Seeded
+GSR (Electrophysiology),Psychogalvanic Reflex,SciBERT (SciVocab),Seeded
+Gamma Hydroxybutyrate,GHB,SciBERT (SciVocab),Seeded
+GHB,Sodium Oxybate,SciBERT (SciVocab),Seeded
+Gender Reassignment,Sex Change,SciBERT (SciVocab),Seeded
+Genetics,Heredity,SciBERT (SciVocab),Seeded
+Gifted,Geniuses,SciBERT (SciVocab),Seeded
+Exceptional Children (Gifted),Geniuses,SciBERT (SciVocab),Seeded
+Geniuses,Intellectually Gifted,SciBERT (SciVocab),Seeded
+Geniuses,Talented,SciBERT (SciVocab),Seeded
+Goals,Objectives,SciBERT (SciVocab),Seeded
+Gossip,Rumors,SciBERT (SciVocab),Seeded
+Government Personnel,Civil Servants,SciBERT (SciVocab),Seeded
+Gratitude,Thankfulness,SciBERT (SciVocab),Seeded
+Gray Matter,Substantia Grisea,SciBERT (SciVocab),Seeded
+Gray Substance,Grey Matter,SciBERT (SciVocab),Seeded
+Grey Matter,Substantia Grisea,SciBERT (SciVocab),Seeded
+Greed,Avarice,SciBERT (SciVocab),Seeded
+Groupware,Computer Supported Cooperative Work,SciBERT (SciVocab),Seeded
+Guided Imagery,Directed Reverie Therapy,SciBERT (SciVocab),Seeded
+Directed Reverie Therapy,Guided Fantasy,SciBERT (SciVocab),Seeded
+Guillain-Barre Syndrome,Acute Polyneuropathy,SciBERT (SciVocab),Seeded
+Guillain-Barre Syndrome,Ascending Paralysis,SciBERT (SciVocab),Seeded
+Acute Polyneuropathy,Ascending Paralysis,SciBERT (SciVocab),Seeded
+Gun Violence,Mass Shootings,SciBERT (SciVocab),Seeded
+Habits,Mannerisms,SciBERT (SciVocab),Seeded
+Handedness,Ambidexterity,SciBERT (SciVocab),Seeded
+Handwriting,Graphology,SciBERT (SciVocab),Seeded
+Graphology,Writing (Handwriting),SciBERT (SciVocab),Seeded
+Hay Fever,Seasonal Allergic Rhinitis,SciBERT (SciVocab),Seeded
+Hazardous Materials,Asbestos,SciBERT (SciVocab),Seeded
+Hazardous Materials,Toxic Waste,SciBERT (SciVocab),Seeded
+Asbestos,Toxic Waste,SciBERT (SciVocab),Seeded
+Head Injuries,Craniocerebral Trauma,SciBERT (SciVocab),Seeded
+Closed Head Injuries,Craniocerebral Trauma,SciBERT (SciVocab),Seeded
+Health,Wellness,SciBERT (SciVocab),Seeded
+Health Impairments,Frail,SciBERT (SciVocab),Seeded
+Health Maintenance Organizations,HMO,SciBERT (SciVocab),Seeded
+Group Health Plans,HMO,SciBERT (SciVocab),Seeded
+Hearing Disorders,Aurally Handicapped,SciBERT (SciVocab),Seeded
+Heart Disorders,Cardiac Arrest,SciBERT (SciVocab),Seeded
+Heart Disorders,Cardiomyopathy,SciBERT (SciVocab),Seeded
+Cardiac Rate,Heart Beat,SciBERT (SciVocab),Seeded
+Cardiac Rate,Heartbeat,SciBERT (SciVocab),Seeded
+Heroin,Diacetylmorphine,SciBERT (SciVocab),Seeded
+Hindbrain,Rhombencephalon,SciBERT (SciVocab),Seeded
+HIV,Human Immunodeficiency Virus,SciBERT (SciVocab),Seeded
+Homemakers,Housewives,SciBERT (SciVocab),Seeded
+Homeostasis,Autoregulation,SciBERT (SciVocab),Seeded
+Homicide,Murder,SciBERT (SciVocab),Seeded
+LGBTQ (Attitudes Toward),Heterosexism,SciBERT (SciVocab),Seeded
+LGBTQ (Attitudes Toward),Homophobia,SciBERT (SciVocab),Seeded
+Heterosexism,Homophobia,SciBERT (SciVocab),Seeded
+Hospitals,Infirmaries,SciBERT (SciVocab),Seeded
+Hostility,Antagonism,SciBERT (SciVocab),Seeded
+Hostility,Resentment,SciBERT (SciVocab),Seeded
+Antagonism,Resentment,SciBERT (SciVocab),Seeded
+Household Management,Homemaking,SciBERT (SciVocab),Seeded
+Homemaking,Housework,SciBERT (SciVocab),Seeded
+Human Biological Rhythms,Diurnal Variations,SciBERT (SciVocab),Seeded
+Circadian Rhythms (Human),Diurnal Variations,SciBERT (SciVocab),Seeded
+Human Development,Maturation,SciBERT (SciVocab),Seeded
+Human Factors Engineering,Ergonomics,SciBERT (SciVocab),Seeded
+Human Factors Engineering,Usability (Systems),SciBERT (SciVocab),Seeded
+Ergonomics,Usability (Systems),SciBERT (SciVocab),Seeded
+Human Females,Girls,SciBERT (SciVocab),Seeded
+Human Females,Women,SciBERT (SciVocab),Seeded
+Females (Human),Girls,SciBERT (SciVocab),Seeded
+Females (Human),Women,SciBERT (SciVocab),Seeded
+Girls,Women,SciBERT (SciVocab),Seeded
+Human Information Storage,Decoding,SciBERT (SciVocab),Seeded
+Human Information Storage,Encoding,SciBERT (SciVocab),Seeded
+Decoding,Information Storage (Human),SciBERT (SciVocab),Seeded
+Encoding,Information Storage (Human),SciBERT (SciVocab),Seeded
+Human Males,Boys,SciBERT (SciVocab),Seeded
+Human Males,Men,SciBERT (SciVocab),Seeded
+Boys,Males (Human),SciBERT (SciVocab),Seeded
+Boys,Men,SciBERT (SciVocab),Seeded
+Males (Human),Men,SciBERT (SciVocab),Seeded
+Human Papillomavirus,HPV,SciBERT (SciVocab),Seeded
+Human Potential Movement,Personal Growth Techniques,SciBERT (SciVocab),Seeded
+Human Relations Training,T Groups,SciBERT (SciVocab),Seeded
+Hydroxyindoleacetic Acid (5-),5-HIAA,SciBERT (SciVocab),Seeded
+Hyperglycemia,High Blood Sugar,SciBERT (SciVocab),Seeded
+Hypericum Perforatum,Saint John's Wort,SciBERT (SciVocab),Seeded
+Hypericum Perforatum,St. John's Wort,SciBERT (SciVocab),Seeded
+Hypertension,High Blood Pressure,SciBERT (SciVocab),Seeded
+Hyperthermia,Fever,SciBERT (SciVocab),Seeded
+Hypnotic Drugs,Chloralose,SciBERT (SciVocab),Seeded
+Hypoglycemia,Low Blood Sugar,SciBERT (SciVocab),Seeded
+Hypophysectomy,Pituitary Gland Surgery,SciBERT (SciVocab),Seeded
+Hypothyroidism,Myxedema,SciBERT (SciVocab),Seeded
+Functional Visual Symptoms,Hysterical Blindness,SciBERT (SciVocab),Seeded
+Illumination,Light,SciBERT (SciVocab),Seeded
+Imagery,Visualization,SciBERT (SciVocab),Seeded
+Imipramine,Tofranil,SciBERT (SciVocab),Seeded
+Individual Education Programs,IEP,SciBERT (SciVocab),Seeded
+IEP,Individualized Educational Plans,SciBERT (SciVocab),Seeded
+Individualized Instruction,Self-Directed Learning,SciBERT (SciVocab),Seeded
+Independent Study,Self-Directed Learning,SciBERT (SciVocab),Seeded
+Independent Study,Self-Instruction,SciBERT (SciVocab),Seeded
+Inductive Logic Programming,ILP,SciBERT (SciVocab),Seeded
+Infant Vocalization,Babbling,SciBERT (SciVocab),Seeded
+Babbling,Vocalization (Infant),SciBERT (SciVocab),Seeded
+Communicable Diseases,Infections,SciBERT (SciVocab),Seeded
+Informants,Whistleblowing,SciBERT (SciVocab),Seeded
+Information and Communication Technology,ICT,SciBERT (SciVocab),Seeded
+ICT,Information Technology,SciBERT (SciVocab),Seeded
+Ingestion,Cecotrophy,SciBERT (SciVocab),Seeded
+Ingestion,Coprophagia,SciBERT (SciVocab),Seeded
+Inhibitory Postsynaptic Potentials,IPSPs,SciBERT (SciVocab),Seeded
+Injuries,Physical Trauma,SciBERT (SciVocab),Seeded
+Injuries,Trauma (Physical),SciBERT (SciVocab),Seeded
+Insecticides,Dieldrin,SciBERT (SciVocab),Seeded
+DDT (Insecticide),Dieldrin,SciBERT (SciVocab),Seeded
+Insomnia,Sleeplessness,SciBERT (SciVocab),Seeded
+Insomnia Disorder,Sleeplessness,SciBERT (SciVocab),Seeded
+Insula,Central Lobe,SciBERT (SciVocab),Seeded
+Insula,Island of Reil,SciBERT (SciVocab),Seeded
+Central Lobe,Insular Cortex,SciBERT (SciVocab),Seeded
+Central Lobe,Island of Reil,SciBERT (SciVocab),Seeded
+Insular Cortex,Island of Reil,SciBERT (SciVocab),Seeded
+Insulin-like Growth Factor,Somatomedin,SciBERT (SciVocab),Seeded
+Intellectual Development Disorder,Oligophrenia,SciBERT (SciVocab),Seeded
+Intellectual Development Disorder,Slow Learners,SciBERT (SciVocab),Seeded
+Borderline Mental Retardation,Intellectual Disability,SciBERT (SciVocab),Seeded
+Borderline Mental Retardation,Oligophrenia,SciBERT (SciVocab),Seeded
+Borderline Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Educable Mentally Retarded,Intellectual Disability,SciBERT (SciVocab),Seeded
+Educable Mentally Retarded,Oligophrenia,SciBERT (SciVocab),Seeded
+Educable Mentally Retarded,Slow Learners,SciBERT (SciVocab),Seeded
+Home Reared Mentally Retarded,Intellectual Disability,SciBERT (SciVocab),Seeded
+Home Reared Mentally Retarded,Oligophrenia,SciBERT (SciVocab),Seeded
+Institutionalized Mentally Retarded,Intellectual Disability,SciBERT (SciVocab),Seeded
+Institutionalized Mentally Retarded,Oligophrenia,SciBERT (SciVocab),Seeded
+Institutionalized Mentally Retarded,Slow Learners,SciBERT (SciVocab),Seeded
+Intellectual Disability,Mental Retardation,SciBERT (SciVocab),Seeded
+Intellectual Disability,Mild Mental Retardation,SciBERT (SciVocab),Seeded
+Intellectual Disability,Moderate Mental Retardation,SciBERT (SciVocab),Seeded
+Intellectual Disability,Oligophrenia,SciBERT (SciVocab),Seeded
+Intellectual Disability,Profound Mental Retardation,SciBERT (SciVocab),Seeded
+Intellectual Disability,Psychosocial Mental Retardation,SciBERT (SciVocab),Seeded
+Intellectual Disability,Retardation (Mental),SciBERT (SciVocab),Seeded
+Intellectual Disability,Severe Mental Retardation,SciBERT (SciVocab),Seeded
+Intellectual Disability,Slow Learners,SciBERT (SciVocab),Seeded
+Intellectual Disability,Trainable Mentally Retarded,SciBERT (SciVocab),Seeded
+Mental Retardation,Oligophrenia,SciBERT (SciVocab),Seeded
+Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Mild Mental Retardation,Oligophrenia,SciBERT (SciVocab),Seeded
+Mild Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Moderate Mental Retardation,Oligophrenia,SciBERT (SciVocab),Seeded
+Moderate Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Oligophrenia,Profound Mental Retardation,SciBERT (SciVocab),Seeded
+Oligophrenia,Psychosocial Mental Retardation,SciBERT (SciVocab),Seeded
+Oligophrenia,Retardation (Mental),SciBERT (SciVocab),Seeded
+Oligophrenia,Severe Mental Retardation,SciBERT (SciVocab),Seeded
+Oligophrenia,Slow Learners,SciBERT (SciVocab),Seeded
+Oligophrenia,Trainable Mentally Retarded,SciBERT (SciVocab),Seeded
+Profound Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Psychosocial Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Retardation (Mental),Slow Learners,SciBERT (SciVocab),Seeded
+Severe Mental Retardation,Slow Learners,SciBERT (SciVocab),Seeded
+Slow Learners,Trainable Mentally Retarded,SciBERT (SciVocab),Seeded
+Henmon Nelson Tests of Mental Ability,Temporal Spatial Concept Scale,SciBERT (SciVocab),Seeded
+Temporal Spatial Concept Scale,Vane Kindergarten Test,SciBERT (SciVocab),Seeded
+Incorporation (Psychological),Internalizing Problems,SciBERT (SciVocab),Seeded
+International Classification of Diseases,ICD,SciBERT (SciVocab),Seeded
+Internet,World Wide Web (WWW),SciBERT (SciVocab),Seeded
+Interpersonal Control,Power,SciBERT (SciVocab),Seeded
+Interpersonal Interaction,Rapport,SciBERT (SciVocab),Seeded
+Interaction (Interpersonal),Rapport,SciBERT (SciVocab),Seeded
+Intestines,Duodenum,SciBERT (SciVocab),Seeded
+Intestines,Ileum,SciBERT (SciVocab),Seeded
+Inuit,Eskimos,SciBERT (SciVocab),Seeded
+Item Response Theory,Logistic Models,SciBERT (SciVocab),Seeded
+Item Response Theory,Rasch Model,SciBERT (SciVocab),Seeded
+Latent Trait Theory,Logistic Models,SciBERT (SciVocab),Seeded
+Latent Trait Theory,Rasch Model,SciBERT (SciVocab),Seeded
+Jaw,Mandibula,SciBERT (SciVocab),Seeded
+Jaw,Maxilla,SciBERT (SciVocab),Seeded
+Mandibula,Maxilla,SciBERT (SciVocab),Seeded
+Jealousy,Envy,SciBERT (SciVocab),Seeded
+Journal Writing,Diaries,SciBERT (SciVocab),Seeded
+Journal Writing,Diary Method,SciBERT (SciVocab),Seeded
+Diaries,Journaling,SciBERT (SciVocab),Seeded
+Diary Method,Journaling,SciBERT (SciVocab),Seeded
+Kidnapping,Child Abduction,SciBERT (SciVocab),Seeded
+Labyrinth (Anatomy),Inner Ear,SciBERT (SciVocab),Seeded
+Latent Class Analysis,Growth Mixture Modeling,SciBERT (SciVocab),Seeded
+Lateral Dominance,Hemispheric Specialization,SciBERT (SciVocab),Seeded
+Latinos/Latinas,Cuban Americans,SciBERT (SciVocab),Seeded
+Latinos/Latinas,Hispanics,SciBERT (SciVocab),Seeded
+Latinos/Latinas,Puerto Rican Americans,SciBERT (SciVocab),Seeded
+Latinos/Latinas,Spanish Americans,SciBERT (SciVocab),Seeded
+Cuban Americans,Hispanics,SciBERT (SciVocab),Seeded
+Cuban Americans,Latinx,SciBERT (SciVocab),Seeded
+Hispanics,Latinx,SciBERT (SciVocab),Seeded
+Hispanics,Puerto Rican Americans,SciBERT (SciVocab),Seeded
+Latinx,Puerto Rican Americans,SciBERT (SciVocab),Seeded
+Latinx,Spanish Americans,SciBERT (SciVocab),Seeded
+Law (Government),Jurisprudence,SciBERT (SciVocab),Seeded
+Lesbianism,Female Homosexuality,SciBERT (SciVocab),Seeded
+Leucocytes,White Blood Cells,SciBERT (SciVocab),Seeded
+Leukocytes,White Blood Cells,SciBERT (SciVocab),Seeded
+Leukoencephalopathy,Multifocal Demyelinating Disease,SciBERT (SciVocab),Seeded
+Leukoencephalopathies,Multifocal Demyelinating Disease,SciBERT (SciVocab),Seeded
+LGBTQ,Gender Questioning,SciBERT (SciVocab),Seeded
+LGBTQ,Queer,SciBERT (SciVocab),Seeded
+Gender Questioning,LGBTQIA+,SciBERT (SciVocab),Seeded
+LGBTQIA+,Queer,SciBERT (SciVocab),Seeded
+Life Expectancy,Longevity,SciBERT (SciVocab),Seeded
+Literature,Fiction,SciBERT (SciVocab),Seeded
+Litigation,Lawsuits,SciBERT (SciVocab),Seeded
+Living Arrangements,Household Structure,SciBERT (SciVocab),Seeded
+Logical Thinking,Ratiocination,SciBERT (SciVocab),Seeded
+Lysergic Acid Diethylamide,LSD (Drug),SciBERT (SciVocab),Seeded
+Magnetic Resonance Imaging,MRI,SciBERT (SciVocab),Seeded
+Major Depression,Dysphoria,SciBERT (SciVocab),Seeded
+Major Depression,Melancholia,SciBERT (SciVocab),Seeded
+Agitated Depression,Dysphoria,SciBERT (SciVocab),Seeded
+Agitated Depression,Melancholia,SciBERT (SciVocab),Seeded
+Depressive Reaction (Neurotic),Dysphoria,SciBERT (SciVocab),Seeded
+Depressive Reaction (Neurotic),Melancholia,SciBERT (SciVocab),Seeded
+Dysphoria,Major Depressive Disorder,SciBERT (SciVocab),Seeded
+Dysphoria,Major Depressive Episode,SciBERT (SciVocab),Seeded
+Dysphoria,Melancholia,SciBERT (SciVocab),Seeded
+Dysphoria,Neurotic Depressive Reaction,SciBERT (SciVocab),Seeded
+Dysphoria,Psychotic Depressive Reaction,SciBERT (SciVocab),Seeded
+Dysphoria,Unipolar Depression,SciBERT (SciVocab),Seeded
+Major Depressive Disorder,Melancholia,SciBERT (SciVocab),Seeded
+Major Depressive Episode,Melancholia,SciBERT (SciVocab),Seeded
+Melancholia,Neurotic Depressive Reaction,SciBERT (SciVocab),Seeded
+Melancholia,Unipolar Depression,SciBERT (SciVocab),Seeded
+Male Orgasm,Ejaculation,SciBERT (SciVocab),Seeded
+Martial Arts,Karate,SciBERT (SciVocab),Seeded
+Collective Hysteria,Mass Psychogenic Illness,SciBERT (SciVocab),Seeded
+Epidemic Hysteria,Mass Psychogenic Illness,SciBERT (SciVocab),Seeded
+Mazes,Labyrinth (Apparatus),SciBERT (SciVocab),Seeded
+Medical Personnel,Hospital Staff,SciBERT (SciVocab),Seeded
+MELAS,"Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes",SciBERT (SciVocab),Seeded
+Memory,Deja Vu,SciBERT (SciVocab),Seeded
+Mental Disorders,Insanity,SciBERT (SciVocab),Seeded
+Mental Disorders,Nervous Breakdown,SciBERT (SciVocab),Seeded
+Insanity,Mental Illness,SciBERT (SciVocab),Seeded
+Insanity,Nervous Breakdown,SciBERT (SciVocab),Seeded
+Insanity,Psychiatric Disorders,SciBERT (SciVocab),Seeded
+Mental Illness,Nervous Breakdown,SciBERT (SciVocab),Seeded
+Mental Illness,Psychiatric Disorders,SciBERT (SciVocab),Seeded
+Nervous Breakdown,Psychiatric Disorders,SciBERT (SciVocab),Seeded
+Mesencephalon,Midbrain,SciBERT (SciVocab),Seeded
+Mesencephalon,Red Nucleus,SciBERT (SciVocab),Seeded
+Midbrain,Red Nucleus,SciBERT (SciVocab),Seeded
+Meta Analysis,Data Pooling,SciBERT (SciVocab),Seeded
+Metabolism Disorders,Hypercholesterolemia,SciBERT (SciVocab),Seeded
+"Methoxyhydroxyphenylglycol (3,4)",MHPG,SciBERT (SciVocab),Seeded
+Methylenedioxymethamphetamine,Ecstasy (Drug),SciBERT (SciVocab),Seeded
+Methylenedioxymethamphetamine,MDMA,SciBERT (SciVocab),Seeded
+Ecstasy (Drug),MDMA,SciBERT (SciVocab),Seeded
+Methylphenidate,Ritalin,SciBERT (SciVocab),Seeded
+Methylphenyltetrahydropyridine,MPTP,SciBERT (SciVocab),Seeded
+Microorganisms,Fungi,SciBERT (SciVocab),Seeded
+Microorganisms,Viruses,SciBERT (SciVocab),Seeded
+Bacteria,Fungi,SciBERT (SciVocab),Seeded
+Bacteria,Single Cell Organisms,SciBERT (SciVocab),Seeded
+Bacteria,Viruses,SciBERT (SciVocab),Seeded
+Fungi,Single Cell Organisms,SciBERT (SciVocab),Seeded
+Fungi,Viruses,SciBERT (SciVocab),Seeded
+Single Cell Organisms,Viruses,SciBERT (SciVocab),Seeded
+Middle Ear,Eustachian Tube,SciBERT (SciVocab),Seeded
+Middle Ear,Tympanic Membrane,SciBERT (SciVocab),Seeded
+Ear Ossicles,Eustachian Tube,SciBERT (SciVocab),Seeded
+Ear Ossicles,Tympanic Membrane,SciBERT (SciVocab),Seeded
+Eustachian Tube,Tympanic Membrane,SciBERT (SciVocab),Seeded
+Active Duty,Military Reserves,SciBERT (SciVocab),Seeded
+Mind,Psyche,SciBERT (SciVocab),Seeded
+Ministers (Religion),Pastors,SciBERT (SciVocab),Seeded
+Minnesota Multiphasic Personality Inventory,MMPI,SciBERT (SciVocab),Seeded
+Mismatch Negativity,MMF,SciBERT (SciVocab),Seeded
+Mismatch Negativity,MMN,SciBERT (SciVocab),Seeded
+MMF,Mismatch Field,SciBERT (SciVocab),Seeded
+MMF,Mismatched Negativity Response,SciBERT (SciVocab),Seeded
+MMN,Mismatch Field,SciBERT (SciVocab),Seeded
+MMN,Mismatched Negativity Response,SciBERT (SciVocab),Seeded
+Mitogen Activated Protein Kinase,MAPK,SciBERT (SciVocab),Seeded
+Mobility Aids,Tactual Maps,SciBERT (SciVocab),Seeded
+Mobility Aids,Wheelchairs,SciBERT (SciVocab),Seeded
+Tactual Maps,Wheelchairs,SciBERT (SciVocab),Seeded
+Mollusca,Gastropods,SciBERT (SciVocab),Seeded
+Monoamine Oxidases,MAOs,SciBERT (SciVocab),Seeded
+Monogamy,Marital Fidelity,SciBERT (SciVocab),Seeded
+Mood Stabilizers,Antimanic Drugs,SciBERT (SciVocab),Seeded
+Mood Stabilizers,Bipolar Drugs,SciBERT (SciVocab),Seeded
+Mother Child Relations,Maternal Behavior (Human),SciBERT (SciVocab),Seeded
+Motivation,Drive,SciBERT (SciVocab),Seeded
+Motor Vehicles,Buses,SciBERT (SciVocab),Seeded
+Motor Vehicles,Trucks,SciBERT (SciVocab),Seeded
+Buses,Motorcycles,SciBERT (SciVocab),Seeded
+Buses,Trucks,SciBERT (SciVocab),Seeded
+Multiple System Atrophy,Neurologic Orthostatic Hypotension,SciBERT (SciVocab),Seeded
+Multiple System Atrophy,Parkinsons Plus Syndrome,SciBERT (SciVocab),Seeded
+Multiple System Atrophy,Shy-Drager Syndrome,SciBERT (SciVocab),Seeded
+Multiple System Atrophy,Shy-McGee-Drager Syndrome,SciBERT (SciVocab),Seeded
+Multisystem Atrophy,Neurologic Orthostatic Hypotension,SciBERT (SciVocab),Seeded
+Multisystem Atrophy,Parkinsons Plus Syndrome,SciBERT (SciVocab),Seeded
+Multisystem Atrophy,Shy-Drager Syndrome,SciBERT (SciVocab),Seeded
+Multisystem Atrophy,Shy-McGee-Drager Syndrome,SciBERT (SciVocab),Seeded
+Neurologic Orthostatic Hypotension,Parkinsons Plus Syndrome,SciBERT (SciVocab),Seeded
+Neurologic Orthostatic Hypotension,Shy-Drager Syndrome,SciBERT (SciVocab),Seeded
+Neurologic Orthostatic Hypotension,Shy-McGee-Drager Syndrome,SciBERT (SciVocab),Seeded
+Parkinsons Plus Syndrome,Sporadic Olivopontocerebellar Atrophy,SciBERT (SciVocab),Seeded
+Shy-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,SciBERT (SciVocab),Seeded
+Shy-McGee-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,SciBERT (SciVocab),Seeded
+Multivariate Analysis,Canonical Correlation,SciBERT (SciVocab),Seeded
+Muricide,Mouse Killing,SciBERT (SciVocab),Seeded
+Muscimol,Pantherine,SciBERT (SciVocab),Seeded
+Muscle Relaxing Drugs,Mephenesin,SciBERT (SciVocab),Seeded
+Muscle Relaxing Drugs,Methyldiphenylhydramine,SciBERT (SciVocab),Seeded
+Muscle Relaxing Drugs,Orphenadrine,SciBERT (SciVocab),Seeded
+Mephenesin,Neuromuscular Blocking Drugs,SciBERT (SciVocab),Seeded
+Methyldiphenylhydramine,Neuromuscular Blocking Drugs,SciBERT (SciVocab),Seeded
+Neuromuscular Blocking Drugs,Orphenadrine,SciBERT (SciVocab),Seeded
+Muscular Disorders,Dystonia,SciBERT (SciVocab),Seeded
+Cramps (Muscle),Duchennes Disease,SciBERT (SciVocab),Seeded
+Cramps (Muscle),Dystonia,SciBERT (SciVocab),Seeded
+Duchennes Disease,Dystonia,SciBERT (SciVocab),Seeded
+Duchennes Disease,Muscle Cramps,SciBERT (SciVocab),Seeded
+Dystonia,Muscle Cramps,SciBERT (SciVocab),Seeded
+Musculoskeletal Disorders,Temporomandibular Joint Syndrome,SciBERT (SciVocab),Seeded
+Music,Songs,SciBERT (SciVocab),Seeded
+Musical Instruments,Piano,SciBERT (SciVocab),Seeded
+Muslims,Moslems,SciBERT (SciVocab),Seeded
+Mutations,Genetic Variants,SciBERT (SciVocab),Seeded
+Myocardial Infarctions,Heart Attacks,SciBERT (SciVocab),Seeded
+Heart Attacks,Infarctions (Myocardial),SciBERT (SciVocab),Seeded
+Myopia,Nearsightedness,SciBERT (SciVocab),Seeded
+N-Methyl-D-Aspartate,NMDA,SciBERT (SciVocab),Seeded
+Narcolepsy,Paroxysmal Sleep,SciBERT (SciVocab),Seeded
+Natural Disasters,Earthquakes,SciBERT (SciVocab),Seeded
+Natural Disasters,Tsunami,SciBERT (SciVocab),Seeded
+Earthquakes,Tsunami,SciBERT (SciVocab),Seeded
+Navigation Technology,GPS,SciBERT (SciVocab),Seeded
+Necrosis,Gangrene,SciBERT (SciVocab),Seeded
+Isocortex,Neopallium,SciBERT (SciVocab),Seeded
+Neonatal Intensive Care,NICU,SciBERT (SciVocab),Seeded
+Neoplasms,Sarcomas,SciBERT (SciVocab),Seeded
+Cancers,Malignant Neoplasms,SciBERT (SciVocab),Seeded
+Cancers,Sarcomas,SciBERT (SciVocab),Seeded
+Carcinomas,Malignant Neoplasms,SciBERT (SciVocab),Seeded
+Malignant Neoplasms,Sarcomas,SciBERT (SciVocab),Seeded
+Malignant Neoplasms,Tumors,SciBERT (SciVocab),Seeded
+Sarcomas,Tumors,SciBERT (SciVocab),Seeded
+Nervous System Disorders,Neuroinfections,SciBERT (SciVocab),Seeded
+Neuralgia,CRPS-II,SciBERT (SciVocab),Seeded
+Neuralgia,Complex Regional Pain Syndrome (Type II),SciBERT (SciVocab),Seeded
+CRPS-II,Causalgia,SciBERT (SciVocab),Seeded
+CRPS-II,Complex Regional Pain Syndrome (Type II),SciBERT (SciVocab),Seeded
+Causalgia,Complex Regional Pain Syndrome (Type II),SciBERT (SciVocab),Seeded
+Neurochemistry,Brain Metabolism,SciBERT (SciVocab),Seeded
+Neuroleptic Drugs,Major Tranquilizers,SciBERT (SciVocab),Seeded
+Antipsychotic Drugs,Major Tranquilizers,SciBERT (SciVocab),Seeded
+Antischizophrenic Drugs,Major Tranquilizers,SciBERT (SciVocab),Seeded
+Neurons,Nerve Cells,SciBERT (SciVocab),Seeded
+Neurotherapy,EEG Biofeedback,SciBERT (SciVocab),Seeded
+Nicotine,Tobacco (Drug),SciBERT (SciVocab),Seeded
+Nonsuicidal Self-Injury,Autotomy,SciBERT (SciVocab),Seeded
+Autotomy,Mutilation (Self),SciBERT (SciVocab),Seeded
+Autotomy,Nonsuicidal Self-Injury Disorder,SciBERT (SciVocab),Seeded
+Autotomy,Self-Injurious Behavior,SciBERT (SciVocab),Seeded
+Autotomy,Self-Mutilation,SciBERT (SciVocab),Seeded
+Nonprojective Personality Measures,Authoritarianism Rebellion Scale,SciBERT (SciVocab),Seeded
+Nonprojective Personality Measures,White Betz A B Scale,SciBERT (SciVocab),Seeded
+Authoritarianism Rebellion Scale,Differential Personality Inventory,SciBERT (SciVocab),Seeded
+Authoritarianism Rebellion Scale,Mooney Problem Check List,SciBERT (SciVocab),Seeded
+Differential Personality Inventory,Mooney Problem Check List,SciBERT (SciVocab),Seeded
+Differential Personality Inventory,White Betz A B Scale,SciBERT (SciVocab),Seeded
+Edwards Social Desirability Scale,Kirton Adaption Innovation Inventory,SciBERT (SciVocab),Seeded
+Edwards Social Desirability Scale,Mooney Problem Check List,SciBERT (SciVocab),Seeded
+Kirton Adaption Innovation Inventory,Mooney Problem Check List,SciBERT (SciVocab),Seeded
+Kirton Adaption Innovation Inventory,White Betz A B Scale,SciBERT (SciVocab),Seeded
+Kupfer Detre Self Rating Scale,Mooney Problem Check List,SciBERT (SciVocab),Seeded
+Mooney Problem Check List,White Betz A B Scale,SciBERT (SciVocab),Seeded
+Nontraditional Education,Magnet Schools,SciBERT (SciVocab),Seeded
+Magnet Schools,Open Universities,SciBERT (SciVocab),Seeded
+Numbers (Numerals),Digits (Mathematics),SciBERT (SciVocab),Seeded
+Obedience,Submissiveness,SciBERT (SciVocab),Seeded
+Object Relations,Fairbairnian Theory,SciBERT (SciVocab),Seeded
+Object Relations,Winnicottian Theory,SciBERT (SciVocab),Seeded
+Observation Methods,Field Experiment,SciBERT (SciVocab),Seeded
+Field Experiment,Naturalistic Observation,SciBERT (SciVocab),Seeded
+Obstetrical Complications,Erythroblastosis Fetalis,SciBERT (SciVocab),Seeded
+Erythroblastosis Fetalis,Incompatibility (Rh),SciBERT (SciVocab),Seeded
+Erythroblastosis Fetalis,Rh Incompatibility,SciBERT (SciVocab),Seeded
+Occupational Aspirations,Career Goals,SciBERT (SciVocab),Seeded
+Career Goals,Vocational Aspirations,SciBERT (SciVocab),Seeded
+Career Choice,Job Selection,SciBERT (SciVocab),Seeded
+Occupational Guidance,Career Counseling,SciBERT (SciVocab),Seeded
+Career Counseling,Guidance (Occupational),SciBERT (SciVocab),Seeded
+Career Counseling,Vocational Guidance,SciBERT (SciVocab),Seeded
+Career Guidance,Vocational Counseling,SciBERT (SciVocab),Seeded
+Job Status,Prestige (Occupational),SciBERT (SciVocab),Seeded
+Occupations,Careers,SciBERT (SciVocab),Seeded
+Occupations,Jobs,SciBERT (SciVocab),Seeded
+Careers,Jobs,SciBERT (SciVocab),Seeded
+Careers,Vocations,SciBERT (SciVocab),Seeded
+Jobs,Vocations,SciBERT (SciVocab),Seeded
+Eye Accommodation,Focusing (Visual),SciBERT (SciVocab),Seeded
+Cybercounseling,E-Therapy,SciBERT (SciVocab),Seeded
+Cybercounseling,Teletherapy,SciBERT (SciVocab),Seeded
+E-Therapy,Internet Counseling,SciBERT (SciVocab),Seeded
+Internet Counseling,Teletherapy,SciBERT (SciVocab),Seeded
+Optical Aids,Corrective Lenses,SciBERT (SciVocab),Seeded
+Oral Communication,Speech,SciBERT (SciVocab),Seeded
+Speech,Verbalization,SciBERT (SciVocab),Seeded
+Organizations,Agencies (Groups),SciBERT (SciVocab),Seeded
+Orgasm,Climax (Sexual),SciBERT (SciVocab),Seeded
+Outpatient Treatment,Ambulatory Care,SciBERT (SciVocab),Seeded
+Ownership,Possession,SciBERT (SciVocab),Seeded
+Ownership,Property,SciBERT (SciVocab),Seeded
+Possession,Property,SciBERT (SciVocab),Seeded
+P300,P3,SciBERT (SciVocab),Seeded
+Pacific Islanders,Māori,SciBERT (SciVocab),Seeded
+Pain,Aches,SciBERT (SciVocab),Seeded
+Paradoxical Techniques,Reframing,SciBERT (SciVocab),Seeded
+Paradoxical Techniques,Symptom Prescription,SciBERT (SciVocab),Seeded
+Paradigmatic Techniques,Reframing,SciBERT (SciVocab),Seeded
+Paradigmatic Techniques,Symptom Prescription,SciBERT (SciVocab),Seeded
+Paradoxical Interventions,Reframing,SciBERT (SciVocab),Seeded
+Reframing,Symptom Prescription,SciBERT (SciVocab),Seeded
+Parallel Distributed Processing,PDP,SciBERT (SciVocab),Seeded
+Paralysis,Palsy,SciBERT (SciVocab),Seeded
+Paraphilias,Deviations (Sexual),SciBERT (SciVocab),Seeded
+Paraphilias,Sexual Deviations,SciBERT (SciVocab),Seeded
+Parent School Relationship,PTA,SciBERT (SciVocab),Seeded
+Partial Hospitalization,Day Care (Treatment),SciBERT (SciVocab),Seeded
+Participative Management,Quality Circles,SciBERT (SciVocab),Seeded
+Patient Safety,Healthcare Errors,SciBERT (SciVocab),Seeded
+Patient Safety,Medical Errors,SciBERT (SciVocab),Seeded
+Adverse Healthcare Events,Medical Errors,SciBERT (SciVocab),Seeded
+Peptides,Galanin,SciBERT (SciVocab),Seeded
+Peripheral Nerve Disorders,Polyneuropathy,SciBERT (SciVocab),Seeded
+Personality,Character,SciBERT (SciVocab),Seeded
+Personality,Disposition,SciBERT (SciVocab),Seeded
+Character,Disposition,SciBERT (SciVocab),Seeded
+Character,Temperament,SciBERT (SciVocab),Seeded
+Disposition,Temperament,SciBERT (SciVocab),Seeded
+Personality Development,Character Formation,SciBERT (SciVocab),Seeded
+Personnel,Employees,SciBERT (SciVocab),Seeded
+Employees,Workers,SciBERT (SciVocab),Seeded
+Personnel Selection,Hiring,SciBERT (SciVocab),Seeded
+Employee Selection,Hiring,SciBERT (SciVocab),Seeded
+Hiring,Selection (Personnel),SciBERT (SciVocab),Seeded
+Personnel Supply,Manpower,SciBERT (SciVocab),Seeded
+Personnel Supply,Workforce Availability,SciBERT (SciVocab),Seeded
+Manpower,Workforce Availability,SciBERT (SciVocab),Seeded
+Job Training,Personnel Development,SciBERT (SciVocab),Seeded
+Job Training,Personnel Education,SciBERT (SciVocab),Seeded
+Personnel Development,Workplace Training,SciBERT (SciVocab),Seeded
+Personnel Education,Workplace Training,SciBERT (SciVocab),Seeded
+Pets,Companion Animals,SciBERT (SciVocab),Seeded
+Phencyclidine,PCP,SciBERT (SciVocab),Seeded
+Phenylketonuria,PKU (Hereditary Disorder),SciBERT (SciVocab),Seeded
+Oligophrenia (Phenylpyruvic),PKU (Hereditary Disorder),SciBERT (SciVocab),Seeded
+Physical Contact,Touching,SciBERT (SciVocab),Seeded
+Physical Treatment Methods,Organic Therapies,SciBERT (SciVocab),Seeded
+Organic Therapies,Treatment Methods (Physical),SciBERT (SciVocab),Seeded
+Physicians,Doctors,SciBERT (SciVocab),Seeded
+Piperazines,MCPP,SciBERT (SciVocab),Seeded
+Chlorophenylpiperazine,MCPP,SciBERT (SciVocab),Seeded
+Pleasure,Enjoyment,SciBERT (SciVocab),Seeded
+Poliomyelitis,Infantile Paralysis,SciBERT (SciVocab),Seeded
+Poliomyelitis,Paralysis (Infantile),SciBERT (SciVocab),Seeded
+Polyphenol,Flavonoids,SciBERT (SciVocab),Seeded
+Flavonoids,Polyhydroxlphenols,SciBERT (SciVocab),Seeded
+Flavonoids,Polyphenols,SciBERT (SciVocab),Seeded
+Flavonoids,Tannins,SciBERT (SciVocab),Seeded
+Polyhydroxlphenols,Tannins,SciBERT (SciVocab),Seeded
+Polysomnography,Sleep Monitoring,SciBERT (SciVocab),Seeded
+Pornography,X Rated Materials,SciBERT (SciVocab),Seeded
+Positron Emission Tomography,PET Imaging,SciBERT (SciVocab),Seeded
+Positron Emission Tomography,PET Scan,SciBERT (SciVocab),Seeded
+Posttraumatic Stress Disorder,PTSD,SciBERT (SciVocab),Seeded
+Posttraumatic Stress Disorder,Shell Shock,SciBERT (SciVocab),Seeded
+PTSD,Shell Shock,SciBERT (SciVocab),Seeded
+Posttreatment Followup,Catamnesis,SciBERT (SciVocab),Seeded
+Catamnesis,Followup (Posttreatment),SciBERT (SciVocab),Seeded
+Practice,Rehearsal,SciBERT (SciVocab),Seeded
+Experience (Practice),Rehearsal,SciBERT (SciVocab),Seeded
+Practice Effects,Rehearsal,SciBERT (SciVocab),Seeded
+Preeclampsia,Toxemia,SciBERT (SciVocab),Seeded
+Pregnancy,Gestation,SciBERT (SciVocab),Seeded
+Premenstrual Syndrome,PMS,SciBERT (SciVocab),Seeded
+PMS,Premenstrual Tension,SciBERT (SciVocab),Seeded
+Primates (Nonhuman),Apes,SciBERT (SciVocab),Seeded
+Primates (Nonhuman),Bush Babies,SciBERT (SciVocab),Seeded
+Apes,Bush Babies,SciBERT (SciVocab),Seeded
+Prisons,Jails,SciBERT (SciVocab),Seeded
+Prisons,Penitentiaries,SciBERT (SciVocab),Seeded
+Jails,Penitentiaries,SciBERT (SciVocab),Seeded
+Professional Liability,Malpractice,SciBERT (SciVocab),Seeded
+Professional Liability,Medical Malpractice,SciBERT (SciVocab),Seeded
+Legal Liability (Professional),Malpractice,SciBERT (SciVocab),Seeded
+Legal Liability (Professional),Medical Malpractice,SciBERT (SciVocab),Seeded
+Projective Personality Measures,Color Pyramid Test,SciBERT (SciVocab),Seeded
+Projective Personality Measures,Onomatopoeia and Images Test,SciBERT (SciVocab),Seeded
+Prostheses,Artificial Limbs,SciBERT (SciVocab),Seeded
+Sex Work,Prostitution,SciBERT (SciVocab),Seeded
+Commerical Sex,Prostitution,SciBERT (SciVocab),Seeded
+Protein Deficiency Disorders,Kwashiorkor,SciBERT (SciVocab),Seeded
+Protestants,Baptists,SciBERT (SciVocab),Seeded
+Protestants,Episcopalians,SciBERT (SciVocab),Seeded
+Protestants,Lutherans,SciBERT (SciVocab),Seeded
+Protestants,Methodists,SciBERT (SciVocab),Seeded
+Protestants,Presbyterians,SciBERT (SciVocab),Seeded
+Baptists,Episcopalians,SciBERT (SciVocab),Seeded
+Baptists,Lutherans,SciBERT (SciVocab),Seeded
+Baptists,Presbyterians,SciBERT (SciVocab),Seeded
+Episcopalians,Methodists,SciBERT (SciVocab),Seeded
+Lutherans,Methodists,SciBERT (SciVocab),Seeded
+Methodists,Presbyterians,SciBERT (SciVocab),Seeded
+Pruritus,Itching,SciBERT (SciVocab),Seeded
+Pseudocyesis,False Pregnancy,SciBERT (SciVocab),Seeded
+Pseudocyesis,Pregnancy (False),SciBERT (SciVocab),Seeded
+Psychedelic Drugs,Ibogaine,SciBERT (SciVocab),Seeded
+Hallucinogenic Drugs,Ibogaine,SciBERT (SciVocab),Seeded
+Psychiatric Hospitals,Asylums,SciBERT (SciVocab),Seeded
+Asylums,Mental Hospitals,SciBERT (SciVocab),Seeded
+Asylums,State Hospitals,SciBERT (SciVocab),Seeded
+Psychosexual Behavior,Apotemnophilia,SciBERT (SciVocab),Seeded
+Apotemnophilia,Sexual Behavior,SciBERT (SciVocab),Seeded
+Psychosurgery,Leukotomy,SciBERT (SciVocab),Seeded
+Psychosurgery,Lobectomy,SciBERT (SciVocab),Seeded
+Psychosurgery,Lobotomy,SciBERT (SciVocab),Seeded
+Pyromania,Firesetting,SciBERT (SciVocab),Seeded
+Rank Difference Correlation,Spearman Rho,SciBERT (SciVocab),Seeded
+Rapid Eye Movement,REM,SciBERT (SciVocab),Seeded
+Reaction Time,RT (Response),SciBERT (SciVocab),Seeded
+Reaction Time,Response Lag,SciBERT (SciVocab),Seeded
+Reaction Time,Response Speed,SciBERT (SciVocab),Seeded
+Reaction Time,Speed (Response),SciBERT (SciVocab),Seeded
+Recreation,Play,SciBERT (SciVocab),Seeded
+Regret,Remorse,SciBERT (SciVocab),Seeded
+Reintegration,Reentry,SciBERT (SciVocab),Seeded
+Religious Buildings,Churches,SciBERT (SciVocab),Seeded
+Religious Practices,Worship,SciBERT (SciVocab),Seeded
+Rites (Religion),Worship,SciBERT (SciVocab),Seeded
+Rituals (Religion),Worship,SciBERT (SciVocab),Seeded
+Repeated Measures,Within Subjects Design,SciBERT (SciVocab),Seeded
+Reporting Standards,JARS,SciBERT (SciVocab),Seeded
+JARS,Journal Article Reporting Standards,SciBERT (SciVocab),Seeded
+Reproductive Technology,Artificial Insemination,SciBERT (SciVocab),Seeded
+Reproductive Technology,In Vitro Fertilization,SciBERT (SciVocab),Seeded
+Reproductive Technology,Test Tube Babies,SciBERT (SciVocab),Seeded
+Artificial Insemination,Assisted Reproductive Technology,SciBERT (SciVocab),Seeded
+Artificial Insemination,Test Tube Babies,SciBERT (SciVocab),Seeded
+Assisted Reproductive Technology,In Vitro Fertilization,SciBERT (SciVocab),Seeded
+Assisted Reproductive Technology,Test Tube Babies,SciBERT (SciVocab),Seeded
+In Vitro Fertilization,Test Tube Babies,SciBERT (SciVocab),Seeded
+Research Diagnostic Criteria,RDC,SciBERT (SciVocab),Seeded
+Research Setting,Experimental Environment,SciBERT (SciVocab),Seeded
+Resilience (Psychological),Hardiness,SciBERT (SciVocab),Seeded
+Emotional Resilience,Hardiness,SciBERT (SciVocab),Seeded
+Respiration,Breathing,SciBERT (SciVocab),Seeded
+Retaliation,Revenge,SciBERT (SciVocab),Seeded
+Retention,Remembering,SciBERT (SciVocab),Seeded
+Roentgenography,X Ray Diagnosis,SciBERT (SciVocab),Seeded
+Radiography,X Ray Diagnosis,SciBERT (SciVocab),Seeded
+Role Playing Games,RPG,SciBERT (SciVocab),Seeded
+Gipsies,Roma,SciBERT (SciVocab),Seeded
+Gipsies,Romanis,SciBERT (SciVocab),Seeded
+Gipsies,Romany,SciBERT (SciVocab),Seeded
+Gypsies,Roma,SciBERT (SciVocab),Seeded
+Gypsies,Romanis,SciBERT (SciVocab),Seeded
+Gypsies,Romany,SciBERT (SciVocab),Seeded
+Rubella,German Measles,SciBERT (SciVocab),Seeded
+Sadness,Melancholy,SciBERT (SciVocab),Seeded
+Safety Devices,Helmets,SciBERT (SciVocab),Seeded
+Salaries,Pay,SciBERT (SciVocab),Seeded
+Salaries,Wages,SciBERT (SciVocab),Seeded
+Pay,Salary,SciBERT (SciVocab),Seeded
+Pay,Wages,SciBERT (SciVocab),Seeded
+Sales Personnel,Insurance Agents,SciBERT (SciVocab),Seeded
+Insurance Agents,Retail Personnel,SciBERT (SciVocab),Seeded
+Satisfaction,Fulfillment,SciBERT (SciVocab),Seeded
+Schema,Scripts,SciBERT (SciVocab),Seeded
+Schizophrenia,Dementia Praecox,SciBERT (SciVocab),Seeded
+Chronic Schizophrenia,Dementia Praecox,SciBERT (SciVocab),Seeded
+Dementia Praecox,Pseudopsychopathic Schizophrenia,SciBERT (SciVocab),Seeded
+Dementia Praecox,Reactive Schizophrenia,SciBERT (SciVocab),Seeded
+Dementia Praecox,Schizophrenia (Residual Type),SciBERT (SciVocab),Seeded
+Dementia Praecox,Schizophrenia Spectrum Disorders,SciBERT (SciVocab),Seeded
+Dementia Praecox,Schizophrenogenic Family,SciBERT (SciVocab),Seeded
+Dementia Praecox,Schizophrenogenic Mothers,SciBERT (SciVocab),Seeded
+Dementia Praecox,Simple Schizophrenia,SciBERT (SciVocab),Seeded
+School Enrollment,Matriculation,SciBERT (SciVocab),Seeded
+Enrollment (School),Matriculation,SciBERT (SciVocab),Seeded
+Seasonal Affective Disorder,SAD,SciBERT (SciVocab),Seeded
+SAD,Seasonal Depression,SciBERT (SciVocab),Seeded
+SAD,Winter Depression,SciBERT (SciVocab),Seeded
+Sedatives,Glutethimide,SciBERT (SciVocab),Seeded
+Sedatives,Phenaglycodol,SciBERT (SciVocab),Seeded
+Glutethimide,Phenaglycodol,SciBERT (SciVocab),Seeded
+Seizures,Convulsions,SciBERT (SciVocab),Seeded
+Self-Care Skills,Independent Living,SciBERT (SciVocab),Seeded
+Self-Concept,Identity (Personal),SciBERT (SciVocab),Seeded
+Identity (Personal),Self-Image,SciBERT (SciVocab),Seeded
+Self-Control,Willpower,SciBERT (SciVocab),Seeded
+Control (Self),Willpower,SciBERT (SciVocab),Seeded
+Self-Fulfilling Prophecies,Pygmalion Effect,SciBERT (SciVocab),Seeded
+Self-Preservation,Survival Instinct,SciBERT (SciVocab),Seeded
+Self-Talk,Inner Speech,SciBERT (SciVocab),Seeded
+Late Onset Dementia,Senile Psychosis,SciBERT (SciVocab),Seeded
+Sequelae,Complications (Disorders),SciBERT (SciVocab),Seeded
+Serotonin,Hydroxytryptamine (5-),SciBERT (SciVocab),Seeded
+Serotonin Norepinephrine Reuptake Inhibitors,SNRI,SciBERT (SciVocab),Seeded
+Dual Reuptake Inhibitors,SNRI,SciBERT (SciVocab),Seeded
+Serotonin Reuptake Inhibitors,SSRI,SciBERT (SciVocab),Seeded
+SSRI,Selective Serotonin Reuptake Inhibitors,SciBERT (SciVocab),Seeded
+Service Animals,Seeing Eye Dogs,SciBERT (SciVocab),Seeded
+Emotional Support Animals,Seeing Eye Dogs,SciBERT (SciVocab),Seeded
+Seeing Eye Dogs,Support Animals,SciBERT (SciVocab),Seeded
+Seeing Eye Dogs,Therapy Animals,SciBERT (SciVocab),Seeded
+Sexual Abstinence,Celibacy,SciBERT (SciVocab),Seeded
+Abstinence (Sexual),Celibacy,SciBERT (SciVocab),Seeded
+Sexual Addiction,Nymphomania,SciBERT (SciVocab),Seeded
+Compulsive Sexual Behavior,Nymphomania,SciBERT (SciVocab),Seeded
+Hypersexuality,Nymphomania,SciBERT (SciVocab),Seeded
+Nymphomania,Sexual Compulsivity,SciBERT (SciVocab),Seeded
+Sexual Aids,Vibrators,SciBERT (SciVocab),Seeded
+Sex Toys,Vibrators,SciBERT (SciVocab),Seeded
+Sexual Development,Pubescence,SciBERT (SciVocab),Seeded
+Sexual Intercourse (Human),Coitus,SciBERT (SciVocab),Seeded
+Sexual Intercourse (Human),Copulation,SciBERT (SciVocab),Seeded
+Coitus,Copulation,SciBERT (SciVocab),Seeded
+Coitus,Intercourse (Sexual),SciBERT (SciVocab),Seeded
+Copulation,Intercourse (Sexual),SciBERT (SciVocab),Seeded
+Shared Paranoid Disorder,Folie A Deux,SciBERT (SciVocab),Seeded
+Folie A Deux,Shared Psychotic Disorder,SciBERT (SciVocab),Seeded
+Sildenafil,Viagra,SciBERT (SciVocab),Seeded
+Simulation,Modeling,SciBERT (SciVocab),Seeded
+Modeling,Simulators,SciBERT (SciVocab),Seeded
+Sincerity,Genuineness,SciBERT (SciVocab),Seeded
+Single Photon Emission Computed Tomography,SPECT,SciBERT (SciVocab),Seeded
+Skin (Anatomy),Endothelium,SciBERT (SciVocab),Seeded
+Skin (Anatomy),Epithelium,SciBERT (SciVocab),Seeded
+Sleepwalking,Somnambulism,SciBERT (SciVocab),Seeded
+Smokeless Tobacco,Snuff,SciBERT (SciVocab),Seeded
+Chewing Tobacco,Snuff,SciBERT (SciVocab),Seeded
+Snuff,Tobacco (Smokeless),SciBERT (SciVocab),Seeded
+Snails,Aplysia,SciBERT (SciVocab),Seeded
+Sobriety,Alcohol Abstinence,SciBERT (SciVocab),Seeded
+Social Demonstrations,Picketing,SciBERT (SciVocab),Seeded
+Demonstrations (Social),Picketing,SciBERT (SciVocab),Seeded
+Social Groups,Cadres,SciBERT (SciVocab),Seeded
+Social Groups,Cliques,SciBERT (SciVocab),Seeded
+Cadres,Cliques,SciBERT (SciVocab),Seeded
+Cadres,Groups (Social),SciBERT (SciVocab),Seeded
+Cliques,Groups (Social),SciBERT (SciVocab),Seeded
+Social Isolation,Ostracism,SciBERT (SciVocab),Seeded
+Isolation (Social),Ostracism,SciBERT (SciVocab),Seeded
+Social Skills,Interpersonal Competence,SciBERT (SciVocab),Seeded
+Socioeconomic Status,Material Wealth,SciBERT (SciVocab),Seeded
+Somatosensory Disorders,Hyperalgesia,SciBERT (SciVocab),Seeded
+Somatosensory Disorders,Hyperesthesia,SciBERT (SciVocab),Seeded
+Somatosensory Disorders,Hypesthesia,SciBERT (SciVocab),Seeded
+Somatosensory Disorders,Paresthesia,SciBERT (SciVocab),Seeded
+Somatostatin,Growth Hormone Inhibitor,SciBERT (SciVocab),Seeded
+Specific Language Impairment,SLI,SciBERT (SciVocab),Seeded
+Speech Anxiety,Communication Apprehension,SciBERT (SciVocab),Seeded
+Communication Apprehension,Fear of Public Speaking,SciBERT (SciVocab),Seeded
+Spina Bifida,Meningomyelocele,SciBERT (SciVocab),Seeded
+Spina Bifida,Myelomeningocele,SciBERT (SciVocab),Seeded
+Spinal Nerves,Brachial Plexus,SciBERT (SciVocab),Seeded
+Spinal Nerves,Lumbrosacral Plexus,SciBERT (SciVocab),Seeded
+Brachial Plexus,Cauda Equina,SciBERT (SciVocab),Seeded
+Brachial Plexus,Femoral Nerve,SciBERT (SciVocab),Seeded
+Brachial Plexus,Median Nerve,SciBERT (SciVocab),Seeded
+Brachial Plexus,Musculocutaneous Nerve,SciBERT (SciVocab),Seeded
+Brachial Plexus,Nerves (Spinal),SciBERT (SciVocab),Seeded
+Brachial Plexus,Obturator Nerve,SciBERT (SciVocab),Seeded
+Brachial Plexus,Phrenic Nerve,SciBERT (SciVocab),Seeded
+Brachial Plexus,Sciatic Nerve,SciBERT (SciVocab),Seeded
+Brachial Plexus,Ulnar Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Cervical Plexus,SciBERT (SciVocab),Seeded
+Cauda Equina,Femoral Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Lumbrosacral Plexus,SciBERT (SciVocab),Seeded
+Cauda Equina,Median Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Musculocutaneous Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Obturator Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Phrenic Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Radial Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Sciatic Nerve,SciBERT (SciVocab),Seeded
+Cauda Equina,Thoracic Nerves,SciBERT (SciVocab),Seeded
+Cauda Equina,Ulnar Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Median Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Musculocutaneous Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Nerves (Spinal),SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Obturator Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Phrenic Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Radial Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Sciatic Nerve,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Thoracic Nerves,SciBERT (SciVocab),Seeded
+Lumbrosacral Plexus,Ulnar Nerve,SciBERT (SciVocab),Seeded
+Spontaneous Abortion,Miscarriage,SciBERT (SciVocab),Seeded
+Abortion (Spontaneous),Miscarriage,SciBERT (SciVocab),Seeded
+Spouses,Married Couples,SciBERT (SciVocab),Seeded
+Spouses,Mates (Humans),SciBERT (SciVocab),Seeded
+Married Couples,Mates (Humans),SciBERT (SciVocab),Seeded
+Standard Scores,Deviation IQ,SciBERT (SciVocab),Seeded
+Deviation IQ,Stanines,SciBERT (SciVocab),Seeded
+Deviation IQ,Z Scores,SciBERT (SciVocab),Seeded
+Stanines,Z Scores,SciBERT (SciVocab),Seeded
+State Dependent Learning,Drug Dissociation,SciBERT (SciVocab),Seeded
+Statins,Hydroxymethylglutaryl-CoA Reductase Inhibitors,SciBERT (SciVocab),Seeded
+Status Epilepticus,Prolonged Seizures,SciBERT (SciVocab),Seeded
+Status Epilepticus,Serial Seizures,SciBERT (SciVocab),Seeded
+Stereotaxic Atlas,Brain Mapping,SciBERT (SciVocab),Seeded
+Stereotaxic Atlas,Brain Maps,SciBERT (SciVocab),Seeded
+Stereotyped Behavior,Punding,SciBERT (SciVocab),Seeded
+Punding,Stereotypy,SciBERT (SciVocab),Seeded
+Strabismus,Crossed Eyes,SciBERT (SciVocab),Seeded
+Structured Clinical Interview,SCID,SciBERT (SciVocab),Seeded
+Stuttering,Childhood Onset Fluency Disorder,SciBERT (SciVocab),Seeded
+Childhood Onset Fluency Disorder,Developmental Stuttering,SciBERT (SciVocab),Seeded
+Childhood Onset Fluency Disorder,Stammering,SciBERT (SciVocab),Seeded
+Subculture (Anthropological),Hippies,SciBERT (SciVocab),Seeded
+Substance Use Treatment,Drug Rehabilitation,SciBERT (SciVocab),Seeded
+Substance Use Treatment,Rehabilitation (Drug),SciBERT (SciVocab),Seeded
+Subthalamic Nucleus,STN,SciBERT (SciVocab),Seeded
+Supervisors,First Line Managers,SciBERT (SciVocab),Seeded
+Suprachiasmatic Nucleus,SCN,SciBERT (SciVocab),Seeded
+Suspicion,Distrust,SciBERT (SciVocab),Seeded
+Swallowing,Deglutition,SciBERT (SciVocab),Seeded
+Sweat,Perspiration,SciBERT (SciVocab),Seeded
+Syncope,Fainting,SciBERT (SciVocab),Seeded
+Tablet Computers,iPads,SciBERT (SciVocab),Seeded
+Tachycardia,Rapid Heart Rate,SciBERT (SciVocab),Seeded
+Tactual Perception,Touch,SciBERT (SciVocab),Seeded
+Tactual Discrimination,Touch,SciBERT (SciVocab),Seeded
+Taste Perception,Bitterness,SciBERT (SciVocab),Seeded
+Taste Perception,Saltiness,SciBERT (SciVocab),Seeded
+Taste Perception,Sourness,SciBERT (SciVocab),Seeded
+Taste Perception,Sweetness,SciBERT (SciVocab),Seeded
+Bitterness,Gustatory Perception,SciBERT (SciVocab),Seeded
+Bitterness,Taste Discrimination,SciBERT (SciVocab),Seeded
+Gustatory Perception,Saltiness,SciBERT (SciVocab),Seeded
+Gustatory Perception,Sourness,SciBERT (SciVocab),Seeded
+Gustatory Perception,Sweetness,SciBERT (SciVocab),Seeded
+Saltiness,Taste Discrimination,SciBERT (SciVocab),Seeded
+Sourness,Taste Discrimination,SciBERT (SciVocab),Seeded
+Sweetness,Taste Discrimination,SciBERT (SciVocab),Seeded
+Taxonomies,Classification Systems,SciBERT (SciVocab),Seeded
+Classification Systems,Typologies (General),SciBERT (SciVocab),Seeded
+Teachers,Instructors,SciBERT (SciVocab),Seeded
+Teachers,Tutors,SciBERT (SciVocab),Seeded
+Classroom Teachers,Instructors,SciBERT (SciVocab),Seeded
+Classroom Teachers,Tutors,SciBERT (SciVocab),Seeded
+Teaching,Classroom Instruction,SciBERT (SciVocab),Seeded
+Teaching,Pedagogy,SciBERT (SciVocab),Seeded
+Classroom Instruction,Pedagogy,SciBERT (SciVocab),Seeded
+Instruction,Pedagogy,SciBERT (SciVocab),Seeded
+Telecommuting,Remote Work,SciBERT (SciVocab),Seeded
+Telecommuting,Work at Home,SciBERT (SciVocab),Seeded
+Television Advertising,Commercials,SciBERT (SciVocab),Seeded
+Temperature Effects,Thermal Factors,SciBERT (SciVocab),Seeded
+Territoriality,Habitat Selection,SciBERT (SciVocab),Seeded
+Test Specificity,True Negative Rate,SciBERT (SciVocab),Seeded
+Theatre,Stage Plays,SciBERT (SciVocab),Seeded
+Theft,Robbery,SciBERT (SciVocab),Seeded
+Theft,Stealing,SciBERT (SciVocab),Seeded
+Robbery,Stealing,SciBERT (SciVocab),Seeded
+Eclectic Psychology,Professional Orientation,SciBERT (SciVocab),Seeded
+Thioridazine,Mellaril,SciBERT (SciVocab),Seeded
+Thorax,Chest,SciBERT (SciVocab),Seeded
+Thresholds,Differential Limen,SciBERT (SciVocab),Seeded
+Thresholds,Limen,SciBERT (SciVocab),Seeded
+Timidity,Shyness,SciBERT (SciVocab),Seeded
+Top Level Managers,Executives,SciBERT (SciVocab),Seeded
+Torticollis,Wryneck,SciBERT (SciVocab),Seeded
+Barbiturate Poisoning,Intoxication,SciBERT (SciVocab),Seeded
+Intoxication,Poisoning,SciBERT (SciVocab),Seeded
+Intoxication,Substance Induced Disorders,SciBERT (SciVocab),Seeded
+Toxins,Poisons,SciBERT (SciVocab),Seeded
+Traditions,Customs,SciBERT (SciVocab),Seeded
+Transtheoretical Model,Maintenance Stage,SciBERT (SciVocab),Seeded
+Transvestism,Cross Dressing,SciBERT (SciVocab),Seeded
+Treatment Duration,Length of Stay,SciBERT (SciVocab),Seeded
+Triazolam,Halcion,SciBERT (SciVocab),Seeded
+Trichotillomania,Hair Pulling,SciBERT (SciVocab),Seeded
+Trigeminal Neuralgia,Tic Doloureux,SciBERT (SciVocab),Seeded
+Turtles,Tortoises,SciBERT (SciVocab),Seeded
+Twelve Step Programs,Gamblers Anonymous,SciBERT (SciVocab),Seeded
+Twelve Step Programs,Narcotics Anonymous,SciBERT (SciVocab),Seeded
+Urban Environments,Cities,SciBERT (SciVocab),Seeded
+Urban Environments,Inner City,SciBERT (SciVocab),Seeded
+Urinary Incontinence,Enuresis,SciBERT (SciVocab),Seeded
+Bedwetting,Enuresis,SciBERT (SciVocab),Seeded
+Enuresis,Incontinence (Urinary),SciBERT (SciVocab),Seeded
+Values,Mores,SciBERT (SciVocab),Seeded
+Velocity,Speed,SciBERT (SciVocab),Seeded
+Vertigo,Dizziness,SciBERT (SciVocab),Seeded
+Vibration,Resonance,SciBERT (SciVocab),Seeded
+Video Displays,CRT,SciBERT (SciVocab),Seeded
+Video Displays,Cathode Ray Tubes,SciBERT (SciVocab),Seeded
+CRT,Cathode Ray Tubes,SciBERT (SciVocab),Seeded
+Vomiting,Regurgitation,SciBERT (SciVocab),Seeded
+Whiplash,Cervical Sprain Syndrome,SciBERT (SciVocab),Seeded
+Wilderness Experience,Outward Bound,SciBERT (SciVocab),Seeded
+Outward Bound,Wilderness Programs,SciBERT (SciVocab),Seeded
+Working Conditions,Factory Environments,SciBERT (SciVocab),Seeded
+Working Conditions,Office Environment,SciBERT (SciVocab),Seeded
+World View,Philosophy of Life,SciBERT (SciVocab),Seeded
+Writers,Authors,SciBERT (SciVocab),Seeded
+Zidovudine,AZT,SciBERT (SciVocab),Seeded
+AZT,Azidothymidine,SciBERT (SciVocab),Seeded
+Nonsteroidal Anti Inflammatory Drugs,Ibuprofen,SciBERT (SciVocab),Seeded
+Nonsteroidal Anti Inflammatory Drugs,NSAID,SciBERT (SciVocab),Seeded
+Ibuprofen,NSAID,SciBERT (SciVocab),Seeded
+Anti-Asthmatic Drugs,Bronchodilators,SciBERT (SciVocab),Seeded

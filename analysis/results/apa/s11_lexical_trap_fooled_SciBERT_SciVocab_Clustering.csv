@@ -1,3 +1,640 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f829df8f2e322a97cd3fd40388e3a301e63423fefd83eea604e5a97213adfe68
-size 54625
+term1,term2,jaccard,model,technique
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,SciBERT (SciVocab),Clustering
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,SciBERT (SciVocab),Clustering
+Mental Health Attitude Measures,Attitude Measures,0.53846157,SciBERT (SciVocab),Clustering
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,SciBERT (SciVocab),Clustering
+Psychoeducational Assessment,Psychoeducation,0.52,SciBERT (SciVocab),Clustering
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,SciBERT (SciVocab),Clustering
+School Based Behavioral Health Services,Behavioral Health Services,0.6666667,SciBERT (SciVocab),Clustering
+North African Cultural Groups,African Cultural Groups,0.7916667,SciBERT (SciVocab),Clustering
+North African Cultural Groups,South African Cultural Groups,0.7777778,SciBERT (SciVocab),Clustering
+Orthorexia Nervosa,Anorexia Nervosa,0.64705884,SciBERT (SciVocab),Clustering
+Female Employees,Male Employees,0.84615386,SciBERT (SciVocab),Clustering
+Civil Commitment,Commitment,0.61538464,SciBERT (SciVocab),Clustering
+Dihydroxyphenylalanine,Phenylalanine,0.55,SciBERT (SciVocab),Clustering
+DOPA,DOPAC,0.6666667,SciBERT (SciVocab),Clustering
+Lower Socioeconomic Status,Upper Socioeconomic Status,0.76,SciBERT (SciVocab),Clustering
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,SciBERT (SciVocab),Clustering
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,SciBERT (SciVocab),Clustering
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,SciBERT (SciVocab),Clustering
+Lower Class Attitudes,Upper Class Attitudes,0.7,SciBERT (SciVocab),Clustering
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,SciBERT (SciVocab),Clustering
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,SciBERT (SciVocab),Clustering
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,SciBERT (SciVocab),Clustering
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,SciBERT (SciVocab),Clustering
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,SciBERT (SciVocab),Clustering
+College Mental Health Services,Community Mental Health Services,0.5294118,SciBERT (SciVocab),Clustering
+College Mental Health Services,Preventive Mental Health Services,0.57575756,SciBERT (SciVocab),Clustering
+Facial Recognition (Artificial Intelligence),Emotion Detection (Artificial Intelligence),0.53333336,SciBERT (SciVocab),Clustering
+Facial Recognition (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.75609756,SciBERT (SciVocab),Clustering
+Supervised Learning,Unsupervised Learning,0.8888889,SciBERT (SciVocab),Clustering
+Regression (Machine Learning),Classification (Machine Learning),0.5151515,SciBERT (SciVocab),Clustering
+Artificial Intelligence Ethics,Generative Artificial Intelligence,0.5714286,SciBERT (SciVocab),Clustering
+Artificial Intelligence Ethics,Artificial Intelligence Literacy,0.5882353,SciBERT (SciVocab),Clustering
+Generative Artificial Intelligence,Artificial Intelligence Literacy,0.5833333,SciBERT (SciVocab),Clustering
+Long Short-Term Memory Networks,Short Term Memory,0.52,SciBERT (SciVocab),Clustering
+Emotion Detection (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.5106383,SciBERT (SciVocab),Clustering
+Mindfulness-Based Cognitive Behavior Therapy,Trauma-Focused Cognitive Behavior Therapy,0.5208333,SciBERT (SciVocab),Clustering
+Compassion Focused Therapy,Emotion Focused Therapy,0.5769231,SciBERT (SciVocab),Clustering
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,SciBERT (SciVocab),Clustering
+Moral Emotions,Animal Emotions,0.53333336,SciBERT (SciVocab),Clustering
+Spiking Neural Networks,Deep Neural Networks,0.5217391,SciBERT (SciVocab),Clustering
+Indigenous Peoples in Canada,Indigenous Peoples in Australia,0.53125,SciBERT (SciVocab),Clustering
+North American Cultural Groups,South American Cultural Groups,0.78571427,SciBERT (SciVocab),Clustering
+South American Cultural Groups,Central American Cultural Groups,0.6451613,SciBERT (SciVocab),Clustering
+Australian Cultural Groups,European Cultural Groups,0.5185185,SciBERT (SciVocab),Clustering
+Australian Cultural Groups,Korean Cultural Groups,0.56,SciBERT (SciVocab),Clustering
+Immigration (Attitudes Toward),Addiction (Attitudes Toward),0.5862069,SciBERT (SciVocab),Clustering
+Immigration (Attitudes Toward),Abortion (Attitudes Toward),0.60714287,SciBERT (SciVocab),Clustering
+Immigration (Attitudes Toward),Mental Retardation (Attitudes Toward),0.51428574,SciBERT (SciVocab),Clustering
+Central Asian Cultural Groups,Southeast Asian Cultural Groups,0.53125,SciBERT (SciVocab),Clustering
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,SciBERT (SciVocab),Clustering
+Addiction (Attitudes Toward),Abortion (Attitudes Toward),0.65384614,SciBERT (SciVocab),Clustering
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,SciBERT (SciVocab),Clustering
+Type 1 Diabetes,Type II Diabetes,0.53333336,SciBERT (SciVocab),Clustering
+Office Personnel,Service Personnel,0.5882353,SciBERT (SciVocab),Clustering
+Emergency Medicine Physicians,Emergency Medicine,0.625,SciBERT (SciVocab),Clustering
+Oncologists,Gynecologists,0.53846157,SciBERT (SciVocab),Clustering
+Cognitive Psychologists,Cognitive Psychology,0.7619048,SciBERT (SciVocab),Clustering
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,SciBERT (SciVocab),Clustering
+Military Personnel Attitudes,Health Personnel Attitudes,0.53333336,SciBERT (SciVocab),Clustering
+Organizational Communication,Organizational Commitment,0.5714286,SciBERT (SciVocab),Clustering
+Organizational Leadership,Organizational Learning,0.5555556,SciBERT (SciVocab),Clustering
+Workplace Policy,Workplace Politics,0.64705884,SciBERT (SciVocab),Clustering
+Flexibility (Personality),Adaptability (Personality),0.5416667,SciBERT (SciVocab),Clustering
+African Americans,Asian Americans,0.64285713,SciBERT (SciVocab),Clustering
+African Americans,Mexican Americans,0.64285713,SciBERT (SciVocab),Clustering
+Hospitality Industry Personnel,Hospitality Industry,0.65384614,SciBERT (SciVocab),Clustering
+Data Privacy,Privacy,0.5555556,SciBERT (SciVocab),Clustering
+Shared Decision Making,Group Decision Making,0.5217391,SciBERT (SciVocab),Clustering
+Police (Attitudes Toward),Aged (Attitudes Toward),0.5652174,SciBERT (SciVocab),Clustering
+Police (Attitudes Toward),Aging (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+Police (Attitudes Toward),AIDS (Attitudes Toward),0.5652174,SciBERT (SciVocab),Clustering
+Police (Attitudes Toward),LGBTQ (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+Police (Attitudes Toward),Sports (Attitudes Toward),0.52,SciBERT (SciVocab),Clustering
+Police (Attitudes Toward),Work (Attitudes Toward),0.5652174,SciBERT (SciVocab),Clustering
+Manipulation (Psychological),Fixation (Psychological),0.61538464,SciBERT (SciVocab),Clustering
+Manipulation (Psychological),Incorporation (Psychological),0.516129,SciBERT (SciVocab),Clustering
+Social Emotional Development,Emotional Development,0.75,SciBERT (SciVocab),Clustering
+Psychological Ownership,Psychological Flow,0.5217391,SciBERT (SciVocab),Clustering
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,SciBERT (SciVocab),Clustering
+Early Onset (Disorders),Adult Onset (Disorders),0.54545456,SciBERT (SciVocab),Clustering
+Computational Thinking,Rational Thinking,0.65,SciBERT (SciVocab),Clustering
+Patient Monitoring,Monitoring,0.53333336,SciBERT (SciVocab),Clustering
+Type C Personality,Type D Personality,0.64705884,SciBERT (SciVocab),Clustering
+Type C Personality,Type A Personality,0.64705884,SciBERT (SciVocab),Clustering
+Type C Personality,Type B Personality,0.64705884,SciBERT (SciVocab),Clustering
+Type D Personality,Type A Personality,0.64705884,SciBERT (SciVocab),Clustering
+Type D Personality,Type B Personality,0.64705884,SciBERT (SciVocab),Clustering
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,SciBERT (SciVocab),Clustering
+Substance Use Disorder Medications,Substance Use Disorder,0.64285713,SciBERT (SciVocab),Clustering
+Addiction Treatment Medications,Addiction Treatment,0.6956522,SciBERT (SciVocab),Clustering
+Tobacco Use Disorder Medications,Tobacco Use Disorder,0.61538464,SciBERT (SciVocab),Clustering
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,SciBERT (SciVocab),Clustering
+Infant Temperament,Temperament,0.6,SciBERT (SciVocab),Clustering
+Internal Validity,External Validity,0.75,SciBERT (SciVocab),Clustering
+Patient Care,Patient Care Planning,0.5294118,SciBERT (SciVocab),Clustering
+Economically Disadvantaged,Socially Disadvantaged,0.5555556,SciBERT (SciVocab),Clustering
+Economically Disadvantaged,Culturally Disadvantaged,0.51724136,SciBERT (SciVocab),Clustering
+Socially Disadvantaged,Culturally Disadvantaged,0.6,SciBERT (SciVocab),Clustering
+Socially Disadvantaged,Disadvantaged,0.57894737,SciBERT (SciVocab),Clustering
+Applied Behavior Analysis,Behavior Analysis,0.6666667,SciBERT (SciVocab),Clustering
+Behavioral Health Services,Behavioral Health,0.6363636,SciBERT (SciVocab),Clustering
+Digital Health Resources,Digital Health,0.55,SciBERT (SciVocab),Clustering
+Family Work Conflict,Family Conflict,0.5555556,SciBERT (SciVocab),Clustering
+Talent,Talented,0.6666667,SciBERT (SciVocab),Clustering
+Abortion (Attitudes Toward),Aged (Attitudes Toward),0.52,SciBERT (SciVocab),Clustering
+Abortion (Attitudes Toward),AIDS (Attitudes Toward),0.52,SciBERT (SciVocab),Clustering
+Abortion (Attitudes Toward),Mental Retardation (Attitudes Toward),0.5151515,SciBERT (SciVocab),Clustering
+Abortion (Attitudes Toward),Sports (Attitudes Toward),0.53846157,SciBERT (SciVocab),Clustering
+Abortion (Attitudes Toward),Work (Attitudes Toward),0.52,SciBERT (SciVocab),Clustering
+Absorption (Physiological),Excitation (Physiological),0.5555556,SciBERT (SciVocab),Clustering
+Academic Overachievement,Academic Underachievement,0.65384614,SciBERT (SciVocab),Clustering
+Overachievement (Academic),Underachievement (Academic),0.7916667,SciBERT (SciVocab),Clustering
+Accommodation (Cognitive Process),Assimilation (Cognitive Process),0.5588235,SciBERT (SciVocab),Clustering
+Accommodation (Cognitive Process),Classification (Cognitive Process),0.5277778,SciBERT (SciVocab),Clustering
+Accommodation (Cognitive Process),Rumination (Cognitive Process),0.59375,SciBERT (SciVocab),Clustering
+Acetylcholinesterase,Cholinesterase,0.6666667,SciBERT (SciVocab),Clustering
+Acting Out,Contracting Out,0.5833333,SciBERT (SciVocab),Clustering
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,SciBERT (SciVocab),Clustering
+Adlerian Psychotherapy,Ericksonian Psychotherapy,0.5769231,SciBERT (SciVocab),Clustering
+Adolescent Fathers,Adolescent Mothers,0.57894737,SciBERT (SciVocab),Clustering
+Adventitious Disorders,Factitious Disorders,0.6363636,SciBERT (SciVocab),Clustering
+Affective Disorders,Psychotic Affective Disorders,0.64,SciBERT (SciVocab),Clustering
+Afferent Pathways,Efferent Pathways,0.8666667,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),AIDS (Attitudes Toward),0.61904764,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),Handicapped (Attitudes Toward),0.5769231,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),LGBTQ (Attitudes Toward),0.59090906,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),Sports (Attitudes Toward),0.5652174,SciBERT (SciVocab),Clustering
+Aged (Attitudes Toward),Work (Attitudes Toward),0.61904764,SciBERT (SciVocab),Clustering
+Aggressive Behavior,Animal Aggressive Behavior,0.72727275,SciBERT (SciVocab),Clustering
+Aggressiveness,Passiveness,0.53846157,SciBERT (SciVocab),Clustering
+Aging (Attitudes Toward),AIDS (Attitudes Toward),0.59090906,SciBERT (SciVocab),Clustering
+Aging (Attitudes Toward),LGBTQ (Attitudes Toward),0.5652174,SciBERT (SciVocab),Clustering
+Aging (Attitudes Toward),Obesity (Attitudes Toward),0.52,SciBERT (SciVocab),Clustering
+Aging (Attitudes Toward),Sports (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+Aging (Attitudes Toward),Work (Attitudes Toward),0.59090906,SciBERT (SciVocab),Clustering
+AIDS (Attitudes Toward),LGBTQ (Attitudes Toward),0.59090906,SciBERT (SciVocab),Clustering
+AIDS (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+AIDS (Attitudes Toward),Sports (Attitudes Toward),0.6363636,SciBERT (SciVocab),Clustering
+AIDS (Attitudes Toward),Work (Attitudes Toward),0.61904764,SciBERT (SciVocab),Clustering
+Air Traffic Accidents,Motor Traffic Accidents,0.71428573,SciBERT (SciVocab),Clustering
+Air Transportation,Ground Transportation,0.5714286,SciBERT (SciVocab),Clustering
+Air Transportation,Public Transportation,0.5714286,SciBERT (SciVocab),Clustering
+Air Transportation,Water Transportation,0.68421054,SciBERT (SciVocab),Clustering
+Alcohol Intoxication,Intoxication,0.5882353,SciBERT (SciVocab),Clustering
+Beverages (Alcoholic),Beverages (Nonalcoholic),0.6666667,SciBERT (SciVocab),Clustering
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,SciBERT (SciVocab),Clustering
+Amenorrhea,Dysmenorrhea,0.6363636,SciBERT (SciVocab),Clustering
+Amine Oxidase Inhibitors,Monoamine Oxidase Inhibitors,0.8333333,SciBERT (SciVocab),Clustering
+Amobarbital,Secobarbital,0.5833333,SciBERT (SciVocab),Clustering
+Amobarbital Sodium,Sodium Pentobarbital,0.52380955,SciBERT (SciVocab),Clustering
+Analeptic Drugs,Neuroleptic Drugs,0.5294118,SciBERT (SciVocab),Clustering
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,SciBERT (SciVocab),Clustering
+Analysis of Covariance,Analysis of Variance,0.7,SciBERT (SciVocab),Clustering
+Animal Biological Rhythms,Human Biological Rhythms,0.5769231,SciBERT (SciVocab),Clustering
+Circadian Rhythms (Animal),Circadian Rhythms (Human),0.56,SciBERT (SciVocab),Clustering
+Animal Cognition,Cognition,0.53846157,SciBERT (SciVocab),Clustering
+Animal Intelligence,Intelligence,0.625,SciBERT (SciVocab),Clustering
+Animal Drinking Behavior,Animal Mating Behavior,0.52,SciBERT (SciVocab),Clustering
+Animal Drinking Behavior,Animal Licking Behavior,0.56,SciBERT (SciVocab),Clustering
+Drinking Behavior (Animal),Feeding Behavior (Animal),0.625,SciBERT (SciVocab),Clustering
+Drinking Behavior (Animal),Grooming Behavior (Animal),0.6,SciBERT (SciVocab),Clustering
+Drinking Behavior (Animal),Hoarding Behavior (Animal),0.6,SciBERT (SciVocab),Clustering
+Drinking Behavior (Animal),Mating Behavior (Animal),0.65217394,SciBERT (SciVocab),Clustering
+Animal Exploratory Behavior,Animal Migratory Behavior,0.5714286,SciBERT (SciVocab),Clustering
+Animal Exploratory Behavior,Animal Predatory Behavior,0.51724136,SciBERT (SciVocab),Clustering
+Animal Feeding Behavior,Animal Mating Behavior,0.5416667,SciBERT (SciVocab),Clustering
+Animal Feeding Behavior,Animal Licking Behavior,0.52,SciBERT (SciVocab),Clustering
+Feeding Behavior (Animal),Grooming Behavior (Animal),0.625,SciBERT (SciVocab),Clustering
+Feeding Behavior (Animal),Hoarding Behavior (Animal),0.6956522,SciBERT (SciVocab),Clustering
+Feeding Behavior (Animal),Mating Behavior (Animal),0.6818182,SciBERT (SciVocab),Clustering
+Animal Foraging Behavior,Animal Mating Behavior,0.52,SciBERT (SciVocab),Clustering
+Animal Grooming Behavior,Animal Mating Behavior,0.52,SciBERT (SciVocab),Clustering
+Grooming Behavior (Animal),Hoarding Behavior (Animal),0.6,SciBERT (SciVocab),Clustering
+Grooming Behavior (Animal),Mating Behavior (Animal),0.65217394,SciBERT (SciVocab),Clustering
+Hoarding Behavior (Animal),Mating Behavior (Animal),0.65217394,SciBERT (SciVocab),Clustering
+Animal Mate Selection,Mate Selection,0.64705884,SciBERT (SciVocab),Clustering
+Animal Maternal Behavior,Animal Mating Behavior,0.52,SciBERT (SciVocab),Clustering
+Animal Maternal Behavior,Animal Nocturnal Behavior,0.5185185,SciBERT (SciVocab),Clustering
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,SciBERT (SciVocab),Clustering
+Maternal Behavior (Animal),Mating Behavior (Animal),0.52,SciBERT (SciVocab),Clustering
+Maternal Behavior (Animal),Nocturnal Behavior (Animal),0.64,SciBERT (SciVocab),Clustering
+Maternal Behavior (Animal),Maternal Behavior (Human),0.56,SciBERT (SciVocab),Clustering
+Animal Mating Behavior,Animal Licking Behavior,0.5416667,SciBERT (SciVocab),Clustering
+Animal Migratory Behavior,Animal Predatory Behavior,0.5555556,SciBERT (SciVocab),Clustering
+Migratory Behavior (Animal),Predatory Behavior (Animal),0.68,SciBERT (SciVocab),Clustering
+Animal Nocturnal Behavior,Animal Paternal Behavior,0.5185185,SciBERT (SciVocab),Clustering
+Nocturnal Behavior (Animal),Parental Behavior (Animal),0.5185185,SciBERT (SciVocab),Clustering
+Animal Physical Appearance,Physical Appearance,0.72727275,SciBERT (SciVocab),Clustering
+Animal Sex Differences,Animal Strain Differences,0.56,SciBERT (SciVocab),Clustering
+Sex Differences (Animal),Strain Differences (Animal),0.625,SciBERT (SciVocab),Clustering
+Sex Differences (Animal),Sex Differences (Human),0.5217391,SciBERT (SciVocab),Clustering
+Animal Sexual Behavior,Animal Social Behavior,0.5652174,SciBERT (SciVocab),Clustering
+Animal Social Networks,Social Networks,0.6666667,SciBERT (SciVocab),Clustering
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,SciBERT (SciVocab),Clustering
+Anthropologists,Anthropology,0.64285713,SciBERT (SciVocab),Clustering
+Androgen Antagonists,Estrogen Antagonists,0.7,SciBERT (SciVocab),Clustering
+Parasympatholytic Drugs,Parasympathomimetic Drugs,0.61538464,SciBERT (SciVocab),Clustering
+Word Deafness,Deafness,0.6,SciBERT (SciVocab),Clustering
+Arab Cultural Groups,Chinese Cultural Groups,0.5217391,SciBERT (SciVocab),Clustering
+Arab Cultural Groups,Korean Cultural Groups,0.54545456,SciBERT (SciVocab),Clustering
+Arm (Anatomy),Palm (Anatomy),0.54545456,SciBERT (SciVocab),Clustering
+Army Personnel,Navy Personnel,0.5714286,SciBERT (SciVocab),Clustering
+Asian Americans,Mexican Americans,0.6,SciBERT (SciVocab),Clustering
+Assimilation (Cognitive Process),Classification (Cognitive Process),0.6363636,SciBERT (SciVocab),Clustering
+Assimilation (Cognitive Process),Rumination (Cognitive Process),0.61290324,SciBERT (SciVocab),Clustering
+Asthenia,Neurasthenia,0.6,SciBERT (SciVocab),Clustering
+Attitude Measures,Health Attitude Measures,0.7,SciBERT (SciVocab),Clustering
+Beliefs (Nonreligious),Rites (Nonreligious),0.55,SciBERT (SciVocab),Clustering
+Audiometers,Audiometry,0.54545456,SciBERT (SciVocab),Clustering
+Audiovisual Communications Media,Telecommunications Media,0.53125,SciBERT (SciVocab),Clustering
+Auditory Evoked Potentials,Olfactory Evoked Potentials,0.6666667,SciBERT (SciVocab),Clustering
+Auditory Evoked Potentials,Somatosensory Evoked Potentials,0.53125,SciBERT (SciVocab),Clustering
+Auditory Evoked Potentials,Motor Evoked Potentials,0.5769231,SciBERT (SciVocab),Clustering
+Authoritarian Parenting,Authoritative Parenting,0.53846157,SciBERT (SciVocab),Clustering
+Automated Information Coding,Automated Information Retrieval,0.5483871,SciBERT (SciVocab),Clustering
+Automated Information Coding,Automated Information Storage,0.5862069,SciBERT (SciVocab),Clustering
+Automated Information Retrieval,Automated Information Storage,0.5151515,SciBERT (SciVocab),Clustering
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,SciBERT (SciVocab),Clustering
+Autonomic Nervous System Disorders,Central Nervous System Disorders,0.5555556,SciBERT (SciVocab),Clustering
+Back (Anatomy),Neck (Anatomy),0.6363636,SciBERT (SciVocab),Clustering
+Behavioral Disinhibition,Behavioral Inhibition,0.6956522,SciBERT (SciVocab),Clustering
+Biological Psychology,Physiological Psychology,0.75,SciBERT (SciVocab),Clustering
+Biopsychology,Geropsychology,0.64285713,SciBERT (SciVocab),Clustering
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,SciBERT (SciVocab),Clustering
+Beta Rhythm,Delta Rhythm,0.54545456,SciBERT (SciVocab),Clustering
+Beta Rhythm,Theta Rhythm,0.7,SciBERT (SciVocab),Clustering
+Between Subjects Design,Within Subjects Design,0.5416667,SciBERT (SciVocab),Clustering
+Binocular Vision,Monocular Vision,0.73333335,SciBERT (SciVocab),Clustering
+Binomial Distribution,Normal Distribution,0.54545456,SciBERT (SciVocab),Clustering
+Bipolar I Disorder,Bipolar II Disorder,0.8125,SciBERT (SciVocab),Clustering
+Blue Collar Workers,White Collar Workers,0.6315789,SciBERT (SciVocab),Clustering
+Height (Body),Weight (Body),0.7777778,SciBERT (SciVocab),Clustering
+Pygmy Chimpanzees,Chimpanzees,0.64285713,SciBERT (SciVocab),Clustering
+Borderline Personality Disorder,Paranoid Personality Disorder,0.53125,SciBERT (SciVocab),Clustering
+Borderline Personality Disorder,Schizoid Personality Disorder,0.53125,SciBERT (SciVocab),Clustering
+Buddhism,Buddhists,0.625,SciBERT (SciVocab),Clustering
+Organizational Ethics,Organizational Politics,0.52,SciBERT (SciVocab),Clustering
+Calcium Channel,Sodium Channel,0.53333336,SciBERT (SciVocab),Clustering
+Capital Punishment,Punishment,0.53333336,SciBERT (SciVocab),Clustering
+Castration,Castration Anxiety,0.53333336,SciBERT (SciVocab),Clustering
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,SciBERT (SciVocab),Clustering
+Central Nervous System,Peripheral Nervous System,0.56,SciBERT (SciVocab),Clustering
+Telencephalon,Diencephalon,0.61538464,SciBERT (SciVocab),Clustering
+Chemical Brain Stimulation,Deep Brain Stimulation,0.53846157,SciBERT (SciVocab),Clustering
+Chemical Brain Stimulation,Electrical Brain Stimulation,0.64285713,SciBERT (SciVocab),Clustering
+Nonmetallic Elements,Metallic Elements,0.8235294,SciBERT (SciVocab),Clustering
+Child Guidance,Child Guidance Clinics,0.6111111,SciBERT (SciVocab),Clustering
+Child Psychiatric Clinics,Psychiatric Clinics,0.8,SciBERT (SciVocab),Clustering
+Child Psychiatric Clinics,Outpatient Psychiatric Clinics,0.53333336,SciBERT (SciVocab),Clustering
+Childhood Development,Childhood Play Development,0.6666667,SciBERT (SciVocab),Clustering
+Childhood Play Development,Early Childhood Development,0.55172414,SciBERT (SciVocab),Clustering
+Infantile Psychosis,Senile Psychosis,0.5263158,SciBERT (SciVocab),Clustering
+Childrens Manifest Anxiety Scale,Taylor Manifest Anxiety Scale,0.54545456,SciBERT (SciVocab),Clustering
+Chinese Cultural Groups,Japanese Cultural Groups,0.6956522,SciBERT (SciVocab),Clustering
+Chinese Cultural Groups,Vietnamese Cultural Groups,0.5769231,SciBERT (SciVocab),Clustering
+Cholinolytic Drugs,Cholinomimetic Drugs,0.52380955,SciBERT (SciVocab),Clustering
+Cholinesterase,Cholinesterase Inhibitors,0.54545456,SciBERT (SciVocab),Clustering
+Classification (Cognitive Process),Rumination (Cognitive Process),0.57575756,SciBERT (SciVocab),Clustering
+Classroom Behavior,Classroom Behavior Modification,0.5555556,SciBERT (SciVocab),Clustering
+Client Characteristics,Therapist Characteristics,0.53846157,SciBERT (SciVocab),Clustering
+Client Records,Student Records,0.53333336,SciBERT (SciVocab),Clustering
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,SciBERT (SciVocab),Clustering
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Psychodiagnosis),0.61764705,SciBERT (SciVocab),Clustering
+Clinical Psychologists,Social Psychologists,0.5652174,SciBERT (SciVocab),Clustering
+Cognitive Functioning,Neurocognitive Functioning,0.7826087,SciBERT (SciVocab),Clustering
+Undergraduates,Undergraduate Education,0.52380955,SciBERT (SciVocab),Clustering
+Officers (Commissioned),Officers (Noncommissioned),0.6956522,SciBERT (SciVocab),Clustering
+Communication Skills,Communication Skills Training,0.68,SciBERT (SciVocab),Clustering
+Community Mental Health,Community Mental Health Services,0.7037037,SciBERT (SciVocab),Clustering
+Public Welfare Services,Social Welfare Services,0.52,SciBERT (SciVocab),Clustering
+Compassion,Compassion Fatigue,0.53333336,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Identification (Defense Mechanism),0.5588235,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Isolation (Defense Mechanism),0.6551724,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Projection (Defense Mechanism),0.58064514,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Rationalization (Defense Mechanism),0.59375,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Regression (Defense Mechanism),0.53125,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Repression (Defense Mechanism),0.53125,SciBERT (SciVocab),Clustering
+Compensation (Defense Mechanism),Suppression (Defense Mechanism),0.5151515,SciBERT (SciVocab),Clustering
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,SciBERT (SciVocab),Clustering
+CRPS-I,CRPS-II,0.75,SciBERT (SciVocab),Clustering
+Computer Based Training,Computer Training,0.5714286,SciBERT (SciVocab),Clustering
+Computer Programming,Computer Programs,0.7222222,SciBERT (SciVocab),Clustering
+CER (Conditioning),Fading (Conditioning),0.5555556,SciBERT (SciVocab),Clustering
+Conditioned Responses,Unconditioned Responses,0.9,SciBERT (SciVocab),Clustering
+Conditioned Reflex,Unconditioned Reflex,0.88235295,SciBERT (SciVocab),Clustering
+Conditioned Stimulus,Unconditioned Stimulus,0.8947368,SciBERT (SciVocab),Clustering
+Confirmatory Factor Analysis,Exploratory Factor Analysis,0.5714286,SciBERT (SciVocab),Clustering
+Conflict,Role Conflicts,0.54545456,SciBERT (SciVocab),Clustering
+Conformity (Personality),Nonconformity (Personality),0.85714287,SciBERT (SciVocab),Clustering
+Congenitally Handicapped,Aurally Handicapped,0.5416667,SciBERT (SciVocab),Clustering
+Congenitally Handicapped,Visually Handicapped,0.52,SciBERT (SciVocab),Clustering
+Connective Tissue Cells,Connective Tissues,0.7,SciBERT (SciVocab),Clustering
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,SciBERT (SciVocab),Clustering
+Conservatism,Political Conservatism,0.5263158,SciBERT (SciVocab),Clustering
+Green Consumerism,Consumerism,0.64285713,SciBERT (SciVocab),Clustering
+Crisis Intervention,Crisis Intervention Services,0.6818182,SciBERT (SciVocab),Clustering
+Cross Cultural Counseling,Multicultural Counseling,0.64,SciBERT (SciVocab),Clustering
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,SciBERT (SciVocab),Clustering
+Cultural Differences,Racial Differences,0.52380955,SciBERT (SciVocab),Clustering
+Culturally Disadvantaged,Disadvantaged,0.52380955,SciBERT (SciVocab),Clustering
+Culture (Anthropological),Race (Anthropological),0.6086956,SciBERT (SciVocab),Clustering
+Dental Students,Medical Students,0.53333336,SciBERT (SciVocab),Clustering
+Dependency (Personality),Independence (Personality),0.72727275,SciBERT (SciVocab),Clustering
+Dependent Variables,Independent Variables,0.9411765,SciBERT (SciVocab),Clustering
+Dependent Variables,Latent Variables,0.5263158,SciBERT (SciVocab),Clustering
+Depersonalization,Depersonalization/Derealization Disorder,0.5555556,SciBERT (SciVocab),Clustering
+Depersonalization,Depersonalization Disorder,0.65217394,SciBERT (SciVocab),Clustering
+Desipramine,Imipramine,0.54545456,SciBERT (SciVocab),Clustering
+Developed Countries,Developing Countries,0.5714286,SciBERT (SciVocab),Clustering
+Developed Countries,Underdeveloped Countries,0.7619048,SciBERT (SciVocab),Clustering
+Dexamphetamine,Methamphetamine,0.5625,SciBERT (SciVocab),Clustering
+Diastolic Pressure,Systolic Pressure,0.7058824,SciBERT (SciVocab),Clustering
+Dichoptic Stimulation,Dichotic Stimulation,0.75,SciBERT (SciVocab),Clustering
+Differential Reinforcement,Partial Reinforcement,0.6,SciBERT (SciVocab),Clustering
+Web-Based Interventions,Video-Based Interventions,0.6666667,SciBERT (SciVocab),Clustering
+Directed Discussion Method,Nondirected Discussion Method,0.88,SciBERT (SciVocab),Clustering
+Disease Management,Management,0.53333336,SciBERT (SciVocab),Clustering
+Dissocial Disorders,Dissociative Disorders,0.5714286,SciBERT (SciVocab),Clustering
+Divergent Thinking,Convergent Thinking,0.7222222,SciBERT (SciVocab),Clustering
+Deoxyribonucleic Acid,Ribonucleic Acid,0.7222222,SciBERT (SciVocab),Clustering
+Domestic Service Personnel,Service Personnel,0.6363636,SciBERT (SciVocab),Clustering
+Dopamine Agonists,Dopamine Antagonists,0.7222222,SciBERT (SciVocab),Clustering
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,SciBERT (SciVocab),Clustering
+Ear Disorders,Eye Disorders,0.53846157,SciBERT (SciVocab),Clustering
+Eclectic Psychotherapy,Humanistic Psychotherapy,0.53846157,SciBERT (SciVocab),Clustering
+Ecopsychology,Metapsychology,0.53333336,SciBERT (SciVocab),Clustering
+Ecopsychology,Telepsychology,0.53333336,SciBERT (SciVocab),Clustering
+Educational Aspirations,Occupational Aspirations,0.59090906,SciBERT (SciVocab),Clustering
+Educational Aspirations,Vocational Aspirations,0.7368421,SciBERT (SciVocab),Clustering
+School Accreditation,Hospital Accreditation,0.5217391,SciBERT (SciVocab),Clustering
+Educational Program Evaluation,Educational Program Planning,0.516129,SciBERT (SciVocab),Clustering
+Educational Psychology,Graduate Psychology Education,0.51724136,SciBERT (SciVocab),Clustering
+Educational Psychology,Psychology Education,0.71428573,SciBERT (SciVocab),Clustering
+Egocentrism,Ethnocentrism,0.53846157,SciBERT (SciVocab),Clustering
+Photographic Memory,Photographic Art,0.5263158,SciBERT (SciVocab),Clustering
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,SciBERT (SciVocab),Clustering
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,SciBERT (SciVocab),Clustering
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,SciBERT (SciVocab),Clustering
+EOG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Clustering
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,SciBERT (SciVocab),Clustering
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,SciBERT (SciVocab),Clustering
+EKG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Clustering
+Electroencephalography,Air Encephalography,0.5652174,SciBERT (SciVocab),Clustering
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,SciBERT (SciVocab),Clustering
+EEG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Clustering
+EMG (Electrophysiology),GSR (Electrophysiology),0.71428573,SciBERT (SciVocab),Clustering
+Elementary School Students,Elementary Schools,0.71428573,SciBERT (SciVocab),Clustering
+Elementary School Teachers,Elementary Schools,0.6086956,SciBERT (SciVocab),Clustering
+Primary Schools,Primary School Students,0.6315789,SciBERT (SciVocab),Clustering
+Vomit Inducing Drugs,Sleep Inducing Drugs,0.52380955,SciBERT (SciVocab),Clustering
+Emotional Maladjustment,Social Maladjustment,0.5416667,SciBERT (SciVocab),Clustering
+Inferiority (Emotional),Superiority (Emotional),0.71428573,SciBERT (SciVocab),Clustering
+Instability (Emotional),Stability (Emotional),0.8888889,SciBERT (SciVocab),Clustering
+Emotionality (Personality),Rigidity (Personality),0.52380955,SciBERT (SciVocab),Clustering
+Employee Attitudes,Employer Attitudes,0.6666667,SciBERT (SciVocab),Clustering
+Engineering,Engineers,0.6,SciBERT (SciVocab),Clustering
+Epinephrine,Norepinephrine,0.72727275,SciBERT (SciVocab),Clustering
+Adrenaline,Noradrenaline,0.72727275,SciBERT (SciVocab),Clustering
+Ethyl Alcohol,Methyl Alcohol,0.90909094,SciBERT (SciVocab),Clustering
+European Cultural Groups,Korean Cultural Groups,0.65217394,SciBERT (SciVocab),Clustering
+Expectant Fathers,Expectant Mothers,0.5555556,SciBERT (SciVocab),Clustering
+Attrition (Experimental),Replication (Experimental),0.53846157,SciBERT (SciVocab),Clustering
+Explicit Memory,Implicit Memory,0.71428573,SciBERT (SciVocab),Clustering
+External Rewards,Internal Rewards,0.73333335,SciBERT (SciVocab),Clustering
+Extrinsic Rewards,Intrinsic Rewards,0.75,SciBERT (SciVocab),Clustering
+Externalizing Problems,Internalizing Problems,0.8095238,SciBERT (SciVocab),Clustering
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,SciBERT (SciVocab),Clustering
+Extramarital Intercourse,Premarital Intercourse,0.6666667,SciBERT (SciVocab),Clustering
+Extrapyramidal Symptoms,Extrapyramidal System,0.5833333,SciBERT (SciVocab),Clustering
+Extrinsic Motivation,Intrinsic Motivation,0.7894737,SciBERT (SciVocab),Clustering
+Eye (Anatomy),Face (Anatomy),0.54545456,SciBERT (SciVocab),Clustering
+Eye Movements,Rapid Eye Movement Sleep,0.5263158,SciBERT (SciVocab),Clustering
+Father Absence,Mother Absence,0.6923077,SciBERT (SciVocab),Clustering
+Father Child Communication,Mother Child Communication,0.8333333,SciBERT (SciVocab),Clustering
+Father Child Relations,Mother Child Relations,0.8,SciBERT (SciVocab),Clustering
+Female Animals,Male Animals,0.8,SciBERT (SciVocab),Clustering
+Female Attitudes,Male Attitudes,0.84615386,SciBERT (SciVocab),Clustering
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,SciBERT (SciVocab),Clustering
+Female Criminals,Male Criminals,0.84615386,SciBERT (SciVocab),Clustering
+Female Delinquency,Male Delinquency,0.8666667,SciBERT (SciVocab),Clustering
+Female Genitalia,Male Genitalia,0.84615386,SciBERT (SciVocab),Clustering
+Genitalia (Female),Genitalia (Male),0.6,SciBERT (SciVocab),Clustering
+Female Orgasm,Male Orgasm,0.8,SciBERT (SciVocab),Clustering
+Fertility,Infertility,0.7777778,SciBERT (SciVocab),Clustering
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,SciBERT (SciVocab),Clustering
+Fixation (Psychological),Incorporation (Psychological),0.5925926,SciBERT (SciVocab),Clustering
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,SciBERT (SciVocab),Clustering
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,SciBERT (SciVocab),Clustering
+Fluphenazine,Perphenazine,0.53846157,SciBERT (SciVocab),Clustering
+Follicle Stimulating Hormone,Thyroid Stimulating Hormone,0.516129,SciBERT (SciVocab),Clustering
+Forced Choice (Testing Method),Multiple Choice (Testing Method),0.5483871,SciBERT (SciVocab),Clustering
+Prosencephalon,Mesencephalon,0.64285713,SciBERT (SciVocab),Clustering
+Gamma Aminobutyric Acid,Gamma Aminobutyric Acid Antagonists,0.6333333,SciBERT (SciVocab),Clustering
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,SciBERT (SciVocab),Clustering
+GABA Agonists,GABA Antagonists,0.64285713,SciBERT (SciVocab),Clustering
+Gender Dysphoria,Dysphoria,0.53846157,SciBERT (SciVocab),Clustering
+Gender Identity Disorder,Gender Identity,0.6315789,SciBERT (SciVocab),Clustering
+Gender Role Attitudes,Sex Role Attitudes,0.55,SciBERT (SciVocab),Clustering
+General Anesthetics,Local Anesthetics,0.57894737,SciBERT (SciVocab),Clustering
+Generators (Apparatus),Incubators (Apparatus),0.5714286,SciBERT (SciVocab),Clustering
+Generators (Apparatus),Stimulators (Apparatus),0.54545456,SciBERT (SciVocab),Clustering
+Generators (Apparatus),Vibrators (Apparatus),0.6315789,SciBERT (SciVocab),Clustering
+Genetic Transcription,Genetic Translation,0.54545456,SciBERT (SciVocab),Clustering
+Astrocytoma,Astrocytosis,0.5833333,SciBERT (SciVocab),Clustering
+Graduate Education,Undergraduate Education,0.75,SciBERT (SciVocab),Clustering
+Graduate Students,Postgraduate Students,0.7777778,SciBERT (SciVocab),Clustering
+Ground Transportation,Water Transportation,0.5217391,SciBERT (SciVocab),Clustering
+Habilitation,Neurorehabilitation,0.5882353,SciBERT (SciVocab),Clustering
+Habilitation,Telerehabilitation,0.625,SciBERT (SciVocab),Clustering
+Aurally Handicapped,Visually Handicapped,0.65,SciBERT (SciVocab),Clustering
+Auricles (Heart),Ventricles (Heart),0.6,SciBERT (SciVocab),Clustering
+Heart Rate,Rapid Heart Rate,0.5833333,SciBERT (SciVocab),Clustering
+Dizygotic Twins,Monozygotic Twins,0.625,SciBERT (SciVocab),Clustering
+High School Students,High Schools,0.5625,SciBERT (SciVocab),Clustering
+High School Students,Junior High School Students,0.72727275,SciBERT (SciVocab),Clustering
+High School Students,Middle School Students,0.54545456,SciBERT (SciVocab),Clustering
+High School Students,Primary School Students,0.5217391,SciBERT (SciVocab),Clustering
+High School Teachers,Junior High School Teachers,0.72727275,SciBERT (SciVocab),Clustering
+High School Teachers,Middle School Teachers,0.54545456,SciBERT (SciVocab),Clustering
+High Schools,Junior High Schools,0.6,SciBERT (SciVocab),Clustering
+Histochemistry,Immunohistochemistry,0.64705884,SciBERT (SciVocab),Clustering
+Homosexual Liberation Movement,Women's Liberation Movement,0.516129,SciBERT (SciVocab),Clustering
+Gay Liberation Movement,Women's Liberation Movement,0.6666667,SciBERT (SciVocab),Clustering
+LGBTQ (Attitudes Toward),Obesity (Attitudes Toward),0.52,SciBERT (SciVocab),Clustering
+LGBTQ (Attitudes Toward),Sports (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+LGBTQ (Attitudes Toward),Work (Attitudes Toward),0.59090906,SciBERT (SciVocab),Clustering
+Diurnal Variations,Seasonal Variations,0.55,SciBERT (SciVocab),Clustering
+Females (Human),Males (Human),0.8,SciBERT (SciVocab),Clustering
+High Blood Sugar,Low Blood Sugar,0.53333336,SciBERT (SciVocab),Clustering
+Hyperthyroidism,Hyperparathyroidism,0.57894737,SciBERT (SciVocab),Clustering
+Hypnotherapists,Hypnotherapy,0.64285713,SciBERT (SciVocab),Clustering
+Brief Visual Memory,Visual Memory,0.6666667,SciBERT (SciVocab),Clustering
+Identification (Defense Mechanism),Isolation (Defense Mechanism),0.59375,SciBERT (SciVocab),Clustering
+Identification (Defense Mechanism),Projection (Defense Mechanism),0.5294118,SciBERT (SciVocab),Clustering
+Identification (Defense Mechanism),Rationalization (Defense Mechanism),0.54285717,SciBERT (SciVocab),Clustering
+Incubators (Apparatus),Stimulators (Apparatus),0.5217391,SciBERT (SciVocab),Clustering
+Incubators (Apparatus),Vibrators (Apparatus),0.6,SciBERT (SciVocab),Clustering
+Self-Instruction,Self-Instructional Training,0.5652174,SciBERT (SciVocab),Clustering
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,SciBERT (SciVocab),Clustering
+Organizational Psychology,Industrial and Organizational Psychologists,0.53846157,SciBERT (SciVocab),Clustering
+Inferior Colliculus,Superior Colliculus,0.68421054,SciBERT (SciVocab),Clustering
+Interest Inventories,Inventories,0.5294118,SciBERT (SciVocab),Clustering
+Interresponse Time,Response Time,0.6666667,SciBERT (SciVocab),Clustering
+Invertebrates,Vertebrates,0.8181818,SciBERT (SciVocab),Clustering
+Isolation (Defense Mechanism),Projection (Defense Mechanism),0.62068963,SciBERT (SciVocab),Clustering
+Isolation (Defense Mechanism),Rationalization (Defense Mechanism),0.6333333,SciBERT (SciVocab),Clustering
+Isolation (Defense Mechanism),Regression (Defense Mechanism),0.56666666,SciBERT (SciVocab),Clustering
+Isolation (Defense Mechanism),Repression (Defense Mechanism),0.56666666,SciBERT (SciVocab),Clustering
+Isolation (Defense Mechanism),Suppression (Defense Mechanism),0.5483871,SciBERT (SciVocab),Clustering
+Japanese Cultural Groups,Vietnamese Cultural Groups,0.5555556,SciBERT (SciVocab),Clustering
+Junior High School Students,Junior High Schools,0.6818182,SciBERT (SciVocab),Clustering
+Junior High School Teachers,Junior High Schools,0.6086956,SciBERT (SciVocab),Clustering
+Laser Irradiation,Irradiation,0.64285713,SciBERT (SciVocab),Clustering
+Law Enforcement,Law Enforcement Personnel,0.5714286,SciBERT (SciVocab),Clustering
+Left Hemisphere,Right Hemisphere,0.5625,SciBERT (SciVocab),Clustering
+Female Homosexuality,Male Homosexuality,0.88235295,SciBERT (SciVocab),Clustering
+Gender Questioning,Questioning,0.6,SciBERT (SciVocab),Clustering
+Linear Regression,Nonlinear Regression,0.8235294,SciBERT (SciVocab),Clustering
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,SciBERT (SciVocab),Clustering
+Literature,Literature Review,0.5714286,SciBERT (SciVocab),Clustering
+Long-term Potentiation,Short Term Potentiation,0.6086956,SciBERT (SciVocab),Clustering
+Long Term Potentiation,Short Term Potentiation,0.6086956,SciBERT (SciVocab),Clustering
+Lower Income Level,Upper Income Level,0.64705884,SciBERT (SciVocab),Clustering
+Magnetoencephalography,Pneumoencephalography,0.56,SciBERT (SciVocab),Clustering
+Magnetoencephalography,Rheoencephalography,0.6086956,SciBERT (SciVocab),Clustering
+Melancholia,Melancholy,0.7,SciBERT (SciVocab),Clustering
+Masochism,Sexual Masochism,0.53846157,SciBERT (SciVocab),Clustering
+Materialism (Philosophy),Realism (Philosophy),0.61904764,SciBERT (SciVocab),Clustering
+Matriarchy,Patriarchy,0.7777778,SciBERT (SciVocab),Clustering
+Clinical Judgment (Medical Diagnosis),Clinical Judgment (Psychodiagnosis),0.5833333,SciBERT (SciVocab),Clustering
+Mental Health Personnel,Mental Health Personnel Supply,0.76,SciBERT (SciVocab),Clustering
+Mental Health Services,Preventive Mental Health Services,0.6666667,SciBERT (SciVocab),Clustering
+Mental Illness (Attitudes Toward),Physical Illness (Attitudes Toward),0.6875,SciBERT (SciVocab),Clustering
+Mesencephalon,Rhinencephalon,0.53333336,SciBERT (SciVocab),Clustering
+Mesoridazine,Thioridazine,0.53846157,SciBERT (SciVocab),Clustering
+Middle Level Managers,Top Level Managers,0.55,SciBERT (SciVocab),Clustering
+Minor Tranquilizers,Major Tranquilizers,0.68421054,SciBERT (SciVocab),Clustering
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,SciBERT (SciVocab),Clustering
+Mortality Rate,Mortality Risk,0.5714286,SciBERT (SciVocab),Clustering
+Motor Processes,Psychomotor Processes,0.6666667,SciBERT (SciVocab),Clustering
+Motor Processes,Sensorimotor Processes,0.6315789,SciBERT (SciVocab),Clustering
+Munchausen Syndrome,Munchausen Syndrome by Proxy,0.6956522,SciBERT (SciVocab),Clustering
+Muscle Relaxation,Progressive Muscle Relaxation,0.56,SciBERT (SciVocab),Clustering
+Atrophy (Muscular),Dystrophy (Muscular),0.75,SciBERT (SciVocab),Clustering
+Myasthenia,Myasthenia Gravis,0.5714286,SciBERT (SciVocab),Clustering
+Narcotic Agonists,Narcotic Antagonists,0.7222222,SciBERT (SciVocab),Clustering
+Opiate Agonists,Opiate Antagonists,0.6875,SciBERT (SciVocab),Clustering
+Natural Language,Natural Language Processing,0.5652174,SciBERT (SciVocab),Clustering
+Negative Emotions,Positive Emotions,0.5555556,SciBERT (SciVocab),Clustering
+Negative Reinforcement,Positive Reinforcement,0.65217394,SciBERT (SciVocab),Clustering
+Negative Transfer,Positive Transfer,0.5555556,SciBERT (SciVocab),Clustering
+Neonatal Development,Social Development,0.52380955,SciBERT (SciVocab),Clustering
+Neonatal Period,Perinatal Period,0.64285713,SciBERT (SciVocab),Clustering
+Neonatal Period,Postnatal Period,0.5625,SciBERT (SciVocab),Clustering
+Neurological Disorders,Functional Neurological Disorder,0.62068963,SciBERT (SciVocab),Clustering
+Neurodegeneration,Neurodegenerative Diseases,0.52,SciBERT (SciVocab),Clustering
+Neuroimmunology,Psychoneuroimmunology,0.68421054,SciBERT (SciVocab),Clustering
+Neurolinguistics,Psycholinguistics,0.5263158,SciBERT (SciVocab),Clustering
+Neurorehabilitation,Telerehabilitation,0.5714286,SciBERT (SciVocab),Clustering
+Nicotinic Acid Amide,Nicotinic Acid,0.6666667,SciBERT (SciVocab),Clustering
+Nonparametric Statistical Tests,Parametric Statistical Tests,0.8888889,SciBERT (SciVocab),Clustering
+Nonprescription Drugs,Prescription Drugs,0.8333333,SciBERT (SciVocab),Clustering
+Nonprojective Personality Measures,Projective Personality Measures,0.9,SciBERT (SciVocab),Clustering
+Edwards Social Desirability Scale,Social Desirability,0.5714286,SciBERT (SciVocab),Clustering
+Nonreversal Shift Learning,Reversal Shift Learning,0.8636364,SciBERT (SciVocab),Clustering
+Nonsubstance Related Addiction Measures,Substance Use and Addiction Measures,0.5609756,SciBERT (SciVocab),Clustering
+Nonverbal Ability,Verbal Ability,0.78571427,SciBERT (SciVocab),Clustering
+Nonverbal Communication,Verbal Communication,0.85,SciBERT (SciVocab),Clustering
+Nonverbal Learning,Verbal Learning,0.8,SciBERT (SciVocab),Clustering
+Nonverbal Meaning,Verbal Meaning,0.78571427,SciBERT (SciVocab),Clustering
+NREM Sleep,REM Sleep,0.85714287,SciBERT (SciVocab),Clustering
+Nonrapid Eye Movement Sleep,Rapid Eye Movement,0.6363636,SciBERT (SciVocab),Clustering
+Nonrapid Eye Movement Sleep,Rapid Eye Movement Sleep,0.8636364,SciBERT (SciVocab),Clustering
+Nursery School Students,Nursery Schools,0.6315789,SciBERT (SciVocab),Clustering
+Obesity (Attitudes Toward),Work (Attitudes Toward),0.5416667,SciBERT (SciVocab),Clustering
+Objectivity,Subjectivity,0.72727275,SciBERT (SciVocab),Clustering
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,SciBERT (SciVocab),Clustering
+Obstetrical Complications,Surgical Complications,0.56,SciBERT (SciVocab),Clustering
+Occupational Success,Occupational Success Prediction,0.68,SciBERT (SciVocab),Clustering
+Occupational Therapists,Occupational Therapy,0.7619048,SciBERT (SciVocab),Clustering
+Odor Discrimination,Spatial Discrimination,0.54545456,SciBERT (SciVocab),Clustering
+Odor Discrimination,Tactual Discrimination,0.5217391,SciBERT (SciVocab),Clustering
+Olfactory Evoked Potentials,Somatosensory Evoked Potentials,0.5151515,SciBERT (SciVocab),Clustering
+Olfactory Evoked Potentials,Motor Evoked Potentials,0.5555556,SciBERT (SciVocab),Clustering
+Optometrists,Optometry,0.54545456,SciBERT (SciVocab),Clustering
+Organizational Change,Organizational Climate,0.5416667,SciBERT (SciVocab),Clustering
+Organizational Change,Organizational Culture,0.5416667,SciBERT (SciVocab),Clustering
+Change (Organizational),Climate (Organizational),0.5416667,SciBERT (SciVocab),Clustering
+Organizational Culture,Organizational Structure,0.53846157,SciBERT (SciVocab),Clustering
+Organizational Politics,Organizational Policy Making,0.5714286,SciBERT (SciVocab),Clustering
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,SciBERT (SciVocab),Clustering
+Paranoid Personality Disorder,Schizoid Personality Disorder,0.6666667,SciBERT (SciVocab),Clustering
+Paraplegia,Tetraplegia,0.54545456,SciBERT (SciVocab),Clustering
+Parasympathetic Nervous System,Sympathetic Nervous System,0.84615386,SciBERT (SciVocab),Clustering
+Parathyroid Disorders,Thyroid Disorders,0.7777778,SciBERT (SciVocab),Clustering
+Perceptual Measures,Perceptual Motor Measures,0.6818182,SciBERT (SciVocab),Clustering
+Performance Tests,Test Performance,0.6875,SciBERT (SciVocab),Clustering
+Perinatal Period,Postnatal Period,0.6,SciBERT (SciVocab),Clustering
+Pharmacoeconomics,Pharmacogenomics,0.5263158,SciBERT (SciVocab),Clustering
+Photopic Stimulation,Scotopic Stimulation,0.7894737,SciBERT (SciVocab),Clustering
+Physical Disabilities (Attitudes Toward),Sensory Disabilities (Attitudes Toward),0.625,SciBERT (SciVocab),Clustering
+Physical Handicaps (Attitudes Toward),Physical Illness (Attitudes Toward),0.5405405,SciBERT (SciVocab),Clustering
+Physical Handicaps (Attitudes Toward),Sensory Handicaps (Attitudes Toward),0.6111111,SciBERT (SciVocab),Clustering
+Physical Health,Physical Health Assessment,0.54545456,SciBERT (SciVocab),Clustering
+Place Disorientation,Time Disorientation,0.65,SciBERT (SciVocab),Clustering
+Disorientation (Place),Disorientation (Time),0.5714286,SciBERT (SciVocab),Clustering
+Pneumoencephalography,Rheoencephalography,0.6363636,SciBERT (SciVocab),Clustering
+Elections (Political),Revolutions (Political),0.54545456,SciBERT (SciVocab),Clustering
+Liberalism (Political),Radicalism (Political),0.6,SciBERT (SciVocab),Clustering
+Posttraumatic Stress,Posttraumatic Stress Disorder,0.68,SciBERT (SciVocab),Clustering
+Dementia (Presenile),Dementia (Senile),0.5882353,SciBERT (SciVocab),Clustering
+Early Onset Dementia,Late Onset Dementia,0.55,SciBERT (SciVocab),Clustering
+Primary Reinforcement,Secondary Reinforcement,0.5833333,SciBERT (SciVocab),Clustering
+Projection (Defense Mechanism),Rationalization (Defense Mechanism),0.5625,SciBERT (SciVocab),Clustering
+Projection (Defense Mechanism),Regression (Defense Mechanism),0.5483871,SciBERT (SciVocab),Clustering
+Projection (Defense Mechanism),Repression (Defense Mechanism),0.5483871,SciBERT (SciVocab),Clustering
+Projection (Defense Mechanism),Suppression (Defense Mechanism),0.53125,SciBERT (SciVocab),Clustering
+Projective Techniques,Projective Testing Technique,0.68,SciBERT (SciVocab),Clustering
+Proprioception,Proprioceptors,0.6,SciBERT (SciVocab),Clustering
+Prospective Memory,Retrospective Memory,0.7777778,SciBERT (SciVocab),Clustering
+Prospective Studies,Retrospective Studies,0.7894737,SciBERT (SciVocab),Clustering
+Protein Deficiency Disorders,Vitamin Deficiency Disorders,0.6551724,SciBERT (SciVocab),Clustering
+Protestantism,Protestants,0.6666667,SciBERT (SciVocab),Clustering
+Psychiatric Hospital Programs,Psychiatric Hospital Staff,0.56666666,SciBERT (SciVocab),Clustering
+Psychiatric Hospital Programs,Psychiatric Hospitals,0.65384614,SciBERT (SciVocab),Clustering
+Psychiatric Hospital Programs,Hospital Psychiatric Units,0.516129,SciBERT (SciVocab),Clustering
+Psychiatric Hospital Staff,Psychiatric Hospitals,0.8181818,SciBERT (SciVocab),Clustering
+Psychiatric Hospital Staff,Hospital Psychiatric Units,0.51724136,SciBERT (SciVocab),Clustering
+Psychoanalytic Therapy,Psychoanalytic Theory,0.6818182,SciBERT (SciVocab),Clustering
+Psychological Assessment,Psychosocial Assessment,0.5185185,SciBERT (SciVocab),Clustering
+Psychologist Attitudes,Psychotherapist Attitudes,0.5185185,SciBERT (SciVocab),Clustering
+Psychology of Men,Psychology of Women,0.64705884,SciBERT (SciVocab),Clustering
+Psychophysics,Psychophysiology,0.5625,SciBERT (SciVocab),Clustering
+Psychophysiology,Systemic Psychophysiology,0.6363636,SciBERT (SciVocab),Clustering
+Resistance (Psychotherapeutic),Transference (Psychotherapeutic),0.5294118,SciBERT (SciVocab),Clustering
+Psychotherapists,Psychotherapist Trainees,0.59090906,SciBERT (SciVocab),Clustering
+Public Transportation,Water Transportation,0.5217391,SciBERT (SciVocab),Clustering
+Qualitative Research,Quantitative Research,0.6666667,SciBERT (SciVocab),Clustering
+Quality of Life,Quality of Life Measures,0.57894737,SciBERT (SciVocab),Clustering
+Race (Anthropological),Subculture (Anthropological),0.53846157,SciBERT (SciVocab),Clustering
+Ethnic Discrimination,Sex Discrimination,0.5714286,SciBERT (SciVocab),Clustering
+Racial Discrimination,Sex Discrimination,0.5714286,SciBERT (SciVocab),Clustering
+Racial Differences,Regional Differences,0.52380955,SciBERT (SciVocab),Clustering
+Rapid Eye Movement,Rapid Eye Movement Sleep,0.7368421,SciBERT (SciVocab),Clustering
+Rationalization (Defense Mechanism),Regression (Defense Mechanism),0.5151515,SciBERT (SciVocab),Clustering
+Rationalization (Defense Mechanism),Repression (Defense Mechanism),0.5151515,SciBERT (SciVocab),Clustering
+Raven Coloured Progressive Matrices,Raven Progressive Matrices,0.625,SciBERT (SciVocab),Clustering
+Response Lag,Response Latency,0.5714286,SciBERT (SciVocab),Clustering
+Realism (Philosophy),Stoicism (Philosophy),0.55,SciBERT (SciVocab),Clustering
+Regression (Defense Mechanism),Repression (Defense Mechanism),0.7777778,SciBERT (SciVocab),Clustering
+Regression (Defense Mechanism),Suppression (Defense Mechanism),0.75,SciBERT (SciVocab),Clustering
+Rehabilitation,Rehabilitation Education,0.6666667,SciBERT (SciVocab),Clustering
+Partial Reinforcement,Verbal Reinforcement,0.59090906,SciBERT (SciVocab),Clustering
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,SciBERT (SciVocab),Clustering
+Hardiness,Tardiness,0.75,SciBERT (SciVocab),Clustering
+Frequency (Response),Latency (Response),0.5555556,SciBERT (SciVocab),Clustering
+Same Sex Education,Sex Education,0.71428573,SciBERT (SciVocab),Clustering
+Single Sex Education,Sex Education,0.625,SciBERT (SciVocab),Clustering
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,SciBERT (SciVocab),Clustering
+Seminarians,Seminaries,0.54545456,SciBERT (SciVocab),Clustering
+Adaptation (Sensory),Adaptation (Social),0.5263158,SciBERT (SciVocab),Clustering
+Serial Learning,Spatial Learning,0.5625,SciBERT (SciVocab),Clustering
+Serotonin Agonists,Serotonin Antagonists,0.7222222,SciBERT (SciVocab),Clustering
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,SciBERT (SciVocab),Clustering
+Dual Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.55172414,SciBERT (SciVocab),Clustering
+Service Personnel,Technical Service Personnel,0.6086956,SciBERT (SciVocab),Clustering
+Sex Recognition,Word Recognition,0.5625,SciBERT (SciVocab),Clustering
+Sex Role Stereotyping,Stereotyping,0.5882353,SciBERT (SciVocab),Clustering
+Sexual Masochism Disorder,Sexual Sadism Disorder,0.52,SciBERT (SciVocab),Clustering
+Social Emotional Learning,Social Learning,0.5714286,SciBERT (SciVocab),Clustering
+Social Competence,Social Emotional Competence,0.6086956,SciBERT (SciVocab),Clustering
+Somatization,Somatization Disorder,0.5294118,SciBERT (SciVocab),Clustering
+Motor Evoked Potentials,Visual Evoked Potentials,0.56,SciBERT (SciVocab),Clustering
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,SciBERT (SciVocab),Clustering
+Spatial Discrimination,Tactual Discrimination,0.6086956,SciBERT (SciVocab),Clustering
+Special Education Teachers,Vocational Education Teachers,0.65384614,SciBERT (SciVocab),Clustering
+Speech Therapists,Speech Therapy,0.6666667,SciBERT (SciVocab),Clustering
+Sports (Attitudes Toward),Work (Attitudes Toward),0.5652174,SciBERT (SciVocab),Clustering
+Norms (Statistical),Tests (Statistical),0.5555556,SciBERT (SciVocab),Clustering
+Statistical Tables,Statistical Variables,0.5714286,SciBERT (SciVocab),Clustering
+Stereotyping,Stereotypy,0.6363636,SciBERT (SciVocab),Clustering
+Stimulators (Apparatus),Vibrators (Apparatus),0.5714286,SciBERT (SciVocab),Clustering
+Stimulus Offset,Stimulus Onset,0.53333336,SciBERT (SciVocab),Clustering
+Rehabilitation (Drug),Rehabilitation (Vocational),0.5217391,SciBERT (SciVocab),Clustering
+Suburban Environments,Urban Environments,0.8333333,SciBERT (SciVocab),Clustering
+Sympatholytic Drugs,Sympathomimetic Drugs,0.54545456,SciBERT (SciVocab),Clustering
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,SciBERT (SciVocab),Clustering
+Remote Work,Remote Workers,0.72727275,SciBERT (SciVocab),Clustering
+Telework,Teleworkers,0.6666667,SciBERT (SciVocab),Clustering
+Transactional Leadership,Transformational Leadership,0.60714287,SciBERT (SciVocab),Clustering
+Type A Personality,Type B Personality,0.64705884,SciBERT (SciVocab),Clustering
+Type I Errors,Type II Errors,0.72727275,SciBERT (SciVocab),Clustering
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,SciBERT (SciVocab),Clustering
+Upward Bound,Outward Bound,0.5833333,SciBERT (SciVocab),Clustering
+Variable Interval Reinforcement,Variable Ratio Reinforcement,0.5151515,SciBERT (SciVocab),Clustering
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,SciBERT (SciVocab),Clustering
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,SciBERT (SciVocab),Clustering

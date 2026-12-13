@@ -1,3 +1,521 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fc8ded0624c10ddbd97437d3fe4ad32f71e7a9a4beb2e80fc298b362cf2ffe75
-size 41900
+term1,term2,jaccard,model,technique
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,MPNet-Personality,Clustering
+Endocannabinoid System,Cannabinoids,0.5263158,MPNet-Personality,Clustering
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,MPNet-Personality,Clustering
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,MPNet-Personality,Clustering
+Psychoeducational Assessment,Psychoeducation,0.52,MPNet-Personality,Clustering
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,MPNet-Personality,Clustering
+North African Cultural Groups,African Cultural Groups,0.7916667,MPNet-Personality,Clustering
+North African Cultural Groups,South African Cultural Groups,0.7777778,MPNet-Personality,Clustering
+Illness Anxiety Disorder,Anxiety Disorders,0.61904764,MPNet-Personality,Clustering
+Female Employees,Male Employees,0.84615386,MPNet-Personality,Clustering
+Dihydroxyphenylalanine,Phenylalanine,0.55,MPNet-Personality,Clustering
+DOPA,DOPAC,0.6666667,MPNet-Personality,Clustering
+Experimental Psychologists,Experimental Psychology,0.7916667,MPNet-Personality,Clustering
+Middle Socioeconomic Status,Middle Socioeconomic Status Attitudes,0.71875,MPNet-Personality,Clustering
+Middle Socioeconomic Status,Upper Socioeconomic Status,0.60714287,MPNet-Personality,Clustering
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,MPNet-Personality,Clustering
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,MPNet-Personality,Clustering
+Upper Socioeconomic Status,Upper Socioeconomic Status Attitudes,0.7096774,MPNet-Personality,Clustering
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,MPNet-Personality,Clustering
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,MPNet-Personality,Clustering
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,MPNet-Personality,Clustering
+Rapid Eye Movement Sleep Behavior Disorder,Nonrapid Eye Movement Sleep,0.5135135,MPNet-Personality,Clustering
+Rapid Eye Movement Sleep Behavior Disorder,Rapid Eye Movement Sleep,0.5588235,MPNet-Personality,Clustering
+Reproductive Health Care,Reproductive Health,0.8,MPNet-Personality,Clustering
+Adolescent Mental Health,Adolescent Health,0.5714286,MPNet-Personality,Clustering
+Computer Linguistics,Linguistics,0.5294118,MPNet-Personality,Clustering
+Generative AI,Generativity,0.53846157,MPNet-Personality,Clustering
+Long Short-Term Memory Networks,Short Term Memory,0.52,MPNet-Personality,Clustering
+Conversation Analysis,Conversation,0.5555556,MPNet-Personality,Clustering
+Deep Breathing,Breathing,0.6363636,MPNet-Personality,Clustering
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,MPNet-Personality,Clustering
+South American Cultural Groups,Central American Cultural Groups,0.6451613,MPNet-Personality,Clustering
+Central Asian Cultural Groups,Korean Cultural Groups,0.5185185,MPNet-Personality,Clustering
+Central Asian Cultural Groups,South Asian Cultural Groups,0.60714287,MPNet-Personality,Clustering
+Central Asian Cultural Groups,Southeast Asian Cultural Groups,0.53125,MPNet-Personality,Clustering
+Central Asian Cultural Groups,South East Asian Cultural Groups,0.53125,MPNet-Personality,Clustering
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,MPNet-Personality,Clustering
+Peripartum Period,Antepartum Period,0.625,MPNet-Personality,Clustering
+Autism Spectrum Disorders (Attitudes Toward),Autism Spectrum Disorders,0.5833333,MPNet-Personality,Clustering
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,MPNet-Personality,Clustering
+Type 1 Diabetes,Type II Diabetes,0.53333336,MPNet-Personality,Clustering
+Human Resource Personnel,Human Resources,0.52380955,MPNet-Personality,Clustering
+Emergency Medicine Physicians,Emergency Medicine,0.625,MPNet-Personality,Clustering
+Anesthesiologists,Anesthesiology,0.6875,MPNet-Personality,Clustering
+Radiologists,Radiology,0.54545456,MPNet-Personality,Clustering
+Cardiologists,Cardiology,0.5833333,MPNet-Personality,Clustering
+Cognitive Psychologists,Cognitive Psychology,0.7619048,MPNet-Personality,Clustering
+Nutritionists,Nutrition,0.6363636,MPNet-Personality,Clustering
+Forensic Psychologists,Forensic Psychology,0.75,MPNet-Personality,Clustering
+Health Psychologists,Health Psychology,0.7222222,MPNet-Personality,Clustering
+Epidemiologists,Epidemiology,0.64285713,MPNet-Personality,Clustering
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,MPNet-Personality,Clustering
+Developmental Psychologists,Developmental Psychology,0.8,MPNet-Personality,Clustering
+Flexibility (Personality),Adaptability (Personality),0.5416667,MPNet-Personality,Clustering
+Gender Diversity,Gender Diverse,0.71428573,MPNet-Personality,Clustering
+Mindfulness Measures,Mindfulness,0.5294118,MPNet-Personality,Clustering
+Social Media Use,Social Media,0.75,MPNet-Personality,Clustering
+Hospitality Industry Personnel,Hospitality Industry,0.65384614,MPNet-Personality,Clustering
+Mental Health Care Access,Mental Health Care Policy,0.53846157,MPNet-Personality,Clustering
+Transfer Learning (Machine Learning),Transfer (Learning),0.6086956,MPNet-Personality,Clustering
+Data Privacy,Privacy,0.5555556,MPNet-Personality,Clustering
+Social Emotional Development,Emotional Development,0.75,MPNet-Personality,Clustering
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,MPNet-Personality,Clustering
+Cognitive Reappraisal,Cognitive Appraisal,0.7894737,MPNet-Personality,Clustering
+Self-Determination Theory,Self-Determination,0.71428573,MPNet-Personality,Clustering
+Personal Growth,Personal Growth Techniques,0.54545456,MPNet-Personality,Clustering
+Type C Personality,Type D Personality,0.64705884,MPNet-Personality,Clustering
+Type C Personality,Type A Personality,0.64705884,MPNet-Personality,Clustering
+Type C Personality,Type B Personality,0.64705884,MPNet-Personality,Clustering
+Type D Personality,Type A Personality,0.64705884,MPNet-Personality,Clustering
+Type D Personality,Type B Personality,0.64705884,MPNet-Personality,Clustering
+Collective Efficacy Beliefs,Collective Efficacy Theory,0.55172414,MPNet-Personality,Clustering
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,MPNet-Personality,Clustering
+Addiction Treatment Medications,Addiction Treatment,0.6956522,MPNet-Personality,Clustering
+Tobacco Use Disorder Medications,Tobacco Use Disorder,0.61538464,MPNet-Personality,Clustering
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,MPNet-Personality,Clustering
+Test Sensitivity To Change,Test Sensitivity,0.61904764,MPNet-Personality,Clustering
+Internal Validity,External Validity,0.75,MPNet-Personality,Clustering
+Discriminative Validity,Discriminant Validity,0.5833333,MPNet-Personality,Clustering
+Patient Care,Patient Care Planning,0.5294118,MPNet-Personality,Clustering
+Economically Disadvantaged,Socially Disadvantaged,0.5555556,MPNet-Personality,Clustering
+Economically Disadvantaged,Culturally Disadvantaged,0.51724136,MPNet-Personality,Clustering
+Socially Disadvantaged,Culturally Disadvantaged,0.6,MPNet-Personality,Clustering
+Socially Disadvantaged,Disadvantaged,0.57894737,MPNet-Personality,Clustering
+Applied Behavior Analysis,Behavior Analysis,0.6666667,MPNet-Personality,Clustering
+Behavioral Health Services,Behavioral Health,0.6363636,MPNet-Personality,Clustering
+Persuasion,Persuasion Therapy,0.53333336,MPNet-Personality,Clustering
+Social Functioning,Socioemotional Functioning,0.5652174,MPNet-Personality,Clustering
+Digital Health Resources,Digital Health,0.55,MPNet-Personality,Clustering
+Racial Justice,Social Justice,0.6923077,MPNet-Personality,Clustering
+Talent,Talented,0.6666667,MPNet-Personality,Clustering
+Scholastic Aptitude,Preliminary Scholastic Aptitude Test,0.516129,MPNet-Personality,Clustering
+Scholastic Aptitude,Scholastic Aptitude Test,0.8,MPNet-Personality,Clustering
+Accommodation (Cognitive Process),Assimilation (Cognitive Process),0.5588235,MPNet-Personality,Clustering
+Acetylcholine,Acetylcholinesterase,0.6111111,MPNet-Personality,Clustering
+Achievement,Need Achievement,0.6923077,MPNet-Personality,Clustering
+Acoustics,Acoustic Stimuli,0.5833333,MPNet-Personality,Clustering
+Active Listening,Listening,0.53846157,MPNet-Personality,Clustering
+Brief Reactive Psychosis,Reactive Psychosis,0.75,MPNet-Personality,Clustering
+Acute Stress Disorder,Acute Stress,0.5294118,MPNet-Personality,Clustering
+Adaptive Behavior,Adaptive Behavior Measures,0.6363636,MPNet-Personality,Clustering
+Adrenal Gland Secretion,Adrenal Glands,0.57894737,MPNet-Personality,Clustering
+Adrenergic Drugs,Antiadrenergic Drugs,0.7647059,MPNet-Personality,Clustering
+Afferent Pathways,Efferent Pathways,0.8666667,MPNet-Personality,Clustering
+African Cultural Groups,Arab Cultural Groups,0.5217391,MPNet-Personality,Clustering
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,MPNet-Personality,Clustering
+Aircraft,Aircraft Crew,0.6,MPNet-Personality,Clustering
+Alcohol Intoxication,Intoxication,0.5882353,MPNet-Personality,Clustering
+Intoxication (Alcohol),Intoxication,0.5882353,MPNet-Personality,Clustering
+Alcoholic Beverages,Beverages (Nonalcoholic),0.6666667,MPNet-Personality,Clustering
+Beverages (Alcoholic),Beverages (Nonalcoholic),0.6666667,MPNet-Personality,Clustering
+Ambiguity (Non-Stimulus),Stimulus Ambiguity,0.65,MPNet-Personality,Clustering
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,MPNet-Personality,Clustering
+Amine Oxidase Inhibitors,Monoamine Oxidase Inhibitors,0.8333333,MPNet-Personality,Clustering
+Amitriptyline,Nortriptyline,0.5714286,MPNet-Personality,Clustering
+Antagonists (CNS Depressant Drugs),CNS Depressant Drugs,0.61538464,MPNet-Personality,Clustering
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,MPNet-Personality,Clustering
+Analysis,Self-Analysis,0.6,MPNet-Personality,Clustering
+Androgens,Antiandrogens,0.6363636,MPNet-Personality,Clustering
+Copulation (Animal),Copulation,0.5714286,MPNet-Personality,Clustering
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,MPNet-Personality,Clustering
+Anthropologists,Anthropology,0.64285713,MPNet-Personality,Clustering
+Androgen Antagonists,Estrogen Antagonists,0.7,MPNet-Personality,Clustering
+Antiestrogens,Estrogens,0.6363636,MPNet-Personality,Clustering
+Antisocial Behavior,Antisocial Behavior Measures,0.6666667,MPNet-Personality,Clustering
+Psychopath,Psychopathy,0.8888889,MPNet-Personality,Clustering
+Parasympatholytic Drugs,Parasympathomimetic Drugs,0.61538464,MPNet-Personality,Clustering
+Parasympatholytic Drugs,Sympatholytic Drugs,0.8,MPNet-Personality,Clustering
+Architects,Architecture,0.6363636,MPNet-Personality,Clustering
+Artificial Neural Networks,Neural Networks,0.6,MPNet-Personality,Clustering
+Assertive Community Treatment,Community Treatment Order,0.53333336,MPNet-Personality,Clustering
+Assertiveness,Assertiveness Training,0.57894737,MPNet-Personality,Clustering
+Opinion Questionnaires,Questionnaires,0.6666667,MPNet-Personality,Clustering
+Auditory Evoked Potentials,Somatosensory Evoked Potentials,0.53125,MPNet-Personality,Clustering
+Auditory Evoked Potentials,Motor Evoked Potentials,0.5769231,MPNet-Personality,Clustering
+Automated Information Storage,Human Information Storage,0.55172414,MPNet-Personality,Clustering
+Automated Information Storage,Information Storage (Human),0.55172414,MPNet-Personality,Clustering
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,MPNet-Personality,Clustering
+Automation,Automatism,0.6,MPNet-Personality,Clustering
+Autonomic Nervous System,Autonomic Nervous System Disorders,0.6896552,MPNet-Personality,Clustering
+Behavioral Inhibition,Behavioral Inhibition System,0.75,MPNet-Personality,Clustering
+Behavioral Inhibition,Neural Inhibition,0.52380955,MPNet-Personality,Clustering
+Biological Psychology,Physiological Psychology,0.75,MPNet-Personality,Clustering
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,MPNet-Personality,Clustering
+Between Subjects Design,Within Subjects Design,0.5416667,MPNet-Personality,Clustering
+Binge Eating Disorder,Purging (Eating Disorders),0.59090906,MPNet-Personality,Clustering
+Binocular Vision,Monocular Vision,0.73333335,MPNet-Personality,Clustering
+Bioinformatics,Neuroinformatics,0.625,MPNet-Personality,Clustering
+Bipolar I Disorder,Bipolar II Disorder,0.8125,MPNet-Personality,Clustering
+Birth Control,Birth Control Attitudes,0.5263158,MPNet-Personality,Clustering
+Bisexuality,Homosexuality,0.53846157,MPNet-Personality,Clustering
+Blood Pressure,Blood Pressure Disorders,0.55,MPNet-Personality,Clustering
+Blood Pressure,High Blood Pressure,0.73333335,MPNet-Personality,Clustering
+Blood Sugar,High Blood Sugar,0.6666667,MPNet-Personality,Clustering
+Blood Sugar,Low Blood Sugar,0.72727275,MPNet-Personality,Clustering
+Blue Collar Workers,White Collar Workers,0.6315789,MPNet-Personality,Clustering
+Pygmy Chimpanzees,Chimpanzees,0.64285713,MPNet-Personality,Clustering
+Buddhism,Buddhists,0.625,MPNet-Personality,Clustering
+Calcium Channel,Calcium Channel Blockers,0.6,MPNet-Personality,Clustering
+Carbon Monoxide,Carbon Monoxide Poisoning,0.5714286,MPNet-Personality,Clustering
+Castration,Castration Anxiety,0.53333336,MPNet-Personality,Clustering
+Cat Learning,Rat Learning,0.8,MPNet-Personality,Clustering
+Catabolism,Catabolites,0.54545456,MPNet-Personality,Clustering
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,MPNet-Personality,Clustering
+Telencephalon,Mesencephalon,0.5714286,MPNet-Personality,Clustering
+Nonmetallic Elements,Metallic Elements,0.8235294,MPNet-Personality,Clustering
+Child Guidance,Child Guidance Clinics,0.6111111,MPNet-Personality,Clustering
+Child Psychiatric Clinics,Psychiatric Clinics,0.8,MPNet-Personality,Clustering
+Child Psychiatric Clinics,Outpatient Psychiatric Clinics,0.53333336,MPNet-Personality,Clustering
+Chinese Cultural Groups,Vietnamese Cultural Groups,0.5769231,MPNet-Personality,Clustering
+Cholesterol,Hypercholesterolemia,0.5294118,MPNet-Personality,Clustering
+Cholinolytic Drugs,Cholinomimetic Drugs,0.52380955,MPNet-Personality,Clustering
+Cholinesterase,Cholinesterase Inhibitors,0.54545456,MPNet-Personality,Clustering
+Cholinesterase,Anticholinesterase Drugs,0.5714286,MPNet-Personality,Clustering
+Parasympathomimetic Drugs,Sympathomimetic Drugs,0.8181818,MPNet-Personality,Clustering
+Christianity,Christians,0.6363636,MPNet-Personality,Clustering
+Civil Rights,Civil Rights Movement,0.5294118,MPNet-Personality,Clustering
+Classroom Behavior,Classroom Behavior Modification,0.5555556,MPNet-Personality,Clustering
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,MPNet-Personality,Clustering
+Cognition,Cognitions,0.875,MPNet-Personality,Clustering
+Executive Dysfunction,Executive Function,0.65,MPNet-Personality,Clustering
+Executive Dysfunction,Executive Functioning,0.5652174,MPNet-Personality,Clustering
+Collaboration,Electronic Collaboration,0.52380955,MPNet-Personality,Clustering
+Collaboration,e-Collaboration,0.9166667,MPNet-Personality,Clustering
+Undergraduates,Undergraduate Degrees,0.57894737,MPNet-Personality,Clustering
+Undergraduates,Undergraduate Education,0.52380955,MPNet-Personality,Clustering
+Universities,Open Universities,0.71428573,MPNet-Personality,Clustering
+Corpus Callosotomy,Corpus Callosum,0.5882353,MPNet-Personality,Clustering
+Communication Skills,Communication Skills Training,0.68,MPNet-Personality,Clustering
+Community College Students,Junior College Students,0.5185185,MPNet-Personality,Clustering
+Community Mental Health,Community Mental Health Centers,0.76,MPNet-Personality,Clustering
+Community Mental Health,Mental Health Centers (Community),0.6296296,MPNet-Personality,Clustering
+Community Mental Health,Community Mental Health Services,0.7037037,MPNet-Personality,Clustering
+Community Mental Health Centers,Community Mental Health Services,0.57575756,MPNet-Personality,Clustering
+Public Welfare Services,Social Welfare Services,0.52,MPNet-Personality,Clustering
+Compassion,Compassion Fatigue,0.53333336,MPNet-Personality,Clustering
+Compassion,Self-Compassion,0.6666667,MPNet-Personality,Clustering
+Compensation (Defense Mechanism),Identification (Defense Mechanism),0.5588235,MPNet-Personality,Clustering
+Compensation (Defense Mechanism),Rationalization (Defense Mechanism),0.59375,MPNet-Personality,Clustering
+Compensation (Defense Mechanism),Regression (Defense Mechanism),0.53125,MPNet-Personality,Clustering
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,MPNet-Personality,Clustering
+CRPS-I,CRPS-II,0.75,MPNet-Personality,Clustering
+Comprehension,Comprehension Tests,0.6875,MPNet-Personality,Clustering
+Comprehension Tests,Sentence Comprehension,0.5217391,MPNet-Personality,Clustering
+Computer Based Training,Computer Training,0.5714286,MPNet-Personality,Clustering
+Digital Games,Digital Gaming,0.61538464,MPNet-Personality,Clustering
+Confirmatory Factor Analysis,Exploratory Factor Analysis,0.5714286,MPNet-Personality,Clustering
+Conformity (Personality),Nonconformity (Personality),0.85714287,MPNet-Personality,Clustering
+Connective Tissue Cells,Connective Tissues,0.7,MPNet-Personality,Clustering
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,MPNet-Personality,Clustering
+Conservatism,Political Conservatism,0.5263158,MPNet-Personality,Clustering
+Conservatism,Conservatism (Political),0.5263158,MPNet-Personality,Clustering
+Traditionalism,Traditions,0.53846157,MPNet-Personality,Clustering
+Ethical Consumerism,Consumerism,0.5625,MPNet-Personality,Clustering
+Content Analysis (Test),Digital Content Analysis,0.5416667,MPNet-Personality,Clustering
+Convergent Validity,Divergent Validity,0.7222222,MPNet-Personality,Clustering
+Counseling Psychologists,Counseling Psychology,0.77272725,MPNet-Personality,Clustering
+Crisis Intervention,Crisis Intervention Services,0.6818182,MPNet-Personality,Clustering
+Critical Thinking,Logical Thinking,0.5882353,MPNet-Personality,Clustering
+Cross Cultural Counseling,Multicultural Counseling,0.64,MPNet-Personality,Clustering
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,MPNet-Personality,Clustering
+Culturally Disadvantaged,Disadvantaged,0.52380955,MPNet-Personality,Clustering
+Dentistry,Dentists,0.625,MPNet-Personality,Clustering
+Dependency (Personality),Independence (Personality),0.72727275,MPNet-Personality,Clustering
+Dependent Variables,Independent Variables,0.9411765,MPNet-Personality,Clustering
+Depersonalization,Depersonalization/Derealization Disorder,0.5555556,MPNet-Personality,Clustering
+Depersonalization,Depersonalization Disorder,0.65217394,MPNet-Personality,Clustering
+Depolarization,Hyperpolarization,0.5882353,MPNet-Personality,Clustering
+Depolarization,Spreading Depolarization,0.5714286,MPNet-Personality,Clustering
+Desipramine,Imipramine,0.54545456,MPNet-Personality,Clustering
+Developed Countries,Developing Countries,0.5714286,MPNet-Personality,Clustering
+Developed Countries,Underdeveloped Countries,0.7619048,MPNet-Personality,Clustering
+Diagnostic Criteria,Research Diagnostic Criteria,0.6666667,MPNet-Personality,Clustering
+Diastolic Pressure,Systolic Pressure,0.7058824,MPNet-Personality,Clustering
+Dichoptic Stimulation,Dichotic Stimulation,0.75,MPNet-Personality,Clustering
+Diencephalon,Rhombencephalon,0.53333336,MPNet-Personality,Clustering
+Diencephalon,Rhinencephalon,0.5714286,MPNet-Personality,Clustering
+Dihydroxytryptamine,Hydroxytryptamine (5-),0.8333333,MPNet-Personality,Clustering
+Directed Discussion Method,Nondirected Discussion Method,0.88,MPNet-Personality,Clustering
+Direction Perception,Motion Perception,0.5882353,MPNet-Personality,Clustering
+Discrimination,Discrimination Laws,0.75,MPNet-Personality,Clustering
+Discrimination,Anti-Discrimination Laws,0.6,MPNet-Personality,Clustering
+Dissocial Disorders,Dissociative Disorders,0.5714286,MPNet-Personality,Clustering
+Deoxyribonucleic Acid,Ribonucleic Acid,0.7222222,MPNet-Personality,Clustering
+Deoxyribonucleic Acid,RNA (Ribonucleic Acid),0.61904764,MPNet-Personality,Clustering
+Dopamine Agonists,Dopamine Antagonists,0.7222222,MPNet-Personality,Clustering
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,MPNet-Personality,Clustering
+Trisomy 21,Trisomy,0.71428573,MPNet-Personality,Clustering
+Frontal Lobe Disorder,Frontal Lobe,0.5294118,MPNet-Personality,Clustering
+Educational Administration,Educational Administrators,0.8695652,MPNet-Personality,Clustering
+School Administration,School Administrators,0.71428573,MPNet-Personality,Clustering
+School Administration,Administrators (School),0.5652174,MPNet-Personality,Clustering
+Educational Program Planning,Educational Programs,0.64,MPNet-Personality,Clustering
+Program Planning (Educational),Educational Programs,0.5185185,MPNet-Personality,Clustering
+Educational Psychologists,Educational Psychology,0.7826087,MPNet-Personality,Clustering
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Clustering
+Electrophysiology,Neurophysiology,0.5555556,MPNet-Personality,Clustering
+Primary Schools,Primary School Students,0.6315789,MPNet-Personality,Clustering
+Immaturity (Emotional),Insecurity (Emotional),0.54545456,MPNet-Personality,Clustering
+Emotional Instability,Emotional Stability,0.7,MPNet-Personality,Clustering
+Emotional Instability,Stability (Emotional),0.7,MPNet-Personality,Clustering
+Instability (Emotional),Emotional Stability,0.7,MPNet-Personality,Clustering
+Instability (Emotional),Stability (Emotional),0.8888889,MPNet-Personality,Clustering
+Emotional State Measures,Emotional States,0.5714286,MPNet-Personality,Clustering
+Employee Attitudes,Employer Attitudes,0.6666667,MPNet-Personality,Clustering
+Employee Characteristics,Job Characteristics,0.5416667,MPNet-Personality,Clustering
+Endocrine Gland Secretion,Endocrine Glands,0.61904764,MPNet-Personality,Clustering
+Endocytosis,Exocytosis,0.54545456,MPNet-Personality,Clustering
+Endogamous Marriage,Exogamous Marriage,0.7222222,MPNet-Personality,Clustering
+Engineering,Engineers,0.6,MPNet-Personality,Clustering
+Social Equity,Social Equality,0.5714286,MPNet-Personality,Clustering
+Ethyl Alcohol,Methyl Alcohol,0.90909094,MPNet-Personality,Clustering
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,MPNet-Personality,Clustering
+Executive Function,Executive Functioning Measures,0.5769231,MPNet-Personality,Clustering
+Executive Functioning,Executive Functioning Measures,0.6923077,MPNet-Personality,Clustering
+Expectant Fathers,Expectant Mothers,0.5555556,MPNet-Personality,Clustering
+Explicit Memory,Implicit Memory,0.71428573,MPNet-Personality,Clustering
+External Rewards,Internal Rewards,0.73333335,MPNet-Personality,Clustering
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,MPNet-Personality,Clustering
+Extramarital Intercourse,Premarital Intercourse,0.6666667,MPNet-Personality,Clustering
+Extroversion,Introversion,0.6666667,MPNet-Personality,Clustering
+Face Perception,Form Perception,0.53333336,MPNet-Personality,Clustering
+Face Perception,Shape Perception,0.6,MPNet-Personality,Clustering
+Family Planning,Family Planning Attitudes,0.5714286,MPNet-Personality,Clustering
+Father Absence,Mother Absence,0.6923077,MPNet-Personality,Clustering
+Father Child Communication,Mother Child Communication,0.8333333,MPNet-Personality,Clustering
+Female Attitudes,Male Attitudes,0.84615386,MPNet-Personality,Clustering
+Female Delinquency,Male Delinquency,0.8666667,MPNet-Personality,Clustering
+Female Genitalia,Male Genitalia,0.84615386,MPNet-Personality,Clustering
+Female Genitalia,Genitalia (Male),0.6,MPNet-Personality,Clustering
+Genitalia (Female),Male Genitalia,0.6,MPNet-Personality,Clustering
+Genitalia (Female),Genitalia (Male),0.6,MPNet-Personality,Clustering
+Female Orgasm,Male Orgasm,0.8,MPNet-Personality,Clustering
+Fertilization,In Vitro Fertilization,0.6111111,MPNet-Personality,Clustering
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,MPNet-Personality,Clustering
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,MPNet-Personality,Clustering
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,MPNet-Personality,Clustering
+Focal Attention,Visual Attention,0.5625,MPNet-Personality,Clustering
+Forced Choice (Testing Method),Multiple Choice (Testing Method),0.5483871,MPNet-Personality,Clustering
+Forensic Psychiatry,Forensic Psychology,0.52380955,MPNet-Personality,Clustering
+Forgiveness,Self-Forgiveness,0.6923077,MPNet-Personality,Clustering
+Gamma Aminobutyric Acid,Gamma Aminobutyric Acid Antagonists,0.6333333,MPNet-Personality,Clustering
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,MPNet-Personality,Clustering
+GABA Agonists,GABA Antagonists,0.64285713,MPNet-Personality,Clustering
+Gender Role Attitudes,Sex Role Attitudes,0.55,MPNet-Personality,Clustering
+General Anesthetics,Local Anesthetics,0.57894737,MPNet-Personality,Clustering
+Genetic Transcription,Genetic Translation,0.54545456,MPNet-Personality,Clustering
+Geriatric Psychiatry,Geriatric Psychotherapy,0.5217391,MPNet-Personality,Clustering
+Geriatric Psychiatry,Geriatric Psychology,0.6,MPNet-Personality,Clustering
+Geriatric Psychotherapy,Geriatric Psychology,0.5416667,MPNet-Personality,Clustering
+Astrocytoma,Astrocytosis,0.5833333,MPNet-Personality,Clustering
+Graduate Students,Postgraduate Students,0.7777778,MPNet-Personality,Clustering
+Gynecologists,Gynecology,0.5833333,MPNet-Personality,Clustering
+Health Attitude Measures,Health Attitudes,0.5714286,MPNet-Personality,Clustering
+Health Behavior,Health Behavior Measures,0.6,MPNet-Personality,Clustering
+Health Psychology,Health Psychology Assessment,0.5833333,MPNet-Personality,Clustering
+Health Information,Health Information Technology,0.6,MPNet-Personality,Clustering
+Health Screening,Screening,0.53846157,MPNet-Personality,Clustering
+Mental Health Service Needs,Mental Health Services,0.73913044,MPNet-Personality,Clustering
+Heart Rate,Rapid Heart Rate,0.5833333,MPNet-Personality,Clustering
+Heterozygotic Twins,Monozygotic Twins,0.57894737,MPNet-Personality,Clustering
+Dizygotic Twins,Monozygotic Twins,0.625,MPNet-Personality,Clustering
+High School Education,Middle School Education,0.5652174,MPNet-Personality,Clustering
+High School Students,Junior High School Students,0.72727275,MPNet-Personality,Clustering
+High School Teachers,Junior High School Teachers,0.72727275,MPNet-Personality,Clustering
+High School Teachers,Middle School Teachers,0.54545456,MPNet-Personality,Clustering
+High Schools,Junior High Schools,0.6,MPNet-Personality,Clustering
+Hospitalization,Partial Hospitalization,0.65,MPNet-Personality,Clustering
+Diurnal Variations,Seasonal Variations,0.55,MPNet-Personality,Clustering
+Human Computer Interaction,Human Computer Interaction Measures,0.7241379,MPNet-Personality,Clustering
+Females (Human),Males (Human),0.8,MPNet-Personality,Clustering
+Hydrocephaly,Microcephaly,0.53846157,MPNet-Personality,Clustering
+High Blood Sugar,Low Blood Sugar,0.53333336,MPNet-Personality,Clustering
+Hyperthyroidism,Hyperparathyroidism,0.57894737,MPNet-Personality,Clustering
+Hypnotherapists,Hypnotherapy,0.64285713,MPNet-Personality,Clustering
+Hypothyroidism,Hypoparathyroidism,0.5555556,MPNet-Personality,Clustering
+Brief Visual Memory,Visual Memory,0.6666667,MPNet-Personality,Clustering
+Identification (Defense Mechanism),Rationalization (Defense Mechanism),0.54285717,MPNet-Personality,Clustering
+Illumination,Illumination Therapy,0.5882353,MPNet-Personality,Clustering
+Independent Living Programs,Independent Living,0.6363636,MPNet-Personality,Clustering
+Individualism,Individuality,0.6923077,MPNet-Personality,Clustering
+Self-Instruction,Self-Instructional Training,0.5652174,MPNet-Personality,Clustering
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,MPNet-Personality,Clustering
+Inferior Colliculus,Superior Colliculus,0.68421054,MPNet-Personality,Clustering
+Information,Information (Messages),0.5294118,MPNet-Personality,Clustering
+Intellectual Development Disorder,Intellectual Development Disorder (Attitudes Toward),0.65909094,MPNet-Personality,Clustering
+Intellectualism,Intellectualization,0.57894737,MPNet-Personality,Clustering
+Intelligence,Intelligence Measures,0.5555556,MPNet-Personality,Clustering
+Intelligence,Intelligence Quotient,0.5555556,MPNet-Personality,Clustering
+Interest Inventories,Inventories,0.5294118,MPNet-Personality,Clustering
+Internal External Locus of Control,Rotter Internal External Locus of Control Scale,0.72727275,MPNet-Personality,Clustering
+Intersubjectivity,Intersubjectivity (Philosophy),0.6,MPNet-Personality,Clustering
+Interviewers,Interviews,0.6363636,MPNet-Personality,Clustering
+Invertebrates,Vertebrates,0.8181818,MPNet-Personality,Clustering
+Job Satisfaction,Role Satisfaction,0.5882353,MPNet-Personality,Clustering
+Work Satisfaction,Role Satisfaction,0.5555556,MPNet-Personality,Clustering
+Keyboards,Keyboarding,0.6,MPNet-Personality,Clustering
+Kindergarten Students,Kindergartens,0.6111111,MPNet-Personality,Clustering
+Korean Cultural Groups,South Asian Cultural Groups,0.53846157,MPNet-Personality,Clustering
+Laser Irradiation,Irradiation,0.64285713,MPNet-Personality,Clustering
+Law Enforcement,Law Enforcement Personnel,0.5714286,MPNet-Personality,Clustering
+Left Hemisphere,Right Hemisphere,0.5625,MPNet-Personality,Clustering
+Female Homosexuality,Male Homosexuality,0.88235295,MPNet-Personality,Clustering
+Life Changes,Lifestyle Changes,0.53333336,MPNet-Personality,Clustering
+Linear Regression,Nonlinear Regression,0.8235294,MPNet-Personality,Clustering
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,MPNet-Personality,Clustering
+Long-term Potentiation,Short Term Potentiation,0.6086956,MPNet-Personality,Clustering
+Long Term Potentiation,Short Term Potentiation,0.6086956,MPNet-Personality,Clustering
+Marital Satisfaction,Sexual Satisfaction,0.5714286,MPNet-Personality,Clustering
+Masochism,Sexual Masochism,0.53846157,MPNet-Personality,Clustering
+Mathematicians,Mathematics,0.5833333,MPNet-Personality,Clustering
+Metabolism,Brain Metabolism,0.61538464,MPNet-Personality,Clustering
+Metapsychology,Parapsychology,0.6,MPNet-Personality,Clustering
+Methamphetamine,Methylenedioxymethamphetamine,0.52,MPNet-Personality,Clustering
+Middle Level Managers,Top Level Managers,0.55,MPNet-Personality,Clustering
+Military Psychologists,Military Psychology,0.75,MPNet-Personality,Clustering
+Minor Tranquilizers,Major Tranquilizers,0.68421054,MPNet-Personality,Clustering
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,MPNet-Personality,Clustering
+Mortality Rate,Mortality Risk,0.5714286,MPNet-Personality,Clustering
+Motor Coordination,Perceptual Motor Coordination,0.6,MPNet-Personality,Clustering
+Motor Learning,Perceptual Motor Learning,0.52380955,MPNet-Personality,Clustering
+Canonical Correlation,Statistical Correlation,0.5416667,MPNet-Personality,Clustering
+Munchausen Syndrome,Munchausen Syndrome by Proxy,0.6956522,MPNet-Personality,Clustering
+Muscle Relaxation,Progressive Muscle Relaxation,0.56,MPNet-Personality,Clustering
+Muscle Relaxation,Muscle Relaxation Therapy,0.6666667,MPNet-Personality,Clustering
+Myasthenia,Myasthenia Gravis,0.5714286,MPNet-Personality,Clustering
+Narcissistic Personality Disorder,Negativistic Personality Disorder,0.6111111,MPNet-Personality,Clustering
+Narcotic Agonists,Narcotic Antagonists,0.7222222,MPNet-Personality,Clustering
+Natural Language,Natural Language Processing,0.5652174,MPNet-Personality,Clustering
+Negative Emotions,Positive Emotions,0.5555556,MPNet-Personality,Clustering
+Negative Reinforcement,Positive Reinforcement,0.65217394,MPNet-Personality,Clustering
+Negative Transfer,Positive Transfer,0.5555556,MPNet-Personality,Clustering
+Neonatal Period,Perinatal Period,0.64285713,MPNet-Personality,Clustering
+Neonatal Period,Postnatal Period,0.5625,MPNet-Personality,Clustering
+Neurological Disorders,Functional Neurological Disorder,0.62068963,MPNet-Personality,Clustering
+Neuroregeneration,Neurodegeneration,0.6666667,MPNet-Personality,Clustering
+Neurodegeneration,Neurodegenerative Diseases,0.52,MPNet-Personality,Clustering
+Neuroimmunology,Psychoneuroimmunology,0.68421054,MPNet-Personality,Clustering
+Neurolinguistics,Psycholinguistics,0.5263158,MPNet-Personality,Clustering
+Neurologists,Neurology,0.54545456,MPNet-Personality,Clustering
+Neuropathologists,Neuropathology,0.6875,MPNet-Personality,Clustering
+Neuropharmacology,Psychopharmacology,0.55,MPNet-Personality,Clustering
+Neurosurgery,Neurosurgeons,0.61538464,MPNet-Personality,Clustering
+Neurotoxicity,Neurotoxins,0.53846157,MPNet-Personality,Clustering
+Neurotransmitter Transporters,Neurotransmitters,0.6818182,MPNet-Personality,Clustering
+Nicotinic Acid Amide,Nicotinic Acid,0.6666667,MPNet-Personality,Clustering
+Nonparametric Statistical Tests,Parametric Statistical Tests,0.8888889,MPNet-Personality,Clustering
+Nonprojective Personality Measures,Projective Personality Measures,0.9,MPNet-Personality,Clustering
+Nonreversal Shift Learning,Reversal Shift Learning,0.8636364,MPNet-Personality,Clustering
+Nonsubstance Related Addiction Measures,Nonsubstance Related Addictions,0.7647059,MPNet-Personality,Clustering
+Nonsubstance Related Addiction Measures,Substance Use and Addiction Measures,0.5609756,MPNet-Personality,Clustering
+NREM Sleep,REM Sleep,0.85714287,MPNet-Personality,Clustering
+NonREM Sleep,REM Sleep,0.6666667,MPNet-Personality,Clustering
+Nonrapid Eye Movement Sleep,Rapid Eye Movement Sleep,0.8636364,MPNet-Personality,Clustering
+Objectivity,Subjectivity,0.72727275,MPNet-Personality,Clustering
+Objective Experience,Subjective Experience,0.84210527,MPNet-Personality,Clustering
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,MPNet-Personality,Clustering
+Obstetricians,Obstetrics,0.5833333,MPNet-Personality,Clustering
+Vocational Counseling,Vocational Counselors,0.71428573,MPNet-Personality,Clustering
+Occupational Health,Occupational Health Psychology,0.61538464,MPNet-Personality,Clustering
+Occupational Interest Measures,Occupational Interests,0.6923077,MPNet-Personality,Clustering
+Occupational Success,Occupational Success Prediction,0.68,MPNet-Personality,Clustering
+Occupational Therapists,Occupational Therapy,0.7619048,MPNet-Personality,Clustering
+Optometrists,Optometry,0.54545456,MPNet-Personality,Clustering
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,MPNet-Personality,Clustering
+Overweight,Underweight,0.54545456,MPNet-Personality,Clustering
+Pathologists,Pathology,0.54545456,MPNet-Personality,Clustering
+Pediatricians,Pediatrics,0.5833333,MPNet-Personality,Clustering
+Penology,Phrenology,0.5555556,MPNet-Personality,Clustering
+Performance Tests,Test Performance,0.6875,MPNet-Personality,Clustering
+Perinatal Period,Postnatal Period,0.6,MPNet-Personality,Clustering
+Personality Factors,Psychoanalytic Personality Factors,0.55172414,MPNet-Personality,Clustering
+Personality Factors,Personality Factors (Psychoanalytic),0.55172414,MPNet-Personality,Clustering
+Phosphorylases,Phosphorylation,0.53333336,MPNet-Personality,Clustering
+Physical Health,Physical Health Assessment,0.54545456,MPNet-Personality,Clustering
+Physical Therapists,Physical Therapy,0.7058824,MPNet-Personality,Clustering
+Posttraumatic Stress,Posttraumatic Stress Disorder,0.68,MPNet-Personality,Clustering
+Pragmatics,Pragmatism,0.6,MPNet-Personality,Clustering
+Prediction,Prediction Errors,0.5714286,MPNet-Personality,Clustering
+Prescription Drug Misuse,Prescription Drugs,0.6666667,MPNet-Personality,Clustering
+Early Onset Dementia,Late Onset Dementia,0.55,MPNet-Personality,Clustering
+Primary Reinforcement,Secondary Reinforcement,0.5833333,MPNet-Personality,Clustering
+Probability,Probability Judgment,0.5294118,MPNet-Personality,Clustering
+Professional Ethics,Professionalism,0.5263158,MPNet-Personality,Clustering
+Prospective Memory,Retrospective Memory,0.7777778,MPNet-Personality,Clustering
+Prospective Studies,Retrospective Studies,0.7894737,MPNet-Personality,Clustering
+Protestantism,Protestants,0.6666667,MPNet-Personality,Clustering
+Psychiatric Hospital Programs,Psychiatric Hospitalization,0.53125,MPNet-Personality,Clustering
+Psychiatric Hospital Programs,Psychiatric Hospitals,0.65384614,MPNet-Personality,Clustering
+Psychiatric Hospital Programs,Hospital Psychiatric Units,0.516129,MPNet-Personality,Clustering
+Psychiatric Hospitalization,Psychiatric Hospitals,0.68,MPNet-Personality,Clustering
+Psychiatrists,Psychiatry,0.5833333,MPNet-Personality,Clustering
+Psychoanalysis,Psychoanalysts,0.71428573,MPNet-Personality,Clustering
+Psychoanalytic Therapy,Psychoanalytic Theory,0.6818182,MPNet-Personality,Clustering
+Public Speaking,Fear of Public Speaking,0.6666667,MPNet-Personality,Clustering
+Quality of Life,Quality of Life Measures,0.57894737,MPNet-Personality,Clustering
+Rationalization (Defense Mechanism),Regression (Defense Mechanism),0.5151515,MPNet-Personality,Clustering
+Raven Coloured Progressive Matrices,Raven Progressive Matrices,0.625,MPNet-Personality,Clustering
+Response Lag,Response Latency,0.5714286,MPNet-Personality,Clustering
+Unconditioned Reflex,Unconditioned Responses,0.5416667,MPNet-Personality,Clustering
+Rehabilitation Counseling,Rehabilitation Counselors,0.76,MPNet-Personality,Clustering
+Rehabilitation Education,Vocational Rehabilitation,0.5416667,MPNet-Personality,Clustering
+Rehabilitation Education,Rehabilitation (Vocational),0.5416667,MPNet-Personality,Clustering
+Rapid Eye Movement Dreams,Rapid Eye Movement Sleep,0.56,MPNet-Personality,Clustering
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,MPNet-Personality,Clustering
+Repression Sensitization,Repression Sensitization Scale,0.8333333,MPNet-Personality,Clustering
+Sensitization Repression,Repression Sensitization Scale,0.6923077,MPNet-Personality,Clustering
+Role Playing,Role Playing Games,0.64285713,MPNet-Personality,Clustering
+Same Sex Education,Sex Education,0.71428573,MPNet-Personality,Clustering
+Single Sex Education,Sex Education,0.625,MPNet-Personality,Clustering
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,MPNet-Personality,Clustering
+School Counseling,School Counselors,0.64705884,MPNet-Personality,Clustering
+School Psychologists,School Psychology,0.7058824,MPNet-Personality,Clustering
+Screening,Screening Tests,0.5833333,MPNet-Personality,Clustering
+Self-Poisoning,Poisoning,0.6363636,MPNet-Personality,Clustering
+Seminarians,Seminaries,0.54545456,MPNet-Personality,Clustering
+Sensation Seeking,Sensation Seeking Scale,0.7368421,MPNet-Personality,Clustering
+Separation Anxiety,Separation Anxiety Disorder,0.65217394,MPNet-Personality,Clustering
+Serotonin Agonists,Serotonin Antagonists,0.7222222,MPNet-Personality,Clustering
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,MPNet-Personality,Clustering
+Sex Chromosome Disorders,Sex Chromosomes,0.52380955,MPNet-Personality,Clustering
+Virtual Reality Assessment,Virtual Reality,0.54545456,MPNet-Personality,Clustering
+Smartphone Use,Smartphones,0.6666667,MPNet-Personality,Clustering
+Social Anxiety,Social Anxiety Disorder,0.57894737,MPNet-Personality,Clustering
+Social Casework,Social Caseworkers,0.8,MPNet-Personality,Clustering
+Social Work,Social Workers,0.72727275,MPNet-Personality,Clustering
+Social Emotional Learning,Social Learning,0.5714286,MPNet-Personality,Clustering
+Social Group Work,Social Groups,0.64285713,MPNet-Personality,Clustering
+Social Psychologists,Social Psychology,0.7222222,MPNet-Personality,Clustering
+Social Skills,Social Skills Training,0.5555556,MPNet-Personality,Clustering
+Social Competence,Social Emotional Competence,0.6086956,MPNet-Personality,Clustering
+Sociologists,Sociology,0.54545456,MPNet-Personality,Clustering
+Motor Evoked Potentials,Visual Evoked Potentials,0.56,MPNet-Personality,Clustering
+Growth Hormone Inhibitor,Growth Hormone,0.55,MPNet-Personality,Clustering
+South Asian Cultural Groups,Southeast Asian Cultural Groups,0.71428573,MPNet-Personality,Clustering
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,MPNet-Personality,Clustering
+Special Education,Special Education Students,0.6363636,MPNet-Personality,Clustering
+Special Education,Special Education Teachers,0.6363636,MPNet-Personality,Clustering
+Speech Language Pathology,Speech-Language Pathologists,0.8,MPNet-Personality,Clustering
+Speech and Language Pathology,Speech-Language Pathologists,0.6,MPNet-Personality,Clustering
+Speech Therapists,Speech Therapy,0.6666667,MPNet-Personality,Clustering
+Stereotyping,Stereotypy,0.6363636,MPNet-Personality,Clustering
+Suburban Environments,Urban Environments,0.8333333,MPNet-Personality,Clustering
+Suicide Prevention,Suicide Prevention Centers,0.71428573,MPNet-Personality,Clustering
+Sympatholytic Drugs,Sympathomimetic Drugs,0.54545456,MPNet-Personality,Clustering
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,MPNet-Personality,Clustering
+Vocational Schools,Vocational School Students,0.6818182,MPNet-Personality,Clustering
+Remote Work,Remote Workers,0.72727275,MPNet-Personality,Clustering
+Telework,Teleworkers,0.6666667,MPNet-Personality,Clustering
+Television,Television Viewing,0.53333336,MPNet-Personality,Clustering
+Therapist Role,Therapists,0.5833333,MPNet-Personality,Clustering
+Transactional Leadership,Transformational Leadership,0.60714287,MPNet-Personality,Clustering
+Type A Personality,Type B Personality,0.64705884,MPNet-Personality,Clustering
+Type I Errors,Type II Errors,0.72727275,MPNet-Personality,Clustering
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,MPNet-Personality,Clustering
+Vaccination,Vaccination Attitudes,0.5294118,MPNet-Personality,Clustering
+Vaccination,Anti-Vaccination,0.6923077,MPNet-Personality,Clustering
+Volunteer Military Personnel,Volunteer Personnel,0.53846157,MPNet-Personality,Clustering
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,MPNet-Personality,Clustering
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,MPNet-Personality,Clustering

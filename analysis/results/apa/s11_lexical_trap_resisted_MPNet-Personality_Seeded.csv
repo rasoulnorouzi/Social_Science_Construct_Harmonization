@@ -1,3 +1,51 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f94239a2b8990f1096cd8020296a0e6c4a3602ef311dbaf4f7beff046e784592
-size 3847
+term1,term2,jaccard,model,technique
+Mental Health Disparities,Mental Health Parity,0.5416667,MPNet-Personality,Seeded
+Corporate Social Responsibility,Filial Responsibility,0.51724136,MPNet-Personality,Seeded
+Cycling,Recycling,0.71428573,MPNet-Personality,Seeded
+Bicycling,Recycling,0.5555556,MPNet-Personality,Seeded
+Endocannabinoid System,Cannabinoids,0.5263158,MPNet-Personality,Seeded
+Close Relationships,Positive Relationships,0.5217391,MPNet-Personality,Seeded
+Close Relationships,Dual Relationships,0.55,MPNet-Personality,Seeded
+Mental Health Attitude Measures,Mental Health (Attitudes Toward),0.54545456,MPNet-Personality,Seeded
+Mental Health Attitude Measures,Attitude Measures,0.53846157,MPNet-Personality,Seeded
+Mental Health Attitude Measures,Attitude Measurement,0.5555556,MPNet-Personality,Seeded
+Psychoeducational Assessment,Educational Assessment,0.76,MPNet-Personality,Seeded
+Psychoeducational Assessment,Psychoeducation,0.52,MPNet-Personality,Seeded
+School Based Behavioral Health Services,Behavioral Health Services,0.6666667,MPNet-Personality,Seeded
+Communities of Color,Communities,0.5625,MPNet-Personality,Seeded
+North African Cultural Groups,North American Cultural Groups,0.75,MPNet-Personality,Seeded
+North African Cultural Groups,South American Cultural Groups,0.58064514,MPNet-Personality,Seeded
+North African Cultural Groups,Central American Cultural Groups,0.5151515,MPNet-Personality,Seeded
+Caribbean Cultural Groups,Oceanian Cultural Groups,0.5769231,MPNet-Personality,Seeded
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,MPNet-Personality,Seeded
+Caribbean Cultural Groups,European Cultural Groups,0.5769231,MPNet-Personality,Seeded
+Caribbean Cultural Groups,Korean Cultural Groups,0.625,MPNet-Personality,Seeded
+Structural Racism,Structuralism,0.5625,MPNet-Personality,Seeded
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,MPNet-Personality,Seeded
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,MPNet-Personality,Seeded
+Positionality,Rationality,0.53846157,MPNet-Personality,Seeded
+Climate Change Attitudes,Attitude Change,0.52380955,MPNet-Personality,Seeded
+Climate Change Attitudes,Climate Change,0.55,MPNet-Personality,Seeded
+Orthorexia Nervosa,Anorexia Nervosa,0.64705884,MPNet-Personality,Seeded
+Open Science,Conscience,0.54545456,MPNet-Personality,Seeded
+Social Class Bias,Social Class,0.6923077,MPNet-Personality,Seeded
+Eviction,Fiction,0.5714286,MPNet-Personality,Seeded
+Gender Transition,Career Transitions,0.5263158,MPNet-Personality,Seeded
+Digital Fatigue,Mental Fatigue,0.53333336,MPNet-Personality,Seeded
+High School Sports,High Schools,0.64285713,MPNet-Personality,Seeded
+College Sports,Colleges,0.54545456,MPNet-Personality,Seeded
+Sensory Processing Disorder,Sensory Processing,0.6818182,MPNet-Personality,Seeded
+Sensory Integration Dysfunction,Sensory Integration,0.64,MPNet-Personality,Seeded
+Sensory Integration Dysfunction,Intersensory Integration,0.5714286,MPNet-Personality,Seeded
+Gifted Education,Art Education,0.53333336,MPNet-Personality,Seeded
+Mental Health Commitment,Mental Health,0.5555556,MPNet-Personality,Seeded
+Civil Commitment,Commitment,0.61538464,MPNet-Personality,Seeded
+Color Blindness,Blindness,0.5833333,MPNet-Personality,Seeded
+Dihydroxyphenylalanine,Phenylalanine,0.55,MPNet-Personality,Seeded
+DOPA,DOPAC,0.6666667,MPNet-Personality,Seeded
+Experimental Psychologists,Developmental Psychologists,0.56666666,MPNet-Personality,Seeded
+Experimental Psychologists,Experimental Psychosis,0.61538464,MPNet-Personality,Seeded
+Heroin Addiction,Addiction,0.53846157,MPNet-Personality,Seeded
+Low Vision,Vision,0.5714286,MPNet-Personality,Seeded
+Lower Socioeconomic Status,Lower Socioeconomic Status Attitudes,0.7096774,MPNet-Personality,Seeded
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,MPNet-Personality,Seeded

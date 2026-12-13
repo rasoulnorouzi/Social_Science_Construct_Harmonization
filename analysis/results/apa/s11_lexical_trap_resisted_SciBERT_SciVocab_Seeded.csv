@@ -1,3 +1,51 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f8233e972afc5a6f2d777f590dbdc15b0c28d254672751aef5efe2c370bbaee4
-size 4033
+term1,term2,jaccard,model,technique
+Mental Health Disparities,Mental Health Parity,0.5416667,SciBERT (SciVocab),Seeded
+Corporate Social Responsibility,Filial Responsibility,0.51724136,SciBERT (SciVocab),Seeded
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,SciBERT (SciVocab),Seeded
+Bicycling,Recycling,0.5555556,SciBERT (SciVocab),Seeded
+Endocannabinoid System,Cannabinoids,0.5263158,SciBERT (SciVocab),Seeded
+Close Relationships,Positive Relationships,0.5217391,SciBERT (SciVocab),Seeded
+Close Relationships,Dual Relationships,0.55,SciBERT (SciVocab),Seeded
+Mental Health Attitude Measures,Mental Health (Attitudes Toward),0.54545456,SciBERT (SciVocab),Seeded
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,SciBERT (SciVocab),Seeded
+Mental Health Attitude Measures,Attitude Measurement,0.5555556,SciBERT (SciVocab),Seeded
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,SciBERT (SciVocab),Seeded
+Psychoeducational Assessment,Educational Assessment,0.76,SciBERT (SciVocab),Seeded
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,SciBERT (SciVocab),Seeded
+Communities of Color,Communities,0.5625,SciBERT (SciVocab),Seeded
+Caribbean Cultural Groups,Oceanian Cultural Groups,0.5769231,SciBERT (SciVocab),Seeded
+Illness Anxiety Disorder,Anxiety Disorders,0.61904764,SciBERT (SciVocab),Seeded
+Structural Racism,Structuralism,0.5625,SciBERT (SciVocab),Seeded
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,SciBERT (SciVocab),Seeded
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,SciBERT (SciVocab),Seeded
+Positionality,Rationality,0.53846157,SciBERT (SciVocab),Seeded
+Climate Change Attitudes,Attitude Change,0.52380955,SciBERT (SciVocab),Seeded
+Climate Change Attitudes,Climate Change,0.55,SciBERT (SciVocab),Seeded
+Open Science,Conscience,0.54545456,SciBERT (SciVocab),Seeded
+Social Class Bias,Social Class,0.6923077,SciBERT (SciVocab),Seeded
+Eviction,Fiction,0.5714286,SciBERT (SciVocab),Seeded
+Gender Transition,Career Transitions,0.5263158,SciBERT (SciVocab),Seeded
+Digital Fatigue,Mental Fatigue,0.53333336,SciBERT (SciVocab),Seeded
+College Sports,Colleges,0.54545456,SciBERT (SciVocab),Seeded
+Sensory Processing Disorder,Sensory Processing,0.6818182,SciBERT (SciVocab),Seeded
+Sensory Integration Dysfunction,Sensory Integration,0.64,SciBERT (SciVocab),Seeded
+Sensory Integration Dysfunction,Intersensory Integration,0.5714286,SciBERT (SciVocab),Seeded
+Gifted Education,Art Education,0.53333336,SciBERT (SciVocab),Seeded
+Cannabis Use,Cannabis,0.6666667,SciBERT (SciVocab),Seeded
+Marijuana Usage,Marijuana,0.5833333,SciBERT (SciVocab),Seeded
+Mental Health Commitment,Mental Health,0.5555556,SciBERT (SciVocab),Seeded
+Color Blindness,Blindness,0.5833333,SciBERT (SciVocab),Seeded
+Dihydroxyphenylalanine,Phenylalanine,0.55,SciBERT (SciVocab),Seeded
+Experimental Psychologists,Developmental Psychologists,0.56666666,SciBERT (SciVocab),Seeded
+Experimental Psychologists,Experimental Psychology,0.7916667,SciBERT (SciVocab),Seeded
+Experimental Psychologists,Experimental Psychosis,0.61538464,SciBERT (SciVocab),Seeded
+Heroin Addiction,Addiction,0.53846157,SciBERT (SciVocab),Seeded
+Low Vision,Vision,0.5714286,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status,Lower Socioeconomic Status Attitudes,0.7096774,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status,Upper Socioeconomic Status Attitudes,0.5588235,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status,0.5588235,SciBERT (SciVocab),Seeded
+Lower Socioeconomic Status Attitudes,Socioeconomic Status,0.5483871,SciBERT (SciVocab),Seeded
+Middle Socioeconomic Status,Middle Socioeconomic Status Attitudes,0.71875,SciBERT (SciVocab),Seeded
+Middle Socioeconomic Status,Upper Socioeconomic Status,0.60714287,SciBERT (SciVocab),Seeded
+Middle Socioeconomic Status,Family Socioeconomic Status,0.5862069,SciBERT (SciVocab),Seeded

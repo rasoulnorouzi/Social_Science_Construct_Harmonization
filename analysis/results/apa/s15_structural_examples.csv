@@ -1,3 +1,21 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d050c71416f5e4390d88784a2f0fe2a240169982ab9fae0c79b21e3b94307653
-size 987
+term1,term2,shortest_path,cosine_sim
+Sense of Purpose,Emotional Resilience,2,0.3115071
+Clinics,Infirmaries,2,0.59053004
+Methylmorphine,Tramadol,2,0.53500557
+Saccadic Eye Movements,Immunity (Disease),2,-0.023553437
+Interest Patterns,Toys,2,0.16682757
+Affective Commitment,Job Satisfaction,3,0.2871224
+Consistency (Measurement),Standard Scores,3,0.2836644
+Heart Beat,Protein Metabolism,3,0.08594013
+Hypothalamic Pituitary Adrenal Axis,Testes,3,0.20633452
+Sensory Feedback,Gustatory Perception,3,0.5005789
+Generational Cohorts,Health Disparities,4,0.32638583
+Benign Neoplasms,Otosclerosis,4,0.28420168
+Circumcision,Obstetrical Complications,4,0.17819825
+Digital Games,Educational Toys,4,0.37367362
+Mental Illness (Attitudes Toward),Virtue,4,0.21137202
+Structured Overview,Home Schooling,5,0.080565564
+Persistent Mental Illness,Coping Behavior,5,0.47060844
+Clergy,Groups (Social),5,0.20191072
+Culture Specific Syndromes,Paranoia,5,0.081672095
+Household Structure,School Climate,5,0.24336144

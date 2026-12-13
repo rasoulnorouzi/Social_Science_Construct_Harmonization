@@ -1,3 +1,25 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e9b828e8e9367ed5c692c6378b665c058b2ee0b0fd7c398c5eae866e3277c431
-size 1173
+term1,term2,model,technique
+PHYSICIANS,DOCTORS,MPNet-Personality,Seeded
+PERIODICALS,MAGAZINE PRESS,MPNet-Personality,Seeded
+PERIODICALS,MAGAZINES,MPNet-Personality,Seeded
+MAGAZINES,PERIODICAL PRESS,MPNet-Personality,Seeded
+CANNABIS,MARIJUANA,MPNet-Personality,Seeded
+CANNABIS,POT,MPNet-Personality,Seeded
+MARIJUANA,POT,MPNet-Personality,Seeded
+SHOPS,STORES,MPNet-Personality,Seeded
+ELDERLY,OLD PEOPLE,MPNet-Personality,Seeded
+ELDERLY,OLD PERSONS,MPNet-Personality,Seeded
+ELDERLY PERSONS,OLD PEOPLE,MPNet-Personality,Seeded
+SIBLINGS,SISTERS,MPNet-Personality,Seeded
+CCTV,VIDEO SURVEILLANCE,MPNet-Personality,Seeded
+CCTV,WEBCAM SURVEILLANCE,MPNet-Personality,Seeded
+DANCE,BALLET,MPNet-Personality,Seeded
+BALLET,DANCING (PERFORMING ARTS),MPNet-Personality,Seeded
+AIRCRAFT,AEROPLANES,MPNet-Personality,Seeded
+IN-VITRO FERTILIZATION,IVF,MPNet-Personality,Seeded
+WAGES,SALARIES,MPNet-Personality,Seeded
+CHILDBIRTH ALLOWANCES,MATERNITY BENEFITS,MPNet-Personality,Seeded
+EDUCATION,SCHOOLING,MPNet-Personality,Seeded
+HIGH BLOOD PRESSURE,HYPERTENSION,MPNet-Personality,Seeded
+HYPERTENSION,LOW BLOOD PRESSURE,MPNet-Personality,Seeded
+HOME SELLING,HOUSE SALES,MPNet-Personality,Seeded

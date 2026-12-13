@@ -1,3 +1,40 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9ea629bfef4da04a7ac83d3ab9fc21345350bc771f7e2cd0b38d9b68ad6c6e12
-size 1922
+term1,term2,model,technique
+Cannabis Use,Marijuana Usage,MPNet-Personality,Seeded
+Childhood Neoplasms,Pediatric Cancer,MPNet-Personality,Seeded
+Childhood Malignant Neoplasms,Pediatric Cancer,MPNet-Personality,Seeded
+Emergency Medical Technicians,EMT,MPNet-Personality,Seeded
+Black People,African Americans,MPNet-Personality,Seeded
+African Americans,Blacks,MPNet-Personality,Seeded
+Alcohol Intoxication,Drunkenness,MPNet-Personality,Seeded
+Drunkenness,Intoxication (Alcohol),MPNet-Personality,Seeded
+Anger,Rage,MPNet-Personality,Seeded
+Attorneys,Lawyers,MPNet-Personality,Seeded
+Aircraft Crew,Flight Attendants,MPNet-Personality,Seeded
+Cattle,Cows,MPNet-Personality,Seeded
+College Students,Undergraduates,MPNet-Personality,Seeded
+Congenital Disorders,Birth Defects,MPNet-Personality,Seeded
+Birth Defects,Congenital Abnormalities,MPNet-Personality,Seeded
+Courage,Bravery,MPNet-Personality,Seeded
+Felonies,Misdemeanors,MPNet-Personality,Seeded
+Errors,Mistakes,MPNet-Personality,Seeded
+Etymology,Word Origins,MPNet-Personality,Seeded
+Fatigue,Exhaustion,MPNet-Personality,Seeded
+Films,Cinema,MPNet-Personality,Seeded
+Films,Movies,MPNet-Personality,Seeded
+Cinema,Movies,MPNet-Personality,Seeded
+Firearms,Guns,MPNet-Personality,Seeded
+Functional Magnetic Resonance Imaging,fMRI,MPNet-Personality,Seeded
+Gender Reassignment,Sex Change,MPNet-Personality,Seeded
+Homicide,Murder,MPNet-Personality,Seeded
+Hypertension,High Blood Pressure,MPNet-Personality,Seeded
+Litigation,Lawsuits,MPNet-Personality,Seeded
+Cancers,Carcinomas,MPNet-Personality,Seeded
+Cancers,Tumors,MPNet-Personality,Seeded
+Carcinomas,Tumors,MPNet-Personality,Seeded
+Neurons,Nerve Cells,MPNet-Personality,Seeded
+Physicians,Doctors,MPNet-Personality,Seeded
+Prisons,Jails,MPNet-Personality,Seeded
+Salaries,Wages,MPNet-Personality,Seeded
+Salary,Wages,MPNet-Personality,Seeded
+Sobriety,Alcohol Abstinence,MPNet-Personality,Seeded
+Theft,Stealing,MPNet-Personality,Seeded

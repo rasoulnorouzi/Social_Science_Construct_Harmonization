@@ -1,6 +1,10 @@
 logs/
 datasets/raw_datasets/APA*.xml
-datasets/processed_datasets/
+datasets/processed_datasets/*
+!datasets/processed_datasets/elsst/
+datasets/processed_datasets/elsst/*
+!datasets/processed_datasets/elsst/*.parquet
+!datasets/processed_datasets/elsst/README.md
 taxonomy-dashboard/
 tests/
 analysis/publication/

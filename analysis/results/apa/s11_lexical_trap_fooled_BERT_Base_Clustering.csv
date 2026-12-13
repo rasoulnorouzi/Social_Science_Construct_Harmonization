@@ -1,3 +1,606 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:006bb66c7ccb504c70101e84f9eed341aef8768445d25617a3818e8821e08a22
-size 45787
+term1,term2,jaccard,model,technique
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,BERT Base,Clustering
+Endocannabinoid System,Cannabinoids,0.5263158,BERT Base,Clustering
+Close Relationships,Dual Relationships,0.55,BERT Base,Clustering
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,BERT Base,Clustering
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,BERT Base,Clustering
+Psychoeducational Assessment,Psychoeducation,0.52,BERT Base,Clustering
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,BERT Base,Clustering
+North African Cultural Groups,North American Cultural Groups,0.75,BERT Base,Clustering
+North African Cultural Groups,African Cultural Groups,0.7916667,BERT Base,Clustering
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,BERT Base,Clustering
+Caribbean Cultural Groups,European Cultural Groups,0.5769231,BERT Base,Clustering
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,BERT Base,Clustering
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,BERT Base,Clustering
+Climate Change Attitudes,Climate Change,0.55,BERT Base,Clustering
+Female Employees,Male Employees,0.84615386,BERT Base,Clustering
+Color Blindness,Blindness,0.5833333,BERT Base,Clustering
+Dihydroxyphenylalanine,Phenylalanine,0.55,BERT Base,Clustering
+DOPA,DOPAC,0.6666667,BERT Base,Clustering
+Tape Recorders,Videotape Recorders,0.6875,BERT Base,Clustering
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,BERT Base,Clustering
+Lower Socioeconomic Status,Upper Socioeconomic Status,0.76,BERT Base,Clustering
+Lower Socioeconomic Status,Family Socioeconomic Status,0.60714287,BERT Base,Clustering
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,BERT Base,Clustering
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,BERT Base,Clustering
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,BERT Base,Clustering
+Lower Class Attitudes,Upper Class Attitudes,0.7,BERT Base,Clustering
+Middle Socioeconomic Status,Upper Socioeconomic Status,0.60714287,BERT Base,Clustering
+Middle Socioeconomic Status,Family Socioeconomic Status,0.5862069,BERT Base,Clustering
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,BERT Base,Clustering
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,BERT Base,Clustering
+Upper Socioeconomic Status,Family Socioeconomic Status,0.60714287,BERT Base,Clustering
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,BERT Base,Clustering
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,BERT Base,Clustering
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,BERT Base,Clustering
+Psychological Safety,Psychological Flow,0.52380955,BERT Base,Clustering
+Reproductive Health Care,Reproductive Health,0.8,BERT Base,Clustering
+Hypoglycemic Drugs,Hypoglycemia,0.5625,BERT Base,Clustering
+Facial Recognition (Artificial Intelligence),Emotion Detection (Artificial Intelligence),0.53333336,BERT Base,Clustering
+Facial Recognition (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.75609756,BERT Base,Clustering
+Regression (Machine Learning),Classification (Machine Learning),0.5151515,BERT Base,Clustering
+Artificial Intelligence Ethics,Artificial Intelligence Literacy,0.5882353,BERT Base,Clustering
+Generative AI,Generativity,0.53846157,BERT Base,Clustering
+Recurrent Neural Networks,Neural Networks,0.5714286,BERT Base,Clustering
+Emotion Detection (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.5106383,BERT Base,Clustering
+Mindfulness-Based Cognitive Behavior Therapy,Trauma-Focused Cognitive Behavior Therapy,0.5208333,BERT Base,Clustering
+Hippotherapy,Cotherapy,0.54545456,BERT Base,Clustering
+Nature-Based Interventions,Web-Based Interventions,0.64,BERT Base,Clustering
+Nature-Based Interventions,Video-Based Interventions,0.5925926,BERT Base,Clustering
+Ecotherapy,Logotherapy,0.54545456,BERT Base,Clustering
+Positive Psychology Therapy,Positive Psychology Measures,0.516129,BERT Base,Clustering
+Positive Psychology Therapy,Positive Psychology,0.6956522,BERT Base,Clustering
+Positive Psychotherapy,Expressive Psychotherapy,0.53846157,BERT Base,Clustering
+Positive Psychotherapy,Supportive Psychotherapy,0.6,BERT Base,Clustering
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,BERT Base,Clustering
+Computer Assisted Surgery,Computer Assisted Therapy,0.5185185,BERT Base,Clustering
+Alcohol-Related Neurodevelopmental Disorder,Neurodevelopmental Disorders,0.61538464,BERT Base,Clustering
+Indigenous Peoples in Canada,Indigenous Peoples in Australia,0.53125,BERT Base,Clustering
+North American Cultural Groups,African Cultural Groups,0.6296296,BERT Base,Clustering
+South American Cultural Groups,Central American Cultural Groups,0.6451613,BERT Base,Clustering
+Immigration (Attitudes Toward),Addiction (Attitudes Toward),0.5862069,BERT Base,Clustering
+Immigration (Attitudes Toward),Abortion (Attitudes Toward),0.60714287,BERT Base,Clustering
+Immigration (Attitudes Toward),Mental Retardation (Attitudes Toward),0.51428574,BERT Base,Clustering
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,BERT Base,Clustering
+Addiction (Attitudes Toward),Abortion (Attitudes Toward),0.65384614,BERT Base,Clustering
+Peripartum Period,Antepartum Period,0.625,BERT Base,Clustering
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,BERT Base,Clustering
+Type 1 Diabetes,Type II Diabetes,0.53333336,BERT Base,Clustering
+Skin Neoplasms,Brain Neoplasms,0.64285713,BERT Base,Clustering
+Human Resource Personnel,Human Resources,0.52380955,BERT Base,Clustering
+Emergency Medicine Physicians,Emergency Medicine,0.625,BERT Base,Clustering
+Anesthesiologists,Anesthesiology,0.6875,BERT Base,Clustering
+Radiologists,Radiology,0.54545456,BERT Base,Clustering
+Neuropsychologists,Neuropsychology,0.7058824,BERT Base,Clustering
+Cognitive Psychologists,Cognitive Psychology,0.7619048,BERT Base,Clustering
+Forensic Psychologists,Forensic Psychology,0.75,BERT Base,Clustering
+Epidemiologists,Epidemiology,0.64285713,BERT Base,Clustering
+Organizational Support,Organizational Goals,0.5652174,BERT Base,Clustering
+Business Personnel Attitudes,Health Personnel Attitudes,0.53333336,BERT Base,Clustering
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,BERT Base,Clustering
+Organizational Well Being,Emotional Well Being,0.5416667,BERT Base,Clustering
+Workplace Policy,Workplace Politics,0.64705884,BERT Base,Clustering
+Psychological Flexibility,Psychological Flow,0.5416667,BERT Base,Clustering
+Gender Diversity,Gender Diverse,0.71428573,BERT Base,Clustering
+African Americans,Asian Americans,0.64285713,BERT Base,Clustering
+African Americans,Cuban Americans,0.64285713,BERT Base,Clustering
+African Americans,Puerto Rican Americans,0.5294118,BERT Base,Clustering
+African Americans,Mexican Americans,0.64285713,BERT Base,Clustering
+Social Media Use,Social Media,0.75,BERT Base,Clustering
+Hospitality Industry Personnel,Hospitality Industry,0.65384614,BERT Base,Clustering
+Mental Health Care Access,Mental Health Care Costs,0.56,BERT Base,Clustering
+Mental Health Care Access,Mental Health Care Policy,0.53846157,BERT Base,Clustering
+Police (Attitudes Toward),Aged (Attitudes Toward),0.5652174,BERT Base,Clustering
+Police (Attitudes Toward),Aging (Attitudes Toward),0.5416667,BERT Base,Clustering
+Police (Attitudes Toward),AIDS (Attitudes Toward),0.5652174,BERT Base,Clustering
+Police (Attitudes Toward),LGBTQ (Attitudes Toward),0.5416667,BERT Base,Clustering
+Police (Attitudes Toward),Sports (Attitudes Toward),0.52,BERT Base,Clustering
+Police (Attitudes Toward),Work (Attitudes Toward),0.5652174,BERT Base,Clustering
+Ecological Systems Theory,Systems Theory,0.52380955,BERT Base,Clustering
+Psychological Ownership,Psychological Flow,0.5217391,BERT Base,Clustering
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,BERT Base,Clustering
+Early Onset (Disorders),Adult Onset (Disorders),0.54545456,BERT Base,Clustering
+Cognitive Reappraisal,Cognitive Appraisal,0.7894737,BERT Base,Clustering
+Positive Psychology Interventions,Positive Psychology,0.55172414,BERT Base,Clustering
+Positive Psychology Measures,Positive Psychology,0.6666667,BERT Base,Clustering
+Personal Growth,Personal Growth Techniques,0.54545456,BERT Base,Clustering
+Type C Personality,Type D Personality,0.64705884,BERT Base,Clustering
+Type C Personality,Type A Personality,0.64705884,BERT Base,Clustering
+Type C Personality,Type B Personality,0.64705884,BERT Base,Clustering
+Animal Prosocial Behavior,Prosocial Behavior,0.71428573,BERT Base,Clustering
+Type D Personality,Type A Personality,0.64705884,BERT Base,Clustering
+Type D Personality,Type B Personality,0.64705884,BERT Base,Clustering
+Collective Efficacy Beliefs,Collective Efficacy Theory,0.55172414,BERT Base,Clustering
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,BERT Base,Clustering
+Addiction Treatment Medications,Addiction Treatment,0.6956522,BERT Base,Clustering
+Smoking Cessation Medications,Smoking Cessation,0.6363636,BERT Base,Clustering
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,BERT Base,Clustering
+Public Mental Health,Mental Health,0.625,BERT Base,Clustering
+Food Insecurity,Job Insecurity,0.53333336,BERT Base,Clustering
+Mental Health Care Personnel Measures,Mental Health Personnel,0.5151515,BERT Base,Clustering
+Internal Validity,External Validity,0.75,BERT Base,Clustering
+Discriminative Validity,Discriminant Validity,0.5833333,BERT Base,Clustering
+Economically Disadvantaged,Socially Disadvantaged,0.5555556,BERT Base,Clustering
+Economically Disadvantaged,Culturally Disadvantaged,0.51724136,BERT Base,Clustering
+Socially Disadvantaged,Culturally Disadvantaged,0.6,BERT Base,Clustering
+Applied Behavior Analysis,Behavior Analysis,0.6666667,BERT Base,Clustering
+Family Work Conflict,Family Conflict,0.5555556,BERT Base,Clustering
+Abortion (Attitudes Toward),Aged (Attitudes Toward),0.52,BERT Base,Clustering
+Abortion (Attitudes Toward),AIDS (Attitudes Toward),0.52,BERT Base,Clustering
+Abortion (Attitudes Toward),Mental Retardation (Attitudes Toward),0.5151515,BERT Base,Clustering
+Abortion (Attitudes Toward),Sports (Attitudes Toward),0.53846157,BERT Base,Clustering
+Abortion (Attitudes Toward),Work (Attitudes Toward),0.52,BERT Base,Clustering
+Absorption (Physiological),Excitation (Physiological),0.5555556,BERT Base,Clustering
+Academic Achievement Motivation,Academic Achievement Prediction,0.54285717,BERT Base,Clustering
+Academic Overachievement,Academic Underachievement,0.65384614,BERT Base,Clustering
+Overachievement (Academic),Underachievement (Academic),0.7916667,BERT Base,Clustering
+Accommodation (Cognitive Process),Assimilation (Cognitive Process),0.5588235,BERT Base,Clustering
+Accommodation (Cognitive Process),Classification (Cognitive Process),0.5277778,BERT Base,Clustering
+Accommodation (Cognitive Process),Rumination (Cognitive Process),0.59375,BERT Base,Clustering
+Acetylcholine,Acetylcholinesterase,0.6111111,BERT Base,Clustering
+Acting Out,Contracting Out,0.5833333,BERT Base,Clustering
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,BERT Base,Clustering
+Brief Psychotic Disorder,Shared Psychotic Disorder,0.5769231,BERT Base,Clustering
+Adaptive Behavior,Adaptive Behavior Measures,0.6363636,BERT Base,Clustering
+Adlerian Psychotherapy,Jungian Psychotherapy,0.6086956,BERT Base,Clustering
+Adolescent Fathers,Adolescent Mothers,0.57894737,BERT Base,Clustering
+Adolescent Psychiatry,Adolescent Psychology,0.5652174,BERT Base,Clustering
+Adrenergic Drugs,Antiadrenergic Drugs,0.7647059,BERT Base,Clustering
+Adventitious Disorders,Factitious Disorders,0.6363636,BERT Base,Clustering
+Affective Disorders,Psychotic Affective Disorders,0.64,BERT Base,Clustering
+Affective Disorders,Bipolar Affective Disorder,0.65217394,BERT Base,Clustering
+Afferent Pathways,Efferent Pathways,0.8666667,BERT Base,Clustering
+African Cultural Groups,Arab Cultural Groups,0.5217391,BERT Base,Clustering
+African Cultural Groups,European Cultural Groups,0.56,BERT Base,Clustering
+Age Discrimination,Job Discrimination,0.6666667,BERT Base,Clustering
+Age Discrimination,Sex Discrimination,0.6666667,BERT Base,Clustering
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,BERT Base,Clustering
+Aged (Attitudes Toward),AIDS (Attitudes Toward),0.61904764,BERT Base,Clustering
+Aged (Attitudes Toward),Handicapped (Attitudes Toward),0.5769231,BERT Base,Clustering
+Aged (Attitudes Toward),LGBTQ (Attitudes Toward),0.59090906,BERT Base,Clustering
+Aged (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,BERT Base,Clustering
+Aged (Attitudes Toward),Sports (Attitudes Toward),0.5652174,BERT Base,Clustering
+Aged (Attitudes Toward),Work (Attitudes Toward),0.61904764,BERT Base,Clustering
+Aging (Attitudes Toward),AIDS (Attitudes Toward),0.59090906,BERT Base,Clustering
+Aging (Attitudes Toward),LGBTQ (Attitudes Toward),0.5652174,BERT Base,Clustering
+Aging (Attitudes Toward),Obesity (Attitudes Toward),0.52,BERT Base,Clustering
+Aging (Attitudes Toward),Sports (Attitudes Toward),0.5416667,BERT Base,Clustering
+Aging (Attitudes Toward),Work (Attitudes Toward),0.59090906,BERT Base,Clustering
+AIDS (Attitudes Toward),LGBTQ (Attitudes Toward),0.59090906,BERT Base,Clustering
+AIDS (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,BERT Base,Clustering
+AIDS (Attitudes Toward),Sports (Attitudes Toward),0.6363636,BERT Base,Clustering
+AIDS (Attitudes Toward),Work (Attitudes Toward),0.61904764,BERT Base,Clustering
+Alcohol Intoxication,Intoxication,0.5882353,BERT Base,Clustering
+Intoxication (Alcohol),Intoxication,0.5882353,BERT Base,Clustering
+Homeopathic Medicine,Osteopathic Medicine,0.7,BERT Base,Clustering
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,BERT Base,Clustering
+Amine Oxidase Inhibitors,Monoamine Oxidase Inhibitors,0.8333333,BERT Base,Clustering
+Amitriptyline,Nortriptyline,0.5714286,BERT Base,Clustering
+Amobarbital,Hexobarbital,0.5833333,BERT Base,Clustering
+Amobarbital,Phenobarbital,0.53846157,BERT Base,Clustering
+Amobarbital,Secobarbital,0.5833333,BERT Base,Clustering
+Amobarbital Sodium,Sodium Pentobarbital,0.52380955,BERT Base,Clustering
+Antagonists (CNS Depressant Drugs),CNS Depressant Drugs,0.61538464,BERT Base,Clustering
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,BERT Base,Clustering
+Androgens,Antiandrogens,0.6363636,BERT Base,Clustering
+Animal Biological Rhythms,Human Biological Rhythms,0.5769231,BERT Base,Clustering
+Circadian Rhythms (Animal),Circadian Rhythms (Human),0.56,BERT Base,Clustering
+Animal Division of Labor,Division of Labor,0.68421054,BERT Base,Clustering
+Division of Labor (Animal),Division of Labor,0.68421054,BERT Base,Clustering
+Animal Drinking Behavior,Animal Mating Behavior,0.52,BERT Base,Clustering
+Animal Drinking Behavior,Animal Licking Behavior,0.56,BERT Base,Clustering
+Drinking Behavior (Animal),Feeding Behavior (Animal),0.625,BERT Base,Clustering
+Drinking Behavior (Animal),Grooming Behavior (Animal),0.6,BERT Base,Clustering
+Drinking Behavior (Animal),Hoarding Behavior (Animal),0.6,BERT Base,Clustering
+Drinking Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Clustering
+Escape Behavior (Animal),Innate Behavior (Animal),0.5652174,BERT Base,Clustering
+Animal Feeding Behavior,Animal Mating Behavior,0.5416667,BERT Base,Clustering
+Animal Feeding Behavior,Animal Licking Behavior,0.52,BERT Base,Clustering
+Feeding Behavior (Animal),Grooming Behavior (Animal),0.625,BERT Base,Clustering
+Feeding Behavior (Animal),Hoarding Behavior (Animal),0.6956522,BERT Base,Clustering
+Feeding Behavior (Animal),Mating Behavior (Animal),0.6818182,BERT Base,Clustering
+Animal Foraging Behavior,Animal Mating Behavior,0.52,BERT Base,Clustering
+Grooming Behavior (Animal),Hoarding Behavior (Animal),0.6,BERT Base,Clustering
+Grooming Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Clustering
+Hoarding Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Clustering
+Animal Mate Selection,Mate Selection,0.64705884,BERT Base,Clustering
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,BERT Base,Clustering
+Maternal Behavior (Animal),Mating Behavior (Animal),0.52,BERT Base,Clustering
+Maternal Behavior (Animal),Nocturnal Behavior (Animal),0.64,BERT Base,Clustering
+Maternal Behavior (Animal),Innate Behavior (Animal),0.52,BERT Base,Clustering
+Maternal Behavior (Animal),Maternal Behavior (Human),0.56,BERT Base,Clustering
+Animal Mating Behavior,Animal Licking Behavior,0.5416667,BERT Base,Clustering
+Nocturnal Behavior (Animal),Parental Behavior (Animal),0.5185185,BERT Base,Clustering
+Animal Physical Appearance,Physical Appearance,0.72727275,BERT Base,Clustering
+Animal Sex Differences,Human Sex Differences,0.5217391,BERT Base,Clustering
+Sex Differences (Animal),Strain Differences (Animal),0.625,BERT Base,Clustering
+Sex Differences (Animal),Sex Differences (Human),0.5217391,BERT Base,Clustering
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,BERT Base,Clustering
+Androgen Antagonists,Estrogen Antagonists,0.7,BERT Base,Clustering
+Antiestrogens,Estrogens,0.6363636,BERT Base,Clustering
+Antisocial Behavior,Antisocial Behavior Measures,0.6666667,BERT Base,Clustering
+Antisocial Behavior,Prosocial Behavior,0.6315789,BERT Base,Clustering
+Parasympatholytic Drugs,Sympatholytic Drugs,0.8,BERT Base,Clustering
+Word Deafness,Deafness,0.6,BERT Base,Clustering
+Apolipoprotein E,Lipoproteins,0.64285713,BERT Base,Clustering
+Apolipoproteins,Lipoproteins,0.7692308,BERT Base,Clustering
+Artificial Neural Networks,Neural Networks,0.6,BERT Base,Clustering
+Shallow Neural Networks,Neural Networks,0.6315789,BERT Base,Clustering
+Asian Americans,Cuban Americans,0.6,BERT Base,Clustering
+Asian Americans,Mexican Americans,0.6,BERT Base,Clustering
+Assertiveness,Assertiveness Training,0.57894737,BERT Base,Clustering
+Assimilation (Cognitive Process),Classification (Cognitive Process),0.6363636,BERT Base,Clustering
+Assimilation (Cognitive Process),Pattern Recognition (Cognitive Process),0.51428574,BERT Base,Clustering
+Assimilation (Cognitive Process),Rumination (Cognitive Process),0.61290324,BERT Base,Clustering
+Helping Behavior,Help Seeking Behavior,0.57894737,BERT Base,Clustering
+Atherosclerosis,Otosclerosis,0.61538464,BERT Base,Clustering
+Minimal Brain Disorders,Brain Disorders,0.6315789,BERT Base,Clustering
+Opinion Questionnaires,Questionnaires,0.6666667,BERT Base,Clustering
+Beliefs (Nonreligious),Rites (Nonreligious),0.55,BERT Base,Clustering
+Auditory Evoked Potentials,Motor Evoked Potentials,0.5769231,BERT Base,Clustering
+Automated Information Storage,Human Information Storage,0.55172414,BERT Base,Clustering
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,BERT Base,Clustering
+Autonomic Nervous System,Autonomic Nervous System Disorders,0.6896552,BERT Base,Clustering
+Avoidant Personality Disorder,Dependent Personality Disorder,0.59375,BERT Base,Clustering
+Avoidant Personality Disorder,Paranoid Personality Disorder,0.5625,BERT Base,Clustering
+Barbital,Pentobarbital,0.54545456,BERT Base,Clustering
+Baroreceptors,Chemoreceptors,0.53333336,BERT Base,Clustering
+Behavioral Inhibition,Behavioral Inhibition System,0.75,BERT Base,Clustering
+Behavioral Inhibition,Behavioral Intention,0.5217391,BERT Base,Clustering
+Biological Psychology,Biological Psychiatry,0.61904764,BERT Base,Clustering
+Biological Psychology,Physiological Psychology,0.75,BERT Base,Clustering
+Biopsychology,Ecopsychology,0.6923077,BERT Base,Clustering
+Biopsychology,Metapsychology,0.53333336,BERT Base,Clustering
+Biopsychology,Parapsychology,0.53333336,BERT Base,Clustering
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,BERT Base,Clustering
+Between Subjects Design,Within Subjects Design,0.5416667,BERT Base,Clustering
+Bipolar I Disorder,Bipolar II Disorder,0.8125,BERT Base,Clustering
+Birth Control,Birth Control Attitudes,0.5263158,BERT Base,Clustering
+Blood Pressure,High Blood Pressure,0.73333335,BERT Base,Clustering
+Blue Collar Workers,White Collar Workers,0.6315789,BERT Base,Clustering
+Height (Body),Weight (Body),0.7777778,BERT Base,Clustering
+Pygmy Chimpanzees,Chimpanzees,0.64285713,BERT Base,Clustering
+Brain Self Stimulation,Deep Brain Stimulation,0.5652174,BERT Base,Clustering
+Brief Psychotherapy,Child Psychotherapy,0.52380955,BERT Base,Clustering
+Brief Psychotherapy,Group Psychotherapy,0.52380955,BERT Base,Clustering
+Calcium Channel,Sodium Channel,0.53333336,BERT Base,Clustering
+Carbon Monoxide,Carbon Monoxide Poisoning,0.5714286,BERT Base,Clustering
+Case Conceptualization,Conceptualization,0.7894737,BERT Base,Clustering
+Castration,Castration Anxiety,0.53333336,BERT Base,Clustering
+Cat Learning,Rat Learning,0.8,BERT Base,Clustering
+Catabolism,Catabolites,0.54545456,BERT Base,Clustering
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,BERT Base,Clustering
+Central Nervous System,Central Nervous System Drugs,0.7826087,BERT Base,Clustering
+Central Nervous System,Peripheral Nervous System,0.56,BERT Base,Clustering
+Peroneal Muscular Atrophy,Muscular Atrophy,0.61904764,BERT Base,Clustering
+Chemical Brain Stimulation,Deep Brain Stimulation,0.53846157,BERT Base,Clustering
+Chemical Brain Stimulation,Electrical Brain Stimulation,0.64285713,BERT Base,Clustering
+Chemoreceptors,Thermoreceptors,0.5625,BERT Base,Clustering
+Child Psychotherapy,Group Psychotherapy,0.52380955,BERT Base,Clustering
+Childhood Development,Childhood Play Development,0.6666667,BERT Base,Clustering
+Childhood Play Development,Early Childhood Development,0.55172414,BERT Base,Clustering
+Infantile Psychosis,Senile Psychosis,0.5263158,BERT Base,Clustering
+Childrens Manifest Anxiety Scale,Taylor Manifest Anxiety Scale,0.54545456,BERT Base,Clustering
+Chinese Cultural Groups,Japanese Cultural Groups,0.6956522,BERT Base,Clustering
+Chinese Cultural Groups,Vietnamese Cultural Groups,0.5769231,BERT Base,Clustering
+Cholinolytic Drugs,Cholinomimetic Drugs,0.52380955,BERT Base,Clustering
+Cholinesterase,Cholinesterase Inhibitors,0.54545456,BERT Base,Clustering
+Cholinesterase,Anticholinesterase Drugs,0.5714286,BERT Base,Clustering
+Parasympathomimetic Drugs,Sympathomimetic Drugs,0.8181818,BERT Base,Clustering
+Christianity,Christians,0.6363636,BERT Base,Clustering
+Classification (Cognitive Process),Rumination (Cognitive Process),0.57575756,BERT Base,Clustering
+Classroom Behavior,Classroom Behavior Modification,0.5555556,BERT Base,Clustering
+Person Centered Psychotherapy,Interpersonal Psychotherapy,0.53125,BERT Base,Clustering
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,BERT Base,Clustering
+Cognitive Ability,Cognitive Flexibility,0.52380955,BERT Base,Clustering
+Cognitive Hypothesis Testing,Null Hypothesis Testing,0.53571427,BERT Base,Clustering
+Cognitive Neuroscience,Social Cognitive Neuroscience,0.76,BERT Base,Clustering
+Communication Skills,Communication Skills Training,0.68,BERT Base,Clustering
+Public Welfare Services,Social Welfare Services,0.52,BERT Base,Clustering
+Comparative Psychology,Comparative Psychiatry,0.5833333,BERT Base,Clustering
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,BERT Base,Clustering
+Computer Assisted Design,Computer Assisted Testing,0.5185185,BERT Base,Clustering
+Computer Based Training,Computer Training,0.5714286,BERT Base,Clustering
+Computer Programming,Computer Programs,0.7222222,BERT Base,Clustering
+Connective Tissue Cells,Connective Tissues,0.7,BERT Base,Clustering
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,BERT Base,Clustering
+Conservatism,Political Conservatism,0.5263158,BERT Base,Clustering
+Ethical Consumerism,Consumerism,0.5625,BERT Base,Clustering
+Green Consumerism,Consumerism,0.64285713,BERT Base,Clustering
+Covert Sensitization,Sensitization,0.64705884,BERT Base,Clustering
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,BERT Base,Clustering
+Cultism,Occultism,0.71428573,BERT Base,Clustering
+Cultural Deprivation,Social Deprivation,0.52380955,BERT Base,Clustering
+Culture (Anthropological),Race (Anthropological),0.6086956,BERT Base,Clustering
+Deep Neural Networks,Neural Networks,0.75,BERT Base,Clustering
+Dental Students,Medical Students,0.53333336,BERT Base,Clustering
+Dependent Variables,Independent Variables,0.9411765,BERT Base,Clustering
+Depersonalization,Depersonalization/Derealization Disorder,0.5555556,BERT Base,Clustering
+Depersonalization,Depersonalization Disorder,0.65217394,BERT Base,Clustering
+Derealization Disorder,Somatization Disorder,0.59090906,BERT Base,Clustering
+Depolarization,Hyperpolarization,0.5882353,BERT Base,Clustering
+Depolarization,Spreading Depolarization,0.5714286,BERT Base,Clustering
+Desipramine,Imipramine,0.54545456,BERT Base,Clustering
+Developed Countries,Developing Countries,0.5714286,BERT Base,Clustering
+Diagnostic Criteria,Research Diagnostic Criteria,0.6666667,BERT Base,Clustering
+Diastolic Pressure,Systolic Pressure,0.7058824,BERT Base,Clustering
+Dichoptic Stimulation,Dichotic Stimulation,0.75,BERT Base,Clustering
+Diencephalon,Rhinencephalon,0.5714286,BERT Base,Clustering
+Web-Based Interventions,Video-Based Interventions,0.6666667,BERT Base,Clustering
+Direction Perception,Motion Perception,0.5882353,BERT Base,Clustering
+Dissociation,Drug Dissociation,0.71428573,BERT Base,Clustering
+Distance Discrimination,Size Discrimination,0.59090906,BERT Base,Clustering
+Deoxyribonucleic Acid,Ribonucleic Acid,0.7222222,BERT Base,Clustering
+Dopamine Agonists,Dopamine Antagonists,0.7222222,BERT Base,Clustering
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,BERT Base,Clustering
+Trisomy 21,Trisomy,0.71428573,BERT Base,Clustering
+Drinking Behavior,Driving Behavior,0.5882353,BERT Base,Clustering
+Dual Relationships,Personal Relationships,0.61904764,BERT Base,Clustering
+Ecopsychology,Metapsychology,0.53333336,BERT Base,Clustering
+Ecopsychology,Parapsychology,0.53333336,BERT Base,Clustering
+School Administration,School Administrators,0.71428573,BERT Base,Clustering
+School Accreditation,Hospital Accreditation,0.5217391,BERT Base,Clustering
+Educational Program Evaluation,Educational Program Planning,0.516129,BERT Base,Clustering
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,BERT Base,Clustering
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,BERT Base,Clustering
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Clustering
+EOG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Clustering
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,BERT Base,Clustering
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Clustering
+EKG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Clustering
+Electroencephalography,Magnetoencephalography,0.53846157,BERT Base,Clustering
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Clustering
+EEG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Clustering
+EMG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Clustering
+Vomit Inducing Drugs,Sleep Inducing Drugs,0.52380955,BERT Base,Clustering
+Emotional Maladjustment,Social Maladjustment,0.5416667,BERT Base,Clustering
+Immaturity (Emotional),Insecurity (Emotional),0.54545456,BERT Base,Clustering
+Inferiority (Emotional),Superiority (Emotional),0.71428573,BERT Base,Clustering
+Instability (Emotional),Stability (Emotional),0.8888889,BERT Base,Clustering
+Maturity (Emotional),Security (Emotional),0.6666667,BERT Base,Clustering
+Emotionality (Personality),Rigidity (Personality),0.52380955,BERT Base,Clustering
+Employee Attitudes,Employer Attitudes,0.6666667,BERT Base,Clustering
+Employee Characteristics,Job Characteristics,0.5416667,BERT Base,Clustering
+Job Discrimination,Sex Discrimination,0.6666667,BERT Base,Clustering
+Endocytosis,Exocytosis,0.54545456,BERT Base,Clustering
+Endogamous Marriage,Exogamous Marriage,0.7222222,BERT Base,Clustering
+Environmental Psychology,Experimental Psychology,0.5185185,BERT Base,Clustering
+Epinephrine,Norepinephrine,0.72727275,BERT Base,Clustering
+Social Equity,Social Equality,0.5714286,BERT Base,Clustering
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,BERT Base,Clustering
+Executive Function,Executive Functioning Measures,0.5769231,BERT Base,Clustering
+Executive Functioning,Executive Functioning Measures,0.6923077,BERT Base,Clustering
+Expectant Fathers,Expectant Mothers,0.5555556,BERT Base,Clustering
+Explicit Attitudes,Implicit Attitudes,0.7647059,BERT Base,Clustering
+Explicit Memory,Implicit Memory,0.71428573,BERT Base,Clustering
+External Rewards,Internal Rewards,0.73333335,BERT Base,Clustering
+Externalization,Internalization,0.73333335,BERT Base,Clustering
+Externalizing Problems,Internalizing Problems,0.8095238,BERT Base,Clustering
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,BERT Base,Clustering
+Extramarital Intercourse,Premarital Intercourse,0.6666667,BERT Base,Clustering
+Eye (Anatomy),Face (Anatomy),0.54545456,BERT Base,Clustering
+Family Systems Theory,Systems Theory,0.64705884,BERT Base,Clustering
+Father Absence,Mother Absence,0.6923077,BERT Base,Clustering
+Father Child Communication,Mother Child Communication,0.8333333,BERT Base,Clustering
+Father Child Relations,Mother Child Relations,0.8,BERT Base,Clustering
+Female Animals,Male Animals,0.8,BERT Base,Clustering
+Female Attitudes,Male Attitudes,0.84615386,BERT Base,Clustering
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,BERT Base,Clustering
+Female Criminals,Male Criminals,0.84615386,BERT Base,Clustering
+Female Delinquency,Male Delinquency,0.8666667,BERT Base,Clustering
+Female Genitalia,Male Genitalia,0.84615386,BERT Base,Clustering
+Genitalia (Female),Genitalia (Male),0.6,BERT Base,Clustering
+Female Orgasm,Male Orgasm,0.8,BERT Base,Clustering
+Fertilization,In Vitro Fertilization,0.6111111,BERT Base,Clustering
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,BERT Base,Clustering
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,BERT Base,Clustering
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,BERT Base,Clustering
+Psychological Flow,Psychological Autopsy,0.52380955,BERT Base,Clustering
+Flunitrazepam,Nitrazepam,0.72727275,BERT Base,Clustering
+Fluphenazine,Perphenazine,0.53846157,BERT Base,Clustering
+Follicle Stimulating Hormone,Melanocyte Stimulating Hormone,0.5151515,BERT Base,Clustering
+Follicle Stimulating Hormone,Thyroid Stimulating Hormone,0.516129,BERT Base,Clustering
+Forced Choice (Testing Method),Multiple Choice (Testing Method),0.5483871,BERT Base,Clustering
+Forensic Psychiatry,Forensic Psychology,0.52380955,BERT Base,Clustering
+Gambling Disorder,Gaming Disorder,0.625,BERT Base,Clustering
+Gamma Aminobutyric Acid,Gamma Aminobutyric Acid Antagonists,0.6333333,BERT Base,Clustering
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,BERT Base,Clustering
+Gastrointestinal System,Gastrointestinal Ulcers,0.53846157,BERT Base,Clustering
+Gastrointestinal System,Ulcers (Gastrointestinal),0.53846157,BERT Base,Clustering
+Gender Dysphoria,Dysphoria,0.53846157,BERT Base,Clustering
+Gender Role Attitudes,Sex Role Attitudes,0.55,BERT Base,Clustering
+General Anesthetics,Local Anesthetics,0.57894737,BERT Base,Clustering
+Genotypes,Phenotypes,0.6666667,BERT Base,Clustering
+Geriatric Psychiatry,Geriatric Psychotherapy,0.5217391,BERT Base,Clustering
+Geriatric Psychiatry,Geriatric Psychology,0.6,BERT Base,Clustering
+Geriatric Psychotherapy,Geriatric Psychology,0.5416667,BERT Base,Clustering
+Gonadotropic Hormones,Thyrotropic Hormone,0.54545456,BERT Base,Clustering
+Graduate Education,Undergraduate Education,0.75,BERT Base,Clustering
+Graduate Students,Postgraduate Students,0.7777778,BERT Base,Clustering
+Mental Health Care Costs,Mental Health Care Policy,0.56,BERT Base,Clustering
+Mental Health Care Costs,Mental Health Care Barriers,0.5185185,BERT Base,Clustering
+Health Psychology,Health Psychology Assessment,0.5833333,BERT Base,Clustering
+Health Psychology,Occupational Health Psychology,0.53846157,BERT Base,Clustering
+Heart Rate,Rapid Heart Rate,0.5833333,BERT Base,Clustering
+Heterozygotic Twins,Monozygotic Twins,0.57894737,BERT Base,Clustering
+Dizygotic Twins,Monozygotic Twins,0.625,BERT Base,Clustering
+Hexobarbital,Secobarbital,0.53846157,BERT Base,Clustering
+High School Education,Middle School Education,0.5652174,BERT Base,Clustering
+High School Students,Junior High School Students,0.72727275,BERT Base,Clustering
+High School Students,Middle School Students,0.54545456,BERT Base,Clustering
+High School Teachers,Junior High School Teachers,0.72727275,BERT Base,Clustering
+High School Teachers,Middle School Teachers,0.54545456,BERT Base,Clustering
+Human Immunodeficiency Virus,Immunodeficiency,0.5833333,BERT Base,Clustering
+Homosexual Liberation Movement,Women's Liberation Movement,0.516129,BERT Base,Clustering
+Gay Liberation Movement,Women's Liberation Movement,0.6666667,BERT Base,Clustering
+LGBTQ (Attitudes Toward),Obesity (Attitudes Toward),0.52,BERT Base,Clustering
+LGBTQ (Attitudes Toward),Sports (Attitudes Toward),0.5416667,BERT Base,Clustering
+LGBTQ (Attitudes Toward),Work (Attitudes Toward),0.59090906,BERT Base,Clustering
+Hospitalization,Partial Hospitalization,0.65,BERT Base,Clustering
+Diurnal Variations,Seasonal Variations,0.55,BERT Base,Clustering
+Human Computer Interaction,Human Computer Interaction Measures,0.7241379,BERT Base,Clustering
+Females (Human),Males (Human),0.8,BERT Base,Clustering
+Personnel Management,Management Personnel,0.7894737,BERT Base,Clustering
+Humanistic Psychology,Humanistic Psychotherapy,0.56,BERT Base,Clustering
+Hydrocephaly,Microcephaly,0.53846157,BERT Base,Clustering
+High Blood Sugar,Low Blood Sugar,0.53333336,BERT Base,Clustering
+Hyperthyroidism,Hyperparathyroidism,0.57894737,BERT Base,Clustering
+Hypnotherapists,Hypnotherapy,0.64285713,BERT Base,Clustering
+Pituitary Gland Surgery,Pituitary Gland,0.6315789,BERT Base,Clustering
+Hypothyroidism,Hypoparathyroidism,0.5555556,BERT Base,Clustering
+Brief Visual Memory,Visual Memory,0.6666667,BERT Base,Clustering
+Identification (Defense Mechanism),Isolation (Defense Mechanism),0.59375,BERT Base,Clustering
+Identification (Defense Mechanism),Projection (Defense Mechanism),0.5294118,BERT Base,Clustering
+Self-Instruction,Self-Instructional Training,0.5652174,BERT Base,Clustering
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,BERT Base,Clustering
+Inferior Colliculus,Superior Colliculus,0.68421054,BERT Base,Clustering
+Intellectualism,Intellectualization,0.57894737,BERT Base,Clustering
+Interest Inventories,Inventories,0.5294118,BERT Base,Clustering
+Internal External Locus of Control,Rotter Internal External Locus of Control Scale,0.72727275,BERT Base,Clustering
+International Organizations,Professional Organizations,0.53571427,BERT Base,Clustering
+Isolation (Defense Mechanism),Projection (Defense Mechanism),0.62068963,BERT Base,Clustering
+Isolation (Defense Mechanism),Repression (Defense Mechanism),0.56666666,BERT Base,Clustering
+Isolation (Defense Mechanism),Suppression (Defense Mechanism),0.5483871,BERT Base,Clustering
+Japanese Cultural Groups,Vietnamese Cultural Groups,0.5555556,BERT Base,Clustering
+Job Satisfaction,Life Satisfaction,0.5882353,BERT Base,Clustering
+Work Satisfaction,Life Satisfaction,0.5555556,BERT Base,Clustering
+Laser Irradiation,Irradiation,0.64285713,BERT Base,Clustering
+Law Enforcement,Law Enforcement Personnel,0.5714286,BERT Base,Clustering
+Left Hemisphere,Right Hemisphere,0.5625,BERT Base,Clustering
+Female Homosexuality,Male Homosexuality,0.88235295,BERT Base,Clustering
+Linear Regression,Nonlinear Regression,0.8235294,BERT Base,Clustering
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,BERT Base,Clustering
+Long-term Potentiation,Short Term Potentiation,0.6086956,BERT Base,Clustering
+Long Term Potentiation,Short Term Potentiation,0.6086956,BERT Base,Clustering
+Lower Income Level,Upper Income Level,0.64705884,BERT Base,Clustering
+Majority Groups,Minority Groups,0.6,BERT Base,Clustering
+Masochism,Sexual Masochism,0.53846157,BERT Base,Clustering
+Materialism (Philosophy),Realism (Philosophy),0.61904764,BERT Base,Clustering
+Medical Personnel,Medical Personnel Supply,0.7,BERT Base,Clustering
+Mental Health Personnel,Mental Health Personnel Supply,0.76,BERT Base,Clustering
+Mental Illness (Attitudes Toward),Physical Illness (Attitudes Toward),0.6875,BERT Base,Clustering
+Metapsychology,Parapsychology,0.6,BERT Base,Clustering
+Military Psychiatry,Military Psychology,0.52380955,BERT Base,Clustering
+Military Psychologists,Military Psychology,0.75,BERT Base,Clustering
+Minor Tranquilizers,Major Tranquilizers,0.68421054,BERT Base,Clustering
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,BERT Base,Clustering
+Munchausen Syndrome,Munchausen Syndrome by Proxy,0.6956522,BERT Base,Clustering
+Muscle Contraction Headache,Muscle Contractions,0.625,BERT Base,Clustering
+Muscle Relaxation,Progressive Muscle Relaxation,0.56,BERT Base,Clustering
+Atrophy (Muscular),Muscular Dystrophy,0.5555556,BERT Base,Clustering
+Atrophy (Muscular),Dystrophy (Muscular),0.75,BERT Base,Clustering
+Myasthenia,Myasthenia Gravis,0.5714286,BERT Base,Clustering
+Narcotic Agonists,Narcotic Antagonists,0.7222222,BERT Base,Clustering
+Negative Emotions,Positive Emotions,0.5555556,BERT Base,Clustering
+Negative Reinforcement,Positive Reinforcement,0.65217394,BERT Base,Clustering
+Negative Transfer,Positive Transfer,0.5555556,BERT Base,Clustering
+Neurological Disorders,Functional Neurological Disorder,0.62068963,BERT Base,Clustering
+Neuroregeneration,Neurodegeneration,0.6666667,BERT Base,Clustering
+Neural Transplantation,Organ Transplantation,0.5652174,BERT Base,Clustering
+Neural Transplantation,Renal Transplantation,0.6818182,BERT Base,Clustering
+Neurobiology,Neurology,0.54545456,BERT Base,Clustering
+Neurodegeneration,Neurodegenerative Diseases,0.52,BERT Base,Clustering
+Neurolinguistics,Psycholinguistics,0.5263158,BERT Base,Clustering
+Neurolinguistics,Sociolinguistics,0.5555556,BERT Base,Clustering
+Neurologists,Neurology,0.54545456,BERT Base,Clustering
+Neuropathologists,Neuropathology,0.6875,BERT Base,Clustering
+Neuropharmacology,Psychopharmacology,0.55,BERT Base,Clustering
+Neurosurgery,Neurosurgeons,0.61538464,BERT Base,Clustering
+Neurotransmitter Transporters,Neurotransmitters,0.6818182,BERT Base,Clustering
+Nonprofessional Personnel,Paraprofessional Personnel,0.7307692,BERT Base,Clustering
+Nonsubstance Related Addiction Measures,Nonsubstance Related Addictions,0.7647059,BERT Base,Clustering
+NREM Sleep,REM Sleep,0.85714287,BERT Base,Clustering
+Nonrapid Eye Movement Sleep,Rapid Eye Movement,0.6363636,BERT Base,Clustering
+Nonrapid Eye Movement Sleep,Rapid Eye Movement Sleep,0.8636364,BERT Base,Clustering
+Obesity (Attitudes Toward),Work (Attitudes Toward),0.5416667,BERT Base,Clustering
+Objectivity,Subjectivity,0.72727275,BERT Base,Clustering
+Objective Experience,Subjective Experience,0.84210527,BERT Base,Clustering
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,BERT Base,Clustering
+Obstetricians,Obstetrics,0.5833333,BERT Base,Clustering
+Career Counseling,Peer Counseling,0.73333335,BERT Base,Clustering
+Occupational Success,Occupational Success Prediction,0.68,BERT Base,Clustering
+Odor Discrimination,Taste Discrimination,0.5714286,BERT Base,Clustering
+Change (Organizational),Climate (Organizational),0.5416667,BERT Base,Clustering
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,BERT Base,Clustering
+Overweight,Underweight,0.54545456,BERT Base,Clustering
+Pattern Recognition (Cognitive Process),Rumination (Cognitive Process),0.54545456,BERT Base,Clustering
+Perceptual Measures,Perceptual Motor Measures,0.6818182,BERT Base,Clustering
+Performance Tests,Test Performance,0.6875,BERT Base,Clustering
+Pharmacokinetics,Pharmacogenetics,0.5555556,BERT Base,Clustering
+Phosphorylases,Phosphorylation,0.53333336,BERT Base,Clustering
+Physical Disabilities (Attitudes Toward),Sensory Disabilities (Attitudes Toward),0.625,BERT Base,Clustering
+Physical Handicaps (Attitudes Toward),Physical Illness (Attitudes Toward),0.5405405,BERT Base,Clustering
+Physical Handicaps (Attitudes Toward),Sensory Handicaps (Attitudes Toward),0.6111111,BERT Base,Clustering
+Physiological Aging,Physiological Arousal,0.54545456,BERT Base,Clustering
+Physiological Correlates,Psychological Correlates,0.61538464,BERT Base,Clustering
+Place Disorientation,Time Disorientation,0.65,BERT Base,Clustering
+Disorientation (Place),Disorientation (Time),0.5714286,BERT Base,Clustering
+Pneumoencephalography,Rheoencephalography,0.6363636,BERT Base,Clustering
+Liberalism (Political),Radicalism (Political),0.6,BERT Base,Clustering
+Posttraumatic Stress,Posttraumatic Stress Disorder,0.68,BERT Base,Clustering
+Presenile Dementia,Dementia (Senile),0.5882353,BERT Base,Clustering
+Dementia (Presenile),Dementia (Senile),0.5882353,BERT Base,Clustering
+Early Onset Dementia,Late Onset Dementia,0.55,BERT Base,Clustering
+Primary Reinforcement,Secondary Reinforcement,0.5833333,BERT Base,Clustering
+Proactive Inhibition,Retroactive Inhibition,0.8,BERT Base,Clustering
+Inhibition (Proactive),Inhibition (Retroactive),0.6363636,BERT Base,Clustering
+Probability,Probability Judgment,0.5294118,BERT Base,Clustering
+Projection (Defense Mechanism),Repression (Defense Mechanism),0.5483871,BERT Base,Clustering
+Projection (Defense Mechanism),Suppression (Defense Mechanism),0.53125,BERT Base,Clustering
+Projective Techniques,Projective Testing Technique,0.68,BERT Base,Clustering
+Protein Deficiency Disorders,Vitamin Deficiency Disorders,0.6551724,BERT Base,Clustering
+Psycholinguistics,Sociolinguistics,0.5263158,BERT Base,Clustering
+Psychology of Men,Psychology of Women,0.64705884,BERT Base,Clustering
+Psychophysiology,Systemic Psychophysiology,0.6363636,BERT Base,Clustering
+Resistance (Psychotherapeutic),Transference (Psychotherapeutic),0.5294118,BERT Base,Clustering
+Psychotherapist Attitudes,Psychotherapists,0.5652174,BERT Base,Clustering
+Psychotherapists,Psychotherapist Trainees,0.59090906,BERT Base,Clustering
+Psychotherapy,Psychotherapy Training,0.57894737,BERT Base,Clustering
+Race (Anthropological),Subculture (Anthropological),0.53846157,BERT Base,Clustering
+Rapid Eye Movement,Rapid Eye Movement Dreams,0.7,BERT Base,Clustering
+Rapid Eye Movement,Rapid Eye Movement Sleep,0.7368421,BERT Base,Clustering
+Rationalization (Defense Mechanism),Regression (Defense Mechanism),0.5151515,BERT Base,Clustering
+Raven Coloured Progressive Matrices,Raven Progressive Matrices,0.625,BERT Base,Clustering
+Realism (Philosophy),Stoicism (Philosophy),0.55,BERT Base,Clustering
+Job Reentry,Reentry,0.625,BERT Base,Clustering
+Unconditioned Reflex,Unconditioned Responses,0.5416667,BERT Base,Clustering
+Rapid Eye Movement Dreams,Rapid Eye Movement Sleep,0.56,BERT Base,Clustering
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,BERT Base,Clustering
+Repression Sensitization,Repression Sensitization Scale,0.8333333,BERT Base,Clustering
+Repression Sensitization,Sensitization,0.55,BERT Base,Clustering
+Sensitization Repression,Repression Sensitization Scale,0.6923077,BERT Base,Clustering
+Sensitization Repression,Sensitization,0.55,BERT Base,Clustering
+Frequency (Response),Latency (Response),0.5555556,BERT Base,Clustering
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,BERT Base,Clustering
+Seminarians,Seminaries,0.54545456,BERT Base,Clustering
+Sensation Seeking,Sensation Seeking Scale,0.7368421,BERT Base,Clustering
+Serotonin Agonists,Serotonin Antagonists,0.7222222,BERT Base,Clustering
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,BERT Base,Clustering
+Sexual Masochism Disorder,Sexual Sadism Disorder,0.52,BERT Base,Clustering
+Smartphone Use,Smartphones,0.6666667,BERT Base,Clustering
+Social Casework,Social Caseworkers,0.8,BERT Base,Clustering
+Social Skills,Social Skills Training,0.5555556,BERT Base,Clustering
+South Asian Cultural Groups,Southeast Asian Cultural Groups,0.71428573,BERT Base,Clustering
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,BERT Base,Clustering
+Spatial Perception,Visual Perception,0.5263158,BERT Base,Clustering
+Special Education,Special Education Students,0.6363636,BERT Base,Clustering
+Special Education,Special Education Teachers,0.6363636,BERT Base,Clustering
+Sports (Attitudes Toward),Work (Attitudes Toward),0.5652174,BERT Base,Clustering
+Norms (Statistical),Tests (Statistical),0.5555556,BERT Base,Clustering
+Stereotyping,Stereotypy,0.6363636,BERT Base,Clustering
+Stimulators (Apparatus),Vibrators (Apparatus),0.5714286,BERT Base,Clustering
+Stimulus Offset,Stimulus Onset,0.53333336,BERT Base,Clustering
+Suburban Environments,Urban Environments,0.8333333,BERT Base,Clustering
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,BERT Base,Clustering
+Remote Work,Remote Workers,0.72727275,BERT Base,Clustering
+Telework,Teleworkers,0.6666667,BERT Base,Clustering
+Transactional Leadership,Transformational Leadership,0.60714287,BERT Base,Clustering
+Type A Personality,Type B Personality,0.64705884,BERT Base,Clustering
+Type I Errors,Type II Errors,0.72727275,BERT Base,Clustering
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,BERT Base,Clustering
+Upward Bound,Outward Bound,0.5833333,BERT Base,Clustering
+Vaccination,Vaccination Attitudes,0.5294118,BERT Base,Clustering
+Vaccination,Anti-Vaccination,0.6923077,BERT Base,Clustering
+Volunteer Military Personnel,Volunteer Personnel,0.53846157,BERT Base,Clustering
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,BERT Base,Clustering
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,BERT Base,Clustering

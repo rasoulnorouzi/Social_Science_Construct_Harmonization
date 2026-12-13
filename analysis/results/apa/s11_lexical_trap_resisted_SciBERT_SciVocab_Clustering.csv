@@ -1,3 +1,51 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:43c219d9da9dddec55ce71701cf2c07fbcf8ca33cc6a57ad6c01c850f2c2c5a2
-size 4104
+term1,term2,jaccard,model,technique
+Mental Health Disparities,Mental Health Parity,0.5416667,SciBERT (SciVocab),Clustering
+Corporate Social Responsibility,Filial Responsibility,0.51724136,SciBERT (SciVocab),Clustering
+Cycling,Recycling,0.71428573,SciBERT (SciVocab),Clustering
+Bicycling,Recycling,0.5555556,SciBERT (SciVocab),Clustering
+Endocannabinoid System,Cannabinoids,0.5263158,SciBERT (SciVocab),Clustering
+Close Relationships,Positive Relationships,0.5217391,SciBERT (SciVocab),Clustering
+Close Relationships,Dual Relationships,0.55,SciBERT (SciVocab),Clustering
+Mental Health Attitude Measures,Mental Health (Attitudes Toward),0.54545456,SciBERT (SciVocab),Clustering
+Mental Health Attitude Measures,Attitude Measurement,0.5555556,SciBERT (SciVocab),Clustering
+Psychoeducational Assessment,Educational Assessment,0.76,SciBERT (SciVocab),Clustering
+Communities of Color,Communities,0.5625,SciBERT (SciVocab),Clustering
+North African Cultural Groups,North American Cultural Groups,0.75,SciBERT (SciVocab),Clustering
+North African Cultural Groups,South American Cultural Groups,0.58064514,SciBERT (SciVocab),Clustering
+North African Cultural Groups,Central American Cultural Groups,0.5151515,SciBERT (SciVocab),Clustering
+Caribbean Cultural Groups,Oceanian Cultural Groups,0.5769231,SciBERT (SciVocab),Clustering
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,SciBERT (SciVocab),Clustering
+Caribbean Cultural Groups,European Cultural Groups,0.5769231,SciBERT (SciVocab),Clustering
+Caribbean Cultural Groups,Korean Cultural Groups,0.625,SciBERT (SciVocab),Clustering
+Illness Anxiety Disorder,Anxiety Disorders,0.61904764,SciBERT (SciVocab),Clustering
+Structural Racism,Structuralism,0.5625,SciBERT (SciVocab),Clustering
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,SciBERT (SciVocab),Clustering
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,SciBERT (SciVocab),Clustering
+Positionality,Rationality,0.53846157,SciBERT (SciVocab),Clustering
+Climate Change Attitudes,Attitude Change,0.52380955,SciBERT (SciVocab),Clustering
+Climate Change Attitudes,Climate Change,0.55,SciBERT (SciVocab),Clustering
+Open Science,Conscience,0.54545456,SciBERT (SciVocab),Clustering
+Social Class Bias,Social Class,0.6923077,SciBERT (SciVocab),Clustering
+Eviction,Fiction,0.5714286,SciBERT (SciVocab),Clustering
+Gender Transition,Career Transitions,0.5263158,SciBERT (SciVocab),Clustering
+Digital Fatigue,Mental Fatigue,0.53333336,SciBERT (SciVocab),Clustering
+High School Sports,High Schools,0.64285713,SciBERT (SciVocab),Clustering
+College Sports,Colleges,0.54545456,SciBERT (SciVocab),Clustering
+Sensory Processing Disorder,Sensory Processing,0.6818182,SciBERT (SciVocab),Clustering
+Sensory Integration Dysfunction,Sensory Integration,0.64,SciBERT (SciVocab),Clustering
+Sensory Integration Dysfunction,Intersensory Integration,0.5714286,SciBERT (SciVocab),Clustering
+Gifted Education,Art Education,0.53333336,SciBERT (SciVocab),Clustering
+Cannabis Use,Cannabis,0.6666667,SciBERT (SciVocab),Clustering
+Cannabis Use,Cannabis Use Disorder,0.5294118,SciBERT (SciVocab),Clustering
+Marijuana Usage,Marijuana,0.5833333,SciBERT (SciVocab),Clustering
+Mental Health Commitment,Mental Health,0.5555556,SciBERT (SciVocab),Clustering
+Color Blindness,Blindness,0.5833333,SciBERT (SciVocab),Clustering
+Experimental Psychologists,Developmental Psychologists,0.56666666,SciBERT (SciVocab),Clustering
+Experimental Psychologists,Experimental Psychology,0.7916667,SciBERT (SciVocab),Clustering
+Experimental Psychologists,Experimental Psychosis,0.61538464,SciBERT (SciVocab),Clustering
+Heroin Addiction,Addiction,0.53846157,SciBERT (SciVocab),Clustering
+Tape Recorders,Videotape Recorders,0.6875,SciBERT (SciVocab),Clustering
+Low Vision,Vision,0.5714286,SciBERT (SciVocab),Clustering
+Lower Socioeconomic Status,Lower Socioeconomic Status Attitudes,0.7096774,SciBERT (SciVocab),Clustering
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,SciBERT (SciVocab),Clustering
+Lower Socioeconomic Status,Upper Socioeconomic Status Attitudes,0.5588235,SciBERT (SciVocab),Clustering

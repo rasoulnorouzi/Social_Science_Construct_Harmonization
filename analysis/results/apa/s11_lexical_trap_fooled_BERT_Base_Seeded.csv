@@ -1,3 +1,513 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:229c330be4e0d48e4293da8c714c4b2a9e147b0a4cad68ab0510df645151cec5
-size 37329
+term1,term2,jaccard,model,technique
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,BERT Base,Seeded
+Close Relationships,Dual Relationships,0.55,BERT Base,Seeded
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,BERT Base,Seeded
+North African Cultural Groups,North American Cultural Groups,0.75,BERT Base,Seeded
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,BERT Base,Seeded
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,BERT Base,Seeded
+Female Employees,Male Employees,0.84615386,BERT Base,Seeded
+Experimental Psychologists,Developmental Psychologists,0.56666666,BERT Base,Seeded
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,BERT Base,Seeded
+Lower Socioeconomic Status,Upper Socioeconomic Status,0.76,BERT Base,Seeded
+Lower Socioeconomic Status,Family Socioeconomic Status,0.60714287,BERT Base,Seeded
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,BERT Base,Seeded
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,BERT Base,Seeded
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,BERT Base,Seeded
+Lower Class Attitudes,Upper Class Attitudes,0.7,BERT Base,Seeded
+Middle Socioeconomic Status,Upper Socioeconomic Status,0.60714287,BERT Base,Seeded
+Middle Socioeconomic Status,Family Socioeconomic Status,0.5862069,BERT Base,Seeded
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,BERT Base,Seeded
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,BERT Base,Seeded
+Upper Socioeconomic Status,Family Socioeconomic Status,0.60714287,BERT Base,Seeded
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,BERT Base,Seeded
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,BERT Base,Seeded
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,BERT Base,Seeded
+Psychological Safety,Psychological Flow,0.52380955,BERT Base,Seeded
+Reproductive Health Care,Reproductive Health,0.8,BERT Base,Seeded
+College Mental Health Services,Community Mental Health Services,0.5294118,BERT Base,Seeded
+Facial Recognition (Artificial Intelligence),Emotion Detection (Artificial Intelligence),0.53333336,BERT Base,Seeded
+Facial Recognition (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.75609756,BERT Base,Seeded
+Regression (Machine Learning),Classification (Machine Learning),0.5151515,BERT Base,Seeded
+Artificial Intelligence Ethics,Artificial Intelligence Literacy,0.5882353,BERT Base,Seeded
+Emotion Detection (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.5106383,BERT Base,Seeded
+Nature-Based Interventions,Strengths-Based Interventions,0.516129,BERT Base,Seeded
+Nature-Based Interventions,Web-Based Interventions,0.64,BERT Base,Seeded
+Nature-Based Interventions,Video-Based Interventions,0.5925926,BERT Base,Seeded
+Positive Psychology Therapy,Positive Psychology Measures,0.516129,BERT Base,Seeded
+Positive Psychology Therapy,Positive Psychology,0.6956522,BERT Base,Seeded
+Positive Psychotherapy,Expressive Psychotherapy,0.53846157,BERT Base,Seeded
+Positive Psychotherapy,Supportive Psychotherapy,0.6,BERT Base,Seeded
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,BERT Base,Seeded
+Indigenous Peoples in Canada,Indigenous Peoples in Australia,0.53125,BERT Base,Seeded
+South American Cultural Groups,Central American Cultural Groups,0.6451613,BERT Base,Seeded
+Immigration (Attitudes Toward),Abortion (Attitudes Toward),0.60714287,BERT Base,Seeded
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,BERT Base,Seeded
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,BERT Base,Seeded
+Type 1 Diabetes,Type II Diabetes,0.53333336,BERT Base,Seeded
+Skin Neoplasms,Brain Neoplasms,0.64285713,BERT Base,Seeded
+Emergency Medicine Physicians,Emergency Medicine,0.625,BERT Base,Seeded
+Radiologists,Radiology,0.54545456,BERT Base,Seeded
+Neuropsychologists,Neuropsychology,0.7058824,BERT Base,Seeded
+Forensic Psychologists,Forensic Psychology,0.75,BERT Base,Seeded
+Health Psychologists,Health Psychology,0.7222222,BERT Base,Seeded
+Epidemiologists,Epidemiology,0.64285713,BERT Base,Seeded
+Organizational Support,Organizational Goals,0.5652174,BERT Base,Seeded
+Business Personnel Attitudes,Health Personnel Attitudes,0.53333336,BERT Base,Seeded
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,BERT Base,Seeded
+Organizational Well Being,Emotional Well Being,0.5416667,BERT Base,Seeded
+Workplace Policy,Workplace Politics,0.64705884,BERT Base,Seeded
+Psychological Flexibility,Psychological Flow,0.5416667,BERT Base,Seeded
+Flexibility (Personality),Adaptability (Personality),0.5416667,BERT Base,Seeded
+Gender Diversity,Gender Diverse,0.71428573,BERT Base,Seeded
+Hospitality Industry Personnel,Hospitality Industry,0.65384614,BERT Base,Seeded
+Mental Health Care Access,Mental Health Care Costs,0.56,BERT Base,Seeded
+Mental Health Care Access,Mental Health Care Policy,0.53846157,BERT Base,Seeded
+Police (Attitudes Toward),Aged (Attitudes Toward),0.5652174,BERT Base,Seeded
+Police (Attitudes Toward),Aging (Attitudes Toward),0.5416667,BERT Base,Seeded
+Police (Attitudes Toward),AIDS (Attitudes Toward),0.5652174,BERT Base,Seeded
+Police (Attitudes Toward),Sports (Attitudes Toward),0.52,BERT Base,Seeded
+Police (Attitudes Toward),Work (Attitudes Toward),0.5652174,BERT Base,Seeded
+Manipulation (Psychological),Fixation (Psychological),0.61538464,BERT Base,Seeded
+Manipulation (Psychological),Incorporation (Psychological),0.516129,BERT Base,Seeded
+Ecological Systems Theory,Systems Theory,0.52380955,BERT Base,Seeded
+Psychological Ownership,Psychological Flow,0.5217391,BERT Base,Seeded
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,BERT Base,Seeded
+Early Onset (Disorders),Adult Onset (Disorders),0.54545456,BERT Base,Seeded
+Cognitive Reappraisal,Cognitive Appraisal,0.7894737,BERT Base,Seeded
+Positive Psychology Interventions,Positive Psychology,0.55172414,BERT Base,Seeded
+Positive Psychology Measures,Positive Psychology,0.6666667,BERT Base,Seeded
+Type C Personality,Type D Personality,0.64705884,BERT Base,Seeded
+Type C Personality,Type A Personality,0.64705884,BERT Base,Seeded
+Type C Personality,Type B Personality,0.64705884,BERT Base,Seeded
+Type D Personality,Type A Personality,0.64705884,BERT Base,Seeded
+Type D Personality,Type B Personality,0.64705884,BERT Base,Seeded
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,BERT Base,Seeded
+Addiction Treatment Medications,Addiction Treatment,0.6956522,BERT Base,Seeded
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,BERT Base,Seeded
+Public Mental Health,Mental Health,0.625,BERT Base,Seeded
+Internal Validity,External Validity,0.75,BERT Base,Seeded
+Discriminative Validity,Discriminant Validity,0.5833333,BERT Base,Seeded
+Socially Disadvantaged,Culturally Disadvantaged,0.6,BERT Base,Seeded
+Applied Behavior Analysis,Behavior Analysis,0.6666667,BERT Base,Seeded
+Behavioral Health Services,Mental Health Services,0.53846157,BERT Base,Seeded
+Racial Identity,Social Identity,0.71428573,BERT Base,Seeded
+Family Work Conflict,Family Conflict,0.5555556,BERT Base,Seeded
+Strengths-Based Interventions,Web-Based Interventions,0.5714286,BERT Base,Seeded
+Strengths-Based Interventions,Video-Based Interventions,0.53333336,BERT Base,Seeded
+Talent,Talented,0.6666667,BERT Base,Seeded
+Abnormal Psychology,Legal Psychology,0.5263158,BERT Base,Seeded
+Absorption (Physiological),Excitation (Physiological),0.5555556,BERT Base,Seeded
+Academic Achievement Motivation,Academic Achievement Prediction,0.54285717,BERT Base,Seeded
+Academic Overachievement,Academic Underachievement,0.65384614,BERT Base,Seeded
+Overachievement (Academic),Underachievement (Academic),0.7916667,BERT Base,Seeded
+Accommodation (Cognitive Process),Assimilation (Cognitive Process),0.5588235,BERT Base,Seeded
+Accommodation (Cognitive Process),Classification (Cognitive Process),0.5277778,BERT Base,Seeded
+Accommodation (Cognitive Process),Rumination (Cognitive Process),0.59375,BERT Base,Seeded
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,BERT Base,Seeded
+Brief Psychotic Disorder,Shared Psychotic Disorder,0.5769231,BERT Base,Seeded
+Adolescent Fathers,Adolescent Mothers,0.57894737,BERT Base,Seeded
+Adrenergic Drugs,Antiadrenergic Drugs,0.7647059,BERT Base,Seeded
+Affective Disorders,Psychotic Affective Disorders,0.64,BERT Base,Seeded
+Affective Disorders,Bipolar Affective Disorder,0.65217394,BERT Base,Seeded
+Affective Neuroscience,Cognitive Neuroscience,0.5833333,BERT Base,Seeded
+Age Discrimination,Job Discrimination,0.6666667,BERT Base,Seeded
+Age Discrimination,Sex Discrimination,0.6666667,BERT Base,Seeded
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,BERT Base,Seeded
+Aged (Attitudes Toward),AIDS (Attitudes Toward),0.61904764,BERT Base,Seeded
+Aged (Attitudes Toward),Handicapped (Attitudes Toward),0.5769231,BERT Base,Seeded
+Aged (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,BERT Base,Seeded
+Aged (Attitudes Toward),Sports (Attitudes Toward),0.5652174,BERT Base,Seeded
+Aged (Attitudes Toward),Work (Attitudes Toward),0.61904764,BERT Base,Seeded
+Aging (Attitudes Toward),AIDS (Attitudes Toward),0.59090906,BERT Base,Seeded
+Aging (Attitudes Toward),Obesity (Attitudes Toward),0.52,BERT Base,Seeded
+Aging (Attitudes Toward),Sports (Attitudes Toward),0.5416667,BERT Base,Seeded
+Aging (Attitudes Toward),Work (Attitudes Toward),0.59090906,BERT Base,Seeded
+AIDS (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,BERT Base,Seeded
+AIDS (Attitudes Toward),Sports (Attitudes Toward),0.6363636,BERT Base,Seeded
+AIDS (Attitudes Toward),Work (Attitudes Toward),0.61904764,BERT Base,Seeded
+Drinking Attitudes,Eating Attitudes,0.5555556,BERT Base,Seeded
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,BERT Base,Seeded
+Amine Oxidase Inhibitors,Monoamine Oxidase Inhibitors,0.8333333,BERT Base,Seeded
+Amobarbital,Secobarbital,0.5833333,BERT Base,Seeded
+Antagonists (CNS Depressant Drugs),CNS Depressant Drugs,0.61538464,BERT Base,Seeded
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,BERT Base,Seeded
+Animal Biological Rhythms,Human Biological Rhythms,0.5769231,BERT Base,Seeded
+Circadian Rhythms (Animal),Circadian Rhythms (Human),0.56,BERT Base,Seeded
+Animal Drinking Behavior,Animal Mating Behavior,0.52,BERT Base,Seeded
+Drinking Behavior (Animal),Feeding Behavior (Animal),0.625,BERT Base,Seeded
+Drinking Behavior (Animal),Grooming Behavior (Animal),0.6,BERT Base,Seeded
+Drinking Behavior (Animal),Hoarding Behavior (Animal),0.6,BERT Base,Seeded
+Drinking Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Seeded
+Escape Behavior (Animal),Innate Behavior (Animal),0.5652174,BERT Base,Seeded
+Animal Feeding Behavior,Animal Mating Behavior,0.5416667,BERT Base,Seeded
+Feeding Behavior (Animal),Grooming Behavior (Animal),0.625,BERT Base,Seeded
+Feeding Behavior (Animal),Hoarding Behavior (Animal),0.6956522,BERT Base,Seeded
+Feeding Behavior (Animal),Mating Behavior (Animal),0.6818182,BERT Base,Seeded
+Animal Foraging Behavior,Animal Mating Behavior,0.52,BERT Base,Seeded
+Animal Grooming Behavior,Animal Mating Behavior,0.52,BERT Base,Seeded
+Grooming Behavior (Animal),Hoarding Behavior (Animal),0.6,BERT Base,Seeded
+Grooming Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Seeded
+Hoarding Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Seeded
+Animal Mate Selection,Mate Selection,0.64705884,BERT Base,Seeded
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,BERT Base,Seeded
+Maternal Behavior (Animal),Mating Behavior (Animal),0.52,BERT Base,Seeded
+Maternal Behavior (Animal),Nocturnal Behavior (Animal),0.64,BERT Base,Seeded
+Maternal Behavior (Animal),Innate Behavior (Animal),0.52,BERT Base,Seeded
+Maternal Behavior (Animal),Maternal Behavior (Human),0.56,BERT Base,Seeded
+Nocturnal Behavior (Animal),Parental Behavior (Animal),0.5185185,BERT Base,Seeded
+Animal Physical Appearance,Physical Appearance,0.72727275,BERT Base,Seeded
+Animal Sex Differences,Human Sex Differences,0.5217391,BERT Base,Seeded
+Sex Differences (Animal),Sex Differences (Human),0.5217391,BERT Base,Seeded
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,BERT Base,Seeded
+Antiestrogens,Estrogens,0.6363636,BERT Base,Seeded
+Antisocial Behavior,Antisocial Behavior Measures,0.6666667,BERT Base,Seeded
+Antisocial Behavior,Prosocial Behavior,0.6315789,BERT Base,Seeded
+Parasympatholytic Drugs,Sympatholytic Drugs,0.8,BERT Base,Seeded
+Arm (Anatomy),Palm (Anatomy),0.54545456,BERT Base,Seeded
+Artificial Neural Networks,Neural Networks,0.6,BERT Base,Seeded
+Shallow Neural Networks,Neural Networks,0.6315789,BERT Base,Seeded
+Assertiveness,Assertiveness Training,0.57894737,BERT Base,Seeded
+Assimilation (Cognitive Process),Classification (Cognitive Process),0.6363636,BERT Base,Seeded
+Assimilation (Cognitive Process),Pattern Recognition (Cognitive Process),0.51428574,BERT Base,Seeded
+Assimilation (Cognitive Process),Rumination (Cognitive Process),0.61290324,BERT Base,Seeded
+Atherosclerosis,Otosclerosis,0.61538464,BERT Base,Seeded
+Attachment Disorders,Movement Disorders,0.52380955,BERT Base,Seeded
+Minimal Brain Disorders,Brain Disorders,0.6315789,BERT Base,Seeded
+Opinion Questionnaires,Questionnaires,0.6666667,BERT Base,Seeded
+Auditory Evoked Potentials,Motor Evoked Potentials,0.5769231,BERT Base,Seeded
+Automated Information Coding,Automated Information Storage,0.5862069,BERT Base,Seeded
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,BERT Base,Seeded
+Autonomic Nervous System,Autonomic Nervous System Disorders,0.6896552,BERT Base,Seeded
+Avoidant Personality Disorder,Dependent Personality Disorder,0.59375,BERT Base,Seeded
+Avoidant Personality Disorder,Paranoid Personality Disorder,0.5625,BERT Base,Seeded
+Baroreceptors,Chemoreceptors,0.53333336,BERT Base,Seeded
+Behavioral Inhibition,Behavioral Inhibition System,0.75,BERT Base,Seeded
+Biological Psychology,Biological Psychiatry,0.61904764,BERT Base,Seeded
+Biopsychology,Ecopsychology,0.6923077,BERT Base,Seeded
+Biopsychology,Metapsychology,0.53333336,BERT Base,Seeded
+Biopsychology,Parapsychology,0.53333336,BERT Base,Seeded
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,BERT Base,Seeded
+Between Subjects Design,Within Subjects Design,0.5416667,BERT Base,Seeded
+Bipolar I Disorder,Bipolar II Disorder,0.8125,BERT Base,Seeded
+Blood Pressure,High Blood Pressure,0.73333335,BERT Base,Seeded
+Blue Collar Workers,White Collar Workers,0.6315789,BERT Base,Seeded
+Pygmy Chimpanzees,Chimpanzees,0.64285713,BERT Base,Seeded
+Brief Psychotherapy,Child Psychotherapy,0.52380955,BERT Base,Seeded
+Brief Psychotherapy,Group Psychotherapy,0.52380955,BERT Base,Seeded
+Organizational Ethics,Organizational Politics,0.52,BERT Base,Seeded
+Calcium Channel,Sodium Channel,0.53333336,BERT Base,Seeded
+Cardiovascular Disorders,Muscular Disorders,0.61904764,BERT Base,Seeded
+Vascular Disorders,Muscular Disorders,0.7647059,BERT Base,Seeded
+Cat Learning,Rat Learning,0.8,BERT Base,Seeded
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,BERT Base,Seeded
+Central Nervous System,Peripheral Nervous System,0.56,BERT Base,Seeded
+Peroneal Muscular Atrophy,Muscular Atrophy,0.61904764,BERT Base,Seeded
+Cheating,Eating,0.6666667,BERT Base,Seeded
+Chemical Brain Stimulation,Deep Brain Stimulation,0.53846157,BERT Base,Seeded
+Chemical Brain Stimulation,Electrical Brain Stimulation,0.64285713,BERT Base,Seeded
+Chemoreceptors,Thermoreceptors,0.5625,BERT Base,Seeded
+Child Psychotherapy,Group Psychotherapy,0.52380955,BERT Base,Seeded
+Childhood Development,Childhood Play Development,0.6666667,BERT Base,Seeded
+Childhood Play Development,Early Childhood Development,0.55172414,BERT Base,Seeded
+Infantile Psychosis,Senile Psychosis,0.5263158,BERT Base,Seeded
+Chinese Cultural Groups,Japanese Cultural Groups,0.6956522,BERT Base,Seeded
+Chinese Cultural Groups,Vietnamese Cultural Groups,0.5769231,BERT Base,Seeded
+Cholinolytic Drugs,Cholinomimetic Drugs,0.52380955,BERT Base,Seeded
+Cholinesterase,Cholinesterase Inhibitors,0.54545456,BERT Base,Seeded
+Parasympathomimetic Drugs,Sympathomimetic Drugs,0.8181818,BERT Base,Seeded
+Christianity,Christians,0.6363636,BERT Base,Seeded
+Classification (Cognitive Process),Rumination (Cognitive Process),0.57575756,BERT Base,Seeded
+Classroom Behavior,Classroom Behavior Modification,0.5555556,BERT Base,Seeded
+Client Attitudes,Student Attitudes,0.6666667,BERT Base,Seeded
+Patient Attitudes,Student Attitudes,0.625,BERT Base,Seeded
+Person Centered Psychotherapy,Interpersonal Psychotherapy,0.53125,BERT Base,Seeded
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,BERT Base,Seeded
+Clinical Psychology,Ecological Psychology,0.6,BERT Base,Seeded
+Clinical Psychology,Legal Psychology,0.5263158,BERT Base,Seeded
+Clinical Psychology,Mathematical Psychology,0.5217391,BERT Base,Seeded
+Clinical Psychology,Political Psychology,0.5714286,BERT Base,Seeded
+Cognitive Ability,Cognitive Flexibility,0.52380955,BERT Base,Seeded
+Cognitive Neuroscience,Social Cognitive Neuroscience,0.76,BERT Base,Seeded
+Colon Disorders,Skin Disorders,0.53333336,BERT Base,Seeded
+Community Mental Health Centers,Community Mental Health Services,0.57575756,BERT Base,Seeded
+Public Welfare Services,Social Welfare Services,0.52,BERT Base,Seeded
+Compassion,Passion,0.625,BERT Base,Seeded
+Compensation (Defense Mechanism),Identification (Defense Mechanism),0.5588235,BERT Base,Seeded
+Compensation (Defense Mechanism),Isolation (Defense Mechanism),0.6551724,BERT Base,Seeded
+Compensation (Defense Mechanism),Projection (Defense Mechanism),0.58064514,BERT Base,Seeded
+Compensation (Defense Mechanism),Rationalization (Defense Mechanism),0.59375,BERT Base,Seeded
+Compensation (Defense Mechanism),Regression (Defense Mechanism),0.53125,BERT Base,Seeded
+Compensation (Defense Mechanism),Repression (Defense Mechanism),0.53125,BERT Base,Seeded
+Compensation (Defense Mechanism),Suppression (Defense Mechanism),0.5151515,BERT Base,Seeded
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,BERT Base,Seeded
+Computer Based Training,Computer Training,0.5714286,BERT Base,Seeded
+Computer Programming,Computer Programs,0.7222222,BERT Base,Seeded
+Connective Tissue Cells,Connective Tissues,0.7,BERT Base,Seeded
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,BERT Base,Seeded
+Conservatism,Political Conservatism,0.5263158,BERT Base,Seeded
+Ethical Consumerism,Consumerism,0.5625,BERT Base,Seeded
+Green Consumerism,Consumerism,0.64285713,BERT Base,Seeded
+Counselor Education,Educational Counseling,0.5217391,BERT Base,Seeded
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,BERT Base,Seeded
+Culture (Anthropological),Race (Anthropological),0.6086956,BERT Base,Seeded
+Deep Neural Networks,Neural Networks,0.75,BERT Base,Seeded
+Dental Students,Medical Students,0.53333336,BERT Base,Seeded
+Dependency (Personality),Independence (Personality),0.72727275,BERT Base,Seeded
+Dependent Variables,Independent Variables,0.9411765,BERT Base,Seeded
+Depersonalization,Depersonalization Disorder,0.65217394,BERT Base,Seeded
+Derealization Disorder,Somatization Disorder,0.59090906,BERT Base,Seeded
+Depolarization,Spreading Depolarization,0.5714286,BERT Base,Seeded
+Desipramine,Imipramine,0.54545456,BERT Base,Seeded
+Developed Countries,Developing Countries,0.5714286,BERT Base,Seeded
+Developmental Psychology,Experimental Psychology,0.5185185,BERT Base,Seeded
+Diagnostic Criteria,Research Diagnostic Criteria,0.6666667,BERT Base,Seeded
+Diastolic Pressure,Systolic Pressure,0.7058824,BERT Base,Seeded
+Differential Reinforcement,Partial Reinforcement,0.6,BERT Base,Seeded
+Web-Based Interventions,Video-Based Interventions,0.6666667,BERT Base,Seeded
+Direction Perception,Motion Perception,0.5882353,BERT Base,Seeded
+Distance Discrimination,Size Discrimination,0.59090906,BERT Base,Seeded
+Dopamine Agonists,Dopamine Antagonists,0.7222222,BERT Base,Seeded
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,BERT Base,Seeded
+Trisomy 21,Trisomy,0.71428573,BERT Base,Seeded
+Drinking Behavior,Driving Behavior,0.5882353,BERT Base,Seeded
+Drinking Behavior,Eating Behavior,0.5294118,BERT Base,Seeded
+Driving Behavior,Eating Behavior,0.5625,BERT Base,Seeded
+Substance Abuse,Substance Abuse Prevention,0.54545456,BERT Base,Seeded
+Eating,Sweating,0.6666667,BERT Base,Seeded
+Eclectic Psychotherapy,Humanistic Psychotherapy,0.53846157,BERT Base,Seeded
+Ecological Psychology,Legal Psychology,0.5263158,BERT Base,Seeded
+Ecological Psychology,Mathematical Psychology,0.5217391,BERT Base,Seeded
+Ecological Psychology,Political Psychology,0.5714286,BERT Base,Seeded
+Ecopsychology,Metapsychology,0.53333336,BERT Base,Seeded
+Ecopsychology,Parapsychology,0.53333336,BERT Base,Seeded
+School Administration,School Administrators,0.71428573,BERT Base,Seeded
+Educational Guidance,Occupational Guidance,0.59090906,BERT Base,Seeded
+School Accreditation,Hospital Accreditation,0.5217391,BERT Base,Seeded
+Educational Program Evaluation,Educational Program Planning,0.516129,BERT Base,Seeded
+Educational Psychology,Organizational Psychology,0.5769231,BERT Base,Seeded
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,BERT Base,Seeded
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,BERT Base,Seeded
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Seeded
+EOG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Seeded
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,BERT Base,Seeded
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Seeded
+EKG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Seeded
+Electroencephalography,Magnetoencephalography,0.53846157,BERT Base,Seeded
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Seeded
+EEG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Seeded
+EMG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Seeded
+Emotional Maladjustment,Social Maladjustment,0.5416667,BERT Base,Seeded
+Emotional Content,Emotional Control,0.64705884,BERT Base,Seeded
+Immaturity (Emotional),Insecurity (Emotional),0.54545456,BERT Base,Seeded
+Inferiority (Emotional),Superiority (Emotional),0.71428573,BERT Base,Seeded
+Emotional Instability,Emotional Stability,0.7,BERT Base,Seeded
+Maturity (Emotional),Security (Emotional),0.6666667,BERT Base,Seeded
+Emotional Stability,Emotional States,0.5263158,BERT Base,Seeded
+Emotional States,Emotional Style,0.5625,BERT Base,Seeded
+Emotionality (Personality),Rigidity (Personality),0.52380955,BERT Base,Seeded
+Employee Attitudes,Employer Attitudes,0.6666667,BERT Base,Seeded
+Employee Characteristics,Job Characteristics,0.5416667,BERT Base,Seeded
+Job Discrimination,Sex Discrimination,0.6666667,BERT Base,Seeded
+Endocytosis,Exocytosis,0.54545456,BERT Base,Seeded
+Endogamous Marriage,Exogamous Marriage,0.7222222,BERT Base,Seeded
+Environmental Psychology,Experimental Psychology,0.5185185,BERT Base,Seeded
+Epinephrine,Norepinephrine,0.72727275,BERT Base,Seeded
+Social Equity,Social Equality,0.5714286,BERT Base,Seeded
+Error Analysis,Factor Analysis,0.53333336,BERT Base,Seeded
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,BERT Base,Seeded
+Expectant Fathers,Expectant Mothers,0.5555556,BERT Base,Seeded
+Explicit Attitudes,Implicit Attitudes,0.7647059,BERT Base,Seeded
+Explicit Memory,Implicit Memory,0.71428573,BERT Base,Seeded
+External Rewards,Internal Rewards,0.73333335,BERT Base,Seeded
+Externalization,Internalization,0.73333335,BERT Base,Seeded
+Externalizing Problems,Internalizing Problems,0.8095238,BERT Base,Seeded
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,BERT Base,Seeded
+Extramarital Intercourse,Premarital Intercourse,0.6666667,BERT Base,Seeded
+Eye (Anatomy),Face (Anatomy),0.54545456,BERT Base,Seeded
+Family Systems Theory,Systems Theory,0.64705884,BERT Base,Seeded
+Father Absence,Mother Absence,0.6923077,BERT Base,Seeded
+Father Child Communication,Mother Child Communication,0.8333333,BERT Base,Seeded
+Father Child Relations,Mother Child Relations,0.8,BERT Base,Seeded
+Psychological Feedback,Psychological Flow,0.54545456,BERT Base,Seeded
+Psychological Feedback,Psychological Needs,0.5217391,BERT Base,Seeded
+Female Animals,Male Animals,0.8,BERT Base,Seeded
+Female Attitudes,Male Attitudes,0.84615386,BERT Base,Seeded
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,BERT Base,Seeded
+Female Criminals,Male Criminals,0.84615386,BERT Base,Seeded
+Female Delinquency,Male Delinquency,0.8666667,BERT Base,Seeded
+Female Genitalia,Male Genitalia,0.84615386,BERT Base,Seeded
+Female Genitalia,Genitalia (Male),0.6,BERT Base,Seeded
+Genitalia (Female),Male Genitalia,0.6,BERT Base,Seeded
+Genitalia (Female),Genitalia (Male),0.6,BERT Base,Seeded
+Female Orgasm,Male Orgasm,0.8,BERT Base,Seeded
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,BERT Base,Seeded
+Fixation (Psychological),Incorporation (Psychological),0.5925926,BERT Base,Seeded
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,BERT Base,Seeded
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,BERT Base,Seeded
+Psychological Flow,Psychological Autopsy,0.52380955,BERT Base,Seeded
+Psychological Flow,Psychological Needs,0.55,BERT Base,Seeded
+Flunitrazepam,Nitrazepam,0.72727275,BERT Base,Seeded
+Fluphenazine,Perphenazine,0.53846157,BERT Base,Seeded
+Forced Choice (Testing Method),Multiple Choice (Testing Method),0.5483871,BERT Base,Seeded
+Forensic Psychiatry,Forensic Psychology,0.52380955,BERT Base,Seeded
+Legal Psychology,School Psychology,0.5294118,BERT Base,Seeded
+Legal Psychology,Social Psychology,0.5882353,BERT Base,Seeded
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,BERT Base,Seeded
+Gender Dysphoria,Dysphoria,0.53846157,BERT Base,Seeded
+Gender Role Attitudes,Sex Role Attitudes,0.55,BERT Base,Seeded
+General Anesthetics,Local Anesthetics,0.57894737,BERT Base,Seeded
+Geriatric Psychotherapy,Geriatric Psychology,0.5416667,BERT Base,Seeded
+Graduate Education,Undergraduate Education,0.75,BERT Base,Seeded
+Graduate Students,Postgraduate Students,0.7777778,BERT Base,Seeded
+Mental Health Care Costs,Mental Health Care Policy,0.56,BERT Base,Seeded
+Mental Health Care Costs,Mental Health Care Barriers,0.5185185,BERT Base,Seeded
+Health Psychology,Health Psychology Assessment,0.5833333,BERT Base,Seeded
+Health Psychology,Occupational Health Psychology,0.53846157,BERT Base,Seeded
+Hearing Disorders,Learning Disorders,0.6111111,BERT Base,Seeded
+Heart Rate,Rapid Heart Rate,0.5833333,BERT Base,Seeded
+Dizygotic Twins,Monozygotic Twins,0.625,BERT Base,Seeded
+High School Education,Middle School Education,0.5652174,BERT Base,Seeded
+High School Students,Junior High School Students,0.72727275,BERT Base,Seeded
+High School Students,Middle School Students,0.54545456,BERT Base,Seeded
+High School Students,Nursery School Students,0.5217391,BERT Base,Seeded
+High School Students,Preschool Students,0.6315789,BERT Base,Seeded
+High School Teachers,Junior High School Teachers,0.72727275,BERT Base,Seeded
+High School Teachers,Middle School Teachers,0.54545456,BERT Base,Seeded
+Human Immunodeficiency Virus,Immunodeficiency,0.5833333,BERT Base,Seeded
+Hospitalization,Partial Hospitalization,0.65,BERT Base,Seeded
+Human Computer Interaction,Human Computer Interaction Measures,0.7241379,BERT Base,Seeded
+Females (Human),Males (Human),0.8,BERT Base,Seeded
+Hydrocephaly,Microcephaly,0.53846157,BERT Base,Seeded
+High Blood Sugar,Low Blood Sugar,0.53333336,BERT Base,Seeded
+Hyperthyroidism,Hyperparathyroidism,0.57894737,BERT Base,Seeded
+Hypnotherapists,Hypnotherapy,0.64285713,BERT Base,Seeded
+Pituitary Gland Surgery,Pituitary Gland,0.6315789,BERT Base,Seeded
+Hypothyroidism,Hypoparathyroidism,0.5555556,BERT Base,Seeded
+Brief Visual Memory,Visual Memory,0.6666667,BERT Base,Seeded
+Identification (Defense Mechanism),Isolation (Defense Mechanism),0.59375,BERT Base,Seeded
+Identification (Defense Mechanism),Projection (Defense Mechanism),0.5294118,BERT Base,Seeded
+Identification (Defense Mechanism),Rationalization (Defense Mechanism),0.54285717,BERT Base,Seeded
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,BERT Base,Seeded
+Industrial Psychology,Social Psychology,0.52380955,BERT Base,Seeded
+Inferior Colliculus,Superior Colliculus,0.68421054,BERT Base,Seeded
+Intention,Retention,0.5555556,BERT Base,Seeded
+International Organizations,Professional Organizations,0.53571427,BERT Base,Seeded
+Isolation (Defense Mechanism),Projection (Defense Mechanism),0.62068963,BERT Base,Seeded
+Isolation (Defense Mechanism),Rationalization (Defense Mechanism),0.6333333,BERT Base,Seeded
+Isolation (Defense Mechanism),Regression (Defense Mechanism),0.56666666,BERT Base,Seeded
+Isolation (Defense Mechanism),Repression (Defense Mechanism),0.56666666,BERT Base,Seeded
+Isolation (Defense Mechanism),Suppression (Defense Mechanism),0.5483871,BERT Base,Seeded
+Japanese Cultural Groups,Vietnamese Cultural Groups,0.5555556,BERT Base,Seeded
+Job Satisfaction,Life Satisfaction,0.5882353,BERT Base,Seeded
+Work Satisfaction,Life Satisfaction,0.5555556,BERT Base,Seeded
+Law Enforcement,Law Enforcement Personnel,0.5714286,BERT Base,Seeded
+Female Homosexuality,Male Homosexuality,0.88235295,BERT Base,Seeded
+Linear Regression,Nonlinear Regression,0.8235294,BERT Base,Seeded
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,BERT Base,Seeded
+Lower Income Level,Upper Income Level,0.64705884,BERT Base,Seeded
+Majority Groups,Minority Groups,0.6,BERT Base,Seeded
+Masochism,Sexual Masochism,0.53846157,BERT Base,Seeded
+Materialism (Philosophy),Realism (Philosophy),0.61904764,BERT Base,Seeded
+Mathematical Psychology,Political Psychology,0.5652174,BERT Base,Seeded
+Medical Patients,Surgical Patients,0.5882353,BERT Base,Seeded
+Medical Personnel,Medical Personnel Supply,0.7,BERT Base,Seeded
+Mental Illness (Attitudes Toward),Physical Illness (Attitudes Toward),0.6875,BERT Base,Seeded
+Metapsychology,Parapsychology,0.6,BERT Base,Seeded
+Middle School Students,Preschool Students,0.65,BERT Base,Seeded
+Minor Tranquilizers,Major Tranquilizers,0.68421054,BERT Base,Seeded
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,BERT Base,Seeded
+Narcotic Agonists,Narcotic Antagonists,0.7222222,BERT Base,Seeded
+Negative Emotions,Positive Emotions,0.5555556,BERT Base,Seeded
+Negative Reinforcement,Positive Reinforcement,0.65217394,BERT Base,Seeded
+Negative Transfer,Positive Transfer,0.5555556,BERT Base,Seeded
+Neuroregeneration,Neurodegeneration,0.6666667,BERT Base,Seeded
+Neural Transplantation,Organ Transplantation,0.5652174,BERT Base,Seeded
+Neural Transplantation,Renal Transplantation,0.6818182,BERT Base,Seeded
+Neurobiology,Neurology,0.54545456,BERT Base,Seeded
+Neurodegeneration,Neurodegenerative Diseases,0.52,BERT Base,Seeded
+Neuroimmunology,Psychoneuroimmunology,0.68421054,BERT Base,Seeded
+Neurologists,Neurology,0.54545456,BERT Base,Seeded
+Neuropharmacology,Psychopharmacology,0.55,BERT Base,Seeded
+Neurosurgery,Neurosurgeons,0.61538464,BERT Base,Seeded
+Neurotransmitter Transporters,Neurotransmitters,0.6818182,BERT Base,Seeded
+Nonprofessional Personnel,Paraprofessional Personnel,0.7307692,BERT Base,Seeded
+Nonsubstance Related Addiction Measures,Nonsubstance Related Addictions,0.7647059,BERT Base,Seeded
+Obesity (Attitudes Toward),Work (Attitudes Toward),0.5416667,BERT Base,Seeded
+Objectivity,Subjectivity,0.72727275,BERT Base,Seeded
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,BERT Base,Seeded
+Career Counseling,Peer Counseling,0.73333335,BERT Base,Seeded
+Occupational Success,Occupational Success Prediction,0.68,BERT Base,Seeded
+Odor Discrimination,Visual Discrimination,0.54545456,BERT Base,Seeded
+Change (Organizational),Climate (Organizational),0.5416667,BERT Base,Seeded
+Organizational Culture,Organizational Crises,0.5416667,BERT Base,Seeded
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,BERT Base,Seeded
+Pattern Recognition (Cognitive Process),Rumination (Cognitive Process),0.54545456,BERT Base,Seeded
+Perceptual Measures,Perceptual Motor Measures,0.6818182,BERT Base,Seeded
+Performance Tests,Test Performance,0.6875,BERT Base,Seeded
+Pharmacoeconomics,Pharmacogenomics,0.5263158,BERT Base,Seeded
+Pharmacokinetics,Pharmacogenetics,0.5555556,BERT Base,Seeded
+Phosphorylases,Phosphorylation,0.53333336,BERT Base,Seeded
+Physical Disabilities (Attitudes Toward),Sensory Disabilities (Attitudes Toward),0.625,BERT Base,Seeded
+Physical Handicaps (Attitudes Toward),Physical Illness (Attitudes Toward),0.5405405,BERT Base,Seeded
+Physical Handicaps (Attitudes Toward),Sensory Handicaps (Attitudes Toward),0.6111111,BERT Base,Seeded
+Place Disorientation,Time Disorientation,0.65,BERT Base,Seeded
+Disorientation (Place),Disorientation (Time),0.5714286,BERT Base,Seeded
+Pneumoencephalography,Rheoencephalography,0.6363636,BERT Base,Seeded
+Liberalism (Political),Radicalism (Political),0.6,BERT Base,Seeded
+Early Onset Dementia,Late Onset Dementia,0.55,BERT Base,Seeded
+Primary Reinforcement,Secondary Reinforcement,0.5833333,BERT Base,Seeded
+Proactive Inhibition,Retroactive Inhibition,0.8,BERT Base,Seeded
+Inhibition (Proactive),Inhibition (Retroactive),0.6363636,BERT Base,Seeded
+Probability,Probability Judgment,0.5294118,BERT Base,Seeded
+Projection (Defense Mechanism),Rationalization (Defense Mechanism),0.5625,BERT Base,Seeded
+Projection (Defense Mechanism),Regression (Defense Mechanism),0.5483871,BERT Base,Seeded
+Projection (Defense Mechanism),Repression (Defense Mechanism),0.5483871,BERT Base,Seeded
+Projection (Defense Mechanism),Suppression (Defense Mechanism),0.53125,BERT Base,Seeded
+Protein Deficiency Disorders,Vitamin Deficiency Disorders,0.6551724,BERT Base,Seeded
+Psychiatric Hospital Admission,Psychiatric Hospital Staff,0.5483871,BERT Base,Seeded
+Psychiatric Hospital Discharge,Psychiatric Hospital Staff,0.5483871,BERT Base,Seeded
+Psychoanalytic Therapy,Psychoanalytic Theory,0.6818182,BERT Base,Seeded
+Psychoanalytic Theory,Psychoanalytic Training,0.52,BERT Base,Seeded
+Psycholinguistics,Sociolinguistics,0.5263158,BERT Base,Seeded
+Psychology of Men,Psychology of Women,0.64705884,BERT Base,Seeded
+Psychophysiology,Systemic Psychophysiology,0.6363636,BERT Base,Seeded
+Psychosis,Senile Psychosis,0.53846157,BERT Base,Seeded
+Resistance (Psychotherapeutic),Transference (Psychotherapeutic),0.5294118,BERT Base,Seeded
+Psychotherapist Attitudes,Psychotherapists,0.5652174,BERT Base,Seeded
+Psychotherapy,Psychotherapy Training,0.57894737,BERT Base,Seeded
+Race (Anthropological),Subculture (Anthropological),0.53846157,BERT Base,Seeded
+Rapid Eye Movement,Rapid Eye Movement Dreams,0.7,BERT Base,Seeded
+Rapid Eye Movement,Rapid Eye Movement Sleep,0.7368421,BERT Base,Seeded
+Rationalization (Defense Mechanism),Regression (Defense Mechanism),0.5151515,BERT Base,Seeded
+Rationalization (Defense Mechanism),Repression (Defense Mechanism),0.5151515,BERT Base,Seeded
+Realism (Philosophy),Stoicism (Philosophy),0.55,BERT Base,Seeded
+Regression (Defense Mechanism),Repression (Defense Mechanism),0.7777778,BERT Base,Seeded
+Regression (Defense Mechanism),Suppression (Defense Mechanism),0.75,BERT Base,Seeded
+Rapid Eye Movement Dreams,Rapid Eye Movement Sleep,0.56,BERT Base,Seeded
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,BERT Base,Seeded
+Repression Sensitization,Repression Sensitization Scale,0.8333333,BERT Base,Seeded
+Sensitization Repression,Repression Sensitization Scale,0.6923077,BERT Base,Seeded
+Frequency (Response),Latency (Response),0.5555556,BERT Base,Seeded
+Risk Analysis,Task Analysis,0.6666667,BERT Base,Seeded
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,BERT Base,Seeded
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,BERT Base,Seeded
+South Asian Cultural Groups,Southeast Asian Cultural Groups,0.71428573,BERT Base,Seeded
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,BERT Base,Seeded
+Spatial Perception,Visual Perception,0.5263158,BERT Base,Seeded
+Special Education,Special Education Students,0.6363636,BERT Base,Seeded
+Special Education,Special Education Teachers,0.6363636,BERT Base,Seeded
+Sports (Attitudes Toward),Work (Attitudes Toward),0.5652174,BERT Base,Seeded
+Statistical Estimation,Statistical Rotation,0.52380955,BERT Base,Seeded
+Norms (Statistical),Tests (Statistical),0.5555556,BERT Base,Seeded
+Statistical Probability,Statistical Reliability,0.53846157,BERT Base,Seeded
+Stimulus Offset,Stimulus Onset,0.53333336,BERT Base,Seeded
+Suburban Environments,Urban Environments,0.8333333,BERT Base,Seeded
+Teacher Education,Vocational Education Teachers,0.5217391,BERT Base,Seeded
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,BERT Base,Seeded
+Type A Personality,Type B Personality,0.64705884,BERT Base,Seeded
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,BERT Base,Seeded
+Upward Bound,Outward Bound,0.5833333,BERT Base,Seeded
+Vaccination,Vaccination Attitudes,0.5294118,BERT Base,Seeded
+Vocational Education,Vocational Education Teachers,0.61904764,BERT Base,Seeded
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,BERT Base,Seeded
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,BERT Base,Seeded

@@ -1,3 +1,420 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:21ae505dd91dd34c5439a1f8d638b10ef3eb7f04b849f8ed7d150b7a510b2138
-size 32253
+term1,term2,jaccard,model,technique
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,MPNet-Personality,Seeded
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,MPNet-Personality,Seeded
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,MPNet-Personality,Seeded
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,MPNet-Personality,Seeded
+North African Cultural Groups,African Cultural Groups,0.7916667,MPNet-Personality,Seeded
+North African Cultural Groups,South African Cultural Groups,0.7777778,MPNet-Personality,Seeded
+Illness Anxiety Disorder,Anxiety Disorders,0.61904764,MPNet-Personality,Seeded
+Female Employees,Male Employees,0.84615386,MPNet-Personality,Seeded
+Cannabis Use,Cannabis,0.6666667,MPNet-Personality,Seeded
+Cannabis Use,Cannabis Use Disorder,0.5294118,MPNet-Personality,Seeded
+Marijuana Usage,Marijuana,0.5833333,MPNet-Personality,Seeded
+Experimental Psychologists,Experimental Psychology,0.7916667,MPNet-Personality,Seeded
+Tape Recorders,Videotape Recorders,0.6875,MPNet-Personality,Seeded
+Lower Socioeconomic Status,Family Socioeconomic Status,0.60714287,MPNet-Personality,Seeded
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,MPNet-Personality,Seeded
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,MPNet-Personality,Seeded
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,MPNet-Personality,Seeded
+Lower Class Attitudes,Upper Class Attitudes,0.7,MPNet-Personality,Seeded
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,MPNet-Personality,Seeded
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,MPNet-Personality,Seeded
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,MPNet-Personality,Seeded
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,MPNet-Personality,Seeded
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,MPNet-Personality,Seeded
+Reproductive Health Care,Reproductive Health,0.8,MPNet-Personality,Seeded
+Adolescent Mental Health,Adolescent Health,0.5714286,MPNet-Personality,Seeded
+Long Short-Term Memory Networks,Short Term Memory,0.52,MPNet-Personality,Seeded
+Deep Breathing,Breathing,0.6363636,MPNet-Personality,Seeded
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,MPNet-Personality,Seeded
+South American Cultural Groups,Central American Cultural Groups,0.6451613,MPNet-Personality,Seeded
+Central Asian Cultural Groups,South Asian Cultural Groups,0.60714287,MPNet-Personality,Seeded
+Central Asian Cultural Groups,Southeast Asian Cultural Groups,0.53125,MPNet-Personality,Seeded
+Central Asian Cultural Groups,South East Asian Cultural Groups,0.53125,MPNet-Personality,Seeded
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,MPNet-Personality,Seeded
+Autism Spectrum Disorders (Attitudes Toward),Autism Spectrum Disorders,0.5833333,MPNet-Personality,Seeded
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,MPNet-Personality,Seeded
+Type 1 Diabetes,Type II Diabetes,0.53333336,MPNet-Personality,Seeded
+Human Resource Personnel,Human Resources,0.52380955,MPNet-Personality,Seeded
+Emergency Medicine Physicians,Emergency Medicine,0.625,MPNet-Personality,Seeded
+Anesthesiologists,Anesthesiology,0.6875,MPNet-Personality,Seeded
+Radiologists,Radiology,0.54545456,MPNet-Personality,Seeded
+Cardiologists,Cardiology,0.5833333,MPNet-Personality,Seeded
+Neuropsychologists,Neurologists,0.5294118,MPNet-Personality,Seeded
+Neuropsychologists,Neuropathologists,0.55,MPNet-Personality,Seeded
+Cognitive Psychologists,Cognitive Psychology,0.7619048,MPNet-Personality,Seeded
+Nutritionists,Nutrition,0.6363636,MPNet-Personality,Seeded
+Forensic Psychologists,Forensic Psychology,0.75,MPNet-Personality,Seeded
+Epidemiologists,Epidemiology,0.64285713,MPNet-Personality,Seeded
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,MPNet-Personality,Seeded
+Developmental Psychologists,Developmental Psychology,0.8,MPNet-Personality,Seeded
+Gender Diversity,Gender Diverse,0.71428573,MPNet-Personality,Seeded
+Social Media Use,Social Media,0.75,MPNet-Personality,Seeded
+Hospitality Industry Personnel,Hospitality Industry,0.65384614,MPNet-Personality,Seeded
+Mental Health Care Access,Mental Health Care Policy,0.53846157,MPNet-Personality,Seeded
+Transfer Learning (Machine Learning),Transfer (Learning),0.6086956,MPNet-Personality,Seeded
+Social Emotional Development,Emotional Development,0.75,MPNet-Personality,Seeded
+Kinship Care,Kinship,0.5555556,MPNet-Personality,Seeded
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,MPNet-Personality,Seeded
+Cognitive Reappraisal,Cognitive Appraisal,0.7894737,MPNet-Personality,Seeded
+Personal Growth,Personal Growth Techniques,0.54545456,MPNet-Personality,Seeded
+Type C Personality,Type D Personality,0.64705884,MPNet-Personality,Seeded
+Type C Personality,Type A Personality,0.64705884,MPNet-Personality,Seeded
+Type C Personality,Type B Personality,0.64705884,MPNet-Personality,Seeded
+Type D Personality,Type A Personality,0.64705884,MPNet-Personality,Seeded
+Type D Personality,Type B Personality,0.64705884,MPNet-Personality,Seeded
+Collective Efficacy Beliefs,Collective Efficacy Theory,0.55172414,MPNet-Personality,Seeded
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,MPNet-Personality,Seeded
+Addiction Treatment Medications,Addiction Treatment,0.6956522,MPNet-Personality,Seeded
+Tobacco Use Disorder Medications,Tobacco Use Disorder,0.61538464,MPNet-Personality,Seeded
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,MPNet-Personality,Seeded
+Test Sensitivity To Change,Test Sensitivity,0.61904764,MPNet-Personality,Seeded
+Internal Validity,External Validity,0.75,MPNet-Personality,Seeded
+Discriminative Validity,Discriminant Validity,0.5833333,MPNet-Personality,Seeded
+Patient Care,Patient Care Planning,0.5294118,MPNet-Personality,Seeded
+Economically Disadvantaged,Socially Disadvantaged,0.5555556,MPNet-Personality,Seeded
+Economically Disadvantaged,Culturally Disadvantaged,0.51724136,MPNet-Personality,Seeded
+Socially Disadvantaged,Culturally Disadvantaged,0.6,MPNet-Personality,Seeded
+Socially Disadvantaged,Disadvantaged,0.57894737,MPNet-Personality,Seeded
+Applied Behavior Analysis,Behavior Analysis,0.6666667,MPNet-Personality,Seeded
+Behavioral Health Services,Behavioral Health,0.6363636,MPNet-Personality,Seeded
+Persuasion,Persuasion Therapy,0.53333336,MPNet-Personality,Seeded
+Social Functioning,Socioemotional Functioning,0.5652174,MPNet-Personality,Seeded
+Digital Health Resources,Digital Health,0.55,MPNet-Personality,Seeded
+Aptitude,Tests (Aptitude),0.54545456,MPNet-Personality,Seeded
+Talent,Talented,0.6666667,MPNet-Personality,Seeded
+Scholastic Aptitude,Preliminary Scholastic Aptitude Test,0.516129,MPNet-Personality,Seeded
+Scholastic Aptitude,Scholastic Aptitude Test,0.8,MPNet-Personality,Seeded
+Academic Overachievement,Academic Underachievement,0.65384614,MPNet-Personality,Seeded
+Academic Overachievement,Underachievement (Academic),0.65384614,MPNet-Personality,Seeded
+Overachievement (Academic),Academic Underachievement,0.65384614,MPNet-Personality,Seeded
+Overachievement (Academic),Underachievement (Academic),0.7916667,MPNet-Personality,Seeded
+Acetylcholine,Acetylcholinesterase,0.6111111,MPNet-Personality,Seeded
+Acoustics,Acoustic Stimuli,0.5833333,MPNet-Personality,Seeded
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,MPNet-Personality,Seeded
+Brief Reactive Psychosis,Reactive Psychosis,0.75,MPNet-Personality,Seeded
+Acute Stress Disorder,Acute Stress,0.5294118,MPNet-Personality,Seeded
+Adolescent Fathers,Adolescent Mothers,0.57894737,MPNet-Personality,Seeded
+Adrenal Gland Secretion,Adrenal Glands,0.57894737,MPNet-Personality,Seeded
+Adrenergic Drugs,Antiadrenergic Drugs,0.7647059,MPNet-Personality,Seeded
+Affective Psychosis,Reactive Psychosis,0.6315789,MPNet-Personality,Seeded
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,MPNet-Personality,Seeded
+Alcoholic Beverages,Beverages (Nonalcoholic),0.6666667,MPNet-Personality,Seeded
+Beverages (Alcoholic),Beverages (Nonalcoholic),0.6666667,MPNet-Personality,Seeded
+Ambiguity (Non-Stimulus),Stimulus Ambiguity,0.65,MPNet-Personality,Seeded
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,MPNet-Personality,Seeded
+Antagonists (CNS Depressant Drugs),CNS Depressant Drugs,0.61538464,MPNet-Personality,Seeded
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,MPNet-Personality,Seeded
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,MPNet-Personality,Seeded
+Maternal Behavior (Animal),Animal Paternal Behavior,0.73913044,MPNet-Personality,Seeded
+Copulation (Animal),Copulation,0.5714286,MPNet-Personality,Seeded
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,MPNet-Personality,Seeded
+Anthropologists,Anthropology,0.64285713,MPNet-Personality,Seeded
+Androgen Antagonists,Estrogen Antagonists,0.7,MPNet-Personality,Seeded
+Antisocial Behavior,Antisocial Behavior Measures,0.6666667,MPNet-Personality,Seeded
+Psychopath,Psychopathy,0.8888889,MPNet-Personality,Seeded
+Parasympatholytic Drugs,Parasympathomimetic Drugs,0.61538464,MPNet-Personality,Seeded
+Word Deafness,Deafness,0.6,MPNet-Personality,Seeded
+Architects,Architecture,0.6363636,MPNet-Personality,Seeded
+Artificial Neural Networks,Neural Networks,0.6,MPNet-Personality,Seeded
+Opinion Questionnaires,Questionnaires,0.6666667,MPNet-Personality,Seeded
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,MPNet-Personality,Seeded
+Autonomic Nervous System,Autonomic Nervous System Disorders,0.6896552,MPNet-Personality,Seeded
+Behavioral Inhibition,Behavioral Inhibition System,0.75,MPNet-Personality,Seeded
+Biological Psychology,Physiological Psychology,0.75,MPNet-Personality,Seeded
+Biopsychology,Neuropsychology,0.6,MPNet-Personality,Seeded
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,MPNet-Personality,Seeded
+Between Subjects Design,Within Subjects Design,0.5416667,MPNet-Personality,Seeded
+Bilingualism,Monolingualism,0.5714286,MPNet-Personality,Seeded
+Bipolar I Disorder,Bipolar II Disorder,0.8125,MPNet-Personality,Seeded
+Birth Control,Birth Control Attitudes,0.5263158,MPNet-Personality,Seeded
+Blood Pressure,Blood Pressure Disorders,0.55,MPNet-Personality,Seeded
+Blood Pressure,High Blood Pressure,0.73333335,MPNet-Personality,Seeded
+Blood Sugar,High Blood Sugar,0.6666667,MPNet-Personality,Seeded
+Blood Sugar,Low Blood Sugar,0.72727275,MPNet-Personality,Seeded
+Pygmy Chimpanzees,Chimpanzees,0.64285713,MPNet-Personality,Seeded
+Buddhism,Buddhists,0.625,MPNet-Personality,Seeded
+Carbon Monoxide,Carbon Monoxide Poisoning,0.5714286,MPNet-Personality,Seeded
+Catatonic Schizophrenia,Hebephrenic Schizophrenia,0.5833333,MPNet-Personality,Seeded
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,MPNet-Personality,Seeded
+Central Nervous System,Peripheral Nervous System,0.56,MPNet-Personality,Seeded
+Child Guidance,Child Guidance Clinics,0.6111111,MPNet-Personality,Seeded
+Child Psychiatric Clinics,Psychiatric Clinics,0.8,MPNet-Personality,Seeded
+Child Psychiatric Clinics,Outpatient Psychiatric Clinics,0.53333336,MPNet-Personality,Seeded
+Childhood Development,Childhood Play Development,0.6666667,MPNet-Personality,Seeded
+Childhood Development,Play Development (Childhood),0.6666667,MPNet-Personality,Seeded
+Cholinolytic Drugs,Cholinomimetic Drugs,0.52380955,MPNet-Personality,Seeded
+Christianity,Christians,0.6363636,MPNet-Personality,Seeded
+Civil Rights,Civil Rights Movement,0.5294118,MPNet-Personality,Seeded
+Classroom Behavior,Classroom Behavior Modification,0.5555556,MPNet-Personality,Seeded
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,MPNet-Personality,Seeded
+Clinical Psychologists,Social Psychologists,0.5652174,MPNet-Personality,Seeded
+Cognition,Cognitions,0.875,MPNet-Personality,Seeded
+Cognitive Linguistics,Neurocognitive Linguistics,0.7826087,MPNet-Personality,Seeded
+Undergraduates,Undergraduate Degrees,0.57894737,MPNet-Personality,Seeded
+Undergraduates,Undergraduate Education,0.52380955,MPNet-Personality,Seeded
+Universities,Open Universities,0.71428573,MPNet-Personality,Seeded
+Corpus Callosotomy,Corpus Callosum,0.5882353,MPNet-Personality,Seeded
+Communication Skills,Communication Skills Training,0.68,MPNet-Personality,Seeded
+Community College Students,Junior College Students,0.5185185,MPNet-Personality,Seeded
+Community Mental Health,Community Mental Health Centers,0.76,MPNet-Personality,Seeded
+Community Mental Health,Mental Health Centers (Community),0.6296296,MPNet-Personality,Seeded
+Community Mental Health,Community Mental Health Services,0.7037037,MPNet-Personality,Seeded
+Community Mental Health,Mental Health Training (Community),0.5862069,MPNet-Personality,Seeded
+Community Mental Health Centers,Community Mental Health Services,0.57575756,MPNet-Personality,Seeded
+Community Mental Health Services,Mental Health Service Needs,0.53125,MPNet-Personality,Seeded
+Public Welfare Services,Social Welfare Services,0.52,MPNet-Personality,Seeded
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,MPNet-Personality,Seeded
+CRPS-I,CRPS-II,0.75,MPNet-Personality,Seeded
+Computer Based Training,Computer Training,0.5714286,MPNet-Personality,Seeded
+Digital Games,Digital Gaming,0.61538464,MPNet-Personality,Seeded
+Conformity (Personality),Nonconformity (Personality),0.85714287,MPNet-Personality,Seeded
+Connective Tissue Cells,Connective Tissues,0.7,MPNet-Personality,Seeded
+Conservatism,Political Conservatism,0.5263158,MPNet-Personality,Seeded
+Conservatism,Conservatism (Political),0.5263158,MPNet-Personality,Seeded
+Counselor Role,Counselors,0.5833333,MPNet-Personality,Seeded
+Role (Counselor),Counselors,0.5833333,MPNet-Personality,Seeded
+Crisis Intervention,Crisis Intervention Services,0.6818182,MPNet-Personality,Seeded
+Cross Cultural Counseling,Multicultural Counseling,0.64,MPNet-Personality,Seeded
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,MPNet-Personality,Seeded
+Cultural Deprivation,Social Deprivation,0.52380955,MPNet-Personality,Seeded
+Culturally Disadvantaged,Disadvantaged,0.52380955,MPNet-Personality,Seeded
+Dentistry,Dentists,0.625,MPNet-Personality,Seeded
+Dependent Variables,Independent Variables,0.9411765,MPNet-Personality,Seeded
+Depolarization,Spreading Depolarization,0.5714286,MPNet-Personality,Seeded
+Desipramine,Imipramine,0.54545456,MPNet-Personality,Seeded
+Developed Countries,Developing Countries,0.5714286,MPNet-Personality,Seeded
+Diagnostic Criteria,Research Diagnostic Criteria,0.6666667,MPNet-Personality,Seeded
+Diastolic Pressure,Systolic Pressure,0.7058824,MPNet-Personality,Seeded
+Dichoptic Stimulation,Dichotic Stimulation,0.75,MPNet-Personality,Seeded
+Discrimination,Discrimination Laws,0.75,MPNet-Personality,Seeded
+Discrimination,Anti-Discrimination Laws,0.6,MPNet-Personality,Seeded
+Discrimination Laws,Job Discrimination,0.6315789,MPNet-Personality,Seeded
+Anti-Discrimination Laws,Job Discrimination,0.5217391,MPNet-Personality,Seeded
+Dissocial Disorders,Dissociative Disorders,0.5714286,MPNet-Personality,Seeded
+Dopamine Agonists,Dopamine Antagonists,0.7222222,MPNet-Personality,Seeded
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,MPNet-Personality,Seeded
+Trisomy 21,Trisomy,0.71428573,MPNet-Personality,Seeded
+Frontal Lobe Disorder,Frontal Lobe,0.5294118,MPNet-Personality,Seeded
+Educational Administration,Educational Administrators,0.8695652,MPNet-Personality,Seeded
+School Administration,School Administrators,0.71428573,MPNet-Personality,Seeded
+School Administration,Administrators (School),0.5652174,MPNet-Personality,Seeded
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,MPNet-Personality,Seeded
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,MPNet-Personality,Seeded
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Seeded
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,MPNet-Personality,Seeded
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Seeded
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Seeded
+EEG (Electrophysiology),Electrophysiology,0.8333333,MPNet-Personality,Seeded
+Emotional Instability,Emotional Stability,0.7,MPNet-Personality,Seeded
+Emotional Instability,Stability (Emotional),0.7,MPNet-Personality,Seeded
+Instability (Emotional),Emotional Stability,0.7,MPNet-Personality,Seeded
+Instability (Emotional),Stability (Emotional),0.8888889,MPNet-Personality,Seeded
+Employee Attitudes,Employer Attitudes,0.6666667,MPNet-Personality,Seeded
+Employee Characteristics,Job Characteristics,0.5416667,MPNet-Personality,Seeded
+Endocrine Gland Secretion,Endocrine Glands,0.61904764,MPNet-Personality,Seeded
+Endocytosis,Exocytosis,0.54545456,MPNet-Personality,Seeded
+Endogamous Marriage,Exogamous Marriage,0.7222222,MPNet-Personality,Seeded
+Engineering,Engineers,0.6,MPNet-Personality,Seeded
+Social Equity,Social Equality,0.5714286,MPNet-Personality,Seeded
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,MPNet-Personality,Seeded
+Executive Function,Executive Functioning Measures,0.5769231,MPNet-Personality,Seeded
+Executive Functioning,Executive Functioning Measures,0.6923077,MPNet-Personality,Seeded
+Expectant Fathers,Expectant Mothers,0.5555556,MPNet-Personality,Seeded
+Explicit Memory,Implicit Memory,0.71428573,MPNet-Personality,Seeded
+External Rewards,Internal Rewards,0.73333335,MPNet-Personality,Seeded
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,MPNet-Personality,Seeded
+Family Planning,Family Planning Attitudes,0.5714286,MPNet-Personality,Seeded
+Father Child Communication,Mother Child Communication,0.8333333,MPNet-Personality,Seeded
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,MPNet-Personality,Seeded
+Female Criminals,Male Criminals,0.84615386,MPNet-Personality,Seeded
+Female Delinquency,Male Delinquency,0.8666667,MPNet-Personality,Seeded
+Female Genitalia,Male Genitalia,0.84615386,MPNet-Personality,Seeded
+Female Genitalia,Genitalia (Male),0.6,MPNet-Personality,Seeded
+Genitalia (Female),Male Genitalia,0.6,MPNet-Personality,Seeded
+Genitalia (Female),Genitalia (Male),0.6,MPNet-Personality,Seeded
+Female Orgasm,Male Orgasm,0.8,MPNet-Personality,Seeded
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,MPNet-Personality,Seeded
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,MPNet-Personality,Seeded
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,MPNet-Personality,Seeded
+Forensic Psychiatry,Forensic Psychology,0.52380955,MPNet-Personality,Seeded
+Gamma Aminobutyric Acid,Gamma Aminobutyric Acid Antagonists,0.6333333,MPNet-Personality,Seeded
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,MPNet-Personality,Seeded
+Geriatric Psychiatry,Geriatric Psychotherapy,0.5217391,MPNet-Personality,Seeded
+Geriatric Psychiatry,Geriatric Psychology,0.6,MPNet-Personality,Seeded
+Geriatric Psychotherapy,Geriatric Psychology,0.5416667,MPNet-Personality,Seeded
+Astrocytoma,Astrocytosis,0.5833333,MPNet-Personality,Seeded
+Graduate Students,Postgraduate Students,0.7777778,MPNet-Personality,Seeded
+Gynecologists,Gynecology,0.5833333,MPNet-Personality,Seeded
+Health Behavior,Health Behavior Measures,0.6,MPNet-Personality,Seeded
+Health Psychology,Health Psychology Assessment,0.5833333,MPNet-Personality,Seeded
+Mental Health Service Needs,Mental Health Services,0.73913044,MPNet-Personality,Seeded
+Heart Rate,Rapid Heart Rate,0.5833333,MPNet-Personality,Seeded
+Heterozygotic Twins,Monozygotic Twins,0.57894737,MPNet-Personality,Seeded
+Dizygotic Twins,Monozygotic Twins,0.625,MPNet-Personality,Seeded
+High School Education,Middle School Education,0.5652174,MPNet-Personality,Seeded
+High School Students,High Schools,0.5625,MPNet-Personality,Seeded
+High School Students,Junior High School Students,0.72727275,MPNet-Personality,Seeded
+High School Teachers,Junior High School Teachers,0.72727275,MPNet-Personality,Seeded
+High School Teachers,Middle School Teachers,0.54545456,MPNet-Personality,Seeded
+High Schools,Junior High Schools,0.6,MPNet-Personality,Seeded
+Hospitalization,Partial Hospitalization,0.65,MPNet-Personality,Seeded
+High Blood Sugar,Low Blood Sugar,0.53333336,MPNet-Personality,Seeded
+Hyperthyroidism,Hyperparathyroidism,0.57894737,MPNet-Personality,Seeded
+Hypnotherapists,Hypnotherapy,0.64285713,MPNet-Personality,Seeded
+Hypothyroidism,Hypoparathyroidism,0.5555556,MPNet-Personality,Seeded
+Brief Visual Memory,Visual Memory,0.6666667,MPNet-Personality,Seeded
+Individualism,Individuality,0.6923077,MPNet-Personality,Seeded
+Self-Instruction,Self-Instructional Training,0.5652174,MPNet-Personality,Seeded
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,MPNet-Personality,Seeded
+Inferior Colliculus,Superior Colliculus,0.68421054,MPNet-Personality,Seeded
+Insurance,Insurance Agents,0.53846157,MPNet-Personality,Seeded
+Intellectual Development Disorder,Intellectual Development Disorder (Attitudes Toward),0.65909094,MPNet-Personality,Seeded
+Interpersonal Therapy,Personal Therapy,0.7222222,MPNet-Personality,Seeded
+Intersubjectivity,Intersubjectivity (Philosophy),0.6,MPNet-Personality,Seeded
+Interviewers,Interviews,0.6363636,MPNet-Personality,Seeded
+Junior High School Students,Junior High Schools,0.6818182,MPNet-Personality,Seeded
+Keyboards,Keyboarding,0.6,MPNet-Personality,Seeded
+Kindergarten Students,Kindergartens,0.6111111,MPNet-Personality,Seeded
+Law Enforcement,Law Enforcement Personnel,0.5714286,MPNet-Personality,Seeded
+Left Hemisphere,Right Hemisphere,0.5625,MPNet-Personality,Seeded
+Female Homosexuality,Male Homosexuality,0.88235295,MPNet-Personality,Seeded
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,MPNet-Personality,Seeded
+Long-term Potentiation,Short Term Potentiation,0.6086956,MPNet-Personality,Seeded
+Long Term Potentiation,Short Term Potentiation,0.6086956,MPNet-Personality,Seeded
+Marijuana,Marijuana Laws,0.6363636,MPNet-Personality,Seeded
+Masochism,Sexual Masochism,0.53846157,MPNet-Personality,Seeded
+Mathematicians,Mathematics,0.5833333,MPNet-Personality,Seeded
+Medical Personnel,Paramedical Personnel,0.7777778,MPNet-Personality,Seeded
+Medical Psychology,Social Psychology,0.5263158,MPNet-Personality,Seeded
+Military Medical Personnel,Paramedical Personnel,0.53846157,MPNet-Personality,Seeded
+Military Psychiatry,Military Psychology,0.52380955,MPNet-Personality,Seeded
+Military Psychologists,Military Psychology,0.75,MPNet-Personality,Seeded
+Minor Tranquilizers,Major Tranquilizers,0.68421054,MPNet-Personality,Seeded
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,MPNet-Personality,Seeded
+Mortality Rate,Mortality Risk,0.5714286,MPNet-Personality,Seeded
+Motor Coordination,Perceptual Motor Coordination,0.6,MPNet-Personality,Seeded
+Motor Learning,Perceptual Motor Learning,0.52380955,MPNet-Personality,Seeded
+Canonical Correlation,Statistical Correlation,0.5416667,MPNet-Personality,Seeded
+Munchausen Syndrome,Munchausen Syndrome by Proxy,0.6956522,MPNet-Personality,Seeded
+Muscle Relaxation,Progressive Muscle Relaxation,0.56,MPNet-Personality,Seeded
+Muscle Relaxation,Muscle Relaxation Therapy,0.6666667,MPNet-Personality,Seeded
+Muscular Atrophy,Muscular Dystrophy,0.5555556,MPNet-Personality,Seeded
+Muscular Atrophy,Dystrophy (Muscular),0.5555556,MPNet-Personality,Seeded
+Atrophy (Muscular),Muscular Dystrophy,0.5555556,MPNet-Personality,Seeded
+Atrophy (Muscular),Dystrophy (Muscular),0.75,MPNet-Personality,Seeded
+Narcotic Agonists,Narcotic Antagonists,0.7222222,MPNet-Personality,Seeded
+Opiate Agonists,Opiate Antagonists,0.6875,MPNet-Personality,Seeded
+Natural Language,Natural Language Processing,0.5652174,MPNet-Personality,Seeded
+Negative Reinforcement,Positive Reinforcement,0.65217394,MPNet-Personality,Seeded
+Negative Transfer,Positive Transfer,0.5555556,MPNet-Personality,Seeded
+Neonatal Development,Prenatal Development,0.7,MPNet-Personality,Seeded
+Neonatal Development,Prenatal Developmental Stages,0.5185185,MPNet-Personality,Seeded
+Neonatal Period,Perinatal Period,0.64285713,MPNet-Personality,Seeded
+Neonatal Period,Postnatal Period,0.5625,MPNet-Personality,Seeded
+Neurological Disorders,Functional Neurological Disorder,0.62068963,MPNet-Personality,Seeded
+Neuroregeneration,Neurodegeneration,0.6666667,MPNet-Personality,Seeded
+Neurodegeneration,Neurodegenerative Diseases,0.52,MPNet-Personality,Seeded
+Neuroimmunology,Psychoneuroimmunology,0.68421054,MPNet-Personality,Seeded
+Neurolinguistics,Psycholinguistics,0.5263158,MPNet-Personality,Seeded
+Neurologists,Neurology,0.54545456,MPNet-Personality,Seeded
+Neuropathologists,Neuropathology,0.6875,MPNet-Personality,Seeded
+Neuropharmacology,Psychopharmacology,0.55,MPNet-Personality,Seeded
+Neuropsychiatry,Neuropsychiatrists,0.7058824,MPNet-Personality,Seeded
+Neurosurgery,Neurosurgeons,0.61538464,MPNet-Personality,Seeded
+Neurotransmitter Transporters,Neurotransmitters,0.6818182,MPNet-Personality,Seeded
+Nicotinic Acid Amide,Nicotinic Acid,0.6666667,MPNet-Personality,Seeded
+Nonprojective Personality Measures,Projective Personality Measures,0.9,MPNet-Personality,Seeded
+Nonreversal Shift Learning,Reversal Shift Learning,0.8636364,MPNet-Personality,Seeded
+Nonsubstance Related Addiction Measures,Nonsubstance Related Addictions,0.7647059,MPNet-Personality,Seeded
+Nonrapid Eye Movement Sleep,Rapid Eye Movement Sleep,0.8636364,MPNet-Personality,Seeded
+Nursery School Students,Nursery Schools,0.6315789,MPNet-Personality,Seeded
+Nursery School Students,Primary School Students,0.5833333,MPNet-Personality,Seeded
+Obstetricians,Obstetrics,0.5833333,MPNet-Personality,Seeded
+Vocational Counseling,Vocational Counselors,0.71428573,MPNet-Personality,Seeded
+Vocational Interests,Strong Vocational Interest Blank,0.5714286,MPNet-Personality,Seeded
+Occupational Therapists,Occupational Therapy,0.7619048,MPNet-Personality,Seeded
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,MPNet-Personality,Seeded
+Overweight,Underweight,0.54545456,MPNet-Personality,Seeded
+Pathologists,Pathology,0.54545456,MPNet-Personality,Seeded
+Pediatricians,Pediatrics,0.5833333,MPNet-Personality,Seeded
+Performance Tests,Test Performance,0.6875,MPNet-Personality,Seeded
+Perinatal Period,Postnatal Period,0.6,MPNet-Personality,Seeded
+Phosphorylases,Phosphorylation,0.53333336,MPNet-Personality,Seeded
+Physical Health,Physical Health Assessment,0.54545456,MPNet-Personality,Seeded
+Physical Therapists,Physical Therapy,0.7058824,MPNet-Personality,Seeded
+Posttraumatic Stress,Posttraumatic Stress Disorder,0.68,MPNet-Personality,Seeded
+Traumatic Stress,Posttraumatic Stress Disorder,0.52,MPNet-Personality,Seeded
+Preschool Students,Primary School Students,0.54545456,MPNet-Personality,Seeded
+Prescription Drug Misuse,Prescription Drugs,0.6666667,MPNet-Personality,Seeded
+Early Onset Dementia,Late Onset Dementia,0.55,MPNet-Personality,Seeded
+Primary Reinforcement,Secondary Reinforcement,0.5833333,MPNet-Personality,Seeded
+Proactive Inhibition,Retroactive Inhibition,0.8,MPNet-Personality,Seeded
+Proactive Inhibition,Inhibition (Retroactive),0.6363636,MPNet-Personality,Seeded
+Inhibition (Proactive),Retroactive Inhibition,0.6363636,MPNet-Personality,Seeded
+Inhibition (Proactive),Inhibition (Retroactive),0.6363636,MPNet-Personality,Seeded
+Prospective Memory,Retrospective Memory,0.7777778,MPNet-Personality,Seeded
+Protestantism,Protestants,0.6666667,MPNet-Personality,Seeded
+Psychiatric Hospital Programs,Psychiatric Hospitals,0.65384614,MPNet-Personality,Seeded
+Psychiatric Hospital Programs,Hospital Psychiatric Units,0.516129,MPNet-Personality,Seeded
+Psychiatrists,Psychiatry,0.5833333,MPNet-Personality,Seeded
+Psychoanalysis,Psychoanalysts,0.71428573,MPNet-Personality,Seeded
+Psychoanalytic Therapy,Psychoanalytic Theory,0.6818182,MPNet-Personality,Seeded
+Psychophysiology,Systemic Psychophysiology,0.6363636,MPNet-Personality,Seeded
+Psychosis,Senile Psychosis,0.53846157,MPNet-Personality,Seeded
+Psychotherapists,Psychotherapist Trainees,0.59090906,MPNet-Personality,Seeded
+Public Speaking,Fear of Public Speaking,0.6666667,MPNet-Personality,Seeded
+Quality of Life,Quality of Life Measures,0.57894737,MPNet-Personality,Seeded
+Raven Coloured Progressive Matrices,Raven Progressive Matrices,0.625,MPNet-Personality,Seeded
+Rehabilitation,Rehabilitation Counseling,0.54545456,MPNet-Personality,Seeded
+Rehabilitation,Rehabilitation Psychology,0.54545456,MPNet-Personality,Seeded
+Rehabilitation,Rehabilitation Counselors,0.54545456,MPNet-Personality,Seeded
+Rehabilitation,Rehabilitation Education,0.6666667,MPNet-Personality,Seeded
+Rehabilitation Counseling,Rehabilitation Counselors,0.76,MPNet-Personality,Seeded
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,MPNet-Personality,Seeded
+Repression Sensitization,Repression Sensitization Scale,0.8333333,MPNet-Personality,Seeded
+Sensitization Repression,Repression Sensitization Scale,0.6923077,MPNet-Personality,Seeded
+Retention,School Retention,0.53846157,MPNet-Personality,Seeded
+Retention,Retention (School),0.53846157,MPNet-Personality,Seeded
+Role Playing,Role Playing Games,0.64285713,MPNet-Personality,Seeded
+Single Sex Education,Sex Education,0.625,MPNet-Personality,Seeded
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,MPNet-Personality,Seeded
+School Psychologists,School Psychology,0.7058824,MPNet-Personality,Seeded
+Self-Poisoning,Poisoning,0.6363636,MPNet-Personality,Seeded
+Seminarians,Seminaries,0.54545456,MPNet-Personality,Seeded
+Separation Anxiety,Separation Anxiety Disorder,0.65217394,MPNet-Personality,Seeded
+Serotonin Agonists,Serotonin Antagonists,0.7222222,MPNet-Personality,Seeded
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,MPNet-Personality,Seeded
+Sex Chromosome Disorders,Sex Chromosomes,0.52380955,MPNet-Personality,Seeded
+Sexual Masochism Disorder,Sexual Sadism Disorder,0.52,MPNet-Personality,Seeded
+Smartphone Use,Smartphones,0.6666667,MPNet-Personality,Seeded
+Tobacco (Smokeless),Tobacco Smoking,0.5294118,MPNet-Personality,Seeded
+Social Anxiety,Social Anxiety Disorder,0.57894737,MPNet-Personality,Seeded
+Social Casework,Social Caseworkers,0.8,MPNet-Personality,Seeded
+Social Work,Social Workers,0.72727275,MPNet-Personality,Seeded
+Social Emotional Learning,Social Learning,0.5714286,MPNet-Personality,Seeded
+Social Skills,Social Skills Training,0.5555556,MPNet-Personality,Seeded
+Social Competence,Social Emotional Competence,0.6086956,MPNet-Personality,Seeded
+Sociologists,Sociology,0.54545456,MPNet-Personality,Seeded
+Motor Evoked Potentials,Visual Evoked Potentials,0.56,MPNet-Personality,Seeded
+Growth Hormone Inhibitor,Growth Hormone,0.55,MPNet-Personality,Seeded
+South Asian Cultural Groups,Southeast Asian Cultural Groups,0.71428573,MPNet-Personality,Seeded
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,MPNet-Personality,Seeded
+Special Education,Special Education Students,0.6363636,MPNet-Personality,Seeded
+Special Education,Special Education Teachers,0.6363636,MPNet-Personality,Seeded
+Speech Therapists,Speech Therapy,0.6666667,MPNet-Personality,Seeded
+Stereotyping,Stereotypy,0.6363636,MPNet-Personality,Seeded
+Sympatholytic Drugs,Sympathomimetic Drugs,0.54545456,MPNet-Personality,Seeded
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,MPNet-Personality,Seeded
+Vocational Schools,Vocational School Students,0.6818182,MPNet-Personality,Seeded
+Remote Work,Remote Workers,0.72727275,MPNet-Personality,Seeded
+Telework,Teleworkers,0.6666667,MPNet-Personality,Seeded
+Television,Television Viewing,0.53333336,MPNet-Personality,Seeded
+Therapist Role,Therapists,0.5833333,MPNet-Personality,Seeded
+Type A Personality,Type B Personality,0.64705884,MPNet-Personality,Seeded
+Type I Errors,Type II Errors,0.72727275,MPNet-Personality,Seeded
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,MPNet-Personality,Seeded
+Vocational Education,Vocational Education Teachers,0.61904764,MPNet-Personality,Seeded
+Volunteer Military Personnel,Volunteer Personnel,0.53846157,MPNet-Personality,Seeded
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,MPNet-Personality,Seeded
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,MPNet-Personality,Seeded

@@ -1,3 +1,51 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:71f56ac653832f9a5c92291105904d1da2ac5200d89e166cad6d36ce75e0c7a3
-size 4568
+term1,term2,jaccard,model,technique,similarity
+Mental Health Disparities,Mental Health Parity,0.5416667,MPNet-Personality,Pairwise,0.6941629
+Corporate Social Responsibility,Filial Responsibility,0.51724136,MPNet-Personality,Pairwise,0.1746282
+Cycling,Recycling,0.71428573,MPNet-Personality,Pairwise,0.2430057
+Bicycling,Recycling,0.5555556,MPNet-Personality,Pairwise,0.18294531
+Close Relationships,Positive Relationships,0.5217391,MPNet-Personality,Pairwise,0.6319197
+Close Relationships,Dual Relationships,0.55,MPNet-Personality,Pairwise,0.4658722
+Mental Health Attitude Measures,Attitude Measures,0.53846157,MPNet-Personality,Pairwise,0.6428719
+Mental Health Attitude Measures,Attitude Measurement,0.5555556,MPNet-Personality,Pairwise,0.5839837
+Psychoeducational Assessment,Educational Assessment,0.76,MPNet-Personality,Pairwise,0.6602249
+Communities of Color,Communities,0.5625,MPNet-Personality,Pairwise,0.59462684
+North African Cultural Groups,North American Cultural Groups,0.75,MPNet-Personality,Pairwise,0.5633073
+North African Cultural Groups,South American Cultural Groups,0.58064514,MPNet-Personality,Pairwise,0.54398215
+North African Cultural Groups,Central American Cultural Groups,0.5151515,MPNet-Personality,Pairwise,0.5233672
+Caribbean Cultural Groups,Oceanian Cultural Groups,0.5769231,MPNet-Personality,Pairwise,0.5553518
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,MPNet-Personality,Pairwise,0.6665524
+Caribbean Cultural Groups,European Cultural Groups,0.5769231,MPNet-Personality,Pairwise,0.48737025
+Caribbean Cultural Groups,Korean Cultural Groups,0.625,MPNet-Personality,Pairwise,0.43560746
+Structural Racism,Structuralism,0.5625,MPNet-Personality,Pairwise,0.54928046
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,MPNet-Personality,Pairwise,0.43057662
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,MPNet-Personality,Pairwise,0.55835134
+Positionality,Rationality,0.53846157,MPNet-Personality,Pairwise,0.18948905
+Climate Change Attitudes,Attitude Change,0.52380955,MPNet-Personality,Pairwise,0.3738487
+Climate Change Attitudes,Climate Change,0.55,MPNet-Personality,Pairwise,0.70934266
+Orthorexia Nervosa,Anorexia Nervosa,0.64705884,MPNet-Personality,Pairwise,0.5646294
+Open Science,Conscience,0.54545456,MPNet-Personality,Pairwise,0.17895125
+Eviction,Fiction,0.5714286,MPNet-Personality,Pairwise,0.13749495
+Gender Transition,Career Transitions,0.5263158,MPNet-Personality,Pairwise,0.39744455
+Digital Fatigue,Mental Fatigue,0.53333336,MPNet-Personality,Pairwise,0.52156115
+High School Sports,High Schools,0.64285713,MPNet-Personality,Pairwise,0.6098658
+College Sports,Colleges,0.54545456,MPNet-Personality,Pairwise,0.5184441
+Sensory Processing Disorder,Sensory Processing,0.6818182,MPNet-Personality,Pairwise,0.6437481
+Sensory Integration Dysfunction,Sensory Integration,0.64,MPNet-Personality,Pairwise,0.6932727
+Sensory Integration Dysfunction,Intersensory Integration,0.5714286,MPNet-Personality,Pairwise,0.44877493
+Gifted Education,Art Education,0.53333336,MPNet-Personality,Pairwise,0.51771766
+Mental Health Commitment,Mental Health,0.5555556,MPNet-Personality,Pairwise,0.6270041
+Civil Commitment,Commitment,0.61538464,MPNet-Personality,Pairwise,0.51115924
+Color Blindness,Blindness,0.5833333,MPNet-Personality,Pairwise,0.64558774
+DOPA,DOPAC,0.6666667,MPNet-Personality,Pairwise,0.61771643
+Experimental Psychologists,Developmental Psychologists,0.56666666,MPNet-Personality,Pairwise,0.6035381
+Experimental Psychologists,Experimental Psychosis,0.61538464,MPNet-Personality,Pairwise,0.39884907
+Low Vision,Vision,0.5714286,MPNet-Personality,Pairwise,0.52112097
+Lower Socioeconomic Status,Upper Socioeconomic Status,0.76,MPNet-Personality,Pairwise,0.7040235
+Lower Socioeconomic Status,Upper Socioeconomic Status Attitudes,0.5588235,MPNet-Personality,Pairwise,0.51559025
+Lower Socioeconomic Status,Family Socioeconomic Status,0.60714287,MPNet-Personality,Pairwise,0.6920817
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status,0.5588235,MPNet-Personality,Pairwise,0.6387477
+Lower Socioeconomic Status Attitudes,Socioeconomic Status,0.5483871,MPNet-Personality,Pairwise,0.5987574
+Middle Socioeconomic Status Attitudes,Socioeconomic Status,0.53125,MPNet-Personality,Pairwise,0.6069633
+Upper Socioeconomic Status,Family Socioeconomic Status,0.60714287,MPNet-Personality,Pairwise,0.7052571
+Upper Socioeconomic Status Attitudes,Socioeconomic Status,0.5483871,MPNet-Personality,Pairwise,0.54116863
+Social Communication Disorder,Social Communication,0.68,MPNet-Personality,Pairwise,0.642395

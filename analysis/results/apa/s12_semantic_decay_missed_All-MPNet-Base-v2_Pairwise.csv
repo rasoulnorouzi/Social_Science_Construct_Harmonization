@@ -1,3 +1,1318 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b4589d4ee690592f734995821b21da098050d9e5d1c464caef514d8032694796
-size 90947
+term1,term2,similarity,model,technique
+Middle Eastern and North African Cultural Groups,MENA,0.2702487,All-MPNet-Base-v2,Pairwise
+Middle Eastern and North African Cultural Groups,Palestinians,0.4323507,All-MPNet-Base-v2,Pairwise
+MENA,North African Cultural Groups,0.27936363,All-MPNet-Base-v2,Pairwise
+MENA,Palestinians,0.3194974,All-MPNet-Base-v2,Pairwise
+North African Cultural Groups,Palestinians,0.38089547,All-MPNet-Base-v2,Pairwise
+Illness Anxiety Disorder,Hypochondriasis,0.5974091,All-MPNet-Base-v2,Pairwise
+Extreme Weather,Hurricanes,0.46072316,All-MPNet-Base-v2,Pairwise
+Extreme Weather,Tornadoes,0.57248896,All-MPNet-Base-v2,Pairwise
+Hurricanes,Tornadoes,0.67850953,All-MPNet-Base-v2,Pairwise
+Human Displacement,Eviction,0.36873436,All-MPNet-Base-v2,Pairwise
+Human Displacement,Forced Migration,0.6195306,All-MPNet-Base-v2,Pairwise
+Disaster Displacement,Eviction,0.3345605,All-MPNet-Base-v2,Pairwise
+Disaster Displacement,Forced Migration,0.5375806,All-MPNet-Base-v2,Pairwise
+Displaced People,Eviction,0.39115563,All-MPNet-Base-v2,Pairwise
+Displacement (Human),Eviction,0.3298986,All-MPNet-Base-v2,Pairwise
+Displacement (Human),Forced Migration,0.4627238,All-MPNet-Base-v2,Pairwise
+Pathological Grief,Persistent Complex Bereavement Disorder,0.5720429,All-MPNet-Base-v2,Pairwise
+C-Reactive Protein,CRP,0.37464166,All-MPNet-Base-v2,Pairwise
+C-Reactive Protein,hs-CRP,0.33168858,All-MPNet-Base-v2,Pairwise
+Alcohol Withdrawal Syndrome,Delirium Tremens,0.32952178,All-MPNet-Base-v2,Pairwise
+Alcoholic Hallucinosis,Delirium Tremens,0.5192144,All-MPNet-Base-v2,Pairwise
+Incarcerated,Prisoners,0.701792,All-MPNet-Base-v2,Pairwise
+Hepatotoxicity,Drug Induced Liver Injury,0.6217003,All-MPNet-Base-v2,Pairwise
+Drug Induced Liver Injury,Toxic Hepatitis,0.5747078,All-MPNet-Base-v2,Pairwise
+Dihydroxyphenylalanine,DOPA,0.30052292,All-MPNet-Base-v2,Pairwise
+Low Vision,Partially Sighted,0.7095404,All-MPNet-Base-v2,Pairwise
+Prion Diseases,Transmissible Spongiform Encephalopathies,0.45268813,All-MPNet-Base-v2,Pairwise
+Olfactory Disorders,Hyposmia,0.3450134,All-MPNet-Base-v2,Pairwise
+Hyposmia,Olfactory Dysfunction,0.38292617,All-MPNet-Base-v2,Pairwise
+Hyposmia,Olfactory Impairment,0.3574831,All-MPNet-Base-v2,Pairwise
+Americans with Disabilities Act,ADA,0.5677118,All-MPNet-Base-v2,Pairwise
+Dental Disorders,Gingivitis,0.583307,All-MPNet-Base-v2,Pairwise
+Gingivitis,Periodontal Disease,0.6279817,All-MPNet-Base-v2,Pairwise
+Gingivitis,Tooth Disease,0.68798697,All-MPNet-Base-v2,Pairwise
+Decision Tree Algorithms,Random Forest,0.607859,All-MPNet-Base-v2,Pairwise
+Nature-Based Interventions,Ecotherapy,0.617019,All-MPNet-Base-v2,Pairwise
+Indigenous Peoples in Canada,Métis,0.6101433,All-MPNet-Base-v2,Pairwise
+First Nations,Métis,0.67267936,All-MPNet-Base-v2,Pairwise
+"Equity, Diversity, and Inclusion",DEI,0.0950702,All-MPNet-Base-v2,Pairwise
+"Equity, Diversity, and Inclusion",EDI,0.15349312,All-MPNet-Base-v2,Pairwise
+DEI,EDI,0.5188994,All-MPNet-Base-v2,Pairwise
+Weight-Based Discrimination,Sizeism,0.289758,All-MPNet-Base-v2,Pairwise
+Sizeism,Weight Bias,0.33680832,All-MPNet-Base-v2,Pairwise
+Digestive System Neoplasms,Gastric Cancer,0.5831774,All-MPNet-Base-v2,Pairwise
+Digestive System Neoplasms,Pancreatic Cancer,0.46188945,All-MPNet-Base-v2,Pairwise
+Administrators,Office Personnel,0.5932234,All-MPNet-Base-v2,Pairwise
+Direct Care Workers,Certified Nursing Assistants,0.50245607,All-MPNet-Base-v2,Pairwise
+Certified Nursing Assistants,Residential Care Aides,0.6177049,All-MPNet-Base-v2,Pairwise
+Massive Open Online Courses,MOOC,0.59380436,All-MPNet-Base-v2,Pairwise
+Caucasians,Whites,0.7097026,All-MPNet-Base-v2,Pairwise
+Measures,Tests,0.36089122,All-MPNet-Base-v2,Pairwise
+Computed Tomography,CAT Scan,0.57335585,All-MPNet-Base-v2,Pairwise
+Fear of Failure,Atychiphobia,0.51636094,All-MPNet-Base-v2,Pairwise
+Brain Fitness,Cognitive Health,0.54827964,All-MPNet-Base-v2,Pairwise
+Macular Degeneration,Geographic Atrophy,0.26017696,All-MPNet-Base-v2,Pairwise
+Age-Related Macular Degeneration,Geographic Atrophy,0.20262215,All-MPNet-Base-v2,Pairwise
+Dry Macular Degeneration,Geographic Atrophy,0.23280603,All-MPNet-Base-v2,Pairwise
+Geographic Atrophy,Wet Macular Degeneration,0.20958818,All-MPNet-Base-v2,Pairwise
+Online Fraud,Phishing,0.5570847,All-MPNet-Base-v2,Pairwise
+Tobacco Use Disorder Medications,Nicotine Replacement Therapy,0.67446524,All-MPNet-Base-v2,Pairwise
+Tobacco Use Disorder Medications,Varenicline,0.36270013,All-MPNet-Base-v2,Pairwise
+Nicotine Replacement Therapy,Smoking Cessation Medications,0.67278236,All-MPNet-Base-v2,Pairwise
+Smoking Cessation Medications,Varenicline,0.3873993,All-MPNet-Base-v2,Pairwise
+Late Adulthood,Old Age,0.5969434,All-MPNet-Base-v2,Pairwise
+Middle East Respiratory Syndrome,MERS,0.23186125,All-MPNet-Base-v2,Pairwise
+Affordable Care Act,ACA,0.66767234,All-MPNet-Base-v2,Pairwise
+Severe Acute Respiratory Syndrome,SARS,0.6456359,All-MPNet-Base-v2,Pairwise
+Employee Health,Workplace Well Being,0.6339793,All-MPNet-Base-v2,Pairwise
+Generational Cohorts,Baby Boomers,0.64335185,All-MPNet-Base-v2,Pairwise
+Baby Boomers,Generation X,0.5719562,All-MPNet-Base-v2,Pairwise
+Baby Boomers,Generation Y,0.601652,All-MPNet-Base-v2,Pairwise
+Abandonment,Desertion,0.59277123,All-MPNet-Base-v2,Pairwise
+Ability,Aptitude,0.5876403,All-MPNet-Base-v2,Pairwise
+Ability,Skills,0.6686086,All-MPNet-Base-v2,Pairwise
+Ability,Talent,0.6482558,All-MPNet-Base-v2,Pairwise
+Aptitude,Skills,0.54107594,All-MPNet-Base-v2,Pairwise
+Aptitude,Talent,0.45575643,All-MPNet-Base-v2,Pairwise
+Skills,Talent,0.6709317,All-MPNet-Base-v2,Pairwise
+Abortion (Attitudes Toward),Pro Choice,0.61394155,All-MPNet-Base-v2,Pairwise
+Abortion (Attitudes Toward),Pro Life,0.5697336,All-MPNet-Base-v2,Pairwise
+Gradepoint Average,Scholastic Achievement,0.5251404,All-MPNet-Base-v2,Pairwise
+Gradepoint Average,School Achievement,0.5739171,All-MPNet-Base-v2,Pairwise
+Academia,Educational Environment,0.4901005,All-MPNet-Base-v2,Pairwise
+Academic Specialization,College Major,0.5940102,All-MPNet-Base-v2,Pairwise
+College Major,Specialization (Academic),0.5458654,All-MPNet-Base-v2,Pairwise
+Acceptance and Commitment Therapy,ACT,0.13114315,All-MPNet-Base-v2,Pairwise
+Acetaldehyde,Ethanal,0.4952448,All-MPNet-Base-v2,Pairwise
+Acetic Aldehyde,Ethanal,0.47347248,All-MPNet-Base-v2,Pairwise
+Achievement,Success,0.6029624,All-MPNet-Base-v2,Pairwise
+Accomplishment,Success,0.6344583,All-MPNet-Base-v2,Pairwise
+Attainment (Achievement),Success,0.50811636,All-MPNet-Base-v2,Pairwise
+Acoustics,Sound Waves,0.70378196,All-MPNet-Base-v2,Pairwise
+Fat Cells,Lipocytes,0.70025253,All-MPNet-Base-v2,Pairwise
+Adjudication,Sentencing,0.64995617,All-MPNet-Base-v2,Pairwise
+Sentencing,Verdict Determination,0.5433417,All-MPNet-Base-v2,Pairwise
+Adrenergic Antagonists,Beta Blockers,0.5618759,All-MPNet-Base-v2,Pairwise
+Adult Education,High School Equivalency,0.28527957,All-MPNet-Base-v2,Pairwise
+Adult Offspring,Grown Children,0.62358713,All-MPNet-Base-v2,Pairwise
+Advance Directives,DNR,0.24773708,All-MPNet-Base-v2,Pairwise
+Advance Directives,Do Not Resuscitate,0.23694211,All-MPNet-Base-v2,Pairwise
+Advance Directives,Living Wills,0.5177754,All-MPNet-Base-v2,Pairwise
+DNR,Do Not Resuscitate,0.3357821,All-MPNet-Base-v2,Pairwise
+DNR,Living Wills,0.19952989,All-MPNet-Base-v2,Pairwise
+Do Not Resuscitate,Living Wills,0.19750811,All-MPNet-Base-v2,Pairwise
+Advance Organizers,Structured Overview,0.35872775,All-MPNet-Base-v2,Pairwise
+Affection,Liking,0.4984339,All-MPNet-Base-v2,Pairwise
+Affective Computing,Emotion AI,0.6718317,All-MPNet-Base-v2,Pairwise
+Afterimage,Successive Contrast,0.32610285,All-MPNet-Base-v2,Pairwise
+Aggressive Behavior,Fighting,0.46721035,All-MPNet-Base-v2,Pairwise
+Agonistic Behavior,Fighting,0.15487367,All-MPNet-Base-v2,Pairwise
+Aggressive Driving Behavior,Road Rage,0.66349024,All-MPNet-Base-v2,Pairwise
+Agriculture,Farming,0.6782464,All-MPNet-Base-v2,Pairwise
+Agricultural Science,Farming,0.52912974,All-MPNet-Base-v2,Pairwise
+Farming,Industrial Agriculture,0.52175814,All-MPNet-Base-v2,Pairwise
+Farming,Organic Agriculture,0.49994278,All-MPNet-Base-v2,Pairwise
+Farming,Sustainable Agriculture,0.43617734,All-MPNet-Base-v2,Pairwise
+AIDS,Acquired Immune Deficiency Syndrome,0.49082842,All-MPNet-Base-v2,Pairwise
+AIDS Dementia Complex,HIV-Associated Neurocognitive Disorder,0.61647326,All-MPNet-Base-v2,Pairwise
+Aircraft Pilots,Aviators,0.32585254,All-MPNet-Base-v2,Pairwise
+Aviators,Pilots (Aircraft),0.31613716,All-MPNet-Base-v2,Pairwise
+Drunkenness,Intoxication (Alcohol),0.7282943,All-MPNet-Base-v2,Pairwise
+Alcohol Treatment,Alanon,0.17726026,All-MPNet-Base-v2,Pairwise
+Alcohol Treatment,Alateen,0.16004759,All-MPNet-Base-v2,Pairwise
+Alanon,Alcohol Rehabilitation,0.15234348,All-MPNet-Base-v2,Pairwise
+Alateen,Alcohol Rehabilitation,0.15011847,All-MPNet-Base-v2,Pairwise
+Alexia,Word Blindness,0.15420306,All-MPNet-Base-v2,Pairwise
+Acquired Dyslexia,Word Blindness,0.5515143,All-MPNet-Base-v2,Pairwise
+Alkaloids,Homatropine,0.39150488,All-MPNet-Base-v2,Pairwise
+Alkaloids,Quinidine,0.4988554,All-MPNet-Base-v2,Pairwise
+Alkaloids,Rauwolfia,0.1342112,All-MPNet-Base-v2,Pairwise
+Homatropine,Rauwolfia,0.24972928,All-MPNet-Base-v2,Pairwise
+Quinidine,Rauwolfia,0.13971746,All-MPNet-Base-v2,Pairwise
+Alopecia,Baldness,0.64184487,All-MPNet-Base-v2,Pairwise
+Alopecia,Hair Loss,0.6798803,All-MPNet-Base-v2,Pairwise
+American Psychological Association,APA,0.60117656,All-MPNet-Base-v2,Pairwise
+Amitriptyline,Elavil,0.5354407,All-MPNet-Base-v2,Pairwise
+AMPA,Alpha-Amino-3-Hydroxy-5-Methyl-4-Isoxazolepropionic Acid,0.2170147,All-MPNet-Base-v2,Pairwise
+Amyloid Precursor Protein,ABPP,0.3192308,All-MPNet-Base-v2,Pairwise
+Amyloid Precursor Protein,APP,0.15294152,All-MPNet-Base-v2,Pairwise
+ABPP,APP,0.30772465,All-MPNet-Base-v2,Pairwise
+ABPP,Amyloid-beta Precusor Protein,0.25729835,All-MPNet-Base-v2,Pairwise
+ABPP,Beta-amyloid Precursor Protein,0.29719055,All-MPNet-Base-v2,Pairwise
+APP,Amyloid-beta Precusor Protein,0.1120974,All-MPNet-Base-v2,Pairwise
+APP,Beta-amyloid Precursor Protein,0.10526125,All-MPNet-Base-v2,Pairwise
+Amyotrophic Lateral Sclerosis,Lou Gehrig's Disease,0.62436736,All-MPNet-Base-v2,Pairwise
+ALS,Lou Gehrig's Disease,0.5594844,All-MPNet-Base-v2,Pairwise
+Analgesic Drugs,Anodynes,0.38241667,All-MPNet-Base-v2,Pairwise
+Anodynes,Pain Relieving Drugs,0.29687184,All-MPNet-Base-v2,Pairwise
+Analysis of Variance,ANOVA (Statistics),0.5652322,All-MPNet-Base-v2,Pairwise
+Anaphylactic Shock,Protein Sensitization,0.48944044,All-MPNet-Base-v2,Pairwise
+Anaphylactic Shock,Sensitization (Protein),0.49728906,All-MPNet-Base-v2,Pairwise
+Anaphylaxis,Protein Sensitization,0.521709,All-MPNet-Base-v2,Pairwise
+Anaphylaxis,Sensitization (Protein),0.51307946,All-MPNet-Base-v2,Pairwise
+Ancestors,Great Grandparents,0.6614746,All-MPNet-Base-v2,Pairwise
+Animal Captivity,Zoo Environment,0.59357953,All-MPNet-Base-v2,Pairwise
+Captivity (Animal),Zoo Environment,0.5412254,All-MPNet-Base-v2,Pairwise
+Animal Dominance,Pecking Order,0.5647842,All-MPNet-Base-v2,Pairwise
+Dominance (Animal),Pecking Order,0.52766526,All-MPNet-Base-v2,Pairwise
+Animal Limb,Paw,0.39841858,All-MPNet-Base-v2,Pairwise
+Animal Limb,Wing,0.38391814,All-MPNet-Base-v2,Pairwise
+Paw,Wing,0.3541869,All-MPNet-Base-v2,Pairwise
+Anoxia,Suffocation,0.5690678,All-MPNet-Base-v2,Pairwise
+Asphyxia,Suffocation,0.6746427,All-MPNet-Base-v2,Pairwise
+Hypoxia,Suffocation,0.6247357,All-MPNet-Base-v2,Pairwise
+Anticonvulsive Drugs,Paraldehyde,0.1668552,All-MPNet-Base-v2,Pairwise
+Antiepileptic Drugs,Paraldehyde,0.21936318,All-MPNet-Base-v2,Pairwise
+Antidepressant Drugs,Deanol,0.041553304,All-MPNet-Base-v2,Pairwise
+Antihypertensive Drugs,Hydralazine,0.5336101,All-MPNet-Base-v2,Pairwise
+Deviant Behavior,Sociopathology,0.46898353,All-MPNet-Base-v2,Pairwise
+Antisocial Personality Disorder,Psychopath,0.4542139,All-MPNet-Base-v2,Pairwise
+Anxiety,Angst,0.599489,All-MPNet-Base-v2,Pairwise
+Anxiety,Apprehension,0.7379735,All-MPNet-Base-v2,Pairwise
+Anxiety,Worry,0.5135131,All-MPNet-Base-v2,Pairwise
+Angst,Anxiousness,0.597334,All-MPNet-Base-v2,Pairwise
+Angst,Apprehension,0.49300155,All-MPNet-Base-v2,Pairwise
+Angst,Worry,0.4031483,All-MPNet-Base-v2,Pairwise
+Anxiousness,Apprehension,0.69710726,All-MPNet-Base-v2,Pairwise
+Anxiousness,Worry,0.54406226,All-MPNet-Base-v2,Pairwise
+Apprehension,Worry,0.42634583,All-MPNet-Base-v2,Pairwise
+Apathy,Indifference,0.7208245,All-MPNet-Base-v2,Pairwise
+Aphasia,Agrammatism,0.5410422,All-MPNet-Base-v2,Pairwise
+Aphasia,Word Deafness,0.5809531,All-MPNet-Base-v2,Pairwise
+Agrammatism,Word Deafness,0.31356883,All-MPNet-Base-v2,Pairwise
+Apoptosis,Programmed Cell Death,0.66658443,All-MPNet-Base-v2,Pairwise
+Apparatus,Devices (Experimental),0.47255027,All-MPNet-Base-v2,Pairwise
+Apparatus,Equipment,0.633676,All-MPNet-Base-v2,Pairwise
+Apparatus,Volt Meters,0.19814941,All-MPNet-Base-v2,Pairwise
+Devices (Experimental),Transistors (Apparatus),0.5415745,All-MPNet-Base-v2,Pairwise
+Devices (Experimental),Volt Meters,0.35733426,All-MPNet-Base-v2,Pairwise
+Equipment,Transistors (Apparatus),0.2843746,All-MPNet-Base-v2,Pairwise
+Equipment,Volt Meters,0.21439046,All-MPNet-Base-v2,Pairwise
+Experimental Apparatus,Volt Meters,0.2786344,All-MPNet-Base-v2,Pairwise
+Transistors (Apparatus),Volt Meters,0.29839888,All-MPNet-Base-v2,Pairwise
+Apraxia,Akinesia,0.47457695,All-MPNet-Base-v2,Pairwise
+Arachnida,Spiders,0.64350927,All-MPNet-Base-v2,Pairwise
+Armed Services Vocational Aptitude Battery,ASVAB,0.38680935,All-MPNet-Base-v2,Pairwise
+Arteries (Anatomy),Coronary Vessels,0.706974,All-MPNet-Base-v2,Pairwise
+Arteries (Anatomy),Retinal Vessels,0.5637286,All-MPNet-Base-v2,Pairwise
+Artificial Respiration,Mechanical Ventilators,0.5604168,All-MPNet-Base-v2,Pairwise
+Ascorbic Acid,Vitamin C,0.6220814,All-MPNet-Base-v2,Pairwise
+Aspirin,Acetylsalicylic Acid,0.52029264,All-MPNet-Base-v2,Pairwise
+Ataxia,Dysmetria,0.5315157,All-MPNet-Base-v2,Pairwise
+Atmospheric Conditions,Wind Speed,0.39639622,All-MPNet-Base-v2,Pairwise
+Barometric Pressure,Weather,0.43559286,All-MPNet-Base-v2,Pairwise
+Barometric Pressure,Wind Speed,0.34669983,All-MPNet-Base-v2,Pairwise
+Weather,Wind Speed,0.35301185,All-MPNet-Base-v2,Pairwise
+Attention Deficit Disorder with Hyperactivity,ADHD,0.6513216,All-MPNet-Base-v2,Pairwise
+ADHD,Minimal Brain Disorders,0.3893954,All-MPNet-Base-v2,Pairwise
+Allport Vernon Lindzey Study Values,Wilson Patterson Conservatism Scale,0.3343,All-MPNet-Base-v2,Pairwise
+Attitude Measurement,Opinion Questionnaires,0.3943658,All-MPNet-Base-v2,Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Questionnaires,0.36141497,All-MPNet-Base-v2,Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Surveys,0.33004642,All-MPNet-Base-v2,Pairwise
+Opinion Questionnaires,Wilson Patterson Conservatism Scale,0.3465517,All-MPNet-Base-v2,Pairwise
+Attitudes,Beliefs (Nonreligious),0.4493094,All-MPNet-Base-v2,Pairwise
+Attitudes,Opinions,0.41780895,All-MPNet-Base-v2,Pairwise
+Beliefs (Nonreligious),Opinions,0.26882964,All-MPNet-Base-v2,Pairwise
+Auditory Perception,Listening,0.48140633,All-MPNet-Base-v2,Pairwise
+Audition,Listening,0.37861857,All-MPNet-Base-v2,Pairwise
+Auditory Stimulation,Noise (Sound),0.46459317,All-MPNet-Base-v2,Pairwise
+Auditory Stimulation,Sound,0.4978572,All-MPNet-Base-v2,Pairwise
+Acoustic Stimuli,Noise (Sound),0.55486166,All-MPNet-Base-v2,Pairwise
+Acoustic Stimuli,Sound,0.5772971,All-MPNet-Base-v2,Pairwise
+Authoritarianism,Domination,0.36608255,All-MPNet-Base-v2,Pairwise
+Aspergers Syndrome,Autism,0.65580696,All-MPNet-Base-v2,Pairwise
+Aspergers Syndrome,Autistic Children,0.6050667,All-MPNet-Base-v2,Pairwise
+Aspergers Syndrome,Autistic Psychopathy,0.57849276,All-MPNet-Base-v2,Pairwise
+Aspergers Syndrome,Early Infantile Autism,0.53456205,All-MPNet-Base-v2,Pairwise
+Autism,Pervasive Developmental Disorders,0.5367182,All-MPNet-Base-v2,Pairwise
+Autistic Children,Pervasive Developmental Disorders,0.47544557,All-MPNet-Base-v2,Pairwise
+Autistic Psychopathy,Pervasive Developmental Disorders,0.46539336,All-MPNet-Base-v2,Pairwise
+Early Infantile Autism,Pervasive Developmental Disorders,0.52306914,All-MPNet-Base-v2,Pairwise
+Autonomic Ganglia,Hypogastric Plexus,0.47999156,All-MPNet-Base-v2,Pairwise
+Autonomic Ganglia,Myenteric Plexus,0.32805312,All-MPNet-Base-v2,Pairwise
+Autonomic Ganglia,Submucous Plexus,0.35934618,All-MPNet-Base-v2,Pairwise
+Celiac Plexus,Postganglionic Autonomic Fibers,0.23154983,All-MPNet-Base-v2,Pairwise
+Celiac Plexus,Preganglionic Autonomic Fibers,0.21252966,All-MPNet-Base-v2,Pairwise
+Celiac Plexus,Stellate Ganglion,0.2816087,All-MPNet-Base-v2,Pairwise
+Hypogastric Plexus,Postganglionic Autonomic Fibers,0.46203893,All-MPNet-Base-v2,Pairwise
+Hypogastric Plexus,Preganglionic Autonomic Fibers,0.45313475,All-MPNet-Base-v2,Pairwise
+Hypogastric Plexus,Stellate Ganglion,0.523459,All-MPNet-Base-v2,Pairwise
+Myenteric Plexus,Postganglionic Autonomic Fibers,0.29192477,All-MPNet-Base-v2,Pairwise
+Myenteric Plexus,Preganglionic Autonomic Fibers,0.27897036,All-MPNet-Base-v2,Pairwise
+Myenteric Plexus,Stellate Ganglion,0.3264066,All-MPNet-Base-v2,Pairwise
+Postganglionic Autonomic Fibers,Submucous Plexus,0.3390374,All-MPNet-Base-v2,Pairwise
+Preganglionic Autonomic Fibers,Submucous Plexus,0.34321523,All-MPNet-Base-v2,Pairwise
+Stellate Ganglion,Submucous Plexus,0.42519596,All-MPNet-Base-v2,Pairwise
+Aversion,Antipathy,0.524073,All-MPNet-Base-v2,Pairwise
+Aversion,Dislike,0.48874313,All-MPNet-Base-v2,Pairwise
+Antipathy,Dislike,0.53210807,All-MPNet-Base-v2,Pairwise
+Flight Attendants,Navigators (Aircraft),0.59634286,All-MPNet-Base-v2,Pairwise
+Avoidance,Escape,0.5176841,All-MPNet-Base-v2,Pairwise
+Awards (Merit),Honors,0.60413647,All-MPNet-Base-v2,Pairwise
+Awareness,Sentience,0.48438868,All-MPNet-Base-v2,Pairwise
+Basal Ganglia,Corpus Striatum,0.64397573,All-MPNet-Base-v2,Pairwise
+Bats,Chiroptera,0.5097318,All-MPNet-Base-v2,Pairwise
+Behavior Problems,Misconduct,0.3420143,All-MPNet-Base-v2,Pairwise
+Disruptive Behavior,Misconduct,0.48910952,All-MPNet-Base-v2,Pairwise
+Behavioral Neuroscience,Biopsychology,0.6326035,All-MPNet-Base-v2,Pairwise
+Bereavement,Mourning,0.6725241,All-MPNet-Base-v2,Pairwise
+Beverages (Nonalcoholic),Coffee,0.43805596,All-MPNet-Base-v2,Pairwise
+Beverages (Nonalcoholic),Tea,0.42127314,All-MPNet-Base-v2,Pairwise
+Coffee,Tea,0.6832391,All-MPNet-Base-v2,Pairwise
+Biological Family,Birth Parents,0.6298671,All-MPNet-Base-v2,Pairwise
+Birth Parents,Natural Family,0.46661884,All-MPNet-Base-v2,Pairwise
+Biological Symbiosis,Parasitism,0.39619595,All-MPNet-Base-v2,Pairwise
+Parasitism,Symbiosis (Biological),0.3926655,All-MPNet-Base-v2,Pairwise
+Biosynthesis,Anabolism,0.23563941,All-MPNet-Base-v2,Pairwise
+Bipolar Disorder,Manic Depressive Psychosis,0.72291976,All-MPNet-Base-v2,Pairwise
+Bipolar Mood Disorder,Manic Depressive Psychosis,0.7142596,All-MPNet-Base-v2,Pairwise
+Birds,Fowl,0.51404303,All-MPNet-Base-v2,Pairwise
+Birth,Parturition,0.55494153,All-MPNet-Base-v2,Pairwise
+Childbirth,Parturition,0.6348521,All-MPNet-Base-v2,Pairwise
+Birth Control,Rhythm Method,0.2579657,All-MPNet-Base-v2,Pairwise
+Contraception,Rhythm Method,0.25298372,All-MPNet-Base-v2,Pairwise
+Population Control,Rhythm Method,0.20682964,All-MPNet-Base-v2,Pairwise
+Body Fat,Adipose Tissue,0.6160215,All-MPNet-Base-v2,Pairwise
+Body Language,Kinesics,0.30333614,All-MPNet-Base-v2,Pairwise
+Body Modification,Piercings,0.44155276,All-MPNet-Base-v2,Pairwise
+Body Modification,Tattoos,0.3489642,All-MPNet-Base-v2,Pairwise
+Body Art,Piercings,0.39884827,All-MPNet-Base-v2,Pairwise
+Body Art,Tattoos,0.53988945,All-MPNet-Base-v2,Pairwise
+Piercings,Tattoos,0.6597263,All-MPNet-Base-v2,Pairwise
+Bonobos,Pygmy Chimpanzees,0.6157488,All-MPNet-Base-v2,Pairwise
+Brain Derived Neurotrophic Factor,BDNF,0.3909579,All-MPNet-Base-v2,Pairwise
+Bruxism,Nocturnal Teeth Grinding,0.14345132,All-MPNet-Base-v2,Pairwise
+Bruxism,Teeth Grinding,0.30879062,All-MPNet-Base-v2,Pairwise
+Bruxism,Temporomandibular Disorder,0.1402393,All-MPNet-Base-v2,Pairwise
+Business,Industry,0.63453335,All-MPNet-Base-v2,Pairwise
+Business,Manufacturing,0.47463977,All-MPNet-Base-v2,Pairwise
+Industry,Manufacturing,0.6391334,All-MPNet-Base-v2,Pairwise
+Cabaser,Dostinex,0.3147119,All-MPNet-Base-v2,Pairwise
+Cachexia,Wasting Syndrome,0.5464457,All-MPNet-Base-v2,Pairwise
+Caesarean Birth,C-Section,0.72348,All-MPNet-Base-v2,Pairwise
+Canids,Coyotes,0.40953773,All-MPNet-Base-v2,Pairwise
+Death Penalty,Punishment (Capital),0.67705613,All-MPNet-Base-v2,Pairwise
+Coronary Disorders,Vasculitis,0.3764356,All-MPNet-Base-v2,Pairwise
+Raynauds Disease,Vasculitis,0.5367884,All-MPNet-Base-v2,Pairwise
+Career Transitions,Management Development,0.37989587,All-MPNet-Base-v2,Pairwise
+Catharsis,Abreaction,0.36653805,All-MPNet-Base-v2,Pairwise
+Cattle,Bulls,0.5168557,All-MPNet-Base-v2,Pairwise
+Bulls,Cows,0.52428395,All-MPNet-Base-v2,Pairwise
+Celiac Disease,Gluten Enteropathy,0.6645747,All-MPNet-Base-v2,Pairwise
+Celiac Disease,Gluten-Sensitive Enteropathy,0.6515814,All-MPNet-Base-v2,Pairwise
+Celiac Disease,Nontropical Sprue,0.07249681,All-MPNet-Base-v2,Pairwise
+Celiac Disease,Sprue,0.1135279,All-MPNet-Base-v2,Pairwise
+Celiac Sprue,Gluten Enteropathy,0.5499039,All-MPNet-Base-v2,Pairwise
+Celiac Sprue,Gluten-Sensitive Enteropathy,0.5471354,All-MPNet-Base-v2,Pairwise
+Gluten Enteropathy,Sprue,0.03354615,All-MPNet-Base-v2,Pairwise
+Gluten-Sensitive Enteropathy,Sprue,0.016095463,All-MPNet-Base-v2,Pairwise
+Central Pattern Generator,CPG,0.24584642,All-MPNet-Base-v2,Pairwise
+Cerebral Ventricles,Choroid Plexus,0.35016844,All-MPNet-Base-v2,Pairwise
+Cerebral Ventricles,Ependyma,0.25031856,All-MPNet-Base-v2,Pairwise
+Cerebral Aqueduct,Choroid Plexus,0.36890182,All-MPNet-Base-v2,Pairwise
+Cerebral Aqueduct,Ependyma,0.32699206,All-MPNet-Base-v2,Pairwise
+Choroid Plexus,Ependyma,0.3359524,All-MPNet-Base-v2,Pairwise
+Choroid Plexus,Ventricles (Cerebral),0.3554965,All-MPNet-Base-v2,Pairwise
+Ependyma,Ventricles (Cerebral),0.25338826,All-MPNet-Base-v2,Pairwise
+Cerebrovascular Accidents,Apoplexy,0.25668257,All-MPNet-Base-v2,Pairwise
+Apoplexy,Stroke (Cerebrum),0.28127345,All-MPNet-Base-v2,Pairwise
+Cerebrum,Telencephalon,0.50258297,All-MPNet-Base-v2,Pairwise
+Chance (Fortune),Luck,0.7112894,All-MPNet-Base-v2,Pairwise
+Charcot-Marie-Tooth Disease,Hereditary Motor and Sensory Neuropathy,0.39806944,All-MPNet-Base-v2,Pairwise
+Charcot-Marie-Tooth Disease,Peroneal Muscular Atrophy,0.29066384,All-MPNet-Base-v2,Pairwise
+Charitable Behavior,Donations,0.6312505,All-MPNet-Base-v2,Pairwise
+Donations,Generosity,0.61523354,All-MPNet-Base-v2,Pairwise
+Chewing,Mastication,0.5266816,All-MPNet-Base-v2,Pairwise
+Child Care,Babysitting,0.61906016,All-MPNet-Base-v2,Pairwise
+Chlordiazepoxide,Librium,0.32092044,All-MPNet-Base-v2,Pairwise
+Cholecystokinin,Pancreozymin,0.51822203,All-MPNet-Base-v2,Pairwise
+Karyotype Disorders,Mosaicism,0.12998566,All-MPNet-Base-v2,Pairwise
+Cingulate Cortex,Callosal Gyrus,0.450582,All-MPNet-Base-v2,Pairwise
+Clerical Personnel,Typists,0.5242271,All-MPNet-Base-v2,Pairwise
+Keypunch Operators,Typists,0.25917822,All-MPNet-Base-v2,Pairwise
+Client Education,Pretraining (Therapy),0.3596109,All-MPNet-Base-v2,Pairwise
+Patient Education,Pretraining (Therapy),0.3882318,All-MPNet-Base-v2,Pairwise
+Client Records,HIPAA,0.19454807,All-MPNet-Base-v2,Pairwise
+HIPAA,Patient Records,0.39194703,All-MPNet-Base-v2,Pairwise
+Clients,Counselees,0.48807663,All-MPNet-Base-v2,Pairwise
+CNS Stimulating Drugs,Pipradrol,0.22897443,All-MPNet-Base-v2,Pairwise
+Pipradrol,Psychostimulant Drugs,0.40203857,All-MPNet-Base-v2,Pairwise
+Pipradrol,Stimulants of CNS,0.17345509,All-MPNet-Base-v2,Pairwise
+Cochlea,Organ of Corti,0.55337423,All-MPNet-Base-v2,Pairwise
+Code Switching,Language Alternation,0.42634088,All-MPNet-Base-v2,Pairwise
+Cognitions,Thought Content,0.5357255,All-MPNet-Base-v2,Pairwise
+Cognitive Ability,Intellectual Functioning,0.6549417,All-MPNet-Base-v2,Pairwise
+College Entrance Examination Board Scholastic Aptitude Test,SAT,0.42302835,All-MPNet-Base-v2,Pairwise
+Preliminary Scholastic Aptitude Test,SAT,0.44390076,All-MPNet-Base-v2,Pairwise
+SAT,Scholastic Aptitude Test,0.47375238,All-MPNet-Base-v2,Pairwise
+College Students,Coeds,0.48409417,All-MPNet-Base-v2,Pairwise
+Coeds,Undergraduates,0.43662858,All-MPNet-Base-v2,Pairwise
+College Teachers,Professors,0.70729595,All-MPNet-Base-v2,Pairwise
+Color Perception,Spectral Sensitivity,0.44534272,All-MPNet-Base-v2,Pairwise
+Coma,Persistent Vegetative State,0.3219516,All-MPNet-Base-v2,Pairwise
+Commerce,Exchange (Business),0.5099288,All-MPNet-Base-v2,Pairwise
+Commerce,Trade (Business),0.6817677,All-MPNet-Base-v2,Pairwise
+Corpus Callosotomy,Split Brain,0.2753443,All-MPNet-Base-v2,Pairwise
+Community Involvement,Citizen Participation,0.7128393,All-MPNet-Base-v2,Pairwise
+Community Involvement,Civic Behavior,0.6174462,All-MPNet-Base-v2,Pairwise
+Citizen Participation,Civic Behavior,0.65041035,All-MPNet-Base-v2,Pairwise
+Complex Regional Pain Syndrome (Type I),CRPS-I,0.320551,All-MPNet-Base-v2,Pairwise
+CRPS-I,Reflex Sympathetic Dystrophy,0.22978003,All-MPNet-Base-v2,Pairwise
+Comprehension,Understanding,0.6898165,All-MPNet-Base-v2,Pairwise
+Compulsive Shopping,Oniomania,0.1948142,All-MPNet-Base-v2,Pairwise
+Compulsive Buying,Oniomania,0.1805475,All-MPNet-Base-v2,Pairwise
+Compulsive Buying,Shopaholism,0.46468288,All-MPNet-Base-v2,Pairwise
+Oniomania,Pathological Shopping,0.2404165,All-MPNet-Base-v2,Pairwise
+Oniomania,Shopaholism,0.32087094,All-MPNet-Base-v2,Pairwise
+Oniomania,Shopping Addiction,0.17132716,All-MPNet-Base-v2,Pairwise
+Computer Assisted Language Learning,CALL,0.102518275,All-MPNet-Base-v2,Pairwise
+Computer Mediated Communication,Email,0.4065302,All-MPNet-Base-v2,Pairwise
+Computer Programming Languages,FORTRAN,0.49624705,All-MPNet-Base-v2,Pairwise
+FORTRAN,Programming Languages (Computer),0.48802337,All-MPNet-Base-v2,Pairwise
+Birth Defects,Congenitally Handicapped,0.66535854,All-MPNet-Base-v2,Pairwise
+Conservation (Ecological Behavior),Recycling,0.32608724,All-MPNet-Base-v2,Pairwise
+Consumer Behavior,Buying,0.36382794,All-MPNet-Base-v2,Pairwise
+Ethical Shopping,Green Consumerism,0.5651003,All-MPNet-Base-v2,Pairwise
+Cornelia De Lange Syndrome,Amsterdam Dwarfism,0.34151337,All-MPNet-Base-v2,Pairwise
+Amsterdam Dwarfism,Bushy Syndrome,0.27737942,All-MPNet-Base-v2,Pairwise
+Corticobasal Degeneration,CBD,0.26480088,All-MPNet-Base-v2,Pairwise
+CBD,Corticobasal Ganglia Degeneration,0.16565545,All-MPNet-Base-v2,Pairwise
+CBD,Corticobasal Ganglionic Degeneration,0.15565194,All-MPNet-Base-v2,Pairwise
+Corticotropin,ACTH (Hormone),0.5245919,All-MPNet-Base-v2,Pairwise
+ACTH (Hormone),Adrenocorticotropin,0.56916326,All-MPNet-Base-v2,Pairwise
+Costs and Cost Analysis,Price,0.38121355,All-MPNet-Base-v2,Pairwise
+Cost Effectiveness,Price,0.31797427,All-MPNet-Base-v2,Pairwise
+Couples Therapy,Relationship Education,0.5388656,All-MPNet-Base-v2,Pairwise
+CPR,Cardiopulmonary Resuscitation,0.7241229,All-MPNet-Base-v2,Pairwise
+Innovativeness,Originality,0.7044376,All-MPNet-Base-v2,Pairwise
+CREB Activation,cAMP-response Element Binding Protein,0.21340643,All-MPNet-Base-v2,Pairwise
+CREB Pathway,cAMP-response Element Binding Protein,0.32378107,All-MPNet-Base-v2,Pairwise
+Crime,Felonies,0.6359677,All-MPNet-Base-v2,Pairwise
+Crime,Misdemeanors,0.56933963,All-MPNet-Base-v2,Pairwise
+Criminals,Offenders (Adult),0.6026131,All-MPNet-Base-v2,Pairwise
+Crocodilians,Alligators,0.6550796,All-MPNet-Base-v2,Pairwise
+Cushings Syndrome,Hypercortisolism,0.5621954,All-MPNet-Base-v2,Pairwise
+Cutaneous Receptive Fields,Dermatomes,0.24929342,All-MPNet-Base-v2,Pairwise
+Cutaneous Sense,Haptic Perception,0.5923263,All-MPNet-Base-v2,Pairwise
+Dance,Ballet,0.71342033,All-MPNet-Base-v2,Pairwise
+Death and Dying,Mortality,0.70390177,All-MPNet-Base-v2,Pairwise
+Dying,Mortality,0.6682114,All-MPNet-Base-v2,Pairwise
+Death Education,Thanatology,0.23056376,All-MPNet-Base-v2,Pairwise
+Death Instinct,Thanatos,0.18915084,All-MPNet-Base-v2,Pairwise
+Death Rites,Funerals,0.5911491,All-MPNet-Base-v2,Pairwise
+Deception,Lying,0.68367124,All-MPNet-Base-v2,Pairwise
+Deep Neural Networks,Multilayer Perceptron,0.46384498,All-MPNet-Base-v2,Pairwise
+Deep Learning,Multilayer Perceptron,0.48542482,All-MPNet-Base-v2,Pairwise
+Dementia,Major Neurocognitive Disorder,0.57169354,All-MPNet-Base-v2,Pairwise
+Development,Growth,0.53898066,All-MPNet-Base-v2,Pairwise
+Development,Ontogeny,0.31639248,All-MPNet-Base-v2,Pairwise
+Growth,Ontogeny,0.45167273,All-MPNet-Base-v2,Pairwise
+Developmental Coordination Disorder,Clumsy Child Syndrome,0.709433,All-MPNet-Base-v2,Pairwise
+Developmental Coordination Disorder,Dyspraxia,0.5429314,All-MPNet-Base-v2,Pairwise
+Clumsy Child Syndrome,Developmental Dyspraxia,0.6304322,All-MPNet-Base-v2,Pairwise
+Clumsy Child Syndrome,Dyspraxia,0.5952407,All-MPNet-Base-v2,Pairwise
+Diagnosis Related Groups,DRGs,0.2262671,All-MPNet-Base-v2,Pairwise
+Diagnostic and Statistical Manual,DSM,0.48325193,All-MPNet-Base-v2,Pairwise
+Diffusion Tensor Imaging,DTI,0.27277163,All-MPNet-Base-v2,Pairwise
+Digital Images,Selfie,0.31197113,All-MPNet-Base-v2,Pairwise
+Digital Health Services,Internet-Based Treatment,0.56442547,All-MPNet-Base-v2,Pairwise
+Digital Therapeutics,Internet-Based Treatment,0.5312329,All-MPNet-Base-v2,Pairwise
+Digital Therapeutics,Web-Based Interventions,0.46709496,All-MPNet-Base-v2,Pairwise
+Dihydroxyphenylacetic Acid,DOPAC,0.16381574,All-MPNet-Base-v2,Pairwise
+Diphenhydramine,Benadryl,0.7036798,All-MPNet-Base-v2,Pairwise
+Dilantin,Phenytoin,0.6088572,All-MPNet-Base-v2,Pairwise
+Diptera,Flies,0.59505606,All-MPNet-Base-v2,Pairwise
+Disabilities,Exceptional Children (Handicapped),0.65157956,All-MPNet-Base-v2,Pairwise
+Disability Discrimination,Ableism,0.41011083,All-MPNet-Base-v2,Pairwise
+Dissociative Neurosis,Ganser Syndrome,0.37324437,All-MPNet-Base-v2,Pairwise
+Dissociative Patterns,Ganser Syndrome,0.22586861,All-MPNet-Base-v2,Pairwise
+Ganser Syndrome,Hysterical Neurosis (Dissociation),0.358675,All-MPNet-Base-v2,Pairwise
+Distress,Anguish,0.73939395,All-MPNet-Base-v2,Pairwise
+Disulfiram,Antabuse,0.27213123,All-MPNet-Base-v2,Pairwise
+DNA,Deoxyribonucleic Acid,0.5103121,All-MPNet-Base-v2,Pairwise
+Domestic Service Personnel,Maids,0.607288,All-MPNet-Base-v2,Pairwise
+Down's Syndrome,Mongolism,0.36326212,All-MPNet-Base-v2,Pairwise
+Down's Syndrome,Trisomy 21,0.46162057,All-MPNet-Base-v2,Pairwise
+Down Syndrome,Mongolism,0.3989698,All-MPNet-Base-v2,Pairwise
+Down Syndrome,Trisomy 21,0.49679342,All-MPNet-Base-v2,Pairwise
+Downs Syndrome,Mongolism,0.36217847,All-MPNet-Base-v2,Pairwise
+Downs Syndrome,Trisomy 21,0.50995594,All-MPNet-Base-v2,Pairwise
+Mongolism,Trisomy 21,0.2665327,All-MPNet-Base-v2,Pairwise
+Drosophila,Fruit Fly,0.6076405,All-MPNet-Base-v2,Pairwise
+Drug Dependency,Toxicomania,0.55055034,All-MPNet-Base-v2,Pairwise
+Dependency (Drug),Toxicomania,0.49480298,All-MPNet-Base-v2,Pairwise
+Medication,Therapy (Drug),0.713784,All-MPNet-Base-v2,Pairwise
+Dualism,Mind Body,0.36467445,All-MPNet-Base-v2,Pairwise
+Dysexecutive Syndrome,Frontal Lobe Disorder,0.35914162,All-MPNet-Base-v2,Pairwise
+Dyspepsia,Indigestion,0.41358683,All-MPNet-Base-v2,Pairwise
+Dysphonia,Voice Disorders,0.6175723,All-MPNet-Base-v2,Pairwise
+Ear Disorders,Otosclerosis,0.685776,All-MPNet-Base-v2,Pairwise
+Echinodermata,Starfish,0.35438508,All-MPNet-Base-v2,Pairwise
+Ecological Momentary Assessment,Experience Sampling,0.39002827,All-MPNet-Base-v2,Pairwise
+Edema,Dropsy,0.16311067,All-MPNet-Base-v2,Pairwise
+Educational Financial Assistance,Scholarships,0.639904,All-MPNet-Base-v2,Pairwise
+Educational Financial Assistance,Stipends,0.43288398,All-MPNet-Base-v2,Pairwise
+Financial Assistance (Educational),Scholarships,0.62860537,All-MPNet-Base-v2,Pairwise
+Financial Assistance (Educational),Stipends,0.4410993,All-MPNet-Base-v2,Pairwise
+Scholarships,Stipends,0.5513106,All-MPNet-Base-v2,Pairwise
+School Federal Aid,Stipends,0.42552042,All-MPNet-Base-v2,Pairwise
+School Financial Assistance,Stipends,0.45062238,All-MPNet-Base-v2,Pairwise
+Educational Measures,School and College Ability Test,0.6075251,All-MPNet-Base-v2,Pairwise
+Educational Personnel,Faculty,0.58614373,All-MPNet-Base-v2,Pairwise
+Eidetic Imagery,Photographic Memory,0.35435942,All-MPNet-Base-v2,Pairwise
+Electrolytes,Ions,0.55849826,All-MPNet-Base-v2,Pairwise
+Electronic Cigarettes,Personal Vaporizer,0.49045962,All-MPNet-Base-v2,Pairwise
+Electronic Nicotine Delivery System,Personal Vaporizer,0.48094997,All-MPNet-Base-v2,Pairwise
+Electronic Nicotine Delivery System,e-Cig,0.5563081,All-MPNet-Base-v2,Pairwise
+Electronic Nicotine Delivery System,e-Cigarette,0.5821036,All-MPNet-Base-v2,Pairwise
+Personal Vaporizer,e-Cig,0.49335706,All-MPNet-Base-v2,Pairwise
+Personal Vaporizer,e-Cigarette,0.5291302,All-MPNet-Base-v2,Pairwise
+Electronic Commerce,Internet Shopping,0.6434614,All-MPNet-Base-v2,Pairwise
+Electronic Commerce,Online Shopping,0.6758172,All-MPNet-Base-v2,Pairwise
+Electronic Commerce,Virtual Markets,0.59061384,All-MPNet-Base-v2,Pairwise
+E-Commerce,Internet Shopping,0.57330096,All-MPNet-Base-v2,Pairwise
+E-Commerce,Online Shopping,0.62093854,All-MPNet-Base-v2,Pairwise
+E-Commerce,Virtual Markets,0.55706745,All-MPNet-Base-v2,Pairwise
+Online Shopping,Virtual Markets,0.5601922,All-MPNet-Base-v2,Pairwise
+Electronic Learning,Online Education,0.61691695,All-MPNet-Base-v2,Pairwise
+Online Education,e-Learning,0.7308569,All-MPNet-Base-v2,Pairwise
+Emergency Dispatchers,9-1-1 Telecommunicators,0.5587058,All-MPNet-Base-v2,Pairwise
+Emergency Dispatchers,Public Safety Telecommunicators,0.6469097,All-MPNet-Base-v2,Pairwise
+Emotional States,Moods,0.6695727,All-MPNet-Base-v2,Pairwise
+Annual Leave,Vacation Benefits,0.5810309,All-MPNet-Base-v2,Pairwise
+Sick Leave,Vacation Benefits,0.5267867,All-MPNet-Base-v2,Pairwise
+Empty Nest,Return to Home,0.30857474,All-MPNet-Base-v2,Pairwise
+Energy Expenditure,Effort,0.3168069,All-MPNet-Base-v2,Pairwise
+English as Second Language,ESL,0.6209988,All-MPNet-Base-v2,Pairwise
+Enthusiasm,Eagerness,0.66396594,All-MPNet-Base-v2,Pairwise
+Enzymes,Aldolases,0.66079897,All-MPNet-Base-v2,Pairwise
+Enzymes,Carbonic Anhydrase,0.38821012,All-MPNet-Base-v2,Pairwise
+Equilibrium,Balance (Motor Processes),0.41926777,All-MPNet-Base-v2,Pairwise
+Erectile Dysfunction,Impotence,0.73054475,All-MPNet-Base-v2,Pairwise
+Ethanol,Alcohol (Grain),0.64062816,All-MPNet-Base-v2,Pairwise
+Etiology,Pathogenesis,0.4538141,All-MPNet-Base-v2,Pairwise
+Aetiology,Pathogenesis,0.16303676,All-MPNet-Base-v2,Pairwise
+Euthanasia,Mercy Killing,0.69179773,All-MPNet-Base-v2,Pairwise
+Excitatory Postsynaptic Potentials,EPSPs,0.14758746,All-MPNet-Base-v2,Pairwise
+Executive Function,Higher Order Processes,0.087531805,All-MPNet-Base-v2,Pairwise
+Executive Functioning,Higher Order Processes,0.09810462,All-MPNet-Base-v2,Pairwise
+Experimental Attrition,Research Dropouts,0.40048182,All-MPNet-Base-v2,Pairwise
+Attrition (Experimental),Research Dropouts,0.36589816,All-MPNet-Base-v2,Pairwise
+Experiment Volunteers,Research Subjects,0.50168306,All-MPNet-Base-v2,Pairwise
+Research Subjects,Volunteers (Experiment),0.48089734,All-MPNet-Base-v2,Pairwise
+Experimentation,Research,0.5447017,All-MPNet-Base-v2,Pairwise
+Investigation,Research,0.6210154,All-MPNet-Base-v2,Pairwise
+Extramarital Intercourse,Affairs (Sexual),0.61330336,All-MPNet-Base-v2,Pairwise
+Extramarital Intercourse,Mate Swapping,0.25090674,All-MPNet-Base-v2,Pairwise
+Adultery,Affairs (Sexual),0.650458,All-MPNet-Base-v2,Pairwise
+Adultery,Mate Swapping,0.24632348,All-MPNet-Base-v2,Pairwise
+Affairs (Sexual),Mate Swapping,0.22882973,All-MPNet-Base-v2,Pairwise
+Extrasensory Perception,ESP (Parapsychology),0.47641122,All-MPNet-Base-v2,Pairwise
+Eye (Anatomy),Choroid,0.2338072,All-MPNet-Base-v2,Pairwise
+Eye (Anatomy),Sclera,0.52491295,All-MPNet-Base-v2,Pairwise
+Choroid,Sclera,0.37383616,All-MPNet-Base-v2,Pairwise
+Eye Fixation,Gazing,0.6056324,All-MPNet-Base-v2,Pairwise
+Gazing,Ocular Fixation,0.46858177,All-MPNet-Base-v2,Pairwise
+Gazing,Visual Fixation,0.4918499,All-MPNet-Base-v2,Pairwise
+Eye Movement Desensitization Therapy,EMDR,0.12020017,All-MPNet-Base-v2,Pairwise
+Eye Movements,Oculomotor Response,0.4468395,All-MPNet-Base-v2,Pairwise
+Oculomotor Response,Saccadic Eye Movements,0.43938267,All-MPNet-Base-v2,Pairwise
+Facilities,Buildings,0.5379854,All-MPNet-Base-v2,Pairwise
+Fame,Celebrity,0.5846233,All-MPNet-Base-v2,Pairwise
+Felids,Lions,0.40962103,All-MPNet-Base-v2,Pairwise
+Felids,Tigers,0.37870222,All-MPNet-Base-v2,Pairwise
+Lions,Tigers,0.6733812,All-MPNet-Base-v2,Pairwise
+Female Sexual Dysfunction,Frigidity,0.09403914,All-MPNet-Base-v2,Pairwise
+Figurative Language,Simile,0.40725306,All-MPNet-Base-v2,Pairwise
+Figures of Speech,Simile,0.32237306,All-MPNet-Base-v2,Pairwise
+Motion Pictures,Movies,0.6983647,All-MPNet-Base-v2,Pairwise
+Financial Strain,Debt,0.5908743,All-MPNet-Base-v2,Pairwise
+Debt,Financial Instability,0.3964638,All-MPNet-Base-v2,Pairwise
+Debt,Financial Problems,0.628628,All-MPNet-Base-v2,Pairwise
+Debt,Financial Stress,0.53796244,All-MPNet-Base-v2,Pairwise
+Flunitrazepam,Rohypnol,0.3797957,All-MPNet-Base-v2,Pairwise
+Fluphenazine,Prolixin,0.47429556,All-MPNet-Base-v2,Pairwise
+Folklore,Fairy Tales,0.6573369,All-MPNet-Base-v2,Pairwise
+Food Preparation,Cooking,0.69655126,All-MPNet-Base-v2,Pairwise
+Cooking,Meal Preparation,0.630143,All-MPNet-Base-v2,Pairwise
+Forebrain,Prosencephalon,0.37326294,All-MPNet-Base-v2,Pairwise
+Form and Shape Perception,Contour,0.27544913,All-MPNet-Base-v2,Pairwise
+Contour,Form Perception,0.2754736,All-MPNet-Base-v2,Pairwise
+Contour,Shape Perception,0.3436571,All-MPNet-Base-v2,Pairwise
+Fornix,Hippocampal Commissure,0.027599242,All-MPNet-Base-v2,Pairwise
+Fornix,Trigonum Cerebrale,0.18309416,All-MPNet-Base-v2,Pairwise
+Hippocampal Commissure,Trigonum Cerebrale,0.16699544,All-MPNet-Base-v2,Pairwise
+Fundamental Interpersonal Relation Orientation Behavior Ques,FIRO-B,0.055156283,All-MPNet-Base-v2,Pairwise
+Funding,Grants,0.6839315,All-MPNet-Base-v2,Pairwise
+Fundraising,Monetary Contributions,0.5628552,All-MPNet-Base-v2,Pairwise
+Galvanic Skin Response,GSR (Electrophysiology),0.45528033,All-MPNet-Base-v2,Pairwise
+Electrodermal Response,Psychogalvanic Reflex,0.46089554,All-MPNet-Base-v2,Pairwise
+GSR (Electrophysiology),Psychogalvanic Reflex,0.4605385,All-MPNet-Base-v2,Pairwise
+Gamma Hydroxybutyrate,GHB,0.4952509,All-MPNet-Base-v2,Pairwise
+GHB,Sodium Oxybate,0.26248717,All-MPNet-Base-v2,Pairwise
+Genetics,Heredity,0.7129401,All-MPNet-Base-v2,Pairwise
+Gifted,Geniuses,0.36073086,All-MPNet-Base-v2,Pairwise
+Exceptional Children (Gifted),Geniuses,0.31296235,All-MPNet-Base-v2,Pairwise
+Geniuses,Intellectually Gifted,0.40334925,All-MPNet-Base-v2,Pairwise
+Geniuses,Talented,0.36349308,All-MPNet-Base-v2,Pairwise
+Goals,Objectives,0.5377253,All-MPNet-Base-v2,Pairwise
+Gossip,Rumors,0.66066957,All-MPNet-Base-v2,Pairwise
+Gray Matter,Substantia Grisea,0.25329167,All-MPNet-Base-v2,Pairwise
+Gray Substance,Grey Matter,0.63380075,All-MPNet-Base-v2,Pairwise
+Grey Matter,Substantia Grisea,0.24213606,All-MPNet-Base-v2,Pairwise
+Greed,Avarice,0.3206163,All-MPNet-Base-v2,Pairwise
+Groupware,Computer Supported Cooperative Work,0.58585423,All-MPNet-Base-v2,Pairwise
+Guided Imagery,Directed Reverie Therapy,0.30503443,All-MPNet-Base-v2,Pairwise
+Directed Reverie Therapy,Guided Fantasy,0.4700433,All-MPNet-Base-v2,Pairwise
+Guillain-Barre Syndrome,Acute Polyneuropathy,0.45829278,All-MPNet-Base-v2,Pairwise
+Guillain-Barre Syndrome,Ascending Paralysis,0.38770258,All-MPNet-Base-v2,Pairwise
+Acute Polyneuropathy,Ascending Paralysis,0.42339614,All-MPNet-Base-v2,Pairwise
+Habits,Mannerisms,0.44298103,All-MPNet-Base-v2,Pairwise
+Handedness,Ambidexterity,0.3967898,All-MPNet-Base-v2,Pairwise
+Handwriting,Graphology,0.29302022,All-MPNet-Base-v2,Pairwise
+Graphology,Writing (Handwriting),0.28548256,All-MPNet-Base-v2,Pairwise
+Hay Fever,Seasonal Allergic Rhinitis,0.58975244,All-MPNet-Base-v2,Pairwise
+Hazardous Materials,Asbestos,0.55918664,All-MPNet-Base-v2,Pairwise
+Hazardous Materials,Toxic Waste,0.7240682,All-MPNet-Base-v2,Pairwise
+Asbestos,Toxic Waste,0.4796041,All-MPNet-Base-v2,Pairwise
+Head Injuries,Craniocerebral Trauma,0.6214064,All-MPNet-Base-v2,Pairwise
+Closed Head Injuries,Craniocerebral Trauma,0.58894736,All-MPNet-Base-v2,Pairwise
+Health Impairments,Frail,0.3447894,All-MPNet-Base-v2,Pairwise
+Health Maintenance Organizations,HMO,0.56800795,All-MPNet-Base-v2,Pairwise
+Group Health Plans,HMO,0.428053,All-MPNet-Base-v2,Pairwise
+Hearing Disorders,Aurally Handicapped,0.73186487,All-MPNet-Base-v2,Pairwise
+Heart Disorders,Cardiac Arrest,0.52130926,All-MPNet-Base-v2,Pairwise
+Cardiac Rate,Heart Beat,0.71402264,All-MPNet-Base-v2,Pairwise
+Cardiac Rate,Heartbeat,0.6987549,All-MPNet-Base-v2,Pairwise
+Heroin,Diacetylmorphine,0.67806494,All-MPNet-Base-v2,Pairwise
+Hindbrain,Rhombencephalon,0.5501139,All-MPNet-Base-v2,Pairwise
+Homemakers,Housewives,0.50450855,All-MPNet-Base-v2,Pairwise
+Homeostasis,Autoregulation,0.45252925,All-MPNet-Base-v2,Pairwise
+LGBTQ (Attitudes Toward),Heterosexism,0.5263536,All-MPNet-Base-v2,Pairwise
+LGBTQ (Attitudes Toward),Homophobia,0.59408146,All-MPNet-Base-v2,Pairwise
+Heterosexism,Homophobia,0.62405336,All-MPNet-Base-v2,Pairwise
+Hospitals,Infirmaries,0.6475011,All-MPNet-Base-v2,Pairwise
+Hostility,Antagonism,0.66870487,All-MPNet-Base-v2,Pairwise
+Antagonism,Resentment,0.526682,All-MPNet-Base-v2,Pairwise
+Household Management,Homemaking,0.45552674,All-MPNet-Base-v2,Pairwise
+Homemaking,Housework,0.56829333,All-MPNet-Base-v2,Pairwise
+Human Biological Rhythms,Diurnal Variations,0.49844766,All-MPNet-Base-v2,Pairwise
+Circadian Rhythms (Human),Diurnal Variations,0.56847346,All-MPNet-Base-v2,Pairwise
+Human Development,Maturation,0.54331857,All-MPNet-Base-v2,Pairwise
+Human Factors Engineering,Ergonomics,0.45715347,All-MPNet-Base-v2,Pairwise
+Human Factors Engineering,Usability (Systems),0.5807984,All-MPNet-Base-v2,Pairwise
+Ergonomics,Usability (Systems),0.45140168,All-MPNet-Base-v2,Pairwise
+Human Females,Girls,0.6581347,All-MPNet-Base-v2,Pairwise
+Females (Human),Girls,0.5151458,All-MPNet-Base-v2,Pairwise
+Females (Human),Women,0.62292564,All-MPNet-Base-v2,Pairwise
+Girls,Women,0.7326292,All-MPNet-Base-v2,Pairwise
+Human Information Storage,Decoding,0.25125372,All-MPNet-Base-v2,Pairwise
+Human Information Storage,Encoding,0.2610784,All-MPNet-Base-v2,Pairwise
+Decoding,Information Storage (Human),0.2644974,All-MPNet-Base-v2,Pairwise
+Encoding,Information Storage (Human),0.2917006,All-MPNet-Base-v2,Pairwise
+Human Males,Boys,0.63456976,All-MPNet-Base-v2,Pairwise
+Boys,Males (Human),0.5258636,All-MPNet-Base-v2,Pairwise
+Boys,Men,0.6556021,All-MPNet-Base-v2,Pairwise
+Males (Human),Men,0.6146703,All-MPNet-Base-v2,Pairwise
+Human Papillomavirus,HPV,0.73633355,All-MPNet-Base-v2,Pairwise
+Human Potential Movement,Personal Growth Techniques,0.23441625,All-MPNet-Base-v2,Pairwise
+Human Relations Training,T Groups,0.09571652,All-MPNet-Base-v2,Pairwise
+Hydroxyindoleacetic Acid (5-),5-HIAA,0.39978212,All-MPNet-Base-v2,Pairwise
+Hypericum Perforatum,Saint John's Wort,0.32596728,All-MPNet-Base-v2,Pairwise
+Hypericum Perforatum,St. John's Wort,0.3515901,All-MPNet-Base-v2,Pairwise
+Hyperthermia,Fever,0.53810877,All-MPNet-Base-v2,Pairwise
+Hypnotic Drugs,Chloralose,0.3299442,All-MPNet-Base-v2,Pairwise
+Hypophysectomy,Pituitary Gland Surgery,0.54935116,All-MPNet-Base-v2,Pairwise
+HPA Axis,Hypothalamo Pituitary Adrenal System,0.19968049,All-MPNet-Base-v2,Pairwise
+Hypothyroidism,Myxedema,0.26209536,All-MPNet-Base-v2,Pairwise
+Functional Visual Symptoms,Hysterical Blindness,0.505033,All-MPNet-Base-v2,Pairwise
+Illumination,Light,0.7087966,All-MPNet-Base-v2,Pairwise
+Imagery,Visualization,0.5262511,All-MPNet-Base-v2,Pairwise
+Imipramine,Tofranil,0.40539736,All-MPNet-Base-v2,Pairwise
+Individual Education Programs,IEP,0.3989113,All-MPNet-Base-v2,Pairwise
+IEP,Individualized Educational Plans,0.42510778,All-MPNet-Base-v2,Pairwise
+Individualized Instruction,Self-Directed Learning,0.5174261,All-MPNet-Base-v2,Pairwise
+Independent Study,Self-Directed Learning,0.24133223,All-MPNet-Base-v2,Pairwise
+Independent Study,Self-Instruction,0.31816626,All-MPNet-Base-v2,Pairwise
+Inductive Logic Programming,ILP,0.2542196,All-MPNet-Base-v2,Pairwise
+Infant Vocalization,Babbling,0.39559785,All-MPNet-Base-v2,Pairwise
+Babbling,Vocalization (Infant),0.37001684,All-MPNet-Base-v2,Pairwise
+Communicable Diseases,Infections,0.5804775,All-MPNet-Base-v2,Pairwise
+Informants,Whistleblowing,0.52186286,All-MPNet-Base-v2,Pairwise
+Information and Communication Technology,ICT,0.6987195,All-MPNet-Base-v2,Pairwise
+ICT,Information Technology,0.69569325,All-MPNet-Base-v2,Pairwise
+Ingestion,Cecotrophy,0.2179723,All-MPNet-Base-v2,Pairwise
+Ingestion,Coprophagia,0.24522206,All-MPNet-Base-v2,Pairwise
+Inhibitory Postsynaptic Potentials,IPSPs,0.15626492,All-MPNet-Base-v2,Pairwise
+Injuries,Physical Trauma,0.54537517,All-MPNet-Base-v2,Pairwise
+Injuries,Trauma (Physical),0.5136005,All-MPNet-Base-v2,Pairwise
+Insecticides,Dieldrin,0.24319384,All-MPNet-Base-v2,Pairwise
+DDT (Insecticide),Dieldrin,0.23971975,All-MPNet-Base-v2,Pairwise
+Insomnia Disorder,Sleeplessness,0.6594063,All-MPNet-Base-v2,Pairwise
+Insula,Central Lobe,0.19514297,All-MPNet-Base-v2,Pairwise
+Insula,Island of Reil,0.24664292,All-MPNet-Base-v2,Pairwise
+Central Lobe,Insular Cortex,0.50870687,All-MPNet-Base-v2,Pairwise
+Central Lobe,Island of Reil,0.075798,All-MPNet-Base-v2,Pairwise
+Insular Cortex,Island of Reil,0.1181196,All-MPNet-Base-v2,Pairwise
+Insulin-like Growth Factor,Somatomedin,0.2023313,All-MPNet-Base-v2,Pairwise
+Intellectual Development Disorder,Oligophrenia,0.26964012,All-MPNet-Base-v2,Pairwise
+Intellectual Development Disorder,Slow Learners,0.20713824,All-MPNet-Base-v2,Pairwise
+Borderline Mental Retardation,Intellectual Disability,0.667221,All-MPNet-Base-v2,Pairwise
+Borderline Mental Retardation,Oligophrenia,0.3202085,All-MPNet-Base-v2,Pairwise
+Borderline Mental Retardation,Slow Learners,0.28033715,All-MPNet-Base-v2,Pairwise
+Educable Mentally Retarded,Intellectual Disability,0.5805518,All-MPNet-Base-v2,Pairwise
+Educable Mentally Retarded,Oligophrenia,0.15991476,All-MPNet-Base-v2,Pairwise
+Educable Mentally Retarded,Slow Learners,0.34774613,All-MPNet-Base-v2,Pairwise
+Home Reared Mentally Retarded,Intellectual Disability,0.4947963,All-MPNet-Base-v2,Pairwise
+Home Reared Mentally Retarded,Oligophrenia,0.16671288,All-MPNet-Base-v2,Pairwise
+Institutionalized Mentally Retarded,Intellectual Disability,0.6281433,All-MPNet-Base-v2,Pairwise
+Institutionalized Mentally Retarded,Oligophrenia,0.21061188,All-MPNet-Base-v2,Pairwise
+Institutionalized Mentally Retarded,Slow Learners,0.22776078,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Mild Mental Retardation,0.69375473,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Moderate Mental Retardation,0.6729501,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Oligophrenia,0.22851536,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Profound Mental Retardation,0.6913982,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Psychosocial Mental Retardation,0.66136885,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Retardation (Mental),0.69840336,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Slow Learners,0.367571,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Trainable Mentally Retarded,0.46744454,All-MPNet-Base-v2,Pairwise
+Mental Retardation,Oligophrenia,0.29309288,All-MPNet-Base-v2,Pairwise
+Mental Retardation,Slow Learners,0.31960046,All-MPNet-Base-v2,Pairwise
+Mild Mental Retardation,Oligophrenia,0.28122917,All-MPNet-Base-v2,Pairwise
+Mild Mental Retardation,Slow Learners,0.31546924,All-MPNet-Base-v2,Pairwise
+Moderate Mental Retardation,Oligophrenia,0.21971343,All-MPNet-Base-v2,Pairwise
+Moderate Mental Retardation,Slow Learners,0.34292778,All-MPNet-Base-v2,Pairwise
+Oligophrenia,Profound Mental Retardation,0.25045767,All-MPNet-Base-v2,Pairwise
+Oligophrenia,Psychosocial Mental Retardation,0.23903343,All-MPNet-Base-v2,Pairwise
+Oligophrenia,Retardation (Mental),0.24952719,All-MPNet-Base-v2,Pairwise
+Oligophrenia,Severe Mental Retardation,0.26807213,All-MPNet-Base-v2,Pairwise
+Oligophrenia,Slow Learners,0.051081497,All-MPNet-Base-v2,Pairwise
+Oligophrenia,Trainable Mentally Retarded,0.1656506,All-MPNet-Base-v2,Pairwise
+Profound Mental Retardation,Slow Learners,0.31985286,All-MPNet-Base-v2,Pairwise
+Psychosocial Mental Retardation,Slow Learners,0.21189262,All-MPNet-Base-v2,Pairwise
+Retardation (Mental),Slow Learners,0.27309492,All-MPNet-Base-v2,Pairwise
+Severe Mental Retardation,Slow Learners,0.32661688,All-MPNet-Base-v2,Pairwise
+Slow Learners,Trainable Mentally Retarded,0.39480874,All-MPNet-Base-v2,Pairwise
+Henmon Nelson Tests of Mental Ability,Temporal Spatial Concept Scale,0.22443984,All-MPNet-Base-v2,Pairwise
+Temporal Spatial Concept Scale,Vane Kindergarten Test,0.22609596,All-MPNet-Base-v2,Pairwise
+Incorporation (Psychological),Internalizing Problems,0.41478455,All-MPNet-Base-v2,Pairwise
+International Classification of Diseases,ICD,0.45251304,All-MPNet-Base-v2,Pairwise
+Internet,World Wide Web (WWW),0.5525306,All-MPNet-Base-v2,Pairwise
+Interpersonal Control,Power,0.23664862,All-MPNet-Base-v2,Pairwise
+Interpersonal Interaction,Rapport,0.6548271,All-MPNet-Base-v2,Pairwise
+Interaction (Interpersonal),Rapport,0.6080196,All-MPNet-Base-v2,Pairwise
+Intestines,Duodenum,0.708728,All-MPNet-Base-v2,Pairwise
+Intestines,Ileum,0.7273623,All-MPNet-Base-v2,Pairwise
+Duodenum,Ileum,0.73320115,All-MPNet-Base-v2,Pairwise
+Inuit,Eskimos,0.69411993,All-MPNet-Base-v2,Pairwise
+Item Response Theory,Logistic Models,0.29931042,All-MPNet-Base-v2,Pairwise
+Item Response Theory,Rasch Model,0.24180555,All-MPNet-Base-v2,Pairwise
+Latent Trait Theory,Logistic Models,0.2776418,All-MPNet-Base-v2,Pairwise
+Latent Trait Theory,Rasch Model,0.09571019,All-MPNet-Base-v2,Pairwise
+Jaw,Mandibula,0.30549958,All-MPNet-Base-v2,Pairwise
+Jaw,Maxilla,0.30995384,All-MPNet-Base-v2,Pairwise
+Mandibula,Maxilla,0.32144985,All-MPNet-Base-v2,Pairwise
+Jealousy,Envy,0.7175446,All-MPNet-Base-v2,Pairwise
+Journal Writing,Diaries,0.50738525,All-MPNet-Base-v2,Pairwise
+Journal Writing,Diary Method,0.5940843,All-MPNet-Base-v2,Pairwise
+Diaries,Journaling,0.6107195,All-MPNet-Base-v2,Pairwise
+Diary Method,Journaling,0.68842065,All-MPNet-Base-v2,Pairwise
+Labyrinth (Anatomy),Inner Ear,0.40499717,All-MPNet-Base-v2,Pairwise
+Latent Class Analysis,Growth Mixture Modeling,0.17442574,All-MPNet-Base-v2,Pairwise
+Lateral Dominance,Hemispheric Specialization,0.4185077,All-MPNet-Base-v2,Pairwise
+Latinos/Latinas,Cuban Americans,0.65103847,All-MPNet-Base-v2,Pairwise
+Latinos/Latinas,Puerto Rican Americans,0.66913164,All-MPNet-Base-v2,Pairwise
+Latinos/Latinas,Spanish Americans,0.6512047,All-MPNet-Base-v2,Pairwise
+Cuban Americans,Hispanics,0.7303554,All-MPNet-Base-v2,Pairwise
+Cuban Americans,Latinx,0.5701142,All-MPNet-Base-v2,Pairwise
+Hispanics,Latinx,0.5650152,All-MPNet-Base-v2,Pairwise
+Hispanics,Puerto Rican Americans,0.6890074,All-MPNet-Base-v2,Pairwise
+Latinx,Puerto Rican Americans,0.55440915,All-MPNet-Base-v2,Pairwise
+Latinx,Spanish Americans,0.57942295,All-MPNet-Base-v2,Pairwise
+Law (Government),Jurisprudence,0.7377017,All-MPNet-Base-v2,Pairwise
+Lesbianism,Female Homosexuality,0.6558834,All-MPNet-Base-v2,Pairwise
+Leucocytes,White Blood Cells,0.7381654,All-MPNet-Base-v2,Pairwise
+Leukoencephalopathy,Multifocal Demyelinating Disease,0.35725123,All-MPNet-Base-v2,Pairwise
+Leukoencephalopathies,Multifocal Demyelinating Disease,0.3961823,All-MPNet-Base-v2,Pairwise
+LGBTQ,Gender Questioning,0.5112529,All-MPNet-Base-v2,Pairwise
+LGBTQ,Queer,0.7078572,All-MPNet-Base-v2,Pairwise
+Gender Questioning,LGBTQIA+,0.40914148,All-MPNet-Base-v2,Pairwise
+LGBTQIA+,Queer,0.5679898,All-MPNet-Base-v2,Pairwise
+Life Expectancy,Longevity,0.6877533,All-MPNet-Base-v2,Pairwise
+Literature,Fiction,0.59209985,All-MPNet-Base-v2,Pairwise
+Living Arrangements,Household Structure,0.5740249,All-MPNet-Base-v2,Pairwise
+Logical Thinking,Ratiocination,0.29630905,All-MPNet-Base-v2,Pairwise
+Lysergic Acid Diethylamide,LSD (Drug),0.5370403,All-MPNet-Base-v2,Pairwise
+Major Depression,Dysphoria,0.48860946,All-MPNet-Base-v2,Pairwise
+Major Depression,Melancholia,0.5592587,All-MPNet-Base-v2,Pairwise
+Agitated Depression,Dysphoria,0.5344953,All-MPNet-Base-v2,Pairwise
+Agitated Depression,Melancholia,0.6804508,All-MPNet-Base-v2,Pairwise
+Depressive Reaction (Neurotic),Dysphoria,0.47229367,All-MPNet-Base-v2,Pairwise
+Depressive Reaction (Neurotic),Melancholia,0.5669745,All-MPNet-Base-v2,Pairwise
+Dysphoria,Major Depressive Disorder,0.5986274,All-MPNet-Base-v2,Pairwise
+Dysphoria,Major Depressive Episode,0.5185319,All-MPNet-Base-v2,Pairwise
+Dysphoria,Melancholia,0.64577615,All-MPNet-Base-v2,Pairwise
+Dysphoria,Neurotic Depressive Reaction,0.46667987,All-MPNet-Base-v2,Pairwise
+Dysphoria,Psychotic Depressive Reaction,0.53952885,All-MPNet-Base-v2,Pairwise
+Dysphoria,Unipolar Depression,0.4738888,All-MPNet-Base-v2,Pairwise
+Major Depressive Disorder,Melancholia,0.57972455,All-MPNet-Base-v2,Pairwise
+Major Depressive Episode,Melancholia,0.5384564,All-MPNet-Base-v2,Pairwise
+Melancholia,Neurotic Depressive Reaction,0.55661273,All-MPNet-Base-v2,Pairwise
+Melancholia,Unipolar Depression,0.5724673,All-MPNet-Base-v2,Pairwise
+Male Orgasm,Ejaculation,0.68961453,All-MPNet-Base-v2,Pairwise
+Martial Arts,Karate,0.72949815,All-MPNet-Base-v2,Pairwise
+Collective Hysteria,Mass Psychogenic Illness,0.37708482,All-MPNet-Base-v2,Pairwise
+Epidemic Hysteria,Mass Psychogenic Illness,0.54154176,All-MPNet-Base-v2,Pairwise
+Mazes,Labyrinth (Apparatus),0.5453472,All-MPNet-Base-v2,Pairwise
+MELAS,"Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes",0.010911368,All-MPNet-Base-v2,Pairwise
+Memory,Deja Vu,0.3632029,All-MPNet-Base-v2,Pairwise
+Mental Disorders,Insanity,0.44177005,All-MPNet-Base-v2,Pairwise
+Mental Disorders,Nervous Breakdown,0.5115404,All-MPNet-Base-v2,Pairwise
+Insanity,Mental Illness,0.53917795,All-MPNet-Base-v2,Pairwise
+Insanity,Nervous Breakdown,0.39133543,All-MPNet-Base-v2,Pairwise
+Insanity,Psychiatric Disorders,0.43806833,All-MPNet-Base-v2,Pairwise
+Mental Illness,Nervous Breakdown,0.5457047,All-MPNet-Base-v2,Pairwise
+Nervous Breakdown,Psychiatric Disorders,0.56768084,All-MPNet-Base-v2,Pairwise
+Mesencephalon,Midbrain,0.54746604,All-MPNet-Base-v2,Pairwise
+Mesencephalon,Red Nucleus,0.23850104,All-MPNet-Base-v2,Pairwise
+Midbrain,Red Nucleus,0.18273386,All-MPNet-Base-v2,Pairwise
+Meta Analysis,Data Pooling,0.07725517,All-MPNet-Base-v2,Pairwise
+Metabolism Disorders,Hypercholesterolemia,0.4828044,All-MPNet-Base-v2,Pairwise
+"Methoxyhydroxyphenylglycol (3,4)",MHPG,0.23840131,All-MPNet-Base-v2,Pairwise
+Methylenedioxymethamphetamine,Ecstasy (Drug),0.6287763,All-MPNet-Base-v2,Pairwise
+Methylenedioxymethamphetamine,MDMA,0.6818353,All-MPNet-Base-v2,Pairwise
+Ecstasy (Drug),MDMA,0.637168,All-MPNet-Base-v2,Pairwise
+Methylphenidate,Ritalin,0.5873054,All-MPNet-Base-v2,Pairwise
+Methylphenyltetrahydropyridine,MPTP,0.22909984,All-MPNet-Base-v2,Pairwise
+Microorganisms,Fungi,0.61548364,All-MPNet-Base-v2,Pairwise
+Microorganisms,Viruses,0.40770236,All-MPNet-Base-v2,Pairwise
+Bacteria,Fungi,0.5606307,All-MPNet-Base-v2,Pairwise
+Bacteria,Single Cell Organisms,0.38104987,All-MPNet-Base-v2,Pairwise
+Bacteria,Viruses,0.5032034,All-MPNet-Base-v2,Pairwise
+Fungi,Single Cell Organisms,0.38610488,All-MPNet-Base-v2,Pairwise
+Fungi,Viruses,0.33238536,All-MPNet-Base-v2,Pairwise
+Single Cell Organisms,Viruses,0.16491145,All-MPNet-Base-v2,Pairwise
+Middle Ear,Eustachian Tube,0.46598327,All-MPNet-Base-v2,Pairwise
+Middle Ear,Tympanic Membrane,0.3906771,All-MPNet-Base-v2,Pairwise
+Ear Ossicles,Eustachian Tube,0.5193585,All-MPNet-Base-v2,Pairwise
+Ear Ossicles,Tympanic Membrane,0.47258943,All-MPNet-Base-v2,Pairwise
+Eustachian Tube,Tympanic Membrane,0.4970681,All-MPNet-Base-v2,Pairwise
+Active Duty,Military Reserves,0.67998695,All-MPNet-Base-v2,Pairwise
+Mind,Psyche,0.45349386,All-MPNet-Base-v2,Pairwise
+Minnesota Multiphasic Personality Inventory,MMPI,0.3119204,All-MPNet-Base-v2,Pairwise
+Mismatch Negativity,MMF,0.117193535,All-MPNet-Base-v2,Pairwise
+Mismatch Negativity,MMN,0.12540396,All-MPNet-Base-v2,Pairwise
+MMF,MMN,0.6277111,All-MPNet-Base-v2,Pairwise
+MMF,Mismatch Field,0.1564089,All-MPNet-Base-v2,Pairwise
+MMF,Mismatched Negativity Response,0.071014024,All-MPNet-Base-v2,Pairwise
+MMN,Mismatch Field,0.14675564,All-MPNet-Base-v2,Pairwise
+MMN,Mismatched Negativity Response,0.0671687,All-MPNet-Base-v2,Pairwise
+Mitogen Activated Protein Kinase,MAPK,0.3545543,All-MPNet-Base-v2,Pairwise
+Mobility Aids,Tactual Maps,0.28340483,All-MPNet-Base-v2,Pairwise
+Mobility Aids,Wheelchairs,0.6613397,All-MPNet-Base-v2,Pairwise
+Tactual Maps,Wheelchairs,0.20755549,All-MPNet-Base-v2,Pairwise
+Mollusca,Gastropods,0.71807426,All-MPNet-Base-v2,Pairwise
+Monoamine Oxidases,MAOs,0.21337485,All-MPNet-Base-v2,Pairwise
+Monogamy,Marital Fidelity,0.6168412,All-MPNet-Base-v2,Pairwise
+Mood Stabilizers,Antimanic Drugs,0.5823807,All-MPNet-Base-v2,Pairwise
+Mood Stabilizers,Bipolar Drugs,0.7155663,All-MPNet-Base-v2,Pairwise
+Mother Child Relations,Maternal Behavior (Human),0.6115669,All-MPNet-Base-v2,Pairwise
+Motivation,Drive,0.39361358,All-MPNet-Base-v2,Pairwise
+Motor Vehicles,Buses,0.4780092,All-MPNet-Base-v2,Pairwise
+Motor Vehicles,Trucks,0.6521965,All-MPNet-Base-v2,Pairwise
+Buses,Motorcycles,0.4842345,All-MPNet-Base-v2,Pairwise
+Buses,Trucks,0.58945185,All-MPNet-Base-v2,Pairwise
+Motorcycles,Trucks,0.6876358,All-MPNet-Base-v2,Pairwise
+Multiple System Atrophy,Neurologic Orthostatic Hypotension,0.3006071,All-MPNet-Base-v2,Pairwise
+Multiple System Atrophy,Parkinsons Plus Syndrome,0.41782933,All-MPNet-Base-v2,Pairwise
+Multiple System Atrophy,Shy-Drager Syndrome,0.15022397,All-MPNet-Base-v2,Pairwise
+Multiple System Atrophy,Shy-McGee-Drager Syndrome,0.25365728,All-MPNet-Base-v2,Pairwise
+Multisystem Atrophy,Neurologic Orthostatic Hypotension,0.2342199,All-MPNet-Base-v2,Pairwise
+Multisystem Atrophy,Parkinsons Plus Syndrome,0.3484232,All-MPNet-Base-v2,Pairwise
+Multisystem Atrophy,Shy-Drager Syndrome,0.16421156,All-MPNet-Base-v2,Pairwise
+Multisystem Atrophy,Shy-McGee-Drager Syndrome,0.23196289,All-MPNet-Base-v2,Pairwise
+Neurologic Orthostatic Hypotension,Parkinsons Plus Syndrome,0.35245323,All-MPNet-Base-v2,Pairwise
+Neurologic Orthostatic Hypotension,Shy-Drager Syndrome,0.25865725,All-MPNet-Base-v2,Pairwise
+Neurologic Orthostatic Hypotension,Shy-McGee-Drager Syndrome,0.2800642,All-MPNet-Base-v2,Pairwise
+Parkinsons Plus Syndrome,Sporadic Olivopontocerebellar Atrophy,0.356927,All-MPNet-Base-v2,Pairwise
+Shy-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.2845661,All-MPNet-Base-v2,Pairwise
+Shy-McGee-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.3340472,All-MPNet-Base-v2,Pairwise
+Multivariate Analysis,Canonical Correlation,0.18054119,All-MPNet-Base-v2,Pairwise
+Muricide,Mouse Killing,0.18732132,All-MPNet-Base-v2,Pairwise
+Muscimol,Pantherine,0.2827111,All-MPNet-Base-v2,Pairwise
+Muscle Relaxing Drugs,Mephenesin,0.3046106,All-MPNet-Base-v2,Pairwise
+Muscle Relaxing Drugs,Methyldiphenylhydramine,0.36533517,All-MPNet-Base-v2,Pairwise
+Muscle Relaxing Drugs,Orphenadrine,0.42852718,All-MPNet-Base-v2,Pairwise
+Mephenesin,Neuromuscular Blocking Drugs,0.30023426,All-MPNet-Base-v2,Pairwise
+Methyldiphenylhydramine,Neuromuscular Blocking Drugs,0.33369297,All-MPNet-Base-v2,Pairwise
+Neuromuscular Blocking Drugs,Orphenadrine,0.40923738,All-MPNet-Base-v2,Pairwise
+Muscular Disorders,Dystonia,0.5116856,All-MPNet-Base-v2,Pairwise
+Cramps (Muscle),Duchennes Disease,0.23200357,All-MPNet-Base-v2,Pairwise
+Cramps (Muscle),Dystonia,0.25914696,All-MPNet-Base-v2,Pairwise
+Duchennes Disease,Dystonia,0.49786735,All-MPNet-Base-v2,Pairwise
+Duchennes Disease,Muscle Cramps,0.2209233,All-MPNet-Base-v2,Pairwise
+Dystonia,Muscle Cramps,0.2436522,All-MPNet-Base-v2,Pairwise
+Musculoskeletal Disorders,Temporomandibular Joint Syndrome,0.46192822,All-MPNet-Base-v2,Pairwise
+Musical Instruments,Piano,0.6173037,All-MPNet-Base-v2,Pairwise
+Mutations,Genetic Variants,0.675318,All-MPNet-Base-v2,Pairwise
+Myocardial Infarctions,Heart Attacks,0.63403636,All-MPNet-Base-v2,Pairwise
+Heart Attacks,Infarctions (Myocardial),0.58428967,All-MPNet-Base-v2,Pairwise
+Myopia,Nearsightedness,0.63362265,All-MPNet-Base-v2,Pairwise
+N-Methyl-D-Aspartate,NMDA,0.39623326,All-MPNet-Base-v2,Pairwise
+Narcolepsy,Paroxysmal Sleep,0.49574706,All-MPNet-Base-v2,Pairwise
+Natural Disasters,Earthquakes,0.6504768,All-MPNet-Base-v2,Pairwise
+Natural Disasters,Tsunami,0.5696495,All-MPNet-Base-v2,Pairwise
+Earthquakes,Tsunami,0.5942957,All-MPNet-Base-v2,Pairwise
+Navigation Technology,GPS,0.6016097,All-MPNet-Base-v2,Pairwise
+Necrosis,Gangrene,0.61414707,All-MPNet-Base-v2,Pairwise
+Isocortex,Neopallium,0.40160403,All-MPNet-Base-v2,Pairwise
+Neoplasms,Cancers,0.59544826,All-MPNet-Base-v2,Pairwise
+Neoplasms,Sarcomas,0.69036436,All-MPNet-Base-v2,Pairwise
+Cancers,Malignant Neoplasms,0.5897219,All-MPNet-Base-v2,Pairwise
+Cancers,Sarcomas,0.6112176,All-MPNet-Base-v2,Pairwise
+Carcinomas,Malignant Neoplasms,0.737908,All-MPNet-Base-v2,Pairwise
+Malignant Neoplasms,Sarcomas,0.70671046,All-MPNet-Base-v2,Pairwise
+Sarcomas,Tumors,0.7273469,All-MPNet-Base-v2,Pairwise
+Nervous System Disorders,Neuroinfections,0.5729847,All-MPNet-Base-v2,Pairwise
+Neuralgia,CRPS-II,0.17049669,All-MPNet-Base-v2,Pairwise
+Neuralgia,Complex Regional Pain Syndrome (Type II),0.5503917,All-MPNet-Base-v2,Pairwise
+CRPS-II,Causalgia,0.17236131,All-MPNet-Base-v2,Pairwise
+CRPS-II,Complex Regional Pain Syndrome (Type II),0.28971136,All-MPNet-Base-v2,Pairwise
+Causalgia,Complex Regional Pain Syndrome (Type II),0.20491725,All-MPNet-Base-v2,Pairwise
+Neurochemistry,Brain Metabolism,0.6400832,All-MPNet-Base-v2,Pairwise
+Neuroleptic Drugs,Major Tranquilizers,0.52589214,All-MPNet-Base-v2,Pairwise
+Antipsychotic Drugs,Major Tranquilizers,0.5254927,All-MPNet-Base-v2,Pairwise
+Antischizophrenic Drugs,Major Tranquilizers,0.35919553,All-MPNet-Base-v2,Pairwise
+Neurotherapy,EEG Biofeedback,0.3299046,All-MPNet-Base-v2,Pairwise
+Nicotine,Tobacco (Drug),0.71027523,All-MPNet-Base-v2,Pairwise
+Nonsuicidal Self-Injury,Autotomy,0.3202874,All-MPNet-Base-v2,Pairwise
+Autotomy,Mutilation (Self),0.4166234,All-MPNet-Base-v2,Pairwise
+Autotomy,Nonsuicidal Self-Injury Disorder,0.26194754,All-MPNet-Base-v2,Pairwise
+Autotomy,Self-Injurious Behavior,0.24712703,All-MPNet-Base-v2,Pairwise
+Autotomy,Self-Mutilation,0.40339464,All-MPNet-Base-v2,Pairwise
+Nonprojective Personality Measures,Authoritarianism Rebellion Scale,0.25739247,All-MPNet-Base-v2,Pairwise
+Nonprojective Personality Measures,White Betz A B Scale,0.08177018,All-MPNet-Base-v2,Pairwise
+Authoritarianism Rebellion Scale,Differential Personality Inventory,0.18723223,All-MPNet-Base-v2,Pairwise
+Authoritarianism Rebellion Scale,Mooney Problem Check List,0.07278131,All-MPNet-Base-v2,Pairwise
+Differential Personality Inventory,Mooney Problem Check List,0.07321881,All-MPNet-Base-v2,Pairwise
+Differential Personality Inventory,White Betz A B Scale,0.12718503,All-MPNet-Base-v2,Pairwise
+Edwards Social Desirability Scale,Kirton Adaption Innovation Inventory,0.24686891,All-MPNet-Base-v2,Pairwise
+Edwards Social Desirability Scale,Mooney Problem Check List,0.16777228,All-MPNet-Base-v2,Pairwise
+Kirton Adaption Innovation Inventory,Mooney Problem Check List,0.13804258,All-MPNet-Base-v2,Pairwise
+Kirton Adaption Innovation Inventory,White Betz A B Scale,0.06967819,All-MPNet-Base-v2,Pairwise
+Kupfer Detre Self Rating Scale,Mooney Problem Check List,0.10056574,All-MPNet-Base-v2,Pairwise
+Mooney Problem Check List,White Betz A B Scale,0.1797077,All-MPNet-Base-v2,Pairwise
+Nontraditional Education,Magnet Schools,0.38545245,All-MPNet-Base-v2,Pairwise
+Magnet Schools,Open Universities,0.39160752,All-MPNet-Base-v2,Pairwise
+Numbers (Numerals),Digits (Mathematics),0.66724235,All-MPNet-Base-v2,Pairwise
+Obedience,Submissiveness,0.64227957,All-MPNet-Base-v2,Pairwise
+Object Relations,Fairbairnian Theory,0.13178462,All-MPNet-Base-v2,Pairwise
+Object Relations,Winnicottian Theory,0.053802505,All-MPNet-Base-v2,Pairwise
+Observation Methods,Field Experiment,0.43925676,All-MPNet-Base-v2,Pairwise
+Field Experiment,Naturalistic Observation,0.34386536,All-MPNet-Base-v2,Pairwise
+Obstetrical Complications,Erythroblastosis Fetalis,0.46067846,All-MPNet-Base-v2,Pairwise
+Erythroblastosis Fetalis,Incompatibility (Rh),0.25100797,All-MPNet-Base-v2,Pairwise
+Erythroblastosis Fetalis,Rh Incompatibility,0.31913048,All-MPNet-Base-v2,Pairwise
+Career Goals,Vocational Aspirations,0.6678035,All-MPNet-Base-v2,Pairwise
+Career Choice,Job Selection,0.5999429,All-MPNet-Base-v2,Pairwise
+Occupational Guidance,Career Counseling,0.6390713,All-MPNet-Base-v2,Pairwise
+Career Counseling,Guidance (Occupational),0.6280087,All-MPNet-Base-v2,Pairwise
+Career Guidance,Vocational Counseling,0.5090747,All-MPNet-Base-v2,Pairwise
+Job Status,Prestige (Occupational),0.3506344,All-MPNet-Base-v2,Pairwise
+Occupations,Careers,0.6280526,All-MPNet-Base-v2,Pairwise
+Occupations,Jobs,0.6463029,All-MPNet-Base-v2,Pairwise
+Careers,Jobs,0.67595476,All-MPNet-Base-v2,Pairwise
+Careers,Vocations,0.5660789,All-MPNet-Base-v2,Pairwise
+Jobs,Vocations,0.47554302,All-MPNet-Base-v2,Pairwise
+Eye Accommodation,Focusing (Visual),0.462179,All-MPNet-Base-v2,Pairwise
+Cybercounseling,E-Therapy,0.36306262,All-MPNet-Base-v2,Pairwise
+Cybercounseling,Teletherapy,0.33420357,All-MPNet-Base-v2,Pairwise
+E-Therapy,Internet Counseling,0.6523231,All-MPNet-Base-v2,Pairwise
+Internet Counseling,Teletherapy,0.3009748,All-MPNet-Base-v2,Pairwise
+Optical Aids,Corrective Lenses,0.5350798,All-MPNet-Base-v2,Pairwise
+Oral Communication,Speech,0.5851804,All-MPNet-Base-v2,Pairwise
+Speech,Verbalization,0.53828627,All-MPNet-Base-v2,Pairwise
+Organizations,Agencies (Groups),0.68334806,All-MPNet-Base-v2,Pairwise
+Orgasm,Climax (Sexual),0.6901526,All-MPNet-Base-v2,Pairwise
+Outpatient Treatment,Ambulatory Care,0.59512824,All-MPNet-Base-v2,Pairwise
+Ownership,Possession,0.67405516,All-MPNet-Base-v2,Pairwise
+Ownership,Property,0.6597841,All-MPNet-Base-v2,Pairwise
+Possession,Property,0.5676514,All-MPNet-Base-v2,Pairwise
+P300,P3,0.5374318,All-MPNet-Base-v2,Pairwise
+Pacific Islanders,Māori,0.585484,All-MPNet-Base-v2,Pairwise
+Pain,Aches,0.60642457,All-MPNet-Base-v2,Pairwise
+Paradoxical Techniques,Reframing,0.38762766,All-MPNet-Base-v2,Pairwise
+Paradoxical Techniques,Symptom Prescription,0.08560926,All-MPNet-Base-v2,Pairwise
+Paradigmatic Techniques,Reframing,0.29074973,All-MPNet-Base-v2,Pairwise
+Paradigmatic Techniques,Symptom Prescription,0.109556645,All-MPNet-Base-v2,Pairwise
+Paradoxical Interventions,Reframing,0.35988808,All-MPNet-Base-v2,Pairwise
+Reframing,Symptom Prescription,0.04159446,All-MPNet-Base-v2,Pairwise
+Parallel Distributed Processing,PDP,0.16160417,All-MPNet-Base-v2,Pairwise
+Paralysis,Palsy,0.6737704,All-MPNet-Base-v2,Pairwise
+Paraphilias,Deviations (Sexual),0.3410273,All-MPNet-Base-v2,Pairwise
+Paraphilias,Sexual Deviations,0.44695613,All-MPNet-Base-v2,Pairwise
+Parent School Relationship,PTA,0.1863874,All-MPNet-Base-v2,Pairwise
+Partial Hospitalization,Day Care (Treatment),0.3921668,All-MPNet-Base-v2,Pairwise
+Participative Management,Quality Circles,0.103826955,All-MPNet-Base-v2,Pairwise
+Patient Safety,Healthcare Errors,0.58834714,All-MPNet-Base-v2,Pairwise
+Patient Safety,Medical Errors,0.48856574,All-MPNet-Base-v2,Pairwise
+Adverse Healthcare Events,Medical Errors,0.5975684,All-MPNet-Base-v2,Pairwise
+Peptides,Galanin,0.217197,All-MPNet-Base-v2,Pairwise
+Peripheral Nerve Disorders,Polyneuropathy,0.60127527,All-MPNet-Base-v2,Pairwise
+Personality,Character,0.6219177,All-MPNet-Base-v2,Pairwise
+Personality,Disposition,0.33639514,All-MPNet-Base-v2,Pairwise
+Character,Disposition,0.28926063,All-MPNet-Base-v2,Pairwise
+Character,Temperament,0.46780506,All-MPNet-Base-v2,Pairwise
+Disposition,Temperament,0.4970269,All-MPNet-Base-v2,Pairwise
+Personality Development,Character Formation,0.5753969,All-MPNet-Base-v2,Pairwise
+Personnel,Employees,0.69734937,All-MPNet-Base-v2,Pairwise
+Personnel Selection,Hiring,0.5716227,All-MPNet-Base-v2,Pairwise
+Employee Selection,Hiring,0.6124799,All-MPNet-Base-v2,Pairwise
+Hiring,Selection (Personnel),0.52878225,All-MPNet-Base-v2,Pairwise
+Personnel Supply,Manpower,0.6790192,All-MPNet-Base-v2,Pairwise
+Personnel Supply,Workforce Availability,0.52682936,All-MPNet-Base-v2,Pairwise
+Manpower,Workforce Availability,0.6024252,All-MPNet-Base-v2,Pairwise
+Job Training,Personnel Development,0.6048496,All-MPNet-Base-v2,Pairwise
+Job Training,Personnel Education,0.63601655,All-MPNet-Base-v2,Pairwise
+Personnel Development,Workplace Training,0.62181383,All-MPNet-Base-v2,Pairwise
+Personnel Education,Workplace Training,0.6314771,All-MPNet-Base-v2,Pairwise
+Pets,Companion Animals,0.71120214,All-MPNet-Base-v2,Pairwise
+Phencyclidine,PCP,0.49938118,All-MPNet-Base-v2,Pairwise
+Phenylketonuria,PKU (Hereditary Disorder),0.5434102,All-MPNet-Base-v2,Pairwise
+Oligophrenia (Phenylpyruvic),PKU (Hereditary Disorder),0.32524484,All-MPNet-Base-v2,Pairwise
+Physical Treatment Methods,Organic Therapies,0.40517414,All-MPNet-Base-v2,Pairwise
+Organic Therapies,Treatment Methods (Physical),0.43256694,All-MPNet-Base-v2,Pairwise
+Piperazines,MCPP,0.17126451,All-MPNet-Base-v2,Pairwise
+Chlorophenylpiperazine,MCPP,0.24708459,All-MPNet-Base-v2,Pairwise
+Pleasure,Enjoyment,0.23284289,All-MPNet-Base-v2,Pairwise
+Poliomyelitis,Infantile Paralysis,0.4509557,All-MPNet-Base-v2,Pairwise
+Poliomyelitis,Paralysis (Infantile),0.40052032,All-MPNet-Base-v2,Pairwise
+Polyphenol,Flavonoids,0.553984,All-MPNet-Base-v2,Pairwise
+Polyphenol,Tannins,0.48380828,All-MPNet-Base-v2,Pairwise
+Flavonoids,Polyhydroxlphenols,0.39335126,All-MPNet-Base-v2,Pairwise
+Flavonoids,Polyphenols,0.64604914,All-MPNet-Base-v2,Pairwise
+Flavonoids,Tannins,0.554991,All-MPNet-Base-v2,Pairwise
+Polyhydroxlphenols,Tannins,0.22555418,All-MPNet-Base-v2,Pairwise
+Polyphenols,Tannins,0.5378542,All-MPNet-Base-v2,Pairwise
+Polysomnography,Sleep Monitoring,0.48734698,All-MPNet-Base-v2,Pairwise
+Pornography,X Rated Materials,0.42986375,All-MPNet-Base-v2,Pairwise
+Positron Emission Tomography,PET Imaging,0.6462156,All-MPNet-Base-v2,Pairwise
+Positron Emission Tomography,PET Scan,0.5028527,All-MPNet-Base-v2,Pairwise
+Posttraumatic Stress Disorder,PTSD,0.7065788,All-MPNet-Base-v2,Pairwise
+Posttraumatic Stress Disorder,Shell Shock,0.3313879,All-MPNet-Base-v2,Pairwise
+PTSD,Shell Shock,0.4173535,All-MPNet-Base-v2,Pairwise
+Posttreatment Followup,Catamnesis,0.31618705,All-MPNet-Base-v2,Pairwise
+Catamnesis,Followup (Posttreatment),0.23145284,All-MPNet-Base-v2,Pairwise
+Practice,Rehearsal,0.46060517,All-MPNet-Base-v2,Pairwise
+Experience (Practice),Rehearsal,0.3752357,All-MPNet-Base-v2,Pairwise
+Practice Effects,Rehearsal,0.37612882,All-MPNet-Base-v2,Pairwise
+Preeclampsia,Toxemia,0.29356125,All-MPNet-Base-v2,Pairwise
+Pregnancy,Gestation,0.71915007,All-MPNet-Base-v2,Pairwise
+Premenstrual Syndrome,PMS,0.42626476,All-MPNet-Base-v2,Pairwise
+PMS,Premenstrual Tension,0.35797495,All-MPNet-Base-v2,Pairwise
+Primates (Nonhuman),Apes,0.72910446,All-MPNet-Base-v2,Pairwise
+Primates (Nonhuman),Bush Babies,0.24820653,All-MPNet-Base-v2,Pairwise
+Apes,Bush Babies,0.34364194,All-MPNet-Base-v2,Pairwise
+Prisons,Penitentiaries,0.6481272,All-MPNet-Base-v2,Pairwise
+Jails,Penitentiaries,0.6522655,All-MPNet-Base-v2,Pairwise
+Professional Liability,Malpractice,0.42631167,All-MPNet-Base-v2,Pairwise
+Professional Liability,Medical Malpractice,0.4808001,All-MPNet-Base-v2,Pairwise
+Legal Liability (Professional),Malpractice,0.42101538,All-MPNet-Base-v2,Pairwise
+Legal Liability (Professional),Medical Malpractice,0.4706885,All-MPNet-Base-v2,Pairwise
+Projective Personality Measures,Color Pyramid Test,0.22078884,All-MPNet-Base-v2,Pairwise
+Projective Personality Measures,Onomatopoeia and Images Test,0.17842506,All-MPNet-Base-v2,Pairwise
+Prostheses,Artificial Limbs,0.64604414,All-MPNet-Base-v2,Pairwise
+Sex Work,Prostitution,0.7278093,All-MPNet-Base-v2,Pairwise
+Commerical Sex,Prostitution,0.54452443,All-MPNet-Base-v2,Pairwise
+Protein Deficiency Disorders,Kwashiorkor,0.06014406,All-MPNet-Base-v2,Pairwise
+Protestants,Episcopalians,0.71187156,All-MPNet-Base-v2,Pairwise
+Protestants,Methodists,0.6646376,All-MPNet-Base-v2,Pairwise
+Protestants,Presbyterians,0.69880253,All-MPNet-Base-v2,Pairwise
+Episcopalians,Methodists,0.7360432,All-MPNet-Base-v2,Pairwise
+Pruritus,Itching,0.43542743,All-MPNet-Base-v2,Pairwise
+Pseudocyesis,False Pregnancy,0.4637097,All-MPNet-Base-v2,Pairwise
+Pseudocyesis,Pregnancy (False),0.36825597,All-MPNet-Base-v2,Pairwise
+Psychedelic Drugs,Ibogaine,0.4146747,All-MPNet-Base-v2,Pairwise
+Hallucinogenic Drugs,Ibogaine,0.36378503,All-MPNet-Base-v2,Pairwise
+Asylums,State Hospitals,0.56728464,All-MPNet-Base-v2,Pairwise
+Psychosexual Behavior,Apotemnophilia,0.50550485,All-MPNet-Base-v2,Pairwise
+Apotemnophilia,Sexual Behavior,0.4866686,All-MPNet-Base-v2,Pairwise
+Psychosurgery,Leukotomy,0.4931193,All-MPNet-Base-v2,Pairwise
+Psychosurgery,Lobectomy,0.6108615,All-MPNet-Base-v2,Pairwise
+Psychosurgery,Lobotomy,0.58742476,All-MPNet-Base-v2,Pairwise
+Pyromania,Firesetting,0.4324599,All-MPNet-Base-v2,Pairwise
+Rank Difference Correlation,Spearman Rho,0.20019665,All-MPNet-Base-v2,Pairwise
+Rapid Eye Movement,REM,0.12355261,All-MPNet-Base-v2,Pairwise
+Reaction Time,RT (Response),0.2930576,All-MPNet-Base-v2,Pairwise
+Reaction Time,Response Lag,0.43949604,All-MPNet-Base-v2,Pairwise
+Reaction Time,Response Speed,0.65839934,All-MPNet-Base-v2,Pairwise
+Reaction Time,Speed (Response),0.6096028,All-MPNet-Base-v2,Pairwise
+Recreation,Play,0.48277038,All-MPNet-Base-v2,Pairwise
+Regret,Remorse,0.722388,All-MPNet-Base-v2,Pairwise
+Reintegration,Reentry,0.5328975,All-MPNet-Base-v2,Pairwise
+Religious Buildings,Churches,0.5850262,All-MPNet-Base-v2,Pairwise
+Religious Practices,Worship,0.5091565,All-MPNet-Base-v2,Pairwise
+Rites (Religion),Worship,0.42666477,All-MPNet-Base-v2,Pairwise
+Rituals (Religion),Worship,0.51766104,All-MPNet-Base-v2,Pairwise
+Repeated Measures,Within Subjects Design,0.472064,All-MPNet-Base-v2,Pairwise
+Reporting Standards,JARS,0.0132289985,All-MPNet-Base-v2,Pairwise
+JARS,Journal Article Reporting Standards,0.02920165,All-MPNet-Base-v2,Pairwise
+Reproductive Technology,In Vitro Fertilization,0.71700823,All-MPNet-Base-v2,Pairwise
+Reproductive Technology,Test Tube Babies,0.59823304,All-MPNet-Base-v2,Pairwise
+Artificial Insemination,Test Tube Babies,0.51708376,All-MPNet-Base-v2,Pairwise
+Assisted Reproductive Technology,Test Tube Babies,0.5494815,All-MPNet-Base-v2,Pairwise
+In Vitro Fertilization,Test Tube Babies,0.5371825,All-MPNet-Base-v2,Pairwise
+Research Diagnostic Criteria,RDC,0.068451345,All-MPNet-Base-v2,Pairwise
+Research Setting,Experimental Environment,0.59377366,All-MPNet-Base-v2,Pairwise
+Resilience (Psychological),Hardiness,0.578079,All-MPNet-Base-v2,Pairwise
+Emotional Resilience,Hardiness,0.51365006,All-MPNet-Base-v2,Pairwise
+Respiration,Breathing,0.6405134,All-MPNet-Base-v2,Pairwise
+Retention,Remembering,0.42901048,All-MPNet-Base-v2,Pairwise
+Roentgenography,X Ray Diagnosis,0.40030795,All-MPNet-Base-v2,Pairwise
+Radiography,X Ray Diagnosis,0.61070716,All-MPNet-Base-v2,Pairwise
+Role Playing Games,RPG,0.69856876,All-MPNet-Base-v2,Pairwise
+Gipsies,Roma,0.2155933,All-MPNet-Base-v2,Pairwise
+Gipsies,Romanis,0.36345124,All-MPNet-Base-v2,Pairwise
+Gipsies,Romany,0.29552674,All-MPNet-Base-v2,Pairwise
+Gypsies,Roma,0.39365202,All-MPNet-Base-v2,Pairwise
+Gypsies,Romanis,0.59342706,All-MPNet-Base-v2,Pairwise
+Gypsies,Romany,0.27432188,All-MPNet-Base-v2,Pairwise
+Rubella,German Measles,0.5041305,All-MPNet-Base-v2,Pairwise
+Sadness,Melancholy,0.726985,All-MPNet-Base-v2,Pairwise
+Safety Devices,Helmets,0.44356003,All-MPNet-Base-v2,Pairwise
+Salaries,Pay,0.45646885,All-MPNet-Base-v2,Pairwise
+Pay,Salary,0.52405214,All-MPNet-Base-v2,Pairwise
+Pay,Wages,0.53582484,All-MPNet-Base-v2,Pairwise
+Sales Personnel,Insurance Agents,0.5619247,All-MPNet-Base-v2,Pairwise
+Insurance Agents,Retail Personnel,0.42265698,All-MPNet-Base-v2,Pairwise
+Satisfaction,Fulfillment,0.6367707,All-MPNet-Base-v2,Pairwise
+Schema,Scripts,0.3113125,All-MPNet-Base-v2,Pairwise
+Schizophrenia,Dementia Praecox,0.44476086,All-MPNet-Base-v2,Pairwise
+Chronic Schizophrenia,Dementia Praecox,0.43924975,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Pseudopsychopathic Schizophrenia,0.44542545,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Reactive Schizophrenia,0.39962953,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Schizophrenia (Residual Type),0.43514928,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Schizophrenia Spectrum Disorders,0.3551573,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Schizophrenogenic Family,0.33536673,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Schizophrenogenic Mothers,0.3060969,All-MPNet-Base-v2,Pairwise
+Dementia Praecox,Simple Schizophrenia,0.41501427,All-MPNet-Base-v2,Pairwise
+School Enrollment,Matriculation,0.44037622,All-MPNet-Base-v2,Pairwise
+Enrollment (School),Matriculation,0.46820384,All-MPNet-Base-v2,Pairwise
+Seasonal Affective Disorder,SAD,0.2155619,All-MPNet-Base-v2,Pairwise
+SAD,Seasonal Depression,0.27986515,All-MPNet-Base-v2,Pairwise
+SAD,Winter Depression,0.30649325,All-MPNet-Base-v2,Pairwise
+Sedatives,Glutethimide,0.2119764,All-MPNet-Base-v2,Pairwise
+Sedatives,Phenaglycodol,0.38761377,All-MPNet-Base-v2,Pairwise
+Glutethimide,Phenaglycodol,0.39481932,All-MPNet-Base-v2,Pairwise
+Self-Care Skills,Independent Living,0.35251838,All-MPNet-Base-v2,Pairwise
+Self-Concept,Identity (Personal),0.48905274,All-MPNet-Base-v2,Pairwise
+Identity (Personal),Self-Image,0.39440542,All-MPNet-Base-v2,Pairwise
+Self-Control,Willpower,0.5892114,All-MPNet-Base-v2,Pairwise
+Control (Self),Willpower,0.39783883,All-MPNet-Base-v2,Pairwise
+Self-Fulfilling Prophecies,Pygmalion Effect,0.16148916,All-MPNet-Base-v2,Pairwise
+Self-Preservation,Survival Instinct,0.66644573,All-MPNet-Base-v2,Pairwise
+Self-Talk,Inner Speech,0.5829346,All-MPNet-Base-v2,Pairwise
+Late Onset Dementia,Senile Psychosis,0.6114407,All-MPNet-Base-v2,Pairwise
+Sequelae,Complications (Disorders),0.18625195,All-MPNet-Base-v2,Pairwise
+Serotonin,Hydroxytryptamine (5-),0.5823498,All-MPNet-Base-v2,Pairwise
+Serotonin Norepinephrine Reuptake Inhibitors,SNRI,0.2526923,All-MPNet-Base-v2,Pairwise
+Dual Reuptake Inhibitors,SNRI,0.17917235,All-MPNet-Base-v2,Pairwise
+Serotonin Reuptake Inhibitors,SSRI,0.65370744,All-MPNet-Base-v2,Pairwise
+SSRI,Selective Serotonin Reuptake Inhibitors,0.62840915,All-MPNet-Base-v2,Pairwise
+Service Animals,Seeing Eye Dogs,0.41094747,All-MPNet-Base-v2,Pairwise
+Emotional Support Animals,Seeing Eye Dogs,0.34409446,All-MPNet-Base-v2,Pairwise
+Seeing Eye Dogs,Support Animals,0.2932572,All-MPNet-Base-v2,Pairwise
+Seeing Eye Dogs,Therapy Animals,0.38329464,All-MPNet-Base-v2,Pairwise
+Sexual Abstinence,Celibacy,0.6647285,All-MPNet-Base-v2,Pairwise
+Abstinence (Sexual),Celibacy,0.66010743,All-MPNet-Base-v2,Pairwise
+Sexual Addiction,Nymphomania,0.42894778,All-MPNet-Base-v2,Pairwise
+Compulsive Sexual Behavior,Nymphomania,0.43938565,All-MPNet-Base-v2,Pairwise
+Hypersexuality,Nymphomania,0.48565543,All-MPNet-Base-v2,Pairwise
+Nymphomania,Sexual Compulsivity,0.46435088,All-MPNet-Base-v2,Pairwise
+Sexual Aids,Vibrators,0.44752645,All-MPNet-Base-v2,Pairwise
+Sex Toys,Vibrators,0.6921633,All-MPNet-Base-v2,Pairwise
+Sexual Development,Pubescence,0.548559,All-MPNet-Base-v2,Pairwise
+Sexual Intercourse (Human),Coitus,0.41606194,All-MPNet-Base-v2,Pairwise
+Sexual Intercourse (Human),Copulation,0.6957756,All-MPNet-Base-v2,Pairwise
+Coitus,Copulation,0.568707,All-MPNet-Base-v2,Pairwise
+Coitus,Intercourse (Sexual),0.46139783,All-MPNet-Base-v2,Pairwise
+Copulation,Intercourse (Sexual),0.6914259,All-MPNet-Base-v2,Pairwise
+Shared Paranoid Disorder,Folie A Deux,0.08487478,All-MPNet-Base-v2,Pairwise
+Folie A Deux,Shared Psychotic Disorder,0.078434706,All-MPNet-Base-v2,Pairwise
+Sildenafil,Viagra,0.60460865,All-MPNet-Base-v2,Pairwise
+Simulation,Modeling,0.5384079,All-MPNet-Base-v2,Pairwise
+Modeling,Simulators,0.5102176,All-MPNet-Base-v2,Pairwise
+Single Photon Emission Computed Tomography,SPECT,0.24535488,All-MPNet-Base-v2,Pairwise
+Skin (Anatomy),Endothelium,0.39735845,All-MPNet-Base-v2,Pairwise
+Skin (Anatomy),Epithelium,0.4868103,All-MPNet-Base-v2,Pairwise
+Sleepwalking,Somnambulism,0.33903557,All-MPNet-Base-v2,Pairwise
+Smokeless Tobacco,Snuff,0.3742193,All-MPNet-Base-v2,Pairwise
+Chewing Tobacco,Snuff,0.3973667,All-MPNet-Base-v2,Pairwise
+Snuff,Tobacco (Smokeless),0.34120417,All-MPNet-Base-v2,Pairwise
+Snails,Aplysia,0.29416665,All-MPNet-Base-v2,Pairwise
+Sobriety,Alcohol Abstinence,0.64862776,All-MPNet-Base-v2,Pairwise
+Social Demonstrations,Picketing,0.6132193,All-MPNet-Base-v2,Pairwise
+Demonstrations (Social),Picketing,0.5999946,All-MPNet-Base-v2,Pairwise
+Social Groups,Cadres,0.27778667,All-MPNet-Base-v2,Pairwise
+Social Groups,Cliques,0.7311224,All-MPNet-Base-v2,Pairwise
+Cadres,Cliques,0.2852598,All-MPNet-Base-v2,Pairwise
+Cadres,Groups (Social),0.2054534,All-MPNet-Base-v2,Pairwise
+Cliques,Groups (Social),0.6818588,All-MPNet-Base-v2,Pairwise
+Social Isolation,Ostracism,0.5569025,All-MPNet-Base-v2,Pairwise
+Isolation (Social),Ostracism,0.5766356,All-MPNet-Base-v2,Pairwise
+Social Skills,Interpersonal Competence,0.6844443,All-MPNet-Base-v2,Pairwise
+Socioeconomic Status,Material Wealth,0.39423674,All-MPNet-Base-v2,Pairwise
+Somatosensory Disorders,Hyperalgesia,0.28779006,All-MPNet-Base-v2,Pairwise
+Somatosensory Disorders,Hyperesthesia,0.38048527,All-MPNet-Base-v2,Pairwise
+Somatosensory Disorders,Hypesthesia,0.31354472,All-MPNet-Base-v2,Pairwise
+Somatosensory Disorders,Paresthesia,0.41687882,All-MPNet-Base-v2,Pairwise
+Somatostatin,Growth Hormone Inhibitor,0.5080241,All-MPNet-Base-v2,Pairwise
+Somatotropin,Growth Hormone,0.27540648,All-MPNet-Base-v2,Pairwise
+Specific Language Impairment,SLI,0.10238518,All-MPNet-Base-v2,Pairwise
+Speech Anxiety,Communication Apprehension,0.6341262,All-MPNet-Base-v2,Pairwise
+Communication Apprehension,Fear of Public Speaking,0.6776326,All-MPNet-Base-v2,Pairwise
+Spina Bifida,Meningomyelocele,0.336999,All-MPNet-Base-v2,Pairwise
+Spina Bifida,Myelomeningocele,0.35406795,All-MPNet-Base-v2,Pairwise
+Spinal Nerves,Brachial Plexus,0.4438828,All-MPNet-Base-v2,Pairwise
+Spinal Nerves,Lumbrosacral Plexus,0.443119,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Cauda Equina,0.46294427,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Femoral Nerve,0.46170256,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Median Nerve,0.5026161,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Musculocutaneous Nerve,0.50782484,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Nerves (Spinal),0.4525168,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Obturator Nerve,0.47164947,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Phrenic Nerve,0.51400876,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Sciatic Nerve,0.4780623,All-MPNet-Base-v2,Pairwise
+Brachial Plexus,Ulnar Nerve,0.4254887,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Cervical Plexus,0.50381047,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Femoral Nerve,0.47891414,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Lumbrosacral Plexus,0.45035043,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Median Nerve,0.47305214,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Musculocutaneous Nerve,0.38641068,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Obturator Nerve,0.45178837,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Phrenic Nerve,0.410675,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Radial Nerve,0.36610794,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Sciatic Nerve,0.39447117,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Thoracic Nerves,0.36890572,All-MPNet-Base-v2,Pairwise
+Cauda Equina,Ulnar Nerve,0.3661052,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Median Nerve,0.4383207,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Musculocutaneous Nerve,0.44257563,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Nerves (Spinal),0.4339677,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Obturator Nerve,0.43889153,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Phrenic Nerve,0.4478243,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Radial Nerve,0.40626508,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Sciatic Nerve,0.4090978,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Thoracic Nerves,0.45797443,All-MPNet-Base-v2,Pairwise
+Lumbrosacral Plexus,Ulnar Nerve,0.36366394,All-MPNet-Base-v2,Pairwise
+Spontaneous Abortion,Miscarriage,0.5948542,All-MPNet-Base-v2,Pairwise
+Abortion (Spontaneous),Miscarriage,0.5662384,All-MPNet-Base-v2,Pairwise
+Spouses,Married Couples,0.69753927,All-MPNet-Base-v2,Pairwise
+Spouses,Mates (Humans),0.6269801,All-MPNet-Base-v2,Pairwise
+Married Couples,Mates (Humans),0.5292263,All-MPNet-Base-v2,Pairwise
+Standard Scores,Deviation IQ,0.40934435,All-MPNet-Base-v2,Pairwise
+Deviation IQ,Stanines,0.037109308,All-MPNet-Base-v2,Pairwise
+Deviation IQ,Z Scores,0.3939246,All-MPNet-Base-v2,Pairwise
+Stanines,Z Scores,-0.024709336,All-MPNet-Base-v2,Pairwise
+State Dependent Learning,Drug Dissociation,0.14982672,All-MPNet-Base-v2,Pairwise
+Statins,Hydroxymethylglutaryl-CoA Reductase Inhibitors,0.41510206,All-MPNet-Base-v2,Pairwise
+Status Epilepticus,Prolonged Seizures,0.6625058,All-MPNet-Base-v2,Pairwise
+Status Epilepticus,Serial Seizures,0.6100929,All-MPNet-Base-v2,Pairwise
+Stereotaxic Atlas,Brain Mapping,0.28797105,All-MPNet-Base-v2,Pairwise
+Stereotaxic Atlas,Brain Maps,0.3232538,All-MPNet-Base-v2,Pairwise
+Stereotyped Behavior,Punding,0.21254769,All-MPNet-Base-v2,Pairwise
+Punding,Stereotypy,0.3282943,All-MPNet-Base-v2,Pairwise
+Strabismus,Crossed Eyes,0.44573712,All-MPNet-Base-v2,Pairwise
+Structured Clinical Interview,SCID,0.16129403,All-MPNet-Base-v2,Pairwise
+Stuttering,Childhood Onset Fluency Disorder,0.48343647,All-MPNet-Base-v2,Pairwise
+Childhood Onset Fluency Disorder,Developmental Stuttering,0.65166616,All-MPNet-Base-v2,Pairwise
+Childhood Onset Fluency Disorder,Stammering,0.50509596,All-MPNet-Base-v2,Pairwise
+Subculture (Anthropological),Hippies,0.35386348,All-MPNet-Base-v2,Pairwise
+Substance Use Treatment,Rehabilitation (Drug),0.70037776,All-MPNet-Base-v2,Pairwise
+Subthalamic Nucleus,STN,0.14500137,All-MPNet-Base-v2,Pairwise
+Supervisors,First Line Managers,0.5298122,All-MPNet-Base-v2,Pairwise
+Suprachiasmatic Nucleus,SCN,0.23500796,All-MPNet-Base-v2,Pairwise
+Suspicion,Distrust,0.6868292,All-MPNet-Base-v2,Pairwise
+Swallowing,Deglutition,0.21013376,All-MPNet-Base-v2,Pairwise
+Sweat,Perspiration,0.66712356,All-MPNet-Base-v2,Pairwise
+Syncope,Fainting,0.26868352,All-MPNet-Base-v2,Pairwise
+Tablet Computers,iPads,0.6575275,All-MPNet-Base-v2,Pairwise
+Tachycardia,Rapid Heart Rate,0.70790255,All-MPNet-Base-v2,Pairwise
+Tactual Perception,Touch,0.5074426,All-MPNet-Base-v2,Pairwise
+Tactual Discrimination,Touch,0.40680504,All-MPNet-Base-v2,Pairwise
+Taste Perception,Bitterness,0.3045006,All-MPNet-Base-v2,Pairwise
+Taste Perception,Saltiness,0.49342257,All-MPNet-Base-v2,Pairwise
+Taste Perception,Sourness,0.4007548,All-MPNet-Base-v2,Pairwise
+Taste Perception,Sweetness,0.4387634,All-MPNet-Base-v2,Pairwise
+Bitterness,Gustatory Perception,0.25109944,All-MPNet-Base-v2,Pairwise
+Bitterness,Taste Discrimination,0.35493124,All-MPNet-Base-v2,Pairwise
+Gustatory Perception,Saltiness,0.4415996,All-MPNet-Base-v2,Pairwise
+Gustatory Perception,Sourness,0.39176166,All-MPNet-Base-v2,Pairwise
+Gustatory Perception,Sweetness,0.37896115,All-MPNet-Base-v2,Pairwise
+Saltiness,Taste Discrimination,0.4211834,All-MPNet-Base-v2,Pairwise
+Sourness,Taste Discrimination,0.37226486,All-MPNet-Base-v2,Pairwise
+Sweetness,Taste Discrimination,0.42758518,All-MPNet-Base-v2,Pairwise
+Taxonomies,Classification Systems,0.5988634,All-MPNet-Base-v2,Pairwise
+Classification Systems,Typologies (General),0.3553084,All-MPNet-Base-v2,Pairwise
+Teachers,Instructors,0.73536944,All-MPNet-Base-v2,Pairwise
+Teachers,Tutors,0.6252381,All-MPNet-Base-v2,Pairwise
+Classroom Teachers,Instructors,0.66797996,All-MPNet-Base-v2,Pairwise
+Classroom Teachers,Tutors,0.60304254,All-MPNet-Base-v2,Pairwise
+Teaching,Instruction,0.46490702,All-MPNet-Base-v2,Pairwise
+Teaching,Pedagogy,0.66735655,All-MPNet-Base-v2,Pairwise
+Classroom Instruction,Pedagogy,0.68041027,All-MPNet-Base-v2,Pairwise
+Instruction,Pedagogy,0.4856998,All-MPNet-Base-v2,Pairwise
+Telecommuting,Remote Work,0.62787753,All-MPNet-Base-v2,Pairwise
+Telecommuting,Work at Home,0.5877265,All-MPNet-Base-v2,Pairwise
+Television Advertising,Commercials,0.7019405,All-MPNet-Base-v2,Pairwise
+Temperature Effects,Thermal Factors,0.5643314,All-MPNet-Base-v2,Pairwise
+Territoriality,Habitat Selection,0.42059577,All-MPNet-Base-v2,Pairwise
+Test Specificity,True Negative Rate,0.11498074,All-MPNet-Base-v2,Pairwise
+Robbery,Stealing,0.6846647,All-MPNet-Base-v2,Pairwise
+Eclectic Psychology,Professional Orientation,0.39236513,All-MPNet-Base-v2,Pairwise
+Thioridazine,Mellaril,0.40665627,All-MPNet-Base-v2,Pairwise
+Thorax,Chest,0.7059054,All-MPNet-Base-v2,Pairwise
+Thresholds,Differential Limen,0.16272151,All-MPNet-Base-v2,Pairwise
+Thresholds,Limen,0.0014185235,All-MPNet-Base-v2,Pairwise
+Timidity,Shyness,0.5881311,All-MPNet-Base-v2,Pairwise
+Top Level Managers,Executives,0.66558397,All-MPNet-Base-v2,Pairwise
+Torticollis,Wryneck,0.28316206,All-MPNet-Base-v2,Pairwise
+Barbiturate Poisoning,Intoxication,0.43647474,All-MPNet-Base-v2,Pairwise
+Intoxication,Poisoning,0.6308447,All-MPNet-Base-v2,Pairwise
+Intoxication,Substance Induced Disorders,0.62378204,All-MPNet-Base-v2,Pairwise
+Traditions,Customs,0.53611344,All-MPNet-Base-v2,Pairwise
+Transtheoretical Model,Maintenance Stage,0.14289314,All-MPNet-Base-v2,Pairwise
+Transvestism,Cross Dressing,0.43930537,All-MPNet-Base-v2,Pairwise
+Treatment Duration,Length of Stay,0.48696232,All-MPNet-Base-v2,Pairwise
+Triazolam,Halcion,0.30413622,All-MPNet-Base-v2,Pairwise
+Trichotillomania,Hair Pulling,0.36897993,All-MPNet-Base-v2,Pairwise
+Trigeminal Neuralgia,Tic Doloureux,0.08193227,All-MPNet-Base-v2,Pairwise
+Turtles,Tortoises,0.72514665,All-MPNet-Base-v2,Pairwise
+Twelve Step Programs,Gamblers Anonymous,0.2533353,All-MPNet-Base-v2,Pairwise
+Twelve Step Programs,Narcotics Anonymous,0.44902623,All-MPNet-Base-v2,Pairwise
+Urban Environments,Cities,0.692475,All-MPNet-Base-v2,Pairwise
+Urban Environments,Inner City,0.49384734,All-MPNet-Base-v2,Pairwise
+Urinary Incontinence,Enuresis,0.61525166,All-MPNet-Base-v2,Pairwise
+Bedwetting,Enuresis,0.3474645,All-MPNet-Base-v2,Pairwise
+Enuresis,Incontinence (Urinary),0.625147,All-MPNet-Base-v2,Pairwise
+Values,Mores,0.2343517,All-MPNet-Base-v2,Pairwise
+Velocity,Speed,0.6664922,All-MPNet-Base-v2,Pairwise
+Vertigo,Dizziness,0.6508807,All-MPNet-Base-v2,Pairwise
+Vibration,Resonance,0.524623,All-MPNet-Base-v2,Pairwise
+Video Displays,CRT,0.11506069,All-MPNet-Base-v2,Pairwise
+Video Displays,Cathode Ray Tubes,0.21192485,All-MPNet-Base-v2,Pairwise
+CRT,Cathode Ray Tubes,0.2424212,All-MPNet-Base-v2,Pairwise
+Vomiting,Regurgitation,0.49366388,All-MPNet-Base-v2,Pairwise
+Whiplash,Cervical Sprain Syndrome,0.32241398,All-MPNet-Base-v2,Pairwise
+Wilderness Experience,Outward Bound,0.39061284,All-MPNet-Base-v2,Pairwise
+Outward Bound,Wilderness Programs,0.32845816,All-MPNet-Base-v2,Pairwise
+Working Conditions,Factory Environments,0.48023453,All-MPNet-Base-v2,Pairwise
+Working Conditions,Office Environment,0.496538,All-MPNet-Base-v2,Pairwise
+World View,Philosophy of Life,0.5004277,All-MPNet-Base-v2,Pairwise
+Writers,Authors,0.73593277,All-MPNet-Base-v2,Pairwise
+Zidovudine,AZT,0.32330608,All-MPNet-Base-v2,Pairwise
+AZT,Azidothymidine,0.4415428,All-MPNet-Base-v2,Pairwise
+Nonsteroidal Anti Inflammatory Drugs,Ibuprofen,0.46621585,All-MPNet-Base-v2,Pairwise
+Nonsteroidal Anti Inflammatory Drugs,NSAID,0.5527945,All-MPNet-Base-v2,Pairwise
+Anti-Asthmatic Drugs,Bronchodilators,0.5741953,All-MPNet-Base-v2,Pairwise

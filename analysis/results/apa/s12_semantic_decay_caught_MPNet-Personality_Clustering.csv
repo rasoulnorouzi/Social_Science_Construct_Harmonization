@@ -1,3 +1,151 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ab0ead69ab8a555dba5f59b71eadbc2eb3f46082b6c6d72b0eabdcb5919f8a94
-size 7918
+term1,term2,model,technique
+Hurricanes,Tornadoes,MPNet-Personality,Clustering
+Pathological Grief,Persistent Complex Bereavement Disorder,MPNet-Personality,Clustering
+Cannabis Use,Marijuana Usage,MPNet-Personality,Clustering
+Low Vision,Partially Sighted,MPNet-Personality,Clustering
+Dental Disorders,Gingivitis,MPNet-Personality,Clustering
+Gingivitis,Periodontal Disease,MPNet-Personality,Clustering
+Gingivitis,Tooth Disease,MPNet-Personality,Clustering
+Decision Tree Algorithms,Random Forest,MPNet-Personality,Clustering
+Indigenous Peoples in Canada,First Nations,MPNet-Personality,Clustering
+Black People,African Americans,MPNet-Personality,Clustering
+African Americans,Blacks,MPNet-Personality,Clustering
+White People,Caucasians,MPNet-Personality,Clustering
+Caucasians,Whites,MPNet-Personality,Clustering
+Computed Tomography,CT Scan,MPNet-Personality,Clustering
+Adipocytes,Fat Cells,MPNet-Personality,Clustering
+Alopecia,Baldness,MPNet-Personality,Clustering
+Alopecia,Hair Loss,MPNet-Personality,Clustering
+Baldness,Hair Loss,MPNet-Personality,Clustering
+Anger,Rage,MPNet-Personality,Clustering
+Asphyxia,Suffocation,MPNet-Personality,Clustering
+Apathy,Indifference,MPNet-Personality,Clustering
+Apoptosis,Programmed Cell Death,MPNet-Personality,Clustering
+Attorneys,Lawyers,MPNet-Personality,Clustering
+Aviation Personnel,Aircraft Crew,MPNet-Personality,Clustering
+Aviation Personnel,Flight Attendants,MPNet-Personality,Clustering
+Aircraft Crew,Flight Attendants,MPNet-Personality,Clustering
+Flight Attendants,Navigators (Aircraft),MPNet-Personality,Clustering
+Coffee,Tea,MPNet-Personality,Clustering
+Piercings,Tattoos,MPNet-Personality,Clustering
+Companies,Corporations,MPNet-Personality,Clustering
+Caesarean Birth,C-Section,MPNet-Personality,Clustering
+Capital Punishment,Death Penalty,MPNet-Personality,Clustering
+Death Penalty,Punishment (Capital),MPNet-Personality,Clustering
+Cattle,Cows,MPNet-Personality,Clustering
+Chance (Fortune),Luck,MPNet-Personality,Clustering
+Charitable Behavior,Generosity,MPNet-Personality,Clustering
+Donations,Philanthropy,MPNet-Personality,Clustering
+Chronic Obstructive Pulmonary Disease,COPD,MPNet-Personality,Clustering
+Commerce,Exchange (Business),MPNet-Personality,Clustering
+Commerce,Trade (Business),MPNet-Personality,Clustering
+Congenital Disorders,Birth Defects,MPNet-Personality,Clustering
+Birth Defects,Congenital Abnormalities,MPNet-Personality,Clustering
+Birth Defects,Congenitally Handicapped,MPNet-Personality,Clustering
+Courage,Bravery,MPNet-Personality,Clustering
+CPR,Cardiopulmonary Resuscitation,MPNet-Personality,Clustering
+Felonies,Misdemeanors,MPNet-Personality,Clustering
+Criminal History,Prison Record,MPNet-Personality,Clustering
+Customer Relationship Management,CRM,MPNet-Personality,Clustering
+Dance,Ballet,MPNet-Personality,Clustering
+Death and Dying,Mortality,MPNet-Personality,Clustering
+Dying,Mortality,MPNet-Personality,Clustering
+Deception,Lying,MPNet-Personality,Clustering
+Distress,Anguish,MPNet-Personality,Clustering
+Dormitories,Residence Halls,MPNet-Personality,Clustering
+Drosophila,Fruit Fly,MPNet-Personality,Clustering
+Electronic Nicotine Delivery System,e-Cig,MPNet-Personality,Clustering
+Electronic Nicotine Delivery System,e-Cigarette,MPNet-Personality,Clustering
+Errors,Mistakes,MPNet-Personality,Clustering
+Etymology,Word Origins,MPNet-Personality,Clustering
+Fatigue,Exhaustion,MPNet-Personality,Clustering
+Fatigue,Tiredness,MPNet-Personality,Clustering
+Exhaustion,Tiredness,MPNet-Personality,Clustering
+Films,Cinema,MPNet-Personality,Clustering
+Films,Motion Pictures,MPNet-Personality,Clustering
+Films,Movies,MPNet-Personality,Clustering
+Cinema,Motion Pictures,MPNet-Personality,Clustering
+Cinema,Movies,MPNet-Personality,Clustering
+Motion Pictures,Movies,MPNet-Personality,Clustering
+Firearms,Guns,MPNet-Personality,Clustering
+Folklore,Fairy Tales,MPNet-Personality,Clustering
+Food Preparation,Cooking,MPNet-Personality,Clustering
+Cooking,Meal Preparation,MPNet-Personality,Clustering
+Functional Magnetic Resonance Imaging,fMRI,MPNet-Personality,Clustering
+Funding,Grants,MPNet-Personality,Clustering
+Gender Reassignment,Sex Change,MPNet-Personality,Clustering
+Gossip,Rumors,MPNet-Personality,Clustering
+Government Personnel,Civil Servants,MPNet-Personality,Clustering
+Gratitude,Thankfulness,MPNet-Personality,Clustering
+Gray Substance,Grey Matter,MPNet-Personality,Clustering
+Gun Violence,Mass Shootings,MPNet-Personality,Clustering
+Happiness,Joy,MPNet-Personality,Clustering
+Health,Wellness,MPNet-Personality,Clustering
+Homicide,Murder,MPNet-Personality,Clustering
+Human Males,Men,MPNet-Personality,Clustering
+Males (Human),Men,MPNet-Personality,Clustering
+Human Papillomavirus,HPV,MPNet-Personality,Clustering
+Hypertension,High Blood Pressure,MPNet-Personality,Clustering
+Illumination,Light,MPNet-Personality,Clustering
+Inuit,Eskimos,MPNet-Personality,Clustering
+Jealousy,Envy,MPNet-Personality,Clustering
+Kidnapping,Child Abduction,MPNet-Personality,Clustering
+Latinos/Latinas,Hispanics,MPNet-Personality,Clustering
+Latinos/Latinas,Spanish Americans,MPNet-Personality,Clustering
+Hispanics,Latinx,MPNet-Personality,Clustering
+Latinx,Spanish Americans,MPNet-Personality,Clustering
+Life Expectancy,Longevity,MPNet-Personality,Clustering
+Litigation,Lawsuits,MPNet-Personality,Clustering
+Martial Arts,Karate,MPNet-Personality,Clustering
+MMF,MMN,MPNet-Personality,Clustering
+Mollusca,Gastropods,MPNet-Personality,Clustering
+Music,Songs,MPNet-Personality,Clustering
+Muslims,Moslems,MPNet-Personality,Clustering
+Navigation Technology,GPS,MPNet-Personality,Clustering
+Neonatal Intensive Care,NICU,MPNet-Personality,Clustering
+Neoplasms,Carcinomas,MPNet-Personality,Clustering
+Cancers,Tumors,MPNet-Personality,Clustering
+Carcinomas,Malignant Neoplasms,MPNet-Personality,Clustering
+Numbers (Numerals),Digits (Mathematics),MPNet-Personality,Clustering
+Orgasm,Climax (Sexual),MPNet-Personality,Clustering
+Ownership,Possession,MPNet-Personality,Clustering
+Ownership,Property,MPNet-Personality,Clustering
+Possession,Property,MPNet-Personality,Clustering
+P300,P3,MPNet-Personality,Clustering
+Adverse Healthcare Events,Medical Errors,MPNet-Personality,Clustering
+Employees,Workers,MPNet-Personality,Clustering
+Physical Contact,Touching,MPNet-Personality,Clustering
+Physicians,Doctors,MPNet-Personality,Clustering
+Polyphenol,Flavonoids,MPNet-Personality,Clustering
+Flavonoids,Polyphenols,MPNet-Personality,Clustering
+Prisons,Jails,MPNet-Personality,Clustering
+Prostheses,Artificial Limbs,MPNet-Personality,Clustering
+Baptists,Episcopalians,MPNet-Personality,Clustering
+Baptists,Presbyterians,MPNet-Personality,Clustering
+Episcopalians,Methodists,MPNet-Personality,Clustering
+Methodists,Presbyterians,MPNet-Personality,Clustering
+Regret,Remorse,MPNet-Personality,Clustering
+Retaliation,Revenge,MPNet-Personality,Clustering
+Gypsies,Roma,MPNet-Personality,Clustering
+Gypsies,Romanis,MPNet-Personality,Clustering
+Sadness,Melancholy,MPNet-Personality,Clustering
+Salaries,Wages,MPNet-Personality,Clustering
+Salary,Wages,MPNet-Personality,Clustering
+Sentiment Analysis,Opinion Mining,MPNet-Personality,Clustering
+Sildenafil,Viagra,MPNet-Personality,Clustering
+Sincerity,Genuineness,MPNet-Personality,Clustering
+Suspicion,Distrust,MPNet-Personality,Clustering
+Sweat,Perspiration,MPNet-Personality,Clustering
+Tablet Computers,iPads,MPNet-Personality,Clustering
+Television Advertising,Commercials,MPNet-Personality,Clustering
+Theatre,Stage Plays,MPNet-Personality,Clustering
+Theft,Robbery,MPNet-Personality,Clustering
+Theft,Stealing,MPNet-Personality,Clustering
+Robbery,Stealing,MPNet-Personality,Clustering
+Toxins,Poisons,MPNet-Personality,Clustering
+Turtles,Tortoises,MPNet-Personality,Clustering
+Urban Environments,Cities,MPNet-Personality,Clustering
+Vertigo,Dizziness,MPNet-Personality,Clustering
+Working Conditions,Office Environment,MPNet-Personality,Clustering
+Writers,Authors,MPNet-Personality,Clustering
+Ibuprofen,NSAID,MPNet-Personality,Clustering

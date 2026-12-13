@@ -1,3 +1,2 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4494ba8a05b087fd0f5b71bd38ea4cab9f6bcbedd990dcb5e9ea8b49e6f5586d
-size 115
+all_three,clust_pair_only,clust_seed_only,pair_seed_only,clust_only,pair_only,seed_only
+2943,56,209,307,204,37,196

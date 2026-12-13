@@ -1,3 +1,1448 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:fe0d1eb4f8731066c07970075553bba8025baa02f40a82b416757a1a9c5fd43d
-size 104240
+term1,term2,similarity,model,technique
+Middle Eastern and North African Cultural Groups,MENA,0.0,Character 3-gram (baseline),Pairwise
+Middle Eastern and North African Cultural Groups,Palestinians,0.0,Character 3-gram (baseline),Pairwise
+MENA,North African Cultural Groups,0.0,Character 3-gram (baseline),Pairwise
+MENA,Palestinians,0.0,Character 3-gram (baseline),Pairwise
+North African Cultural Groups,Palestinians,0.0,Character 3-gram (baseline),Pairwise
+Illness Anxiety Disorder,Hypochondriasis,0.0,Character 3-gram (baseline),Pairwise
+Extreme Weather,Hurricanes,0.0,Character 3-gram (baseline),Pairwise
+Extreme Weather,Tornadoes,0.0,Character 3-gram (baseline),Pairwise
+Hurricanes,Tornadoes,0.0,Character 3-gram (baseline),Pairwise
+Human Displacement,Eviction,0.0,Character 3-gram (baseline),Pairwise
+Human Displacement,Forced Migration,0.0,Character 3-gram (baseline),Pairwise
+Disaster Displacement,Eviction,0.0,Character 3-gram (baseline),Pairwise
+Disaster Displacement,Forced Migration,0.0,Character 3-gram (baseline),Pairwise
+Displaced People,Eviction,0.0,Character 3-gram (baseline),Pairwise
+Displacement (Human),Eviction,0.0,Character 3-gram (baseline),Pairwise
+Displacement (Human),Forced Migration,0.0,Character 3-gram (baseline),Pairwise
+Pathological Grief,Persistent Complex Bereavement Disorder,0.0,Character 3-gram (baseline),Pairwise
+C-Reactive Protein,CRP,0.0,Character 3-gram (baseline),Pairwise
+C-Reactive Protein,hs-CRP,0.0,Character 3-gram (baseline),Pairwise
+Alcohol Withdrawal Syndrome,Delirium Tremens,0.0,Character 3-gram (baseline),Pairwise
+Alcoholic Hallucinosis,Delirium Tremens,0.0,Character 3-gram (baseline),Pairwise
+Incarcerated,Prisoners,0.0,Character 3-gram (baseline),Pairwise
+Cannabis Use,Marijuana Usage,0.0,Character 3-gram (baseline),Pairwise
+Hepatotoxicity,Drug Induced Liver Injury,0.0,Character 3-gram (baseline),Pairwise
+Drug Induced Liver Injury,Toxic Hepatitis,0.0,Character 3-gram (baseline),Pairwise
+Dihydroxyphenylalanine,DOPA,0.0,Character 3-gram (baseline),Pairwise
+Low Vision,Partially Sighted,0.0,Character 3-gram (baseline),Pairwise
+Prion Diseases,Transmissible Spongiform Encephalopathies,0.0,Character 3-gram (baseline),Pairwise
+Olfactory Disorders,Hyposmia,0.0,Character 3-gram (baseline),Pairwise
+Hyposmia,Olfactory Dysfunction,0.0,Character 3-gram (baseline),Pairwise
+Hyposmia,Olfactory Impairment,0.0,Character 3-gram (baseline),Pairwise
+Americans with Disabilities Act,ADA,0.0,Character 3-gram (baseline),Pairwise
+Dental Disorders,Gingivitis,0.0,Character 3-gram (baseline),Pairwise
+Gingivitis,Periodontal Disease,0.0,Character 3-gram (baseline),Pairwise
+Gingivitis,Tooth Disease,0.0,Character 3-gram (baseline),Pairwise
+Decision Tree Algorithms,Random Forest,0.0,Character 3-gram (baseline),Pairwise
+Nature-Based Interventions,Ecotherapy,0.0,Character 3-gram (baseline),Pairwise
+Indigenous Peoples in Canada,First Nations,0.0,Character 3-gram (baseline),Pairwise
+Indigenous Peoples in Canada,Métis,0.0,Character 3-gram (baseline),Pairwise
+First Nations,Métis,0.0,Character 3-gram (baseline),Pairwise
+Childhood Neoplasms,Pediatric Cancer,0.0,Character 3-gram (baseline),Pairwise
+Childhood Malignant Neoplasms,Pediatric Cancer,0.0,Character 3-gram (baseline),Pairwise
+"Equity, Diversity, and Inclusion",DEI,0.0,Character 3-gram (baseline),Pairwise
+"Equity, Diversity, and Inclusion",EDI,0.0,Character 3-gram (baseline),Pairwise
+DEI,EDI,0.0,Character 3-gram (baseline),Pairwise
+Weight-Based Discrimination,Sizeism,0.0,Character 3-gram (baseline),Pairwise
+Sizeism,Weight Bias,0.0,Character 3-gram (baseline),Pairwise
+Digestive System Neoplasms,Gastric Cancer,0.0,Character 3-gram (baseline),Pairwise
+Digestive System Neoplasms,Pancreatic Cancer,0.0,Character 3-gram (baseline),Pairwise
+Administrators,Office Personnel,0.0,Character 3-gram (baseline),Pairwise
+Emergency Medical Technicians,EMT,0.0,Character 3-gram (baseline),Pairwise
+Direct Care Workers,Certified Nursing Assistants,0.0,Character 3-gram (baseline),Pairwise
+Certified Nursing Assistants,Residential Care Aides,0.0,Character 3-gram (baseline),Pairwise
+Massive Open Online Courses,MOOC,0.0,Character 3-gram (baseline),Pairwise
+Black People,African Americans,0.0,Character 3-gram (baseline),Pairwise
+African Americans,Blacks,0.0,Character 3-gram (baseline),Pairwise
+White People,Caucasians,0.0,Character 3-gram (baseline),Pairwise
+Caucasians,Whites,0.0,Character 3-gram (baseline),Pairwise
+Measures,Tests,0.0,Character 3-gram (baseline),Pairwise
+Computed Tomography,CAT Scan,0.0,Character 3-gram (baseline),Pairwise
+Computed Tomography,CT Scan,0.0,Character 3-gram (baseline),Pairwise
+Fear of Failure,Atychiphobia,0.0,Character 3-gram (baseline),Pairwise
+Brain Fitness,Cognitive Health,0.0,Character 3-gram (baseline),Pairwise
+Macular Degeneration,Geographic Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Age-Related Macular Degeneration,Geographic Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Dry Macular Degeneration,Geographic Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Geographic Atrophy,Wet Macular Degeneration,0.0,Character 3-gram (baseline),Pairwise
+Online Fraud,Phishing,0.0,Character 3-gram (baseline),Pairwise
+Tobacco Use Disorder Medications,Nicotine Replacement Therapy,0.0,Character 3-gram (baseline),Pairwise
+Tobacco Use Disorder Medications,Varenicline,0.0,Character 3-gram (baseline),Pairwise
+Nicotine Replacement Therapy,Smoking Cessation Medications,0.0,Character 3-gram (baseline),Pairwise
+Smoking Cessation Medications,Varenicline,0.0,Character 3-gram (baseline),Pairwise
+Late Adulthood,Old Age,0.0,Character 3-gram (baseline),Pairwise
+Middle East Respiratory Syndrome,MERS,0.0,Character 3-gram (baseline),Pairwise
+Affordable Care Act,ACA,0.0,Character 3-gram (baseline),Pairwise
+Severe Acute Respiratory Syndrome,SARS,0.0,Character 3-gram (baseline),Pairwise
+Employee Health,Workplace Well Being,0.0,Character 3-gram (baseline),Pairwise
+Generational Cohorts,Baby Boomers,0.0,Character 3-gram (baseline),Pairwise
+Baby Boomers,Generation X,0.0,Character 3-gram (baseline),Pairwise
+Baby Boomers,Generation Y,0.0,Character 3-gram (baseline),Pairwise
+Abandonment,Desertion,0.0,Character 3-gram (baseline),Pairwise
+Ability,Aptitude,0.0,Character 3-gram (baseline),Pairwise
+Ability,Skills,0.0,Character 3-gram (baseline),Pairwise
+Ability,Talent,0.0,Character 3-gram (baseline),Pairwise
+Aptitude,Skills,0.0,Character 3-gram (baseline),Pairwise
+Aptitude,Talent,0.0,Character 3-gram (baseline),Pairwise
+Skills,Talent,0.0,Character 3-gram (baseline),Pairwise
+Abortion (Attitudes Toward),Pro Choice,0.0,Character 3-gram (baseline),Pairwise
+Abortion (Attitudes Toward),Pro Life,0.0,Character 3-gram (baseline),Pairwise
+Gradepoint Average,Scholastic Achievement,0.0,Character 3-gram (baseline),Pairwise
+Gradepoint Average,School Achievement,0.0,Character 3-gram (baseline),Pairwise
+Academia,Educational Environment,0.0,Character 3-gram (baseline),Pairwise
+Academic Specialization,College Major,0.0,Character 3-gram (baseline),Pairwise
+College Major,Specialization (Academic),0.0,Character 3-gram (baseline),Pairwise
+Acceptance and Commitment Therapy,ACT,0.0,Character 3-gram (baseline),Pairwise
+Acetaldehyde,Ethanal,0.0,Character 3-gram (baseline),Pairwise
+Acetic Aldehyde,Ethanal,0.0,Character 3-gram (baseline),Pairwise
+Achievement,Success,0.0,Character 3-gram (baseline),Pairwise
+Accomplishment,Success,0.0,Character 3-gram (baseline),Pairwise
+Attainment (Achievement),Success,0.0,Character 3-gram (baseline),Pairwise
+Acoustics,Sound Waves,0.0,Character 3-gram (baseline),Pairwise
+Adipocytes,Fat Cells,0.0,Character 3-gram (baseline),Pairwise
+Fat Cells,Lipocytes,0.0,Character 3-gram (baseline),Pairwise
+Adjudication,Sentencing,0.0,Character 3-gram (baseline),Pairwise
+Sentencing,Verdict Determination,0.0,Character 3-gram (baseline),Pairwise
+Adrenergic Antagonists,Beta Blockers,0.0,Character 3-gram (baseline),Pairwise
+Adult Education,High School Equivalency,0.0,Character 3-gram (baseline),Pairwise
+Adult Offspring,Grown Children,0.0,Character 3-gram (baseline),Pairwise
+Advance Directives,DNR,0.0,Character 3-gram (baseline),Pairwise
+Advance Directives,Do Not Resuscitate,0.0,Character 3-gram (baseline),Pairwise
+Advance Directives,Living Wills,0.0,Character 3-gram (baseline),Pairwise
+DNR,Do Not Resuscitate,0.0,Character 3-gram (baseline),Pairwise
+DNR,Living Wills,0.0,Character 3-gram (baseline),Pairwise
+Do Not Resuscitate,Living Wills,0.0,Character 3-gram (baseline),Pairwise
+Advance Organizers,Structured Overview,0.0,Character 3-gram (baseline),Pairwise
+Affection,Liking,0.0,Character 3-gram (baseline),Pairwise
+Affective Computing,Emotion AI,0.0,Character 3-gram (baseline),Pairwise
+Afterimage,Successive Contrast,0.0,Character 3-gram (baseline),Pairwise
+Aggressive Behavior,Fighting,0.0,Character 3-gram (baseline),Pairwise
+Agonistic Behavior,Fighting,0.0,Character 3-gram (baseline),Pairwise
+Aggressive Driving Behavior,Road Rage,0.0,Character 3-gram (baseline),Pairwise
+Agriculture,Farming,0.0,Character 3-gram (baseline),Pairwise
+Agricultural Science,Farming,0.0,Character 3-gram (baseline),Pairwise
+Farming,Industrial Agriculture,0.0,Character 3-gram (baseline),Pairwise
+Farming,Organic Agriculture,0.0,Character 3-gram (baseline),Pairwise
+Farming,Sustainable Agriculture,0.0,Character 3-gram (baseline),Pairwise
+AIDS,Acquired Immune Deficiency Syndrome,0.0,Character 3-gram (baseline),Pairwise
+AIDS Dementia Complex,HIV-Associated Neurocognitive Disorder,0.0,Character 3-gram (baseline),Pairwise
+Aircraft Pilots,Aviators,0.0,Character 3-gram (baseline),Pairwise
+Aviators,Pilots (Aircraft),0.0,Character 3-gram (baseline),Pairwise
+Alcohol Abuse,Problem Drinking,0.0,Character 3-gram (baseline),Pairwise
+Alcohol Intoxication,Drunkenness,0.0,Character 3-gram (baseline),Pairwise
+Drunkenness,Intoxication (Alcohol),0.0,Character 3-gram (baseline),Pairwise
+Alcohol Treatment,Alanon,0.0,Character 3-gram (baseline),Pairwise
+Alcohol Treatment,Alateen,0.0,Character 3-gram (baseline),Pairwise
+Alanon,Alcohol Rehabilitation,0.0,Character 3-gram (baseline),Pairwise
+Alateen,Alcohol Rehabilitation,0.0,Character 3-gram (baseline),Pairwise
+Alexia,Word Blindness,0.0,Character 3-gram (baseline),Pairwise
+Acquired Dyslexia,Word Blindness,0.0,Character 3-gram (baseline),Pairwise
+Alkaloids,Homatropine,0.0,Character 3-gram (baseline),Pairwise
+Alkaloids,Quinidine,0.0,Character 3-gram (baseline),Pairwise
+Alkaloids,Rauwolfia,0.0,Character 3-gram (baseline),Pairwise
+Homatropine,Rauwolfia,0.0,Character 3-gram (baseline),Pairwise
+Quinidine,Rauwolfia,0.0,Character 3-gram (baseline),Pairwise
+Alopecia,Baldness,0.0,Character 3-gram (baseline),Pairwise
+Alopecia,Hair Loss,0.0,Character 3-gram (baseline),Pairwise
+Baldness,Hair Loss,0.0,Character 3-gram (baseline),Pairwise
+American Psychological Association,APA,0.0,Character 3-gram (baseline),Pairwise
+Amitriptyline,Elavil,0.0,Character 3-gram (baseline),Pairwise
+AMPA,Alpha-Amino-3-Hydroxy-5-Methyl-4-Isoxazolepropionic Acid,0.0,Character 3-gram (baseline),Pairwise
+Amyloid Precursor Protein,ABPP,0.0,Character 3-gram (baseline),Pairwise
+Amyloid Precursor Protein,APP,0.0,Character 3-gram (baseline),Pairwise
+ABPP,APP,0.0,Character 3-gram (baseline),Pairwise
+ABPP,Amyloid-beta Precusor Protein,0.0,Character 3-gram (baseline),Pairwise
+ABPP,Beta-amyloid Precursor Protein,0.0,Character 3-gram (baseline),Pairwise
+APP,Amyloid-beta Precusor Protein,0.0,Character 3-gram (baseline),Pairwise
+APP,Beta-amyloid Precursor Protein,0.0,Character 3-gram (baseline),Pairwise
+Amyotrophic Lateral Sclerosis,Lou Gehrig's Disease,0.0,Character 3-gram (baseline),Pairwise
+ALS,Lou Gehrig's Disease,0.0,Character 3-gram (baseline),Pairwise
+Analgesic Drugs,Anodynes,0.0,Character 3-gram (baseline),Pairwise
+Anodynes,Pain Relieving Drugs,0.0,Character 3-gram (baseline),Pairwise
+Analysis of Variance,ANOVA (Statistics),0.0,Character 3-gram (baseline),Pairwise
+Anaphylactic Shock,Protein Sensitization,0.0,Character 3-gram (baseline),Pairwise
+Anaphylactic Shock,Sensitization (Protein),0.0,Character 3-gram (baseline),Pairwise
+Anaphylaxis,Protein Sensitization,0.0,Character 3-gram (baseline),Pairwise
+Anaphylaxis,Sensitization (Protein),0.0,Character 3-gram (baseline),Pairwise
+Ancestors,Great Grandparents,0.0,Character 3-gram (baseline),Pairwise
+Anger,Rage,0.0,Character 3-gram (baseline),Pairwise
+Animal Captivity,Zoo Environment,0.0,Character 3-gram (baseline),Pairwise
+Captivity (Animal),Zoo Environment,0.0,Character 3-gram (baseline),Pairwise
+Animal Dominance,Pecking Order,0.0,Character 3-gram (baseline),Pairwise
+Dominance (Animal),Pecking Order,0.0,Character 3-gram (baseline),Pairwise
+Animal Limb,Paw,0.0,Character 3-gram (baseline),Pairwise
+Animal Limb,Wing,0.0,Character 3-gram (baseline),Pairwise
+Paw,Wing,0.0,Character 3-gram (baseline),Pairwise
+Anoxia,Suffocation,0.0,Character 3-gram (baseline),Pairwise
+Asphyxia,Suffocation,0.0,Character 3-gram (baseline),Pairwise
+Hypoxia,Suffocation,0.0,Character 3-gram (baseline),Pairwise
+Anticonvulsive Drugs,Paraldehyde,0.0,Character 3-gram (baseline),Pairwise
+Antiepileptic Drugs,Paraldehyde,0.0,Character 3-gram (baseline),Pairwise
+Antidepressant Drugs,Deanol,0.0,Character 3-gram (baseline),Pairwise
+Antihypertensive Drugs,Hydralazine,0.0,Character 3-gram (baseline),Pairwise
+Deviant Behavior,Sociopathology,0.0,Character 3-gram (baseline),Pairwise
+Antisocial Personality Disorder,Psychopath,0.0,Character 3-gram (baseline),Pairwise
+Anxiety,Angst,0.0,Character 3-gram (baseline),Pairwise
+Anxiety,Apprehension,0.0,Character 3-gram (baseline),Pairwise
+Anxiety,Worry,0.0,Character 3-gram (baseline),Pairwise
+Angst,Anxiousness,0.0,Character 3-gram (baseline),Pairwise
+Angst,Apprehension,0.0,Character 3-gram (baseline),Pairwise
+Angst,Worry,0.0,Character 3-gram (baseline),Pairwise
+Anxiousness,Apprehension,0.0,Character 3-gram (baseline),Pairwise
+Anxiousness,Worry,0.0,Character 3-gram (baseline),Pairwise
+Apprehension,Worry,0.0,Character 3-gram (baseline),Pairwise
+Apathy,Indifference,0.0,Character 3-gram (baseline),Pairwise
+Aphasia,Agrammatism,0.0,Character 3-gram (baseline),Pairwise
+Aphasia,Word Deafness,0.0,Character 3-gram (baseline),Pairwise
+Agrammatism,Word Deafness,0.0,Character 3-gram (baseline),Pairwise
+Apoptosis,Programmed Cell Death,0.0,Character 3-gram (baseline),Pairwise
+Apparatus,Devices (Experimental),0.0,Character 3-gram (baseline),Pairwise
+Apparatus,Equipment,0.0,Character 3-gram (baseline),Pairwise
+Apparatus,Volt Meters,0.0,Character 3-gram (baseline),Pairwise
+Devices (Experimental),Transistors (Apparatus),0.0,Character 3-gram (baseline),Pairwise
+Devices (Experimental),Volt Meters,0.0,Character 3-gram (baseline),Pairwise
+Equipment,Transistors (Apparatus),0.0,Character 3-gram (baseline),Pairwise
+Equipment,Volt Meters,0.0,Character 3-gram (baseline),Pairwise
+Experimental Apparatus,Volt Meters,0.0,Character 3-gram (baseline),Pairwise
+Transistors (Apparatus),Volt Meters,0.0,Character 3-gram (baseline),Pairwise
+Apraxia,Akinesia,0.0,Character 3-gram (baseline),Pairwise
+Arachnida,Spiders,0.0,Character 3-gram (baseline),Pairwise
+Armed Services Vocational Aptitude Battery,ASVAB,0.0,Character 3-gram (baseline),Pairwise
+Arteries (Anatomy),Coronary Vessels,0.0,Character 3-gram (baseline),Pairwise
+Arteries (Anatomy),Retinal Vessels,0.0,Character 3-gram (baseline),Pairwise
+Artificial Respiration,Mechanical Ventilators,0.0,Character 3-gram (baseline),Pairwise
+Ascorbic Acid,Vitamin C,0.0,Character 3-gram (baseline),Pairwise
+Aspirin,Acetylsalicylic Acid,0.0,Character 3-gram (baseline),Pairwise
+Ataxia,Dysmetria,0.0,Character 3-gram (baseline),Pairwise
+Atmospheric Conditions,Wind Speed,0.0,Character 3-gram (baseline),Pairwise
+Barometric Pressure,Weather,0.0,Character 3-gram (baseline),Pairwise
+Barometric Pressure,Wind Speed,0.0,Character 3-gram (baseline),Pairwise
+Weather,Wind Speed,0.0,Character 3-gram (baseline),Pairwise
+Attention Deficit Disorder with Hyperactivity,ADHD,0.0,Character 3-gram (baseline),Pairwise
+ADHD,Minimal Brain Disorders,0.0,Character 3-gram (baseline),Pairwise
+Allport Vernon Lindzey Study Values,Wilson Patterson Conservatism Scale,0.0,Character 3-gram (baseline),Pairwise
+Attitude Measurement,Opinion Questionnaires,0.0,Character 3-gram (baseline),Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Questionnaires,0.0,Character 3-gram (baseline),Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Surveys,0.0,Character 3-gram (baseline),Pairwise
+Opinion Questionnaires,Wilson Patterson Conservatism Scale,0.0,Character 3-gram (baseline),Pairwise
+Attitudes,Beliefs (Nonreligious),0.0,Character 3-gram (baseline),Pairwise
+Attitudes,Opinions,0.0,Character 3-gram (baseline),Pairwise
+Beliefs (Nonreligious),Opinions,0.0,Character 3-gram (baseline),Pairwise
+Attorneys,Lawyers,0.0,Character 3-gram (baseline),Pairwise
+Auditory Perception,Listening,0.0,Character 3-gram (baseline),Pairwise
+Audition,Listening,0.0,Character 3-gram (baseline),Pairwise
+Auditory Stimulation,Noise (Sound),0.0,Character 3-gram (baseline),Pairwise
+Auditory Stimulation,Sound,0.0,Character 3-gram (baseline),Pairwise
+Acoustic Stimuli,Noise (Sound),0.0,Character 3-gram (baseline),Pairwise
+Acoustic Stimuli,Sound,0.0,Character 3-gram (baseline),Pairwise
+Authoritarianism,Domination,0.0,Character 3-gram (baseline),Pairwise
+Aspergers Syndrome,Autism,0.0,Character 3-gram (baseline),Pairwise
+Aspergers Syndrome,Autistic Children,0.0,Character 3-gram (baseline),Pairwise
+Aspergers Syndrome,Autistic Psychopathy,0.0,Character 3-gram (baseline),Pairwise
+Aspergers Syndrome,Early Infantile Autism,0.0,Character 3-gram (baseline),Pairwise
+Autism,Pervasive Developmental Disorders,0.0,Character 3-gram (baseline),Pairwise
+Autistic Children,Pervasive Developmental Disorders,0.0,Character 3-gram (baseline),Pairwise
+Autistic Psychopathy,Pervasive Developmental Disorders,0.0,Character 3-gram (baseline),Pairwise
+Early Infantile Autism,Pervasive Developmental Disorders,0.0,Character 3-gram (baseline),Pairwise
+Autonomic Ganglia,Hypogastric Plexus,0.0,Character 3-gram (baseline),Pairwise
+Autonomic Ganglia,Myenteric Plexus,0.0,Character 3-gram (baseline),Pairwise
+Autonomic Ganglia,Submucous Plexus,0.0,Character 3-gram (baseline),Pairwise
+Celiac Plexus,Postganglionic Autonomic Fibers,0.0,Character 3-gram (baseline),Pairwise
+Celiac Plexus,Preganglionic Autonomic Fibers,0.0,Character 3-gram (baseline),Pairwise
+Celiac Plexus,Stellate Ganglion,0.0,Character 3-gram (baseline),Pairwise
+Hypogastric Plexus,Postganglionic Autonomic Fibers,0.0,Character 3-gram (baseline),Pairwise
+Hypogastric Plexus,Preganglionic Autonomic Fibers,0.0,Character 3-gram (baseline),Pairwise
+Hypogastric Plexus,Stellate Ganglion,0.0,Character 3-gram (baseline),Pairwise
+Myenteric Plexus,Postganglionic Autonomic Fibers,0.0,Character 3-gram (baseline),Pairwise
+Myenteric Plexus,Preganglionic Autonomic Fibers,0.0,Character 3-gram (baseline),Pairwise
+Myenteric Plexus,Stellate Ganglion,0.0,Character 3-gram (baseline),Pairwise
+Postganglionic Autonomic Fibers,Submucous Plexus,0.0,Character 3-gram (baseline),Pairwise
+Preganglionic Autonomic Fibers,Submucous Plexus,0.0,Character 3-gram (baseline),Pairwise
+Stellate Ganglion,Submucous Plexus,0.0,Character 3-gram (baseline),Pairwise
+Aversion,Antipathy,0.0,Character 3-gram (baseline),Pairwise
+Aversion,Dislike,0.0,Character 3-gram (baseline),Pairwise
+Antipathy,Dislike,0.0,Character 3-gram (baseline),Pairwise
+Aviation Personnel,Aircraft Crew,0.0,Character 3-gram (baseline),Pairwise
+Aviation Personnel,Flight Attendants,0.0,Character 3-gram (baseline),Pairwise
+Aircraft Crew,Flight Attendants,0.0,Character 3-gram (baseline),Pairwise
+Flight Attendants,Navigators (Aircraft),0.0,Character 3-gram (baseline),Pairwise
+Avoidance,Escape,0.0,Character 3-gram (baseline),Pairwise
+Awards (Merit),Honors,0.0,Character 3-gram (baseline),Pairwise
+Awareness,Sentience,0.0,Character 3-gram (baseline),Pairwise
+Basal Ganglia,Corpus Striatum,0.0,Character 3-gram (baseline),Pairwise
+Basal Ganglia,Ventral Striatum,0.0,Character 3-gram (baseline),Pairwise
+Bats,Chiroptera,0.0,Character 3-gram (baseline),Pairwise
+Behavior Problems,Misconduct,0.0,Character 3-gram (baseline),Pairwise
+Disruptive Behavior,Misconduct,0.0,Character 3-gram (baseline),Pairwise
+Behavioral Neuroscience,Biological Psychology,0.0,Character 3-gram (baseline),Pairwise
+Behavioral Neuroscience,Biopsychology,0.0,Character 3-gram (baseline),Pairwise
+Bereavement,Mourning,0.0,Character 3-gram (baseline),Pairwise
+Beverages (Nonalcoholic),Coffee,0.0,Character 3-gram (baseline),Pairwise
+Beverages (Nonalcoholic),Tea,0.0,Character 3-gram (baseline),Pairwise
+Coffee,Tea,0.0,Character 3-gram (baseline),Pairwise
+Biological Family,Birth Parents,0.0,Character 3-gram (baseline),Pairwise
+Birth Parents,Natural Family,0.0,Character 3-gram (baseline),Pairwise
+Biological Symbiosis,Parasitism,0.0,Character 3-gram (baseline),Pairwise
+Parasitism,Symbiosis (Biological),0.0,Character 3-gram (baseline),Pairwise
+Biosynthesis,Anabolism,0.0,Character 3-gram (baseline),Pairwise
+Bipolar Disorder,Manic Depression,0.0,Character 3-gram (baseline),Pairwise
+Bipolar Disorder,Manic Depressive Psychosis,0.0,Character 3-gram (baseline),Pairwise
+Bipolar Affective Disorder,Manic Depression,0.0,Character 3-gram (baseline),Pairwise
+Bipolar Mood Disorder,Manic Depression,0.0,Character 3-gram (baseline),Pairwise
+Bipolar Mood Disorder,Manic Depressive Psychosis,0.0,Character 3-gram (baseline),Pairwise
+Birds,Fowl,0.0,Character 3-gram (baseline),Pairwise
+Birth,Parturition,0.0,Character 3-gram (baseline),Pairwise
+Childbirth,Parturition,0.0,Character 3-gram (baseline),Pairwise
+Birth Control,Rhythm Method,0.0,Character 3-gram (baseline),Pairwise
+Contraception,Rhythm Method,0.0,Character 3-gram (baseline),Pairwise
+Population Control,Rhythm Method,0.0,Character 3-gram (baseline),Pairwise
+Body Fat,Adipose Tissue,0.0,Character 3-gram (baseline),Pairwise
+Body Language,Kinesics,0.0,Character 3-gram (baseline),Pairwise
+Body Modification,Piercings,0.0,Character 3-gram (baseline),Pairwise
+Body Modification,Tattoos,0.0,Character 3-gram (baseline),Pairwise
+Body Art,Piercings,0.0,Character 3-gram (baseline),Pairwise
+Body Art,Tattoos,0.0,Character 3-gram (baseline),Pairwise
+Piercings,Tattoos,0.0,Character 3-gram (baseline),Pairwise
+Bonobos,Pygmy Chimpanzees,0.0,Character 3-gram (baseline),Pairwise
+Brain Derived Neurotrophic Factor,BDNF,0.0,Character 3-gram (baseline),Pairwise
+Bruxism,Nocturnal Teeth Grinding,0.0,Character 3-gram (baseline),Pairwise
+Bruxism,Teeth Grinding,0.0,Character 3-gram (baseline),Pairwise
+Bruxism,Temporomandibular Disorder,0.0,Character 3-gram (baseline),Pairwise
+Business,Industry,0.0,Character 3-gram (baseline),Pairwise
+Business,Manufacturing,0.0,Character 3-gram (baseline),Pairwise
+Industry,Manufacturing,0.0,Character 3-gram (baseline),Pairwise
+Companies,Corporations,0.0,Character 3-gram (baseline),Pairwise
+Cabaser,Dostinex,0.0,Character 3-gram (baseline),Pairwise
+Cachexia,Wasting Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Caesarean Birth,C-Section,0.0,Character 3-gram (baseline),Pairwise
+Canids,Coyotes,0.0,Character 3-gram (baseline),Pairwise
+Capital Punishment,Death Penalty,0.0,Character 3-gram (baseline),Pairwise
+Death Penalty,Punishment (Capital),0.0,Character 3-gram (baseline),Pairwise
+Coronary Disorders,Vasculitis,0.0,Character 3-gram (baseline),Pairwise
+Raynauds Disease,Vasculitis,0.0,Character 3-gram (baseline),Pairwise
+Career Transitions,Management Development,0.0,Character 3-gram (baseline),Pairwise
+Catharsis,Abreaction,0.0,Character 3-gram (baseline),Pairwise
+Cattle,Bulls,0.0,Character 3-gram (baseline),Pairwise
+Cattle,Cows,0.0,Character 3-gram (baseline),Pairwise
+Bulls,Cows,0.0,Character 3-gram (baseline),Pairwise
+Celiac Disease,Gluten Enteropathy,0.0,Character 3-gram (baseline),Pairwise
+Celiac Disease,Gluten-Sensitive Enteropathy,0.0,Character 3-gram (baseline),Pairwise
+Celiac Disease,Nontropical Sprue,0.0,Character 3-gram (baseline),Pairwise
+Celiac Disease,Sprue,0.0,Character 3-gram (baseline),Pairwise
+Celiac Sprue,Gluten Enteropathy,0.0,Character 3-gram (baseline),Pairwise
+Celiac Sprue,Gluten-Sensitive Enteropathy,0.0,Character 3-gram (baseline),Pairwise
+Gluten Enteropathy,Sprue,0.0,Character 3-gram (baseline),Pairwise
+Gluten-Sensitive Enteropathy,Sprue,0.0,Character 3-gram (baseline),Pairwise
+Central Pattern Generator,CPG,0.0,Character 3-gram (baseline),Pairwise
+Cerebral Ventricles,Choroid Plexus,0.0,Character 3-gram (baseline),Pairwise
+Cerebral Ventricles,Ependyma,0.0,Character 3-gram (baseline),Pairwise
+Cerebral Aqueduct,Choroid Plexus,0.0,Character 3-gram (baseline),Pairwise
+Cerebral Aqueduct,Ependyma,0.0,Character 3-gram (baseline),Pairwise
+Choroid Plexus,Ependyma,0.0,Character 3-gram (baseline),Pairwise
+Choroid Plexus,Ventricles (Cerebral),0.0,Character 3-gram (baseline),Pairwise
+Ependyma,Ventricles (Cerebral),0.0,Character 3-gram (baseline),Pairwise
+Cerebrovascular Accidents,Apoplexy,0.0,Character 3-gram (baseline),Pairwise
+Apoplexy,Stroke (Cerebrum),0.0,Character 3-gram (baseline),Pairwise
+Cerebrum,Telencephalon,0.0,Character 3-gram (baseline),Pairwise
+Chance (Fortune),Luck,0.0,Character 3-gram (baseline),Pairwise
+Charcot-Marie-Tooth Disease,Hereditary Motor and Sensory Neuropathy,0.0,Character 3-gram (baseline),Pairwise
+Charcot-Marie-Tooth Disease,Peroneal Muscular Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Charitable Behavior,Donations,0.0,Character 3-gram (baseline),Pairwise
+Charitable Behavior,Generosity,0.0,Character 3-gram (baseline),Pairwise
+Charitable Behavior,Philanthropy,0.0,Character 3-gram (baseline),Pairwise
+Donations,Generosity,0.0,Character 3-gram (baseline),Pairwise
+Donations,Philanthropy,0.0,Character 3-gram (baseline),Pairwise
+Generosity,Philanthropy,0.0,Character 3-gram (baseline),Pairwise
+Chewing,Mastication,0.0,Character 3-gram (baseline),Pairwise
+Child Care,Babysitting,0.0,Character 3-gram (baseline),Pairwise
+Chlordiazepoxide,Librium,0.0,Character 3-gram (baseline),Pairwise
+Cholecystokinin,Pancreozymin,0.0,Character 3-gram (baseline),Pairwise
+Karyotype Disorders,Mosaicism,0.0,Character 3-gram (baseline),Pairwise
+Chronic Obstructive Pulmonary Disease,COPD,0.0,Character 3-gram (baseline),Pairwise
+Cingulate Cortex,Callosal Gyrus,0.0,Character 3-gram (baseline),Pairwise
+Clerical Personnel,Typists,0.0,Character 3-gram (baseline),Pairwise
+Keypunch Operators,Typists,0.0,Character 3-gram (baseline),Pairwise
+Client Education,Pretraining (Therapy),0.0,Character 3-gram (baseline),Pairwise
+Patient Education,Pretraining (Therapy),0.0,Character 3-gram (baseline),Pairwise
+Client Records,HIPAA,0.0,Character 3-gram (baseline),Pairwise
+HIPAA,Patient Records,0.0,Character 3-gram (baseline),Pairwise
+Clients,Counselees,0.0,Character 3-gram (baseline),Pairwise
+CNS Stimulating Drugs,Pipradrol,0.0,Character 3-gram (baseline),Pairwise
+Pipradrol,Psychostimulant Drugs,0.0,Character 3-gram (baseline),Pairwise
+Pipradrol,Stimulants of CNS,0.0,Character 3-gram (baseline),Pairwise
+Cochlea,Organ of Corti,0.0,Character 3-gram (baseline),Pairwise
+Code Switching,Language Alternation,0.0,Character 3-gram (baseline),Pairwise
+Cognitions,Thought Content,0.0,Character 3-gram (baseline),Pairwise
+Cognitive Ability,Intellectual Functioning,0.0,Character 3-gram (baseline),Pairwise
+College Entrance Examination Board Scholastic Aptitude Test,SAT,0.0,Character 3-gram (baseline),Pairwise
+Preliminary Scholastic Aptitude Test,SAT,0.0,Character 3-gram (baseline),Pairwise
+SAT,Scholastic Aptitude Test,0.0,Character 3-gram (baseline),Pairwise
+College Students,Coeds,0.0,Character 3-gram (baseline),Pairwise
+College Students,Undergraduates,0.0,Character 3-gram (baseline),Pairwise
+Coeds,Undergraduates,0.0,Character 3-gram (baseline),Pairwise
+College Teachers,Professors,0.0,Character 3-gram (baseline),Pairwise
+Colleges,Universities,0.0,Character 3-gram (baseline),Pairwise
+Color Perception,Spectral Sensitivity,0.0,Character 3-gram (baseline),Pairwise
+Coma,Persistent Vegetative State,0.0,Character 3-gram (baseline),Pairwise
+Commerce,Exchange (Business),0.0,Character 3-gram (baseline),Pairwise
+Commerce,Trade (Business),0.0,Character 3-gram (baseline),Pairwise
+Corpus Callosotomy,Split Brain,0.0,Character 3-gram (baseline),Pairwise
+Community Involvement,Citizen Participation,0.0,Character 3-gram (baseline),Pairwise
+Community Involvement,Civic Behavior,0.0,Character 3-gram (baseline),Pairwise
+Citizen Participation,Civic Behavior,0.0,Character 3-gram (baseline),Pairwise
+Complex Regional Pain Syndrome (Type I),CRPS-I,0.0,Character 3-gram (baseline),Pairwise
+CRPS-I,Reflex Sympathetic Dystrophy,0.0,Character 3-gram (baseline),Pairwise
+Comprehension,Understanding,0.0,Character 3-gram (baseline),Pairwise
+Compulsive Shopping,Oniomania,0.0,Character 3-gram (baseline),Pairwise
+Compulsive Buying,Oniomania,0.0,Character 3-gram (baseline),Pairwise
+Compulsive Buying,Shopaholism,0.0,Character 3-gram (baseline),Pairwise
+Oniomania,Pathological Shopping,0.0,Character 3-gram (baseline),Pairwise
+Oniomania,Shopaholism,0.0,Character 3-gram (baseline),Pairwise
+Oniomania,Shopping Addiction,0.0,Character 3-gram (baseline),Pairwise
+Computer Assisted Language Learning,CALL,0.0,Character 3-gram (baseline),Pairwise
+Computer Mediated Communication,Email,0.0,Character 3-gram (baseline),Pairwise
+Computer Programming Languages,FORTRAN,0.0,Character 3-gram (baseline),Pairwise
+FORTRAN,Programming Languages (Computer),0.0,Character 3-gram (baseline),Pairwise
+Congenital Disorders,Birth Defects,0.0,Character 3-gram (baseline),Pairwise
+Birth Defects,Congenital Abnormalities,0.0,Character 3-gram (baseline),Pairwise
+Birth Defects,Congenitally Handicapped,0.0,Character 3-gram (baseline),Pairwise
+Conservation (Ecological Behavior),Recycling,0.0,Character 3-gram (baseline),Pairwise
+Consumer Behavior,Buying,0.0,Character 3-gram (baseline),Pairwise
+Ethical Shopping,Green Consumerism,0.0,Character 3-gram (baseline),Pairwise
+Cornelia De Lange Syndrome,Amsterdam Dwarfism,0.0,Character 3-gram (baseline),Pairwise
+Amsterdam Dwarfism,Bushy Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Corticobasal Degeneration,CBD,0.0,Character 3-gram (baseline),Pairwise
+CBD,Corticobasal Ganglia Degeneration,0.0,Character 3-gram (baseline),Pairwise
+CBD,Corticobasal Ganglionic Degeneration,0.0,Character 3-gram (baseline),Pairwise
+Corticotropin,ACTH (Hormone),0.0,Character 3-gram (baseline),Pairwise
+ACTH (Hormone),Adrenocorticotropin,0.0,Character 3-gram (baseline),Pairwise
+Costs and Cost Analysis,Price,0.0,Character 3-gram (baseline),Pairwise
+Cost Effectiveness,Price,0.0,Character 3-gram (baseline),Pairwise
+Couples Therapy,Relationship Education,0.0,Character 3-gram (baseline),Pairwise
+Courage,Bravery,0.0,Character 3-gram (baseline),Pairwise
+CPR,Cardiopulmonary Resuscitation,0.0,Character 3-gram (baseline),Pairwise
+Innovativeness,Originality,0.0,Character 3-gram (baseline),Pairwise
+CREB Activation,cAMP-response Element Binding Protein,0.0,Character 3-gram (baseline),Pairwise
+CREB Pathway,cAMP-response Element Binding Protein,0.0,Character 3-gram (baseline),Pairwise
+Crime,Felonies,0.0,Character 3-gram (baseline),Pairwise
+Crime,Misdemeanors,0.0,Character 3-gram (baseline),Pairwise
+Felonies,Misdemeanors,0.0,Character 3-gram (baseline),Pairwise
+Criminals,Offenders (Adult),0.0,Character 3-gram (baseline),Pairwise
+Criminal History,Prison Record,0.0,Character 3-gram (baseline),Pairwise
+Crocodilians,Alligators,0.0,Character 3-gram (baseline),Pairwise
+Cushings Syndrome,Hypercortisolism,0.0,Character 3-gram (baseline),Pairwise
+Customer Relationship Management,CRM,0.0,Character 3-gram (baseline),Pairwise
+Cutaneous Receptive Fields,Dermatomes,0.0,Character 3-gram (baseline),Pairwise
+Cutaneous Sense,Haptic Perception,0.0,Character 3-gram (baseline),Pairwise
+Dance,Ballet,0.0,Character 3-gram (baseline),Pairwise
+Death and Dying,Mortality,0.0,Character 3-gram (baseline),Pairwise
+Dying,Mortality,0.0,Character 3-gram (baseline),Pairwise
+Death Education,Thanatology,0.0,Character 3-gram (baseline),Pairwise
+Death Instinct,Thanatos,0.0,Character 3-gram (baseline),Pairwise
+Death Rites,Funerals,0.0,Character 3-gram (baseline),Pairwise
+Deception,Lying,0.0,Character 3-gram (baseline),Pairwise
+Deep Neural Networks,Multilayer Perceptron,0.0,Character 3-gram (baseline),Pairwise
+Deep Learning,Multilayer Perceptron,0.0,Character 3-gram (baseline),Pairwise
+Dementia,Major Neurocognitive Disorder,0.0,Character 3-gram (baseline),Pairwise
+Development,Growth,0.0,Character 3-gram (baseline),Pairwise
+Development,Ontogeny,0.0,Character 3-gram (baseline),Pairwise
+Growth,Ontogeny,0.0,Character 3-gram (baseline),Pairwise
+Developmental Coordination Disorder,Clumsy Child Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Developmental Coordination Disorder,Dyspraxia,0.0,Character 3-gram (baseline),Pairwise
+Clumsy Child Syndrome,Developmental Dyspraxia,0.0,Character 3-gram (baseline),Pairwise
+Clumsy Child Syndrome,Dyspraxia,0.0,Character 3-gram (baseline),Pairwise
+Diagnosis Related Groups,DRGs,0.0,Character 3-gram (baseline),Pairwise
+Diagnostic and Statistical Manual,DSM,0.0,Character 3-gram (baseline),Pairwise
+Diazepam,Valium,0.0,Character 3-gram (baseline),Pairwise
+Diffusion Tensor Imaging,DTI,0.0,Character 3-gram (baseline),Pairwise
+Digital Images,Selfie,0.0,Character 3-gram (baseline),Pairwise
+Digital Health Services,Internet-Based Treatment,0.0,Character 3-gram (baseline),Pairwise
+Digital Therapeutics,Internet-Based Treatment,0.0,Character 3-gram (baseline),Pairwise
+Digital Therapeutics,Web-Based Interventions,0.0,Character 3-gram (baseline),Pairwise
+Dihydroxyphenylacetic Acid,DOPAC,0.0,Character 3-gram (baseline),Pairwise
+Diphenhydramine,Benadryl,0.0,Character 3-gram (baseline),Pairwise
+Dilantin,Phenytoin,0.0,Character 3-gram (baseline),Pairwise
+Diptera,Flies,0.0,Character 3-gram (baseline),Pairwise
+Disabilities,Exceptional Children (Handicapped),0.0,Character 3-gram (baseline),Pairwise
+Disabilities,Handicaps,0.0,Character 3-gram (baseline),Pairwise
+Disability Discrimination,Ableism,0.0,Character 3-gram (baseline),Pairwise
+Dissociative Neurosis,Ganser Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Dissociative Patterns,Ganser Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Ganser Syndrome,Hysterical Neurosis (Dissociation),0.0,Character 3-gram (baseline),Pairwise
+Distress,Anguish,0.0,Character 3-gram (baseline),Pairwise
+Disulfiram,Antabuse,0.0,Character 3-gram (baseline),Pairwise
+DNA,Deoxyribonucleic Acid,0.0,Character 3-gram (baseline),Pairwise
+Domestic Service Personnel,Maids,0.0,Character 3-gram (baseline),Pairwise
+Dormitories,Residence Halls,0.0,Character 3-gram (baseline),Pairwise
+Down's Syndrome,Mongolism,0.0,Character 3-gram (baseline),Pairwise
+Down's Syndrome,Trisomy 21,0.0,Character 3-gram (baseline),Pairwise
+Down Syndrome,Mongolism,0.0,Character 3-gram (baseline),Pairwise
+Down Syndrome,Trisomy 21,0.0,Character 3-gram (baseline),Pairwise
+Downs Syndrome,Mongolism,0.0,Character 3-gram (baseline),Pairwise
+Downs Syndrome,Trisomy 21,0.0,Character 3-gram (baseline),Pairwise
+Mongolism,Trisomy 21,0.0,Character 3-gram (baseline),Pairwise
+Drosophila,Fruit Fly,0.0,Character 3-gram (baseline),Pairwise
+Drug Dependency,Toxicomania,0.0,Character 3-gram (baseline),Pairwise
+Dependency (Drug),Toxicomania,0.0,Character 3-gram (baseline),Pairwise
+Drug Therapy,Medication,0.0,Character 3-gram (baseline),Pairwise
+Medication,Pharmacotherapy,0.0,Character 3-gram (baseline),Pairwise
+Medication,Therapy (Drug),0.0,Character 3-gram (baseline),Pairwise
+Dualism,Mind Body,0.0,Character 3-gram (baseline),Pairwise
+Dysexecutive Syndrome,Frontal Lobe Disorder,0.0,Character 3-gram (baseline),Pairwise
+Dyspepsia,Indigestion,0.0,Character 3-gram (baseline),Pairwise
+Dysphonia,Voice Disorders,0.0,Character 3-gram (baseline),Pairwise
+Ear Disorders,Otosclerosis,0.0,Character 3-gram (baseline),Pairwise
+Echinodermata,Starfish,0.0,Character 3-gram (baseline),Pairwise
+Ecological Momentary Assessment,Experience Sampling,0.0,Character 3-gram (baseline),Pairwise
+Edema,Dropsy,0.0,Character 3-gram (baseline),Pairwise
+Educational Financial Assistance,Scholarships,0.0,Character 3-gram (baseline),Pairwise
+Educational Financial Assistance,Stipends,0.0,Character 3-gram (baseline),Pairwise
+Financial Assistance (Educational),Scholarships,0.0,Character 3-gram (baseline),Pairwise
+Financial Assistance (Educational),Stipends,0.0,Character 3-gram (baseline),Pairwise
+Scholarships,Stipends,0.0,Character 3-gram (baseline),Pairwise
+School Federal Aid,Stipends,0.0,Character 3-gram (baseline),Pairwise
+School Financial Assistance,Stipends,0.0,Character 3-gram (baseline),Pairwise
+Educational Measures,School and College Ability Test,0.0,Character 3-gram (baseline),Pairwise
+Educational Personnel,Faculty,0.0,Character 3-gram (baseline),Pairwise
+Eidetic Imagery,Photographic Memory,0.0,Character 3-gram (baseline),Pairwise
+Electrolytes,Ions,0.0,Character 3-gram (baseline),Pairwise
+Electronic Cigarettes,Personal Vaporizer,0.0,Character 3-gram (baseline),Pairwise
+Electronic Nicotine Delivery System,Personal Vaporizer,0.0,Character 3-gram (baseline),Pairwise
+Electronic Nicotine Delivery System,e-Cig,0.0,Character 3-gram (baseline),Pairwise
+Electronic Nicotine Delivery System,e-Cigarette,0.0,Character 3-gram (baseline),Pairwise
+Personal Vaporizer,e-Cig,0.0,Character 3-gram (baseline),Pairwise
+Personal Vaporizer,e-Cigarette,0.0,Character 3-gram (baseline),Pairwise
+Electronic Commerce,Internet Shopping,0.0,Character 3-gram (baseline),Pairwise
+Electronic Commerce,Online Shopping,0.0,Character 3-gram (baseline),Pairwise
+Electronic Commerce,Virtual Markets,0.0,Character 3-gram (baseline),Pairwise
+E-Commerce,Internet Shopping,0.0,Character 3-gram (baseline),Pairwise
+E-Commerce,Online Shopping,0.0,Character 3-gram (baseline),Pairwise
+E-Commerce,Virtual Markets,0.0,Character 3-gram (baseline),Pairwise
+Online Shopping,Virtual Markets,0.0,Character 3-gram (baseline),Pairwise
+Electronic Learning,Online Education,0.0,Character 3-gram (baseline),Pairwise
+Online Education,Web-Based Learning,0.0,Character 3-gram (baseline),Pairwise
+Online Education,e-Learning,0.0,Character 3-gram (baseline),Pairwise
+Emergency Dispatchers,9-1-1 Telecommunicators,0.0,Character 3-gram (baseline),Pairwise
+Emergency Dispatchers,Public Safety Telecommunicators,0.0,Character 3-gram (baseline),Pairwise
+Emotional States,Moods,0.0,Character 3-gram (baseline),Pairwise
+Emotions,Feelings,0.0,Character 3-gram (baseline),Pairwise
+Annual Leave,Vacation Benefits,0.0,Character 3-gram (baseline),Pairwise
+Sick Leave,Vacation Benefits,0.0,Character 3-gram (baseline),Pairwise
+Empty Nest,Return to Home,0.0,Character 3-gram (baseline),Pairwise
+Energy Expenditure,Effort,0.0,Character 3-gram (baseline),Pairwise
+English as Second Language,ESL,0.0,Character 3-gram (baseline),Pairwise
+Enthusiasm,Eagerness,0.0,Character 3-gram (baseline),Pairwise
+Enzymes,Aldolases,0.0,Character 3-gram (baseline),Pairwise
+Enzymes,Carbonic Anhydrase,0.0,Character 3-gram (baseline),Pairwise
+Equilibrium,Balance (Motor Processes),0.0,Character 3-gram (baseline),Pairwise
+Erectile Dysfunction,Impotence,0.0,Character 3-gram (baseline),Pairwise
+Errors,Mistakes,0.0,Character 3-gram (baseline),Pairwise
+Erythrocytes,Red Blood Cells,0.0,Character 3-gram (baseline),Pairwise
+Ethanol,Alcohol (Grain),0.0,Character 3-gram (baseline),Pairwise
+Etiology,Pathogenesis,0.0,Character 3-gram (baseline),Pairwise
+Aetiology,Pathogenesis,0.0,Character 3-gram (baseline),Pairwise
+Etymology,Word Origins,0.0,Character 3-gram (baseline),Pairwise
+Euthanasia,Mercy Killing,0.0,Character 3-gram (baseline),Pairwise
+Excitatory Postsynaptic Potentials,EPSPs,0.0,Character 3-gram (baseline),Pairwise
+Executive Function,Higher Order Processes,0.0,Character 3-gram (baseline),Pairwise
+Executive Functioning,Higher Order Processes,0.0,Character 3-gram (baseline),Pairwise
+Expatriates,Foreign Nationals,0.0,Character 3-gram (baseline),Pairwise
+Experimental Attrition,Research Dropouts,0.0,Character 3-gram (baseline),Pairwise
+Attrition (Experimental),Research Dropouts,0.0,Character 3-gram (baseline),Pairwise
+Experiment Volunteers,Research Subjects,0.0,Character 3-gram (baseline),Pairwise
+Research Subjects,Volunteers (Experiment),0.0,Character 3-gram (baseline),Pairwise
+Experimentation,Research,0.0,Character 3-gram (baseline),Pairwise
+Investigation,Research,0.0,Character 3-gram (baseline),Pairwise
+Extramarital Intercourse,Affairs (Sexual),0.0,Character 3-gram (baseline),Pairwise
+Extramarital Intercourse,Mate Swapping,0.0,Character 3-gram (baseline),Pairwise
+Adultery,Affairs (Sexual),0.0,Character 3-gram (baseline),Pairwise
+Adultery,Mate Swapping,0.0,Character 3-gram (baseline),Pairwise
+Affairs (Sexual),Mate Swapping,0.0,Character 3-gram (baseline),Pairwise
+Extrasensory Perception,ESP (Parapsychology),0.0,Character 3-gram (baseline),Pairwise
+Eye (Anatomy),Choroid,0.0,Character 3-gram (baseline),Pairwise
+Eye (Anatomy),Sclera,0.0,Character 3-gram (baseline),Pairwise
+Choroid,Sclera,0.0,Character 3-gram (baseline),Pairwise
+Eye Fixation,Gazing,0.0,Character 3-gram (baseline),Pairwise
+Gazing,Ocular Fixation,0.0,Character 3-gram (baseline),Pairwise
+Gazing,Visual Fixation,0.0,Character 3-gram (baseline),Pairwise
+Eye Movement Desensitization Therapy,EMDR,0.0,Character 3-gram (baseline),Pairwise
+Eye Movements,Oculomotor Response,0.0,Character 3-gram (baseline),Pairwise
+Oculomotor Response,Saccadic Eye Movements,0.0,Character 3-gram (baseline),Pairwise
+Facilities,Buildings,0.0,Character 3-gram (baseline),Pairwise
+Fame,Celebrity,0.0,Character 3-gram (baseline),Pairwise
+Fatigue,Exhaustion,0.0,Character 3-gram (baseline),Pairwise
+Fatigue,Tiredness,0.0,Character 3-gram (baseline),Pairwise
+Exhaustion,Tiredness,0.0,Character 3-gram (baseline),Pairwise
+Felids,Lions,0.0,Character 3-gram (baseline),Pairwise
+Felids,Tigers,0.0,Character 3-gram (baseline),Pairwise
+Lions,Tigers,0.0,Character 3-gram (baseline),Pairwise
+Female Sexual Dysfunction,Frigidity,0.0,Character 3-gram (baseline),Pairwise
+Figurative Language,Simile,0.0,Character 3-gram (baseline),Pairwise
+Figures of Speech,Simile,0.0,Character 3-gram (baseline),Pairwise
+Films,Cinema,0.0,Character 3-gram (baseline),Pairwise
+Films,Motion Pictures,0.0,Character 3-gram (baseline),Pairwise
+Films,Movies,0.0,Character 3-gram (baseline),Pairwise
+Cinema,Motion Pictures,0.0,Character 3-gram (baseline),Pairwise
+Cinema,Movies,0.0,Character 3-gram (baseline),Pairwise
+Motion Pictures,Movies,0.0,Character 3-gram (baseline),Pairwise
+Financial Strain,Debt,0.0,Character 3-gram (baseline),Pairwise
+Debt,Financial Instability,0.0,Character 3-gram (baseline),Pairwise
+Debt,Financial Problems,0.0,Character 3-gram (baseline),Pairwise
+Debt,Financial Stress,0.0,Character 3-gram (baseline),Pairwise
+Firearms,Guns,0.0,Character 3-gram (baseline),Pairwise
+Flunitrazepam,Rohypnol,0.0,Character 3-gram (baseline),Pairwise
+Fluoxetine,Prozac,0.0,Character 3-gram (baseline),Pairwise
+Fluphenazine,Prolixin,0.0,Character 3-gram (baseline),Pairwise
+Folklore,Fairy Tales,0.0,Character 3-gram (baseline),Pairwise
+Food Preparation,Cooking,0.0,Character 3-gram (baseline),Pairwise
+Cooking,Meal Preparation,0.0,Character 3-gram (baseline),Pairwise
+Forebrain,Prosencephalon,0.0,Character 3-gram (baseline),Pairwise
+Form and Shape Perception,Contour,0.0,Character 3-gram (baseline),Pairwise
+Contour,Form Perception,0.0,Character 3-gram (baseline),Pairwise
+Contour,Shape Perception,0.0,Character 3-gram (baseline),Pairwise
+Fornix,Hippocampal Commissure,0.0,Character 3-gram (baseline),Pairwise
+Fornix,Trigonum Cerebrale,0.0,Character 3-gram (baseline),Pairwise
+Hippocampal Commissure,Trigonum Cerebrale,0.0,Character 3-gram (baseline),Pairwise
+Functional Magnetic Resonance Imaging,fMRI,0.0,Character 3-gram (baseline),Pairwise
+Fundamental Interpersonal Relation Orientation Behavior Ques,FIRO-B,0.0,Character 3-gram (baseline),Pairwise
+Funding,Grants,0.0,Character 3-gram (baseline),Pairwise
+Fundraising,Monetary Contributions,0.0,Character 3-gram (baseline),Pairwise
+Galvanic Skin Response,GSR (Electrophysiology),0.0,Character 3-gram (baseline),Pairwise
+Electrodermal Response,Psychogalvanic Reflex,0.0,Character 3-gram (baseline),Pairwise
+GSR (Electrophysiology),Psychogalvanic Reflex,0.0,Character 3-gram (baseline),Pairwise
+Gamma Hydroxybutyrate,GHB,0.0,Character 3-gram (baseline),Pairwise
+GHB,Sodium Oxybate,0.0,Character 3-gram (baseline),Pairwise
+Gender Reassignment,Sex Change,0.0,Character 3-gram (baseline),Pairwise
+Genetics,Heredity,0.0,Character 3-gram (baseline),Pairwise
+Gifted,Geniuses,0.0,Character 3-gram (baseline),Pairwise
+Exceptional Children (Gifted),Geniuses,0.0,Character 3-gram (baseline),Pairwise
+Geniuses,Intellectually Gifted,0.0,Character 3-gram (baseline),Pairwise
+Geniuses,Talented,0.0,Character 3-gram (baseline),Pairwise
+Goals,Objectives,0.0,Character 3-gram (baseline),Pairwise
+Gossip,Rumors,0.0,Character 3-gram (baseline),Pairwise
+Government Personnel,Civil Servants,0.0,Character 3-gram (baseline),Pairwise
+Gratitude,Thankfulness,0.0,Character 3-gram (baseline),Pairwise
+Gray Matter,Substantia Grisea,0.0,Character 3-gram (baseline),Pairwise
+Gray Substance,Grey Matter,0.0,Character 3-gram (baseline),Pairwise
+Grey Matter,Substantia Grisea,0.0,Character 3-gram (baseline),Pairwise
+Greed,Avarice,0.0,Character 3-gram (baseline),Pairwise
+Groupware,Computer Supported Cooperative Work,0.0,Character 3-gram (baseline),Pairwise
+Guided Imagery,Directed Reverie Therapy,0.0,Character 3-gram (baseline),Pairwise
+Directed Reverie Therapy,Guided Fantasy,0.0,Character 3-gram (baseline),Pairwise
+Guillain-Barre Syndrome,Acute Polyneuropathy,0.0,Character 3-gram (baseline),Pairwise
+Guillain-Barre Syndrome,Ascending Paralysis,0.0,Character 3-gram (baseline),Pairwise
+Acute Polyneuropathy,Ascending Paralysis,0.0,Character 3-gram (baseline),Pairwise
+Gun Violence,Mass Shootings,0.0,Character 3-gram (baseline),Pairwise
+Habits,Mannerisms,0.0,Character 3-gram (baseline),Pairwise
+Handedness,Ambidexterity,0.0,Character 3-gram (baseline),Pairwise
+Handwriting,Graphology,0.0,Character 3-gram (baseline),Pairwise
+Graphology,Writing (Handwriting),0.0,Character 3-gram (baseline),Pairwise
+Happiness,Joy,0.0,Character 3-gram (baseline),Pairwise
+Hay Fever,Seasonal Allergic Rhinitis,0.0,Character 3-gram (baseline),Pairwise
+Hazardous Materials,Asbestos,0.0,Character 3-gram (baseline),Pairwise
+Hazardous Materials,Toxic Waste,0.0,Character 3-gram (baseline),Pairwise
+Asbestos,Toxic Waste,0.0,Character 3-gram (baseline),Pairwise
+Head Injuries,Craniocerebral Trauma,0.0,Character 3-gram (baseline),Pairwise
+Closed Head Injuries,Craniocerebral Trauma,0.0,Character 3-gram (baseline),Pairwise
+Health,Wellness,0.0,Character 3-gram (baseline),Pairwise
+Health Impairments,Frail,0.0,Character 3-gram (baseline),Pairwise
+Health Maintenance Organizations,HMO,0.0,Character 3-gram (baseline),Pairwise
+Group Health Plans,HMO,0.0,Character 3-gram (baseline),Pairwise
+Hearing Disorders,Aurally Handicapped,0.0,Character 3-gram (baseline),Pairwise
+Heart Disorders,Cardiac Arrest,0.0,Character 3-gram (baseline),Pairwise
+Heart Disorders,Cardiomyopathy,0.0,Character 3-gram (baseline),Pairwise
+Cardiac Rate,Heart Beat,0.0,Character 3-gram (baseline),Pairwise
+Cardiac Rate,Heartbeat,0.0,Character 3-gram (baseline),Pairwise
+Heroin,Diacetylmorphine,0.0,Character 3-gram (baseline),Pairwise
+Hindbrain,Rhombencephalon,0.0,Character 3-gram (baseline),Pairwise
+HIV,Human Immunodeficiency Virus,0.0,Character 3-gram (baseline),Pairwise
+Homemakers,Housewives,0.0,Character 3-gram (baseline),Pairwise
+Homeostasis,Autoregulation,0.0,Character 3-gram (baseline),Pairwise
+Homicide,Murder,0.0,Character 3-gram (baseline),Pairwise
+LGBTQ (Attitudes Toward),Heterosexism,0.0,Character 3-gram (baseline),Pairwise
+LGBTQ (Attitudes Toward),Homophobia,0.0,Character 3-gram (baseline),Pairwise
+Heterosexism,Homophobia,0.0,Character 3-gram (baseline),Pairwise
+Hospitals,Infirmaries,0.0,Character 3-gram (baseline),Pairwise
+Hostility,Antagonism,0.0,Character 3-gram (baseline),Pairwise
+Hostility,Resentment,0.0,Character 3-gram (baseline),Pairwise
+Antagonism,Resentment,0.0,Character 3-gram (baseline),Pairwise
+Household Management,Homemaking,0.0,Character 3-gram (baseline),Pairwise
+Homemaking,Housework,0.0,Character 3-gram (baseline),Pairwise
+Human Biological Rhythms,Diurnal Variations,0.0,Character 3-gram (baseline),Pairwise
+Circadian Rhythms (Human),Diurnal Variations,0.0,Character 3-gram (baseline),Pairwise
+Human Development,Maturation,0.0,Character 3-gram (baseline),Pairwise
+Human Factors Engineering,Ergonomics,0.0,Character 3-gram (baseline),Pairwise
+Human Factors Engineering,Usability (Systems),0.0,Character 3-gram (baseline),Pairwise
+Ergonomics,Usability (Systems),0.0,Character 3-gram (baseline),Pairwise
+Human Females,Girls,0.0,Character 3-gram (baseline),Pairwise
+Human Females,Women,0.0,Character 3-gram (baseline),Pairwise
+Females (Human),Girls,0.0,Character 3-gram (baseline),Pairwise
+Females (Human),Women,0.0,Character 3-gram (baseline),Pairwise
+Girls,Women,0.0,Character 3-gram (baseline),Pairwise
+Human Information Storage,Decoding,0.0,Character 3-gram (baseline),Pairwise
+Human Information Storage,Encoding,0.0,Character 3-gram (baseline),Pairwise
+Decoding,Information Storage (Human),0.0,Character 3-gram (baseline),Pairwise
+Encoding,Information Storage (Human),0.0,Character 3-gram (baseline),Pairwise
+Human Males,Boys,0.0,Character 3-gram (baseline),Pairwise
+Human Males,Men,0.0,Character 3-gram (baseline),Pairwise
+Boys,Males (Human),0.0,Character 3-gram (baseline),Pairwise
+Boys,Men,0.0,Character 3-gram (baseline),Pairwise
+Males (Human),Men,0.0,Character 3-gram (baseline),Pairwise
+Human Papillomavirus,HPV,0.0,Character 3-gram (baseline),Pairwise
+Human Potential Movement,Personal Growth Techniques,0.0,Character 3-gram (baseline),Pairwise
+Human Relations Training,T Groups,0.0,Character 3-gram (baseline),Pairwise
+Hydroxyindoleacetic Acid (5-),5-HIAA,0.0,Character 3-gram (baseline),Pairwise
+Hyperglycemia,High Blood Sugar,0.0,Character 3-gram (baseline),Pairwise
+Hypericum Perforatum,Saint John's Wort,0.0,Character 3-gram (baseline),Pairwise
+Hypericum Perforatum,St. John's Wort,0.0,Character 3-gram (baseline),Pairwise
+Hypertension,High Blood Pressure,0.0,Character 3-gram (baseline),Pairwise
+Hyperthermia,Fever,0.0,Character 3-gram (baseline),Pairwise
+Hypnotic Drugs,Chloralose,0.0,Character 3-gram (baseline),Pairwise
+Hypoglycemia,Low Blood Sugar,0.0,Character 3-gram (baseline),Pairwise
+Hypophysectomy,Pituitary Gland Surgery,0.0,Character 3-gram (baseline),Pairwise
+HPA Axis,Hypothalamo Pituitary Adrenal System,0.0,Character 3-gram (baseline),Pairwise
+Hypothyroidism,Myxedema,0.0,Character 3-gram (baseline),Pairwise
+Functional Visual Symptoms,Hysterical Blindness,0.0,Character 3-gram (baseline),Pairwise
+Illumination,Light,0.0,Character 3-gram (baseline),Pairwise
+Imagery,Visualization,0.0,Character 3-gram (baseline),Pairwise
+Imipramine,Tofranil,0.0,Character 3-gram (baseline),Pairwise
+Individual Education Programs,IEP,0.0,Character 3-gram (baseline),Pairwise
+IEP,Individualized Educational Plans,0.0,Character 3-gram (baseline),Pairwise
+Individualized Instruction,Self-Directed Learning,0.0,Character 3-gram (baseline),Pairwise
+Independent Study,Self-Directed Learning,0.0,Character 3-gram (baseline),Pairwise
+Independent Study,Self-Instruction,0.0,Character 3-gram (baseline),Pairwise
+Inductive Logic Programming,ILP,0.0,Character 3-gram (baseline),Pairwise
+Infant Vocalization,Babbling,0.0,Character 3-gram (baseline),Pairwise
+Babbling,Vocalization (Infant),0.0,Character 3-gram (baseline),Pairwise
+Communicable Diseases,Infections,0.0,Character 3-gram (baseline),Pairwise
+Informants,Whistleblowing,0.0,Character 3-gram (baseline),Pairwise
+Information and Communication Technology,ICT,0.0,Character 3-gram (baseline),Pairwise
+ICT,Information Technology,0.0,Character 3-gram (baseline),Pairwise
+Ingestion,Cecotrophy,0.0,Character 3-gram (baseline),Pairwise
+Ingestion,Coprophagia,0.0,Character 3-gram (baseline),Pairwise
+Inhibitory Postsynaptic Potentials,IPSPs,0.0,Character 3-gram (baseline),Pairwise
+Injuries,Physical Trauma,0.0,Character 3-gram (baseline),Pairwise
+Injuries,Trauma (Physical),0.0,Character 3-gram (baseline),Pairwise
+Insecticides,Dieldrin,0.0,Character 3-gram (baseline),Pairwise
+DDT (Insecticide),Dieldrin,0.0,Character 3-gram (baseline),Pairwise
+Insomnia,Sleeplessness,0.0,Character 3-gram (baseline),Pairwise
+Insomnia Disorder,Sleeplessness,0.0,Character 3-gram (baseline),Pairwise
+Insula,Central Lobe,0.0,Character 3-gram (baseline),Pairwise
+Insula,Island of Reil,0.0,Character 3-gram (baseline),Pairwise
+Central Lobe,Insular Cortex,0.0,Character 3-gram (baseline),Pairwise
+Central Lobe,Island of Reil,0.0,Character 3-gram (baseline),Pairwise
+Insular Cortex,Island of Reil,0.0,Character 3-gram (baseline),Pairwise
+Insulin-like Growth Factor,Somatomedin,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Development Disorder,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Development Disorder,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Borderline Mental Retardation,Intellectual Disability,0.0,Character 3-gram (baseline),Pairwise
+Borderline Mental Retardation,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Borderline Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Educable Mentally Retarded,Intellectual Disability,0.0,Character 3-gram (baseline),Pairwise
+Educable Mentally Retarded,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Educable Mentally Retarded,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Home Reared Mentally Retarded,Intellectual Disability,0.0,Character 3-gram (baseline),Pairwise
+Home Reared Mentally Retarded,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Institutionalized Mentally Retarded,Intellectual Disability,0.0,Character 3-gram (baseline),Pairwise
+Institutionalized Mentally Retarded,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Institutionalized Mentally Retarded,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Mild Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Moderate Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Profound Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Psychosocial Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Retardation (Mental),0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Severe Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Intellectual Disability,Trainable Mentally Retarded,0.0,Character 3-gram (baseline),Pairwise
+Mental Retardation,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Mild Mental Retardation,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Mild Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Moderate Mental Retardation,Oligophrenia,0.0,Character 3-gram (baseline),Pairwise
+Moderate Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia,Profound Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia,Psychosocial Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia,Retardation (Mental),0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia,Severe Mental Retardation,0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia,Trainable Mentally Retarded,0.0,Character 3-gram (baseline),Pairwise
+Profound Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Psychosocial Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Retardation (Mental),Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Severe Mental Retardation,Slow Learners,0.0,Character 3-gram (baseline),Pairwise
+Slow Learners,Trainable Mentally Retarded,0.0,Character 3-gram (baseline),Pairwise
+Henmon Nelson Tests of Mental Ability,Temporal Spatial Concept Scale,0.0,Character 3-gram (baseline),Pairwise
+Temporal Spatial Concept Scale,Vane Kindergarten Test,0.0,Character 3-gram (baseline),Pairwise
+Incorporation (Psychological),Internalizing Problems,0.0,Character 3-gram (baseline),Pairwise
+International Classification of Diseases,ICD,0.0,Character 3-gram (baseline),Pairwise
+Internet,World Wide Web (WWW),0.0,Character 3-gram (baseline),Pairwise
+Interpersonal Control,Power,0.0,Character 3-gram (baseline),Pairwise
+Interpersonal Interaction,Rapport,0.0,Character 3-gram (baseline),Pairwise
+Interaction (Interpersonal),Rapport,0.0,Character 3-gram (baseline),Pairwise
+Intestines,Duodenum,0.0,Character 3-gram (baseline),Pairwise
+Intestines,Ileum,0.0,Character 3-gram (baseline),Pairwise
+Duodenum,Ileum,0.0,Character 3-gram (baseline),Pairwise
+Inuit,Eskimos,0.0,Character 3-gram (baseline),Pairwise
+Item Response Theory,Logistic Models,0.0,Character 3-gram (baseline),Pairwise
+Item Response Theory,Rasch Model,0.0,Character 3-gram (baseline),Pairwise
+Latent Trait Theory,Logistic Models,0.0,Character 3-gram (baseline),Pairwise
+Latent Trait Theory,Rasch Model,0.0,Character 3-gram (baseline),Pairwise
+Jaw,Mandibula,0.0,Character 3-gram (baseline),Pairwise
+Jaw,Maxilla,0.0,Character 3-gram (baseline),Pairwise
+Mandibula,Maxilla,0.0,Character 3-gram (baseline),Pairwise
+Jealousy,Envy,0.0,Character 3-gram (baseline),Pairwise
+Journal Writing,Diaries,0.0,Character 3-gram (baseline),Pairwise
+Journal Writing,Diary Method,0.0,Character 3-gram (baseline),Pairwise
+Diaries,Journaling,0.0,Character 3-gram (baseline),Pairwise
+Diary Method,Journaling,0.0,Character 3-gram (baseline),Pairwise
+Kidnapping,Child Abduction,0.0,Character 3-gram (baseline),Pairwise
+Labyrinth (Anatomy),Inner Ear,0.0,Character 3-gram (baseline),Pairwise
+Latent Class Analysis,Growth Mixture Modeling,0.0,Character 3-gram (baseline),Pairwise
+Lateral Dominance,Hemispheric Specialization,0.0,Character 3-gram (baseline),Pairwise
+Latinos/Latinas,Cuban Americans,0.0,Character 3-gram (baseline),Pairwise
+Latinos/Latinas,Hispanics,0.0,Character 3-gram (baseline),Pairwise
+Latinos/Latinas,Puerto Rican Americans,0.0,Character 3-gram (baseline),Pairwise
+Latinos/Latinas,Spanish Americans,0.0,Character 3-gram (baseline),Pairwise
+Cuban Americans,Hispanics,0.0,Character 3-gram (baseline),Pairwise
+Cuban Americans,Latinx,0.0,Character 3-gram (baseline),Pairwise
+Hispanics,Latinx,0.0,Character 3-gram (baseline),Pairwise
+Hispanics,Puerto Rican Americans,0.0,Character 3-gram (baseline),Pairwise
+Latinx,Puerto Rican Americans,0.0,Character 3-gram (baseline),Pairwise
+Latinx,Spanish Americans,0.0,Character 3-gram (baseline),Pairwise
+Law (Government),Jurisprudence,0.0,Character 3-gram (baseline),Pairwise
+Lesbianism,Female Homosexuality,0.0,Character 3-gram (baseline),Pairwise
+Leucocytes,White Blood Cells,0.0,Character 3-gram (baseline),Pairwise
+Leukocytes,White Blood Cells,0.0,Character 3-gram (baseline),Pairwise
+Leukoencephalopathy,Multifocal Demyelinating Disease,0.0,Character 3-gram (baseline),Pairwise
+Leukoencephalopathies,Multifocal Demyelinating Disease,0.0,Character 3-gram (baseline),Pairwise
+LGBTQ,Gender Questioning,0.0,Character 3-gram (baseline),Pairwise
+LGBTQ,Queer,0.0,Character 3-gram (baseline),Pairwise
+Gender Questioning,LGBTQIA+,0.0,Character 3-gram (baseline),Pairwise
+LGBTQIA+,Queer,0.0,Character 3-gram (baseline),Pairwise
+Life Expectancy,Longevity,0.0,Character 3-gram (baseline),Pairwise
+Literature,Fiction,0.0,Character 3-gram (baseline),Pairwise
+Litigation,Lawsuits,0.0,Character 3-gram (baseline),Pairwise
+Living Arrangements,Household Structure,0.0,Character 3-gram (baseline),Pairwise
+Logical Thinking,Ratiocination,0.0,Character 3-gram (baseline),Pairwise
+Lysergic Acid Diethylamide,LSD (Drug),0.0,Character 3-gram (baseline),Pairwise
+Magnetic Resonance Imaging,MRI,0.0,Character 3-gram (baseline),Pairwise
+Major Depression,Dysphoria,0.0,Character 3-gram (baseline),Pairwise
+Major Depression,Melancholia,0.0,Character 3-gram (baseline),Pairwise
+Agitated Depression,Dysphoria,0.0,Character 3-gram (baseline),Pairwise
+Agitated Depression,Melancholia,0.0,Character 3-gram (baseline),Pairwise
+Depressive Reaction (Neurotic),Dysphoria,0.0,Character 3-gram (baseline),Pairwise
+Depressive Reaction (Neurotic),Melancholia,0.0,Character 3-gram (baseline),Pairwise
+Dysphoria,Major Depressive Disorder,0.0,Character 3-gram (baseline),Pairwise
+Dysphoria,Major Depressive Episode,0.0,Character 3-gram (baseline),Pairwise
+Dysphoria,Melancholia,0.0,Character 3-gram (baseline),Pairwise
+Dysphoria,Neurotic Depressive Reaction,0.0,Character 3-gram (baseline),Pairwise
+Dysphoria,Psychotic Depressive Reaction,0.0,Character 3-gram (baseline),Pairwise
+Dysphoria,Unipolar Depression,0.0,Character 3-gram (baseline),Pairwise
+Major Depressive Disorder,Melancholia,0.0,Character 3-gram (baseline),Pairwise
+Major Depressive Episode,Melancholia,0.0,Character 3-gram (baseline),Pairwise
+Melancholia,Neurotic Depressive Reaction,0.0,Character 3-gram (baseline),Pairwise
+Melancholia,Unipolar Depression,0.0,Character 3-gram (baseline),Pairwise
+Male Orgasm,Ejaculation,0.0,Character 3-gram (baseline),Pairwise
+Martial Arts,Karate,0.0,Character 3-gram (baseline),Pairwise
+Collective Hysteria,Mass Psychogenic Illness,0.0,Character 3-gram (baseline),Pairwise
+Epidemic Hysteria,Mass Psychogenic Illness,0.0,Character 3-gram (baseline),Pairwise
+Mazes,Labyrinth (Apparatus),0.0,Character 3-gram (baseline),Pairwise
+Medical Personnel,Hospital Staff,0.0,Character 3-gram (baseline),Pairwise
+MELAS,"Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes",0.0,Character 3-gram (baseline),Pairwise
+Memory,Deja Vu,0.0,Character 3-gram (baseline),Pairwise
+Mental Disorders,Insanity,0.0,Character 3-gram (baseline),Pairwise
+Mental Disorders,Nervous Breakdown,0.0,Character 3-gram (baseline),Pairwise
+Insanity,Mental Illness,0.0,Character 3-gram (baseline),Pairwise
+Insanity,Nervous Breakdown,0.0,Character 3-gram (baseline),Pairwise
+Insanity,Psychiatric Disorders,0.0,Character 3-gram (baseline),Pairwise
+Mental Illness,Nervous Breakdown,0.0,Character 3-gram (baseline),Pairwise
+Mental Illness,Psychiatric Disorders,0.0,Character 3-gram (baseline),Pairwise
+Nervous Breakdown,Psychiatric Disorders,0.0,Character 3-gram (baseline),Pairwise
+Mesencephalon,Midbrain,0.0,Character 3-gram (baseline),Pairwise
+Mesencephalon,Red Nucleus,0.0,Character 3-gram (baseline),Pairwise
+Midbrain,Red Nucleus,0.0,Character 3-gram (baseline),Pairwise
+Meta Analysis,Data Pooling,0.0,Character 3-gram (baseline),Pairwise
+Metabolism Disorders,Hypercholesterolemia,0.0,Character 3-gram (baseline),Pairwise
+"Methoxyhydroxyphenylglycol (3,4)",MHPG,0.0,Character 3-gram (baseline),Pairwise
+Methylenedioxymethamphetamine,Ecstasy (Drug),0.0,Character 3-gram (baseline),Pairwise
+Methylenedioxymethamphetamine,MDMA,0.0,Character 3-gram (baseline),Pairwise
+Ecstasy (Drug),MDMA,0.0,Character 3-gram (baseline),Pairwise
+Methylphenidate,Ritalin,0.0,Character 3-gram (baseline),Pairwise
+Methylphenyltetrahydropyridine,MPTP,0.0,Character 3-gram (baseline),Pairwise
+Microorganisms,Bacteria,0.0,Character 3-gram (baseline),Pairwise
+Microorganisms,Fungi,0.0,Character 3-gram (baseline),Pairwise
+Microorganisms,Viruses,0.0,Character 3-gram (baseline),Pairwise
+Bacteria,Fungi,0.0,Character 3-gram (baseline),Pairwise
+Bacteria,Single Cell Organisms,0.0,Character 3-gram (baseline),Pairwise
+Bacteria,Viruses,0.0,Character 3-gram (baseline),Pairwise
+Fungi,Single Cell Organisms,0.0,Character 3-gram (baseline),Pairwise
+Fungi,Viruses,0.0,Character 3-gram (baseline),Pairwise
+Single Cell Organisms,Viruses,0.0,Character 3-gram (baseline),Pairwise
+Middle Ear,Eustachian Tube,0.0,Character 3-gram (baseline),Pairwise
+Middle Ear,Tympanic Membrane,0.0,Character 3-gram (baseline),Pairwise
+Ear Ossicles,Eustachian Tube,0.0,Character 3-gram (baseline),Pairwise
+Ear Ossicles,Tympanic Membrane,0.0,Character 3-gram (baseline),Pairwise
+Eustachian Tube,Tympanic Membrane,0.0,Character 3-gram (baseline),Pairwise
+Active Duty,Military Reserves,0.0,Character 3-gram (baseline),Pairwise
+Mind,Psyche,0.0,Character 3-gram (baseline),Pairwise
+Ministers (Religion),Pastors,0.0,Character 3-gram (baseline),Pairwise
+Minnesota Multiphasic Personality Inventory,MMPI,0.0,Character 3-gram (baseline),Pairwise
+Mismatch Negativity,MMF,0.0,Character 3-gram (baseline),Pairwise
+Mismatch Negativity,MMN,0.0,Character 3-gram (baseline),Pairwise
+MMF,MMN,0.0,Character 3-gram (baseline),Pairwise
+MMF,Mismatch Field,0.0,Character 3-gram (baseline),Pairwise
+MMF,Mismatched Negativity Response,0.0,Character 3-gram (baseline),Pairwise
+MMN,Mismatch Field,0.0,Character 3-gram (baseline),Pairwise
+MMN,Mismatched Negativity Response,0.0,Character 3-gram (baseline),Pairwise
+Mitogen Activated Protein Kinase,MAPK,0.0,Character 3-gram (baseline),Pairwise
+Mobility Aids,Tactual Maps,0.0,Character 3-gram (baseline),Pairwise
+Mobility Aids,Wheelchairs,0.0,Character 3-gram (baseline),Pairwise
+Tactual Maps,Wheelchairs,0.0,Character 3-gram (baseline),Pairwise
+Mollusca,Gastropods,0.0,Character 3-gram (baseline),Pairwise
+Monoamine Oxidases,MAOs,0.0,Character 3-gram (baseline),Pairwise
+Monogamy,Marital Fidelity,0.0,Character 3-gram (baseline),Pairwise
+Mood Stabilizers,Antimanic Drugs,0.0,Character 3-gram (baseline),Pairwise
+Mood Stabilizers,Bipolar Drugs,0.0,Character 3-gram (baseline),Pairwise
+Mother Child Relations,Maternal Behavior (Human),0.0,Character 3-gram (baseline),Pairwise
+Motivation,Drive,0.0,Character 3-gram (baseline),Pairwise
+Motor Vehicles,Buses,0.0,Character 3-gram (baseline),Pairwise
+Motor Vehicles,Trucks,0.0,Character 3-gram (baseline),Pairwise
+Buses,Motorcycles,0.0,Character 3-gram (baseline),Pairwise
+Buses,Trucks,0.0,Character 3-gram (baseline),Pairwise
+Motorcycles,Trucks,0.0,Character 3-gram (baseline),Pairwise
+Multiple System Atrophy,Neurologic Orthostatic Hypotension,0.0,Character 3-gram (baseline),Pairwise
+Multiple System Atrophy,Parkinsons Plus Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Multiple System Atrophy,Shy-Drager Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Multiple System Atrophy,Shy-McGee-Drager Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Multisystem Atrophy,Neurologic Orthostatic Hypotension,0.0,Character 3-gram (baseline),Pairwise
+Multisystem Atrophy,Parkinsons Plus Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Multisystem Atrophy,Shy-Drager Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Multisystem Atrophy,Shy-McGee-Drager Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Neurologic Orthostatic Hypotension,Parkinsons Plus Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Neurologic Orthostatic Hypotension,Shy-Drager Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Neurologic Orthostatic Hypotension,Shy-McGee-Drager Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Parkinsons Plus Syndrome,Sporadic Olivopontocerebellar Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Shy-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Shy-McGee-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.0,Character 3-gram (baseline),Pairwise
+Multivariate Analysis,Canonical Correlation,0.0,Character 3-gram (baseline),Pairwise
+Muricide,Mouse Killing,0.0,Character 3-gram (baseline),Pairwise
+Muscimol,Pantherine,0.0,Character 3-gram (baseline),Pairwise
+Muscle Relaxing Drugs,Mephenesin,0.0,Character 3-gram (baseline),Pairwise
+Muscle Relaxing Drugs,Methyldiphenylhydramine,0.0,Character 3-gram (baseline),Pairwise
+Muscle Relaxing Drugs,Orphenadrine,0.0,Character 3-gram (baseline),Pairwise
+Mephenesin,Neuromuscular Blocking Drugs,0.0,Character 3-gram (baseline),Pairwise
+Methyldiphenylhydramine,Neuromuscular Blocking Drugs,0.0,Character 3-gram (baseline),Pairwise
+Neuromuscular Blocking Drugs,Orphenadrine,0.0,Character 3-gram (baseline),Pairwise
+Muscular Disorders,Dystonia,0.0,Character 3-gram (baseline),Pairwise
+Cramps (Muscle),Duchennes Disease,0.0,Character 3-gram (baseline),Pairwise
+Cramps (Muscle),Dystonia,0.0,Character 3-gram (baseline),Pairwise
+Duchennes Disease,Dystonia,0.0,Character 3-gram (baseline),Pairwise
+Duchennes Disease,Muscle Cramps,0.0,Character 3-gram (baseline),Pairwise
+Dystonia,Muscle Cramps,0.0,Character 3-gram (baseline),Pairwise
+Musculoskeletal Disorders,Temporomandibular Joint Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Music,Songs,0.0,Character 3-gram (baseline),Pairwise
+Musical Instruments,Piano,0.0,Character 3-gram (baseline),Pairwise
+Muslims,Moslems,0.0,Character 3-gram (baseline),Pairwise
+Mutations,Genetic Variants,0.0,Character 3-gram (baseline),Pairwise
+Myocardial Infarctions,Heart Attacks,0.0,Character 3-gram (baseline),Pairwise
+Heart Attacks,Infarctions (Myocardial),0.0,Character 3-gram (baseline),Pairwise
+Myopia,Nearsightedness,0.0,Character 3-gram (baseline),Pairwise
+N-Methyl-D-Aspartate,NMDA,0.0,Character 3-gram (baseline),Pairwise
+Narcolepsy,Paroxysmal Sleep,0.0,Character 3-gram (baseline),Pairwise
+Natural Disasters,Earthquakes,0.0,Character 3-gram (baseline),Pairwise
+Natural Disasters,Tsunami,0.0,Character 3-gram (baseline),Pairwise
+Earthquakes,Tsunami,0.0,Character 3-gram (baseline),Pairwise
+Navigation Technology,GPS,0.0,Character 3-gram (baseline),Pairwise
+Necrosis,Gangrene,0.0,Character 3-gram (baseline),Pairwise
+Isocortex,Neopallium,0.0,Character 3-gram (baseline),Pairwise
+Neonatal Intensive Care,NICU,0.0,Character 3-gram (baseline),Pairwise
+Neoplasms,Cancers,0.0,Character 3-gram (baseline),Pairwise
+Neoplasms,Carcinomas,0.0,Character 3-gram (baseline),Pairwise
+Neoplasms,Sarcomas,0.0,Character 3-gram (baseline),Pairwise
+Neoplasms,Tumors,0.0,Character 3-gram (baseline),Pairwise
+Cancers,Carcinomas,0.0,Character 3-gram (baseline),Pairwise
+Cancers,Malignant Neoplasms,0.0,Character 3-gram (baseline),Pairwise
+Cancers,Sarcomas,0.0,Character 3-gram (baseline),Pairwise
+Cancers,Tumors,0.0,Character 3-gram (baseline),Pairwise
+Carcinomas,Malignant Neoplasms,0.0,Character 3-gram (baseline),Pairwise
+Carcinomas,Tumors,0.0,Character 3-gram (baseline),Pairwise
+Malignant Neoplasms,Sarcomas,0.0,Character 3-gram (baseline),Pairwise
+Malignant Neoplasms,Tumors,0.0,Character 3-gram (baseline),Pairwise
+Sarcomas,Tumors,0.0,Character 3-gram (baseline),Pairwise
+Nervous System Disorders,Neuroinfections,0.0,Character 3-gram (baseline),Pairwise
+Neuralgia,CRPS-II,0.0,Character 3-gram (baseline),Pairwise
+Neuralgia,Complex Regional Pain Syndrome (Type II),0.0,Character 3-gram (baseline),Pairwise
+CRPS-II,Causalgia,0.0,Character 3-gram (baseline),Pairwise
+CRPS-II,Complex Regional Pain Syndrome (Type II),0.0,Character 3-gram (baseline),Pairwise
+Causalgia,Complex Regional Pain Syndrome (Type II),0.0,Character 3-gram (baseline),Pairwise
+Neurochemistry,Brain Metabolism,0.0,Character 3-gram (baseline),Pairwise
+Neuroleptic Drugs,Major Tranquilizers,0.0,Character 3-gram (baseline),Pairwise
+Antipsychotic Drugs,Major Tranquilizers,0.0,Character 3-gram (baseline),Pairwise
+Antischizophrenic Drugs,Major Tranquilizers,0.0,Character 3-gram (baseline),Pairwise
+Neurons,Nerve Cells,0.0,Character 3-gram (baseline),Pairwise
+Neurotherapy,EEG Biofeedback,0.0,Character 3-gram (baseline),Pairwise
+Nicotine,Tobacco (Drug),0.0,Character 3-gram (baseline),Pairwise
+Nonsuicidal Self-Injury,Autotomy,0.0,Character 3-gram (baseline),Pairwise
+Autotomy,Mutilation (Self),0.0,Character 3-gram (baseline),Pairwise
+Autotomy,Nonsuicidal Self-Injury Disorder,0.0,Character 3-gram (baseline),Pairwise
+Autotomy,Self-Injurious Behavior,0.0,Character 3-gram (baseline),Pairwise
+Autotomy,Self-Mutilation,0.0,Character 3-gram (baseline),Pairwise
+Nonprojective Personality Measures,Authoritarianism Rebellion Scale,0.0,Character 3-gram (baseline),Pairwise
+Nonprojective Personality Measures,White Betz A B Scale,0.0,Character 3-gram (baseline),Pairwise
+Authoritarianism Rebellion Scale,Differential Personality Inventory,0.0,Character 3-gram (baseline),Pairwise
+Authoritarianism Rebellion Scale,Mooney Problem Check List,0.0,Character 3-gram (baseline),Pairwise
+Differential Personality Inventory,Mooney Problem Check List,0.0,Character 3-gram (baseline),Pairwise
+Differential Personality Inventory,White Betz A B Scale,0.0,Character 3-gram (baseline),Pairwise
+Edwards Social Desirability Scale,Kirton Adaption Innovation Inventory,0.0,Character 3-gram (baseline),Pairwise
+Edwards Social Desirability Scale,Mooney Problem Check List,0.0,Character 3-gram (baseline),Pairwise
+Kirton Adaption Innovation Inventory,Mooney Problem Check List,0.0,Character 3-gram (baseline),Pairwise
+Kirton Adaption Innovation Inventory,White Betz A B Scale,0.0,Character 3-gram (baseline),Pairwise
+Kupfer Detre Self Rating Scale,Mooney Problem Check List,0.0,Character 3-gram (baseline),Pairwise
+Mooney Problem Check List,White Betz A B Scale,0.0,Character 3-gram (baseline),Pairwise
+Nontraditional Education,Magnet Schools,0.0,Character 3-gram (baseline),Pairwise
+Magnet Schools,Open Universities,0.0,Character 3-gram (baseline),Pairwise
+Numbers (Numerals),Digits (Mathematics),0.0,Character 3-gram (baseline),Pairwise
+Obedience,Submissiveness,0.0,Character 3-gram (baseline),Pairwise
+Object Relations,Fairbairnian Theory,0.0,Character 3-gram (baseline),Pairwise
+Object Relations,Winnicottian Theory,0.0,Character 3-gram (baseline),Pairwise
+Observation Methods,Field Experiment,0.0,Character 3-gram (baseline),Pairwise
+Field Experiment,Naturalistic Observation,0.0,Character 3-gram (baseline),Pairwise
+Obstetrical Complications,Erythroblastosis Fetalis,0.0,Character 3-gram (baseline),Pairwise
+Erythroblastosis Fetalis,Incompatibility (Rh),0.0,Character 3-gram (baseline),Pairwise
+Erythroblastosis Fetalis,Rh Incompatibility,0.0,Character 3-gram (baseline),Pairwise
+Occupational Aspirations,Career Goals,0.0,Character 3-gram (baseline),Pairwise
+Career Goals,Vocational Aspirations,0.0,Character 3-gram (baseline),Pairwise
+Career Choice,Job Selection,0.0,Character 3-gram (baseline),Pairwise
+Occupational Guidance,Career Counseling,0.0,Character 3-gram (baseline),Pairwise
+Career Counseling,Guidance (Occupational),0.0,Character 3-gram (baseline),Pairwise
+Career Counseling,Vocational Guidance,0.0,Character 3-gram (baseline),Pairwise
+Career Guidance,Vocational Counseling,0.0,Character 3-gram (baseline),Pairwise
+Job Status,Prestige (Occupational),0.0,Character 3-gram (baseline),Pairwise
+Occupations,Careers,0.0,Character 3-gram (baseline),Pairwise
+Occupations,Jobs,0.0,Character 3-gram (baseline),Pairwise
+Careers,Jobs,0.0,Character 3-gram (baseline),Pairwise
+Careers,Vocations,0.0,Character 3-gram (baseline),Pairwise
+Jobs,Vocations,0.0,Character 3-gram (baseline),Pairwise
+Eye Accommodation,Focusing (Visual),0.0,Character 3-gram (baseline),Pairwise
+Cybercounseling,E-Therapy,0.0,Character 3-gram (baseline),Pairwise
+Cybercounseling,Teletherapy,0.0,Character 3-gram (baseline),Pairwise
+E-Therapy,Internet Counseling,0.0,Character 3-gram (baseline),Pairwise
+Internet Counseling,Teletherapy,0.0,Character 3-gram (baseline),Pairwise
+Optical Aids,Corrective Lenses,0.0,Character 3-gram (baseline),Pairwise
+Oral Communication,Speech,0.0,Character 3-gram (baseline),Pairwise
+Speech,Verbalization,0.0,Character 3-gram (baseline),Pairwise
+Organizations,Agencies (Groups),0.0,Character 3-gram (baseline),Pairwise
+Orgasm,Climax (Sexual),0.0,Character 3-gram (baseline),Pairwise
+Outpatient Treatment,Ambulatory Care,0.0,Character 3-gram (baseline),Pairwise
+Ownership,Possession,0.0,Character 3-gram (baseline),Pairwise
+Ownership,Property,0.0,Character 3-gram (baseline),Pairwise
+Possession,Property,0.0,Character 3-gram (baseline),Pairwise
+P300,P3,0.0,Character 3-gram (baseline),Pairwise
+Pacific Islanders,Māori,0.0,Character 3-gram (baseline),Pairwise
+Pain,Aches,0.0,Character 3-gram (baseline),Pairwise
+Paradoxical Techniques,Reframing,0.0,Character 3-gram (baseline),Pairwise
+Paradoxical Techniques,Symptom Prescription,0.0,Character 3-gram (baseline),Pairwise
+Paradigmatic Techniques,Reframing,0.0,Character 3-gram (baseline),Pairwise
+Paradigmatic Techniques,Symptom Prescription,0.0,Character 3-gram (baseline),Pairwise
+Paradoxical Interventions,Reframing,0.0,Character 3-gram (baseline),Pairwise
+Reframing,Symptom Prescription,0.0,Character 3-gram (baseline),Pairwise
+Parallel Distributed Processing,PDP,0.0,Character 3-gram (baseline),Pairwise
+Paralysis,Palsy,0.0,Character 3-gram (baseline),Pairwise
+Paraphilias,Deviations (Sexual),0.0,Character 3-gram (baseline),Pairwise
+Paraphilias,Sexual Deviations,0.0,Character 3-gram (baseline),Pairwise
+Parent School Relationship,PTA,0.0,Character 3-gram (baseline),Pairwise
+Partial Hospitalization,Day Care (Treatment),0.0,Character 3-gram (baseline),Pairwise
+Participative Management,Quality Circles,0.0,Character 3-gram (baseline),Pairwise
+Patient Safety,Healthcare Errors,0.0,Character 3-gram (baseline),Pairwise
+Patient Safety,Medical Errors,0.0,Character 3-gram (baseline),Pairwise
+Adverse Healthcare Events,Medical Errors,0.0,Character 3-gram (baseline),Pairwise
+Peptides,Galanin,0.0,Character 3-gram (baseline),Pairwise
+Peripheral Nerve Disorders,Polyneuropathy,0.0,Character 3-gram (baseline),Pairwise
+Personality,Character,0.0,Character 3-gram (baseline),Pairwise
+Personality,Disposition,0.0,Character 3-gram (baseline),Pairwise
+Character,Disposition,0.0,Character 3-gram (baseline),Pairwise
+Character,Temperament,0.0,Character 3-gram (baseline),Pairwise
+Disposition,Temperament,0.0,Character 3-gram (baseline),Pairwise
+Personality Development,Character Formation,0.0,Character 3-gram (baseline),Pairwise
+Personnel,Employees,0.0,Character 3-gram (baseline),Pairwise
+Employees,Workers,0.0,Character 3-gram (baseline),Pairwise
+Personnel Selection,Hiring,0.0,Character 3-gram (baseline),Pairwise
+Employee Selection,Hiring,0.0,Character 3-gram (baseline),Pairwise
+Hiring,Selection (Personnel),0.0,Character 3-gram (baseline),Pairwise
+Personnel Supply,Manpower,0.0,Character 3-gram (baseline),Pairwise
+Personnel Supply,Workforce Availability,0.0,Character 3-gram (baseline),Pairwise
+Manpower,Workforce Availability,0.0,Character 3-gram (baseline),Pairwise
+Job Training,Personnel Development,0.0,Character 3-gram (baseline),Pairwise
+Job Training,Personnel Education,0.0,Character 3-gram (baseline),Pairwise
+Personnel Development,Workplace Training,0.0,Character 3-gram (baseline),Pairwise
+Personnel Education,Workplace Training,0.0,Character 3-gram (baseline),Pairwise
+Pets,Companion Animals,0.0,Character 3-gram (baseline),Pairwise
+Phencyclidine,PCP,0.0,Character 3-gram (baseline),Pairwise
+Phenylketonuria,PKU (Hereditary Disorder),0.0,Character 3-gram (baseline),Pairwise
+Oligophrenia (Phenylpyruvic),PKU (Hereditary Disorder),0.0,Character 3-gram (baseline),Pairwise
+Physical Contact,Touching,0.0,Character 3-gram (baseline),Pairwise
+Physical Treatment Methods,Organic Therapies,0.0,Character 3-gram (baseline),Pairwise
+Organic Therapies,Treatment Methods (Physical),0.0,Character 3-gram (baseline),Pairwise
+Physicians,Doctors,0.0,Character 3-gram (baseline),Pairwise
+Piperazines,MCPP,0.0,Character 3-gram (baseline),Pairwise
+Chlorophenylpiperazine,MCPP,0.0,Character 3-gram (baseline),Pairwise
+Pleasure,Enjoyment,0.0,Character 3-gram (baseline),Pairwise
+Poliomyelitis,Infantile Paralysis,0.0,Character 3-gram (baseline),Pairwise
+Poliomyelitis,Paralysis (Infantile),0.0,Character 3-gram (baseline),Pairwise
+Polyphenol,Flavonoids,0.0,Character 3-gram (baseline),Pairwise
+Polyphenol,Tannins,0.0,Character 3-gram (baseline),Pairwise
+Flavonoids,Polyhydroxlphenols,0.0,Character 3-gram (baseline),Pairwise
+Flavonoids,Polyphenols,0.0,Character 3-gram (baseline),Pairwise
+Flavonoids,Tannins,0.0,Character 3-gram (baseline),Pairwise
+Polyhydroxlphenols,Tannins,0.0,Character 3-gram (baseline),Pairwise
+Polyphenols,Tannins,0.0,Character 3-gram (baseline),Pairwise
+Polysomnography,Sleep Monitoring,0.0,Character 3-gram (baseline),Pairwise
+Pornography,X Rated Materials,0.0,Character 3-gram (baseline),Pairwise
+Positron Emission Tomography,PET Imaging,0.0,Character 3-gram (baseline),Pairwise
+Positron Emission Tomography,PET Scan,0.0,Character 3-gram (baseline),Pairwise
+Posttraumatic Stress Disorder,PTSD,0.0,Character 3-gram (baseline),Pairwise
+Posttraumatic Stress Disorder,Shell Shock,0.0,Character 3-gram (baseline),Pairwise
+PTSD,Shell Shock,0.0,Character 3-gram (baseline),Pairwise
+Posttreatment Followup,Catamnesis,0.0,Character 3-gram (baseline),Pairwise
+Catamnesis,Followup (Posttreatment),0.0,Character 3-gram (baseline),Pairwise
+Practice,Rehearsal,0.0,Character 3-gram (baseline),Pairwise
+Experience (Practice),Rehearsal,0.0,Character 3-gram (baseline),Pairwise
+Practice Effects,Rehearsal,0.0,Character 3-gram (baseline),Pairwise
+Preeclampsia,Toxemia,0.0,Character 3-gram (baseline),Pairwise
+Pregnancy,Gestation,0.0,Character 3-gram (baseline),Pairwise
+Premenstrual Syndrome,PMS,0.0,Character 3-gram (baseline),Pairwise
+PMS,Premenstrual Tension,0.0,Character 3-gram (baseline),Pairwise
+Primates (Nonhuman),Apes,0.0,Character 3-gram (baseline),Pairwise
+Primates (Nonhuman),Bush Babies,0.0,Character 3-gram (baseline),Pairwise
+Apes,Bush Babies,0.0,Character 3-gram (baseline),Pairwise
+Prisons,Jails,0.0,Character 3-gram (baseline),Pairwise
+Prisons,Penitentiaries,0.0,Character 3-gram (baseline),Pairwise
+Jails,Penitentiaries,0.0,Character 3-gram (baseline),Pairwise
+Professional Liability,Malpractice,0.0,Character 3-gram (baseline),Pairwise
+Professional Liability,Medical Malpractice,0.0,Character 3-gram (baseline),Pairwise
+Legal Liability (Professional),Malpractice,0.0,Character 3-gram (baseline),Pairwise
+Legal Liability (Professional),Medical Malpractice,0.0,Character 3-gram (baseline),Pairwise
+Projective Personality Measures,Color Pyramid Test,0.0,Character 3-gram (baseline),Pairwise
+Projective Personality Measures,Onomatopoeia and Images Test,0.0,Character 3-gram (baseline),Pairwise
+Prostheses,Artificial Limbs,0.0,Character 3-gram (baseline),Pairwise
+Sex Work,Prostitution,0.0,Character 3-gram (baseline),Pairwise
+Commerical Sex,Prostitution,0.0,Character 3-gram (baseline),Pairwise
+Protein Deficiency Disorders,Kwashiorkor,0.0,Character 3-gram (baseline),Pairwise
+Protestants,Baptists,0.0,Character 3-gram (baseline),Pairwise
+Protestants,Episcopalians,0.0,Character 3-gram (baseline),Pairwise
+Protestants,Lutherans,0.0,Character 3-gram (baseline),Pairwise
+Protestants,Methodists,0.0,Character 3-gram (baseline),Pairwise
+Protestants,Presbyterians,0.0,Character 3-gram (baseline),Pairwise
+Baptists,Episcopalians,0.0,Character 3-gram (baseline),Pairwise
+Baptists,Lutherans,0.0,Character 3-gram (baseline),Pairwise
+Baptists,Presbyterians,0.0,Character 3-gram (baseline),Pairwise
+Episcopalians,Methodists,0.0,Character 3-gram (baseline),Pairwise
+Lutherans,Methodists,0.0,Character 3-gram (baseline),Pairwise
+Methodists,Presbyterians,0.0,Character 3-gram (baseline),Pairwise
+Pruritus,Itching,0.0,Character 3-gram (baseline),Pairwise
+Pseudocyesis,False Pregnancy,0.0,Character 3-gram (baseline),Pairwise
+Pseudocyesis,Pregnancy (False),0.0,Character 3-gram (baseline),Pairwise
+Psychedelic Drugs,Ibogaine,0.0,Character 3-gram (baseline),Pairwise
+Hallucinogenic Drugs,Ibogaine,0.0,Character 3-gram (baseline),Pairwise
+Psychiatric Hospitals,Asylums,0.0,Character 3-gram (baseline),Pairwise
+Asylums,Mental Hospitals,0.0,Character 3-gram (baseline),Pairwise
+Asylums,State Hospitals,0.0,Character 3-gram (baseline),Pairwise
+Psychosexual Behavior,Apotemnophilia,0.0,Character 3-gram (baseline),Pairwise
+Apotemnophilia,Sexual Behavior,0.0,Character 3-gram (baseline),Pairwise
+Psychosurgery,Leukotomy,0.0,Character 3-gram (baseline),Pairwise
+Psychosurgery,Lobectomy,0.0,Character 3-gram (baseline),Pairwise
+Psychosurgery,Lobotomy,0.0,Character 3-gram (baseline),Pairwise
+Pyromania,Firesetting,0.0,Character 3-gram (baseline),Pairwise
+Rank Difference Correlation,Spearman Rho,0.0,Character 3-gram (baseline),Pairwise
+Rapid Eye Movement,REM,0.0,Character 3-gram (baseline),Pairwise
+Reaction Time,RT (Response),0.0,Character 3-gram (baseline),Pairwise
+Reaction Time,Response Lag,0.0,Character 3-gram (baseline),Pairwise
+Reaction Time,Response Speed,0.0,Character 3-gram (baseline),Pairwise
+Reaction Time,Speed (Response),0.0,Character 3-gram (baseline),Pairwise
+Recreation,Play,0.0,Character 3-gram (baseline),Pairwise
+Regret,Remorse,0.0,Character 3-gram (baseline),Pairwise
+Reintegration,Reentry,0.0,Character 3-gram (baseline),Pairwise
+Religious Buildings,Churches,0.0,Character 3-gram (baseline),Pairwise
+Religious Practices,Worship,0.0,Character 3-gram (baseline),Pairwise
+Rites (Religion),Worship,0.0,Character 3-gram (baseline),Pairwise
+Rituals (Religion),Worship,0.0,Character 3-gram (baseline),Pairwise
+Repeated Measures,Within Subjects Design,0.0,Character 3-gram (baseline),Pairwise
+Reporting Standards,JARS,0.0,Character 3-gram (baseline),Pairwise
+JARS,Journal Article Reporting Standards,0.0,Character 3-gram (baseline),Pairwise
+Reproductive Technology,Artificial Insemination,0.0,Character 3-gram (baseline),Pairwise
+Reproductive Technology,In Vitro Fertilization,0.0,Character 3-gram (baseline),Pairwise
+Reproductive Technology,Test Tube Babies,0.0,Character 3-gram (baseline),Pairwise
+Artificial Insemination,Assisted Reproductive Technology,0.0,Character 3-gram (baseline),Pairwise
+Artificial Insemination,Test Tube Babies,0.0,Character 3-gram (baseline),Pairwise
+Assisted Reproductive Technology,In Vitro Fertilization,0.0,Character 3-gram (baseline),Pairwise
+Assisted Reproductive Technology,Test Tube Babies,0.0,Character 3-gram (baseline),Pairwise
+In Vitro Fertilization,Test Tube Babies,0.0,Character 3-gram (baseline),Pairwise
+Research Diagnostic Criteria,RDC,0.0,Character 3-gram (baseline),Pairwise
+Research Setting,Experimental Environment,0.0,Character 3-gram (baseline),Pairwise
+Resilience (Psychological),Hardiness,0.0,Character 3-gram (baseline),Pairwise
+Emotional Resilience,Hardiness,0.0,Character 3-gram (baseline),Pairwise
+Respiration,Breathing,0.0,Character 3-gram (baseline),Pairwise
+Retaliation,Revenge,0.0,Character 3-gram (baseline),Pairwise
+Retention,Remembering,0.0,Character 3-gram (baseline),Pairwise
+Roentgenography,X Ray Diagnosis,0.0,Character 3-gram (baseline),Pairwise
+Radiography,X Ray Diagnosis,0.0,Character 3-gram (baseline),Pairwise
+Role Playing Games,RPG,0.0,Character 3-gram (baseline),Pairwise
+Gipsies,Roma,0.0,Character 3-gram (baseline),Pairwise
+Gipsies,Romanis,0.0,Character 3-gram (baseline),Pairwise
+Gipsies,Romany,0.0,Character 3-gram (baseline),Pairwise
+Gypsies,Roma,0.0,Character 3-gram (baseline),Pairwise
+Gypsies,Romanis,0.0,Character 3-gram (baseline),Pairwise
+Gypsies,Romany,0.0,Character 3-gram (baseline),Pairwise
+Rubella,German Measles,0.0,Character 3-gram (baseline),Pairwise
+Sadness,Melancholy,0.0,Character 3-gram (baseline),Pairwise
+Safety Devices,Helmets,0.0,Character 3-gram (baseline),Pairwise
+Salaries,Pay,0.0,Character 3-gram (baseline),Pairwise
+Salaries,Wages,0.0,Character 3-gram (baseline),Pairwise
+Pay,Salary,0.0,Character 3-gram (baseline),Pairwise
+Pay,Wages,0.0,Character 3-gram (baseline),Pairwise
+Salary,Wages,0.0,Character 3-gram (baseline),Pairwise
+Sales Personnel,Insurance Agents,0.0,Character 3-gram (baseline),Pairwise
+Insurance Agents,Retail Personnel,0.0,Character 3-gram (baseline),Pairwise
+Satisfaction,Fulfillment,0.0,Character 3-gram (baseline),Pairwise
+Schema,Scripts,0.0,Character 3-gram (baseline),Pairwise
+Schizophrenia,Dementia Praecox,0.0,Character 3-gram (baseline),Pairwise
+Chronic Schizophrenia,Dementia Praecox,0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Pseudopsychopathic Schizophrenia,0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Reactive Schizophrenia,0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Schizophrenia (Residual Type),0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Schizophrenia Spectrum Disorders,0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Schizophrenogenic Family,0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Schizophrenogenic Mothers,0.0,Character 3-gram (baseline),Pairwise
+Dementia Praecox,Simple Schizophrenia,0.0,Character 3-gram (baseline),Pairwise
+School Enrollment,Matriculation,0.0,Character 3-gram (baseline),Pairwise
+Enrollment (School),Matriculation,0.0,Character 3-gram (baseline),Pairwise
+Seasonal Affective Disorder,SAD,0.0,Character 3-gram (baseline),Pairwise
+SAD,Seasonal Depression,0.0,Character 3-gram (baseline),Pairwise
+SAD,Winter Depression,0.0,Character 3-gram (baseline),Pairwise
+Sedatives,Glutethimide,0.0,Character 3-gram (baseline),Pairwise
+Sedatives,Phenaglycodol,0.0,Character 3-gram (baseline),Pairwise
+Glutethimide,Phenaglycodol,0.0,Character 3-gram (baseline),Pairwise
+Seizures,Convulsions,0.0,Character 3-gram (baseline),Pairwise
+Self-Care Skills,Independent Living,0.0,Character 3-gram (baseline),Pairwise
+Self-Concept,Identity (Personal),0.0,Character 3-gram (baseline),Pairwise
+Identity (Personal),Self-Image,0.0,Character 3-gram (baseline),Pairwise
+Self-Control,Willpower,0.0,Character 3-gram (baseline),Pairwise
+Control (Self),Willpower,0.0,Character 3-gram (baseline),Pairwise
+Self-Fulfilling Prophecies,Pygmalion Effect,0.0,Character 3-gram (baseline),Pairwise
+Self-Preservation,Survival Instinct,0.0,Character 3-gram (baseline),Pairwise
+Self-Talk,Inner Speech,0.0,Character 3-gram (baseline),Pairwise
+Late Onset Dementia,Senile Psychosis,0.0,Character 3-gram (baseline),Pairwise
+Sentiment Analysis,Opinion Mining,0.0,Character 3-gram (baseline),Pairwise
+Sequelae,Complications (Disorders),0.0,Character 3-gram (baseline),Pairwise
+Serotonin,Hydroxytryptamine (5-),0.0,Character 3-gram (baseline),Pairwise
+Serotonin Norepinephrine Reuptake Inhibitors,SNRI,0.0,Character 3-gram (baseline),Pairwise
+Dual Reuptake Inhibitors,SNRI,0.0,Character 3-gram (baseline),Pairwise
+Serotonin Reuptake Inhibitors,SSRI,0.0,Character 3-gram (baseline),Pairwise
+SSRI,Selective Serotonin Reuptake Inhibitors,0.0,Character 3-gram (baseline),Pairwise
+Service Animals,Seeing Eye Dogs,0.0,Character 3-gram (baseline),Pairwise
+Emotional Support Animals,Seeing Eye Dogs,0.0,Character 3-gram (baseline),Pairwise
+Seeing Eye Dogs,Support Animals,0.0,Character 3-gram (baseline),Pairwise
+Seeing Eye Dogs,Therapy Animals,0.0,Character 3-gram (baseline),Pairwise
+Sexual Abstinence,Celibacy,0.0,Character 3-gram (baseline),Pairwise
+Abstinence (Sexual),Celibacy,0.0,Character 3-gram (baseline),Pairwise
+Sexual Addiction,Nymphomania,0.0,Character 3-gram (baseline),Pairwise
+Compulsive Sexual Behavior,Nymphomania,0.0,Character 3-gram (baseline),Pairwise
+Hypersexuality,Nymphomania,0.0,Character 3-gram (baseline),Pairwise
+Nymphomania,Sexual Compulsivity,0.0,Character 3-gram (baseline),Pairwise
+Sexual Aids,Vibrators,0.0,Character 3-gram (baseline),Pairwise
+Sex Toys,Vibrators,0.0,Character 3-gram (baseline),Pairwise
+Sexual Development,Pubescence,0.0,Character 3-gram (baseline),Pairwise
+Sexual Intercourse (Human),Coitus,0.0,Character 3-gram (baseline),Pairwise
+Sexual Intercourse (Human),Copulation,0.0,Character 3-gram (baseline),Pairwise
+Coitus,Copulation,0.0,Character 3-gram (baseline),Pairwise
+Coitus,Intercourse (Sexual),0.0,Character 3-gram (baseline),Pairwise
+Copulation,Intercourse (Sexual),0.0,Character 3-gram (baseline),Pairwise
+Shared Paranoid Disorder,Folie A Deux,0.0,Character 3-gram (baseline),Pairwise
+Folie A Deux,Shared Psychotic Disorder,0.0,Character 3-gram (baseline),Pairwise
+Sildenafil,Viagra,0.0,Character 3-gram (baseline),Pairwise
+Simulation,Modeling,0.0,Character 3-gram (baseline),Pairwise
+Modeling,Simulators,0.0,Character 3-gram (baseline),Pairwise
+Sincerity,Genuineness,0.0,Character 3-gram (baseline),Pairwise
+Single Photon Emission Computed Tomography,SPECT,0.0,Character 3-gram (baseline),Pairwise
+Skin (Anatomy),Endothelium,0.0,Character 3-gram (baseline),Pairwise
+Skin (Anatomy),Epithelium,0.0,Character 3-gram (baseline),Pairwise
+Sleepwalking,Somnambulism,0.0,Character 3-gram (baseline),Pairwise
+Smokeless Tobacco,Snuff,0.0,Character 3-gram (baseline),Pairwise
+Chewing Tobacco,Snuff,0.0,Character 3-gram (baseline),Pairwise
+Snuff,Tobacco (Smokeless),0.0,Character 3-gram (baseline),Pairwise
+Snails,Aplysia,0.0,Character 3-gram (baseline),Pairwise
+Sobriety,Alcohol Abstinence,0.0,Character 3-gram (baseline),Pairwise
+Social Demonstrations,Picketing,0.0,Character 3-gram (baseline),Pairwise
+Demonstrations (Social),Picketing,0.0,Character 3-gram (baseline),Pairwise
+Social Groups,Cadres,0.0,Character 3-gram (baseline),Pairwise
+Social Groups,Cliques,0.0,Character 3-gram (baseline),Pairwise
+Cadres,Cliques,0.0,Character 3-gram (baseline),Pairwise
+Cadres,Groups (Social),0.0,Character 3-gram (baseline),Pairwise
+Cliques,Groups (Social),0.0,Character 3-gram (baseline),Pairwise
+Social Isolation,Ostracism,0.0,Character 3-gram (baseline),Pairwise
+Isolation (Social),Ostracism,0.0,Character 3-gram (baseline),Pairwise
+Social Skills,Interpersonal Competence,0.0,Character 3-gram (baseline),Pairwise
+Socioeconomic Status,Material Wealth,0.0,Character 3-gram (baseline),Pairwise
+Somatosensory Disorders,Hyperalgesia,0.0,Character 3-gram (baseline),Pairwise
+Somatosensory Disorders,Hyperesthesia,0.0,Character 3-gram (baseline),Pairwise
+Somatosensory Disorders,Hypesthesia,0.0,Character 3-gram (baseline),Pairwise
+Somatosensory Disorders,Paresthesia,0.0,Character 3-gram (baseline),Pairwise
+Somatostatin,Growth Hormone Inhibitor,0.0,Character 3-gram (baseline),Pairwise
+Somatotropin,Growth Hormone,0.0,Character 3-gram (baseline),Pairwise
+Specific Language Impairment,SLI,0.0,Character 3-gram (baseline),Pairwise
+Speech Anxiety,Communication Apprehension,0.0,Character 3-gram (baseline),Pairwise
+Communication Apprehension,Fear of Public Speaking,0.0,Character 3-gram (baseline),Pairwise
+Spina Bifida,Meningomyelocele,0.0,Character 3-gram (baseline),Pairwise
+Spina Bifida,Myelomeningocele,0.0,Character 3-gram (baseline),Pairwise
+Spinal Nerves,Brachial Plexus,0.0,Character 3-gram (baseline),Pairwise
+Spinal Nerves,Lumbrosacral Plexus,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Cauda Equina,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Femoral Nerve,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Median Nerve,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Musculocutaneous Nerve,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Nerves (Spinal),0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Obturator Nerve,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Phrenic Nerve,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Sciatic Nerve,0.0,Character 3-gram (baseline),Pairwise
+Brachial Plexus,Ulnar Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Cervical Plexus,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Femoral Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Lumbrosacral Plexus,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Median Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Musculocutaneous Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Obturator Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Phrenic Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Radial Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Sciatic Nerve,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Thoracic Nerves,0.0,Character 3-gram (baseline),Pairwise
+Cauda Equina,Ulnar Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Median Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Musculocutaneous Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Nerves (Spinal),0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Obturator Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Phrenic Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Radial Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Sciatic Nerve,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Thoracic Nerves,0.0,Character 3-gram (baseline),Pairwise
+Lumbrosacral Plexus,Ulnar Nerve,0.0,Character 3-gram (baseline),Pairwise
+Spontaneous Abortion,Miscarriage,0.0,Character 3-gram (baseline),Pairwise
+Abortion (Spontaneous),Miscarriage,0.0,Character 3-gram (baseline),Pairwise
+Spouses,Married Couples,0.0,Character 3-gram (baseline),Pairwise
+Spouses,Mates (Humans),0.0,Character 3-gram (baseline),Pairwise
+Married Couples,Mates (Humans),0.0,Character 3-gram (baseline),Pairwise
+Standard Scores,Deviation IQ,0.0,Character 3-gram (baseline),Pairwise
+Deviation IQ,Stanines,0.0,Character 3-gram (baseline),Pairwise
+Deviation IQ,Z Scores,0.0,Character 3-gram (baseline),Pairwise
+Stanines,Z Scores,0.0,Character 3-gram (baseline),Pairwise
+State Dependent Learning,Drug Dissociation,0.0,Character 3-gram (baseline),Pairwise
+Statins,Hydroxymethylglutaryl-CoA Reductase Inhibitors,0.0,Character 3-gram (baseline),Pairwise
+Status Epilepticus,Prolonged Seizures,0.0,Character 3-gram (baseline),Pairwise
+Status Epilepticus,Serial Seizures,0.0,Character 3-gram (baseline),Pairwise
+Stereotaxic Atlas,Brain Mapping,0.0,Character 3-gram (baseline),Pairwise
+Stereotaxic Atlas,Brain Maps,0.0,Character 3-gram (baseline),Pairwise
+Stereotyped Behavior,Punding,0.0,Character 3-gram (baseline),Pairwise
+Punding,Stereotypy,0.0,Character 3-gram (baseline),Pairwise
+Strabismus,Crossed Eyes,0.0,Character 3-gram (baseline),Pairwise
+Structured Clinical Interview,SCID,0.0,Character 3-gram (baseline),Pairwise
+Stuttering,Childhood Onset Fluency Disorder,0.0,Character 3-gram (baseline),Pairwise
+Childhood Onset Fluency Disorder,Developmental Stuttering,0.0,Character 3-gram (baseline),Pairwise
+Childhood Onset Fluency Disorder,Stammering,0.0,Character 3-gram (baseline),Pairwise
+Subculture (Anthropological),Hippies,0.0,Character 3-gram (baseline),Pairwise
+Substance Use Treatment,Drug Rehabilitation,0.0,Character 3-gram (baseline),Pairwise
+Substance Use Treatment,Rehabilitation (Drug),0.0,Character 3-gram (baseline),Pairwise
+Subthalamic Nucleus,STN,0.0,Character 3-gram (baseline),Pairwise
+Supervisors,First Line Managers,0.0,Character 3-gram (baseline),Pairwise
+Suprachiasmatic Nucleus,SCN,0.0,Character 3-gram (baseline),Pairwise
+Suspicion,Distrust,0.0,Character 3-gram (baseline),Pairwise
+Swallowing,Deglutition,0.0,Character 3-gram (baseline),Pairwise
+Sweat,Perspiration,0.0,Character 3-gram (baseline),Pairwise
+Syncope,Fainting,0.0,Character 3-gram (baseline),Pairwise
+Tablet Computers,iPads,0.0,Character 3-gram (baseline),Pairwise
+Tachycardia,Rapid Heart Rate,0.0,Character 3-gram (baseline),Pairwise
+Tactual Perception,Touch,0.0,Character 3-gram (baseline),Pairwise
+Tactual Discrimination,Touch,0.0,Character 3-gram (baseline),Pairwise
+Taste Perception,Bitterness,0.0,Character 3-gram (baseline),Pairwise
+Taste Perception,Saltiness,0.0,Character 3-gram (baseline),Pairwise
+Taste Perception,Sourness,0.0,Character 3-gram (baseline),Pairwise
+Taste Perception,Sweetness,0.0,Character 3-gram (baseline),Pairwise
+Bitterness,Gustatory Perception,0.0,Character 3-gram (baseline),Pairwise
+Bitterness,Taste Discrimination,0.0,Character 3-gram (baseline),Pairwise
+Gustatory Perception,Saltiness,0.0,Character 3-gram (baseline),Pairwise
+Gustatory Perception,Sourness,0.0,Character 3-gram (baseline),Pairwise
+Gustatory Perception,Sweetness,0.0,Character 3-gram (baseline),Pairwise
+Saltiness,Taste Discrimination,0.0,Character 3-gram (baseline),Pairwise
+Sourness,Taste Discrimination,0.0,Character 3-gram (baseline),Pairwise
+Sweetness,Taste Discrimination,0.0,Character 3-gram (baseline),Pairwise
+Taxonomies,Classification Systems,0.0,Character 3-gram (baseline),Pairwise
+Classification Systems,Typologies (General),0.0,Character 3-gram (baseline),Pairwise
+Teachers,Instructors,0.0,Character 3-gram (baseline),Pairwise
+Teachers,Tutors,0.0,Character 3-gram (baseline),Pairwise
+Classroom Teachers,Instructors,0.0,Character 3-gram (baseline),Pairwise
+Classroom Teachers,Tutors,0.0,Character 3-gram (baseline),Pairwise
+Teaching,Classroom Instruction,0.0,Character 3-gram (baseline),Pairwise
+Teaching,Instruction,0.0,Character 3-gram (baseline),Pairwise
+Teaching,Pedagogy,0.0,Character 3-gram (baseline),Pairwise
+Classroom Instruction,Pedagogy,0.0,Character 3-gram (baseline),Pairwise
+Instruction,Pedagogy,0.0,Character 3-gram (baseline),Pairwise
+Telecommuting,Remote Work,0.0,Character 3-gram (baseline),Pairwise
+Telecommuting,Work at Home,0.0,Character 3-gram (baseline),Pairwise
+Television Advertising,Commercials,0.0,Character 3-gram (baseline),Pairwise
+Temperature Effects,Thermal Factors,0.0,Character 3-gram (baseline),Pairwise
+Territoriality,Habitat Selection,0.0,Character 3-gram (baseline),Pairwise
+Test Specificity,True Negative Rate,0.0,Character 3-gram (baseline),Pairwise
+Theatre,Stage Plays,0.0,Character 3-gram (baseline),Pairwise
+Theft,Robbery,0.0,Character 3-gram (baseline),Pairwise
+Theft,Stealing,0.0,Character 3-gram (baseline),Pairwise
+Robbery,Stealing,0.0,Character 3-gram (baseline),Pairwise
+Eclectic Psychology,Professional Orientation,0.0,Character 3-gram (baseline),Pairwise
+Thioridazine,Mellaril,0.0,Character 3-gram (baseline),Pairwise
+Thorax,Chest,0.0,Character 3-gram (baseline),Pairwise
+Thresholds,Differential Limen,0.0,Character 3-gram (baseline),Pairwise
+Thresholds,Limen,0.0,Character 3-gram (baseline),Pairwise
+Timidity,Shyness,0.0,Character 3-gram (baseline),Pairwise
+Top Level Managers,Executives,0.0,Character 3-gram (baseline),Pairwise
+Torticollis,Wryneck,0.0,Character 3-gram (baseline),Pairwise
+Barbiturate Poisoning,Intoxication,0.0,Character 3-gram (baseline),Pairwise
+Intoxication,Poisoning,0.0,Character 3-gram (baseline),Pairwise
+Intoxication,Substance Induced Disorders,0.0,Character 3-gram (baseline),Pairwise
+Toxins,Poisons,0.0,Character 3-gram (baseline),Pairwise
+Traditions,Customs,0.0,Character 3-gram (baseline),Pairwise
+Transtheoretical Model,Maintenance Stage,0.0,Character 3-gram (baseline),Pairwise
+Transvestism,Cross Dressing,0.0,Character 3-gram (baseline),Pairwise
+Treatment,Therapy,0.0,Character 3-gram (baseline),Pairwise
+Treatment Duration,Length of Stay,0.0,Character 3-gram (baseline),Pairwise
+Triazolam,Halcion,0.0,Character 3-gram (baseline),Pairwise
+Trichotillomania,Hair Pulling,0.0,Character 3-gram (baseline),Pairwise
+Trigeminal Neuralgia,Tic Doloureux,0.0,Character 3-gram (baseline),Pairwise
+Turtles,Tortoises,0.0,Character 3-gram (baseline),Pairwise
+Twelve Step Programs,Gamblers Anonymous,0.0,Character 3-gram (baseline),Pairwise
+Twelve Step Programs,Narcotics Anonymous,0.0,Character 3-gram (baseline),Pairwise
+Urban Environments,Cities,0.0,Character 3-gram (baseline),Pairwise
+Urban Environments,Inner City,0.0,Character 3-gram (baseline),Pairwise
+Urinary Incontinence,Enuresis,0.0,Character 3-gram (baseline),Pairwise
+Bedwetting,Enuresis,0.0,Character 3-gram (baseline),Pairwise
+Enuresis,Incontinence (Urinary),0.0,Character 3-gram (baseline),Pairwise
+Values,Mores,0.0,Character 3-gram (baseline),Pairwise
+Velocity,Speed,0.0,Character 3-gram (baseline),Pairwise
+Vertigo,Dizziness,0.0,Character 3-gram (baseline),Pairwise
+Vibration,Resonance,0.0,Character 3-gram (baseline),Pairwise
+Video Displays,CRT,0.0,Character 3-gram (baseline),Pairwise
+Video Displays,Cathode Ray Tubes,0.0,Character 3-gram (baseline),Pairwise
+CRT,Cathode Ray Tubes,0.0,Character 3-gram (baseline),Pairwise
+Vomiting,Regurgitation,0.0,Character 3-gram (baseline),Pairwise
+Whiplash,Cervical Sprain Syndrome,0.0,Character 3-gram (baseline),Pairwise
+Wilderness Experience,Outward Bound,0.0,Character 3-gram (baseline),Pairwise
+Outward Bound,Wilderness Programs,0.0,Character 3-gram (baseline),Pairwise
+Working Conditions,Factory Environments,0.0,Character 3-gram (baseline),Pairwise
+Working Conditions,Office Environment,0.0,Character 3-gram (baseline),Pairwise
+World View,Philosophy of Life,0.0,Character 3-gram (baseline),Pairwise
+Writers,Authors,0.0,Character 3-gram (baseline),Pairwise
+Zidovudine,AZT,0.0,Character 3-gram (baseline),Pairwise
+AZT,Azidothymidine,0.0,Character 3-gram (baseline),Pairwise
+Nonsteroidal Anti Inflammatory Drugs,Ibuprofen,0.0,Character 3-gram (baseline),Pairwise
+Nonsteroidal Anti Inflammatory Drugs,NSAID,0.0,Character 3-gram (baseline),Pairwise
+Ibuprofen,NSAID,0.0,Character 3-gram (baseline),Pairwise
+Anti-Asthmatic Drugs,Bronchodilators,0.0,Character 3-gram (baseline),Pairwise
