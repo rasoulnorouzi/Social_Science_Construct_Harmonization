@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:03fe30119f0b336bd14f6b1ec33df056d4b5ce1db76df7b55ffe81acf4a1e71d
-size 260
+Split,Concepts,Terms,Synonym pairs,Non-synonym pairs,Broader/narrower pairs
+ELSST train (calibration),"2,404","4,270","3,587","9,098,662","12,066"
+ELSST test,"1,031","1,876","1,557","1,754,671","2,522"
+APA (full),"7,333","11,014","5,639","60,562,625","80,327"

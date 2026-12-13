@@ -1,3 +1,51 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d1546619e1eb1c44260a7135c4d59cb886d2a95b836956fd8b615ecdd2b3daec
-size 4008
+term1,term2,jaccard,model,technique,similarity
+Mental Health Disparities,Mental Health Parity,0.5416667,BERT Base,Pairwise,0.8656237
+Corporate Social Responsibility,Filial Responsibility,0.51724136,BERT Base,Pairwise,0.6997284
+Cycling,Recycling,0.71428573,BERT Base,Pairwise,0.84762555
+Bicycling,Recycling,0.5555556,BERT Base,Pairwise,0.4836343
+Endocannabinoid System,Cannabinoids,0.5263158,BERT Base,Pairwise,0.826141
+Close Relationships,Positive Relationships,0.5217391,BERT Base,Pairwise,0.8807036
+Mental Health Attitude Measures,Mental Health (Attitudes Toward),0.54545456,BERT Base,Pairwise,0.872435
+Mental Health Attitude Measures,Attitude Measures,0.53846157,BERT Base,Pairwise,0.8192506
+Mental Health Attitude Measures,Attitude Measurement,0.5555556,BERT Base,Pairwise,0.65592325
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,BERT Base,Pairwise,0.876904
+Psychoeducational Assessment,Educational Assessment,0.76,BERT Base,Pairwise,0.62621117
+Psychoeducational Assessment,Psychoeducation,0.52,BERT Base,Pairwise,0.89764214
+Communities of Color,Communities,0.5625,BERT Base,Pairwise,0.70164025
+North African Cultural Groups,South American Cultural Groups,0.58064514,BERT Base,Pairwise,0.85688287
+North African Cultural Groups,Central American Cultural Groups,0.5151515,BERT Base,Pairwise,0.84107876
+North African Cultural Groups,South African Cultural Groups,0.7777778,BERT Base,Pairwise,0.86442673
+Caribbean Cultural Groups,Oceanian Cultural Groups,0.5769231,BERT Base,Pairwise,0.7532941
+Caribbean Cultural Groups,European Cultural Groups,0.5769231,BERT Base,Pairwise,0.85361135
+Caribbean Cultural Groups,Korean Cultural Groups,0.625,BERT Base,Pairwise,0.8575012
+Structural Racism,Structuralism,0.5625,BERT Base,Pairwise,0.78444165
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,BERT Base,Pairwise,0.8519252
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,BERT Base,Pairwise,0.87718487
+Positionality,Rationality,0.53846157,BERT Base,Pairwise,0.8097436
+Climate Change Attitudes,Attitude Change,0.52380955,BERT Base,Pairwise,0.6665088
+Climate Change Attitudes,Climate Change,0.55,BERT Base,Pairwise,0.8722086
+Orthorexia Nervosa,Anorexia Nervosa,0.64705884,BERT Base,Pairwise,0.7527709
+Open Science,Conscience,0.54545456,BERT Base,Pairwise,0.6942294
+Social Class Bias,Social Class,0.6923077,BERT Base,Pairwise,0.84673023
+Eviction,Fiction,0.5714286,BERT Base,Pairwise,0.46621078
+Gender Transition,Career Transitions,0.5263158,BERT Base,Pairwise,0.68954456
+Digital Fatigue,Mental Fatigue,0.53333336,BERT Base,Pairwise,0.7563584
+High School Sports,High Schools,0.64285713,BERT Base,Pairwise,0.8121979
+College Sports,Colleges,0.54545456,BERT Base,Pairwise,0.8118213
+Sensory Processing Disorder,Sensory Processing,0.6818182,BERT Base,Pairwise,0.88053936
+Sensory Integration Dysfunction,Sensory Integration,0.64,BERT Base,Pairwise,0.9018344
+Sensory Integration Dysfunction,Intersensory Integration,0.5714286,BERT Base,Pairwise,0.6200081
+Gifted Education,Art Education,0.53333336,BERT Base,Pairwise,0.80732226
+Cannabis Use,Cannabis,0.6666667,BERT Base,Pairwise,0.72796154
+Cannabis Use,Cannabis Use Disorder,0.5294118,BERT Base,Pairwise,0.859989
+Marijuana Usage,Marijuana,0.5833333,BERT Base,Pairwise,0.7313957
+Mental Health Commitment,Mental Health,0.5555556,BERT Base,Pairwise,0.8716794
+Civil Commitment,Commitment,0.61538464,BERT Base,Pairwise,0.88342285
+Color Blindness,Blindness,0.5833333,BERT Base,Pairwise,0.85261667
+DOPA,DOPAC,0.6666667,BERT Base,Pairwise,0.8818784
+Experimental Psychologists,Developmental Psychologists,0.56666666,BERT Base,Pairwise,0.8779585
+Experimental Psychologists,Experimental Psychology,0.7916667,BERT Base,Pairwise,0.9051477
+Experimental Psychologists,Experimental Psychosis,0.61538464,BERT Base,Pairwise,0.8052025
+Heroin Addiction,Addiction,0.53846157,BERT Base,Pairwise,0.69696677
+Tape Recorders,Videotape Recorders,0.6875,BERT Base,Pairwise,0.8636619
+Low Vision,Vision,0.5714286,BERT Base,Pairwise,0.8046113

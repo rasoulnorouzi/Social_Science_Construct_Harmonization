@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:29f0526801f6cd82c2dd22c882872edc78bdbac9f77620368a9dc68187f0d44e
-size 886
+technique,model,recall_common,recall_rare,delta_recall,retention_rate,n_common,n_rare
+clustering,All-MPNet-Base-v2,0.5327,0.2257,0.307,0.4237,565,567
+clustering,MPNet-Personality,0.531,0.2187,0.3123,0.4119,565,567
+clustering,SciBERT (SciVocab),0.2655,0.1429,0.1226,0.5381,565,567
+clustering,BERT Base,0.2212,0.1693,0.0519,0.7653,565,567
+pairwise,All-MPNet-Base-v2,0.5451,0.2011,0.3441,0.3688,565,567
+pairwise,MPNet-Personality,0.485,0.1728,0.3121,0.3564,565,567
+pairwise,SciBERT (SciVocab),0.2619,0.1376,0.1244,0.5252,565,567
+pairwise,BERT Base,0.1434,0.0723,0.0711,0.5044,565,567
+pairwise,Character 3-gram (baseline),0.315,0.1905,0.1246,0.6046,565,567
+seeded,All-MPNet-Base-v2,0.4655,0.1658,0.2997,0.3562,565,567
+seeded,MPNet-Personality,0.3947,0.1199,0.2748,0.3039,565,567
+seeded,SciBERT (SciVocab),0.223,0.134,0.089,0.6010,565,567
+seeded,BERT Base,0.154,0.0882,0.0658,0.5727,565,567

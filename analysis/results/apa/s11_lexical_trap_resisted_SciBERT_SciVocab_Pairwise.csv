@@ -1,3 +1,51 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:bccb2eb1b02e193c9cf479b2033dd6952c2b2777556acd6bb29292f801a38882
-size 4561
+term1,term2,jaccard,model,technique,similarity
+Mental Health Disparities,Mental Health Parity,0.5416667,SciBERT (SciVocab),Pairwise,0.80452347
+Corporate Social Responsibility,Filial Responsibility,0.51724136,SciBERT (SciVocab),Pairwise,0.82389015
+Cycling,Recycling,0.71428573,SciBERT (SciVocab),Pairwise,0.89140654
+Bicycling,Recycling,0.5555556,SciBERT (SciVocab),Pairwise,0.7876141
+Endocannabinoid System,Cannabinoids,0.5263158,SciBERT (SciVocab),Pairwise,0.7507832
+Close Relationships,Positive Relationships,0.5217391,SciBERT (SciVocab),Pairwise,0.84366083
+Close Relationships,Dual Relationships,0.55,SciBERT (SciVocab),Pairwise,0.87854916
+Mental Health Attitude Measures,Mental Health (Attitudes Toward),0.54545456,SciBERT (SciVocab),Pairwise,0.7853704
+Mental Health Attitude Measures,Attitude Measures,0.53846157,SciBERT (SciVocab),Pairwise,0.88938487
+Mental Health Attitude Measures,Attitude Measurement,0.5555556,SciBERT (SciVocab),Pairwise,0.7302724
+Psychoeducational Assessment,Educational Assessment,0.76,SciBERT (SciVocab),Pairwise,0.85669714
+Communities of Color,Communities,0.5625,SciBERT (SciVocab),Pairwise,0.7486662
+Structural Racism,Structuralism,0.5625,SciBERT (SciVocab),Pairwise,0.8830559
+Transgenerational Trauma,Animal Transgenerational Effects,0.5483871,SciBERT (SciVocab),Pairwise,0.87066174
+Transgenerational Trauma,Transgenerational Patterns,0.53571427,SciBERT (SciVocab),Pairwise,0.87042713
+Positionality,Rationality,0.53846157,SciBERT (SciVocab),Pairwise,0.8419292
+Climate Change Attitudes,Attitude Change,0.52380955,SciBERT (SciVocab),Pairwise,0.8781439
+Climate Change Attitudes,Climate Change,0.55,SciBERT (SciVocab),Pairwise,0.86376613
+Open Science,Conscience,0.54545456,SciBERT (SciVocab),Pairwise,0.6668158
+Social Class Bias,Social Class,0.6923077,SciBERT (SciVocab),Pairwise,0.83562756
+Eviction,Fiction,0.5714286,SciBERT (SciVocab),Pairwise,0.7977799
+Gender Transition,Career Transitions,0.5263158,SciBERT (SciVocab),Pairwise,0.80835146
+Digital Fatigue,Mental Fatigue,0.53333336,SciBERT (SciVocab),Pairwise,0.87995064
+High School Sports,High Schools,0.64285713,SciBERT (SciVocab),Pairwise,0.89358515
+College Sports,Colleges,0.54545456,SciBERT (SciVocab),Pairwise,0.83200747
+Sensory Integration Dysfunction,Sensory Integration,0.64,SciBERT (SciVocab),Pairwise,0.89975226
+Sensory Integration Dysfunction,Intersensory Integration,0.5714286,SciBERT (SciVocab),Pairwise,0.79452556
+Gifted Education,Art Education,0.53333336,SciBERT (SciVocab),Pairwise,0.8822294
+Cannabis Use,Cannabis,0.6666667,SciBERT (SciVocab),Pairwise,0.76820046
+Marijuana Usage,Marijuana,0.5833333,SciBERT (SciVocab),Pairwise,0.8926705
+Mental Health Commitment,Mental Health,0.5555556,SciBERT (SciVocab),Pairwise,0.8543579
+Color Blindness,Blindness,0.5833333,SciBERT (SciVocab),Pairwise,0.8421066
+Experimental Psychologists,Developmental Psychologists,0.56666666,SciBERT (SciVocab),Pairwise,0.83937824
+Experimental Psychologists,Experimental Psychology,0.7916667,SciBERT (SciVocab),Pairwise,0.8760964
+Experimental Psychologists,Experimental Psychosis,0.61538464,SciBERT (SciVocab),Pairwise,0.8355663
+Heroin Addiction,Addiction,0.53846157,SciBERT (SciVocab),Pairwise,0.77925426
+Low Vision,Vision,0.5714286,SciBERT (SciVocab),Pairwise,0.87011945
+Lower Socioeconomic Status,Lower Socioeconomic Status Attitudes,0.7096774,SciBERT (SciVocab),Pairwise,0.8903085
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,SciBERT (SciVocab),Pairwise,0.87779284
+Lower Socioeconomic Status,Upper Socioeconomic Status Attitudes,0.5588235,SciBERT (SciVocab),Pairwise,0.8931614
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status,0.5588235,SciBERT (SciVocab),Pairwise,0.8504499
+Lower Socioeconomic Status Attitudes,Socioeconomic Status,0.5483871,SciBERT (SciVocab),Pairwise,0.8278101
+Middle Socioeconomic Status,Middle Socioeconomic Status Attitudes,0.71875,SciBERT (SciVocab),Pairwise,0.8662116
+Middle Socioeconomic Status,Family Socioeconomic Status,0.5862069,SciBERT (SciVocab),Pairwise,0.8330462
+Middle Socioeconomic Status Attitudes,Socioeconomic Status,0.53125,SciBERT (SciVocab),Pairwise,0.8451725
+Upper Socioeconomic Status Attitudes,Socioeconomic Status,0.5483871,SciBERT (SciVocab),Pairwise,0.8676521
+Social Communication Disorder,Social Communication,0.68,SciBERT (SciVocab),Pairwise,0.8025547
+Phonological Disorder,Gynecological Disorders,0.5833333,SciBERT (SciVocab),Pairwise,0.8016452
+Tic Disorders,Allergic Disorders,0.5625,SciBERT (SciVocab),Pairwise,0.82875115
+Tic Disorders,Lymphatic Disorders,0.625,SciBERT (SciVocab),Pairwise,0.7806945

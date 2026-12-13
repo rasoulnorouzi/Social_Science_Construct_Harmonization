@@ -1,3 +1,131 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:69590da02da6d911e55bfb0cb6c002b1ca17409f5ffcca97275fde48c099d6ce
-size 8343
+term1,term2,similarity,model,technique
+Cannabis Use,Marijuana Usage,0.9239809,All-MPNet-Base-v2,Pairwise
+Indigenous Peoples in Canada,First Nations,0.74795157,All-MPNet-Base-v2,Pairwise
+Childhood Neoplasms,Pediatric Cancer,0.76980996,All-MPNet-Base-v2,Pairwise
+Childhood Malignant Neoplasms,Pediatric Cancer,0.76273537,All-MPNet-Base-v2,Pairwise
+Emergency Medical Technicians,EMT,0.83950794,All-MPNet-Base-v2,Pairwise
+Black People,African Americans,0.8293299,All-MPNet-Base-v2,Pairwise
+African Americans,Blacks,0.78051925,All-MPNet-Base-v2,Pairwise
+White People,Caucasians,0.77594876,All-MPNet-Base-v2,Pairwise
+Computed Tomography,CT Scan,0.7965053,All-MPNet-Base-v2,Pairwise
+Adipocytes,Fat Cells,0.7892631,All-MPNet-Base-v2,Pairwise
+Alcohol Abuse,Problem Drinking,0.7412581,All-MPNet-Base-v2,Pairwise
+Alcohol Intoxication,Drunkenness,0.7603011,All-MPNet-Base-v2,Pairwise
+Baldness,Hair Loss,0.75256467,All-MPNet-Base-v2,Pairwise
+Anger,Rage,0.87736905,All-MPNet-Base-v2,Pairwise
+Attorneys,Lawyers,0.9182205,All-MPNet-Base-v2,Pairwise
+Aviation Personnel,Aircraft Crew,0.8128975,All-MPNet-Base-v2,Pairwise
+Aviation Personnel,Flight Attendants,0.80922437,All-MPNet-Base-v2,Pairwise
+Aircraft Crew,Flight Attendants,0.82089895,All-MPNet-Base-v2,Pairwise
+Basal Ganglia,Ventral Striatum,0.74102145,All-MPNet-Base-v2,Pairwise
+Behavioral Neuroscience,Biological Psychology,0.7774316,All-MPNet-Base-v2,Pairwise
+Bipolar Disorder,Manic Depression,0.8019935,All-MPNet-Base-v2,Pairwise
+Bipolar Affective Disorder,Manic Depression,0.74501884,All-MPNet-Base-v2,Pairwise
+Bipolar Mood Disorder,Manic Depression,0.80020005,All-MPNet-Base-v2,Pairwise
+Companies,Corporations,0.8301289,All-MPNet-Base-v2,Pairwise
+Capital Punishment,Death Penalty,0.83329195,All-MPNet-Base-v2,Pairwise
+Cattle,Cows,0.87715656,All-MPNet-Base-v2,Pairwise
+Charitable Behavior,Generosity,0.7548444,All-MPNet-Base-v2,Pairwise
+Charitable Behavior,Philanthropy,0.75253636,All-MPNet-Base-v2,Pairwise
+Donations,Philanthropy,0.74237365,All-MPNet-Base-v2,Pairwise
+Generosity,Philanthropy,0.75239587,All-MPNet-Base-v2,Pairwise
+Chronic Obstructive Pulmonary Disease,COPD,0.75519085,All-MPNet-Base-v2,Pairwise
+College Students,Undergraduates,0.8708756,All-MPNet-Base-v2,Pairwise
+Colleges,Universities,0.76880294,All-MPNet-Base-v2,Pairwise
+Congenital Disorders,Birth Defects,0.81757987,All-MPNet-Base-v2,Pairwise
+Birth Defects,Congenital Abnormalities,0.8221302,All-MPNet-Base-v2,Pairwise
+Courage,Bravery,0.8789299,All-MPNet-Base-v2,Pairwise
+Felonies,Misdemeanors,0.8039897,All-MPNet-Base-v2,Pairwise
+Criminal History,Prison Record,0.7754076,All-MPNet-Base-v2,Pairwise
+Customer Relationship Management,CRM,0.74369043,All-MPNet-Base-v2,Pairwise
+Diazepam,Valium,0.775707,All-MPNet-Base-v2,Pairwise
+Disabilities,Handicaps,0.7812128,All-MPNet-Base-v2,Pairwise
+Dormitories,Residence Halls,0.74410135,All-MPNet-Base-v2,Pairwise
+Drug Therapy,Medication,0.8167279,All-MPNet-Base-v2,Pairwise
+Medication,Pharmacotherapy,0.7640897,All-MPNet-Base-v2,Pairwise
+Online Education,Web-Based Learning,0.7558999,All-MPNet-Base-v2,Pairwise
+Emotions,Feelings,0.82936156,All-MPNet-Base-v2,Pairwise
+Errors,Mistakes,0.8309096,All-MPNet-Base-v2,Pairwise
+Erythrocytes,Red Blood Cells,0.78698444,All-MPNet-Base-v2,Pairwise
+Etymology,Word Origins,0.8165349,All-MPNet-Base-v2,Pairwise
+Expatriates,Foreign Nationals,0.7453867,All-MPNet-Base-v2,Pairwise
+Fatigue,Exhaustion,0.8935945,All-MPNet-Base-v2,Pairwise
+Fatigue,Tiredness,0.80966145,All-MPNet-Base-v2,Pairwise
+Exhaustion,Tiredness,0.7774304,All-MPNet-Base-v2,Pairwise
+Films,Cinema,0.83048356,All-MPNet-Base-v2,Pairwise
+Films,Motion Pictures,0.78340644,All-MPNet-Base-v2,Pairwise
+Films,Movies,0.90496296,All-MPNet-Base-v2,Pairwise
+Cinema,Motion Pictures,0.74335015,All-MPNet-Base-v2,Pairwise
+Cinema,Movies,0.78135294,All-MPNet-Base-v2,Pairwise
+Firearms,Guns,0.8985985,All-MPNet-Base-v2,Pairwise
+Fluoxetine,Prozac,0.79403615,All-MPNet-Base-v2,Pairwise
+Functional Magnetic Resonance Imaging,fMRI,0.7521343,All-MPNet-Base-v2,Pairwise
+Gender Reassignment,Sex Change,0.82513595,All-MPNet-Base-v2,Pairwise
+Government Personnel,Civil Servants,0.79376835,All-MPNet-Base-v2,Pairwise
+Gratitude,Thankfulness,0.74358594,All-MPNet-Base-v2,Pairwise
+Gun Violence,Mass Shootings,0.7905333,All-MPNet-Base-v2,Pairwise
+Happiness,Joy,0.78181684,All-MPNet-Base-v2,Pairwise
+Health,Wellness,0.85625964,All-MPNet-Base-v2,Pairwise
+Heart Disorders,Cardiomyopathy,0.7956407,All-MPNet-Base-v2,Pairwise
+HIV,Human Immunodeficiency Virus,0.7436791,All-MPNet-Base-v2,Pairwise
+Homicide,Murder,0.8508291,All-MPNet-Base-v2,Pairwise
+Hostility,Resentment,0.7552268,All-MPNet-Base-v2,Pairwise
+Human Females,Women,0.7693829,All-MPNet-Base-v2,Pairwise
+Human Males,Men,0.7591724,All-MPNet-Base-v2,Pairwise
+Hyperglycemia,High Blood Sugar,0.77575564,All-MPNet-Base-v2,Pairwise
+Hypertension,High Blood Pressure,0.8563958,All-MPNet-Base-v2,Pairwise
+Hypoglycemia,Low Blood Sugar,0.7449679,All-MPNet-Base-v2,Pairwise
+Insomnia,Sleeplessness,0.80273473,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Mental Retardation,0.7652696,All-MPNet-Base-v2,Pairwise
+Intellectual Disability,Severe Mental Retardation,0.7681133,All-MPNet-Base-v2,Pairwise
+Kidnapping,Child Abduction,0.7843064,All-MPNet-Base-v2,Pairwise
+Latinos/Latinas,Hispanics,0.7889682,All-MPNet-Base-v2,Pairwise
+Leukocytes,White Blood Cells,0.7807749,All-MPNet-Base-v2,Pairwise
+Litigation,Lawsuits,0.910988,All-MPNet-Base-v2,Pairwise
+Magnetic Resonance Imaging,MRI,0.80495906,All-MPNet-Base-v2,Pairwise
+Medical Personnel,Hospital Staff,0.8313089,All-MPNet-Base-v2,Pairwise
+Mental Illness,Psychiatric Disorders,0.8316774,All-MPNet-Base-v2,Pairwise
+Microorganisms,Bacteria,0.75733,All-MPNet-Base-v2,Pairwise
+Ministers (Religion),Pastors,0.75429374,All-MPNet-Base-v2,Pairwise
+Music,Songs,0.77596986,All-MPNet-Base-v2,Pairwise
+Muslims,Moslems,0.7733893,All-MPNet-Base-v2,Pairwise
+Neonatal Intensive Care,NICU,0.79927963,All-MPNet-Base-v2,Pairwise
+Neoplasms,Carcinomas,0.7689624,All-MPNet-Base-v2,Pairwise
+Neoplasms,Tumors,0.76742935,All-MPNet-Base-v2,Pairwise
+Cancers,Carcinomas,0.7753354,All-MPNet-Base-v2,Pairwise
+Cancers,Tumors,0.8066194,All-MPNet-Base-v2,Pairwise
+Carcinomas,Tumors,0.7818278,All-MPNet-Base-v2,Pairwise
+Malignant Neoplasms,Tumors,0.7474642,All-MPNet-Base-v2,Pairwise
+Neurons,Nerve Cells,0.7957766,All-MPNet-Base-v2,Pairwise
+Occupational Aspirations,Career Goals,0.74196637,All-MPNet-Base-v2,Pairwise
+Career Counseling,Vocational Guidance,0.76330686,All-MPNet-Base-v2,Pairwise
+Employees,Workers,0.80668235,All-MPNet-Base-v2,Pairwise
+Physical Contact,Touching,0.74822974,All-MPNet-Base-v2,Pairwise
+Physicians,Doctors,0.93306345,All-MPNet-Base-v2,Pairwise
+Prisons,Jails,0.86993504,All-MPNet-Base-v2,Pairwise
+Protestants,Baptists,0.7652172,All-MPNet-Base-v2,Pairwise
+Protestants,Lutherans,0.7649869,All-MPNet-Base-v2,Pairwise
+Baptists,Episcopalians,0.7945996,All-MPNet-Base-v2,Pairwise
+Baptists,Lutherans,0.8115198,All-MPNet-Base-v2,Pairwise
+Baptists,Presbyterians,0.79592955,All-MPNet-Base-v2,Pairwise
+Lutherans,Methodists,0.75741935,All-MPNet-Base-v2,Pairwise
+Methodists,Presbyterians,0.79828334,All-MPNet-Base-v2,Pairwise
+Psychiatric Hospitals,Asylums,0.79237926,All-MPNet-Base-v2,Pairwise
+Asylums,Mental Hospitals,0.8094439,All-MPNet-Base-v2,Pairwise
+Reproductive Technology,Artificial Insemination,0.74128455,All-MPNet-Base-v2,Pairwise
+Artificial Insemination,Assisted Reproductive Technology,0.74036944,All-MPNet-Base-v2,Pairwise
+Assisted Reproductive Technology,In Vitro Fertilization,0.7601862,All-MPNet-Base-v2,Pairwise
+Retaliation,Revenge,0.7797923,All-MPNet-Base-v2,Pairwise
+Salaries,Wages,0.8110582,All-MPNet-Base-v2,Pairwise
+Salary,Wages,0.79415464,All-MPNet-Base-v2,Pairwise
+Seizures,Convulsions,0.77602535,All-MPNet-Base-v2,Pairwise
+Sentiment Analysis,Opinion Mining,0.7854017,All-MPNet-Base-v2,Pairwise
+Sincerity,Genuineness,0.8127049,All-MPNet-Base-v2,Pairwise
+Substance Use Treatment,Drug Rehabilitation,0.81973404,All-MPNet-Base-v2,Pairwise
+Teaching,Classroom Instruction,0.7441012,All-MPNet-Base-v2,Pairwise
+Theatre,Stage Plays,0.75501806,All-MPNet-Base-v2,Pairwise
+Theft,Robbery,0.7703104,All-MPNet-Base-v2,Pairwise
+Theft,Stealing,0.83061826,All-MPNet-Base-v2,Pairwise
+Toxins,Poisons,0.7511479,All-MPNet-Base-v2,Pairwise
+Treatment,Therapy,0.76776683,All-MPNet-Base-v2,Pairwise
+Ibuprofen,NSAID,0.7801759,All-MPNet-Base-v2,Pairwise

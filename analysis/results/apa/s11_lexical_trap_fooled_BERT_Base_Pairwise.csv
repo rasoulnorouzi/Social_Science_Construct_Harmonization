@@ -1,3 +1,440 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cc1964416d17b2ead3c9e8dc85db168b2599246440032c428e04b30ff57461bb
-size 37499
+term1,term2,jaccard,model,technique,similarity
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,BERT Base,Pairwise,0.95756996
+Close Relationships,Dual Relationships,0.55,BERT Base,Pairwise,0.9143692
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,BERT Base,Pairwise,0.9425657
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,BERT Base,Pairwise,0.94450474
+School Based Behavioral Health Services,Behavioral Health Services,0.6666667,BERT Base,Pairwise,0.9146502
+North African Cultural Groups,North American Cultural Groups,0.75,BERT Base,Pairwise,0.9108982
+North African Cultural Groups,African Cultural Groups,0.7916667,BERT Base,Pairwise,0.92153394
+Caribbean Cultural Groups,African Cultural Groups,0.53846157,BERT Base,Pairwise,0.9291099
+Illness Anxiety Disorder,Anxiety Disorders,0.61904764,BERT Base,Pairwise,0.9107593
+Female Employees,Male Employees,0.84615386,BERT Base,Pairwise,0.96030885
+Dihydroxyphenylalanine,Phenylalanine,0.55,BERT Base,Pairwise,0.913195
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,BERT Base,Pairwise,0.94538736
+Lower Socioeconomic Status,Upper Socioeconomic Status,0.76,BERT Base,Pairwise,0.951945
+Lower Socioeconomic Status,Family Socioeconomic Status,0.60714287,BERT Base,Pairwise,0.9232652
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,BERT Base,Pairwise,0.92757535
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,BERT Base,Pairwise,0.9676258
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,BERT Base,Pairwise,0.9417704
+Lower Class Attitudes,Upper Class Attitudes,0.7,BERT Base,Pairwise,0.95263064
+Middle Socioeconomic Status,Upper Socioeconomic Status,0.60714287,BERT Base,Pairwise,0.97683674
+Middle Socioeconomic Status,Family Socioeconomic Status,0.5862069,BERT Base,Pairwise,0.9421158
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,BERT Base,Pairwise,0.9750843
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,BERT Base,Pairwise,0.9624517
+Upper Socioeconomic Status,Family Socioeconomic Status,0.60714287,BERT Base,Pairwise,0.9347979
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,BERT Base,Pairwise,0.9583932
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,BERT Base,Pairwise,0.9736214
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,BERT Base,Pairwise,0.97304296
+Reproductive Health Care,Reproductive Health,0.8,BERT Base,Pairwise,0.91613114
+Adolescent Mental Health,Adolescent Health,0.5714286,BERT Base,Pairwise,0.916868
+Facial Recognition (Artificial Intelligence),Emotion Detection (Artificial Intelligence),0.53333336,BERT Base,Pairwise,0.94048536
+Facial Recognition (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.75609756,BERT Base,Pairwise,0.9702767
+Regression (Machine Learning),Classification (Machine Learning),0.5151515,BERT Base,Pairwise,0.930064
+Artificial Intelligence Ethics,Artificial Intelligence Literacy,0.5882353,BERT Base,Pairwise,0.93728876
+Emotion Detection (Artificial Intelligence),Speech Recognition (Artificial Intelligence),0.5106383,BERT Base,Pairwise,0.9487886
+Mindfulness-Based Cognitive Behavior Therapy,Trauma-Focused Cognitive Behavior Therapy,0.5208333,BERT Base,Pairwise,0.91743314
+Positive Psychology Therapy,Positive Psychology Measures,0.516129,BERT Base,Pairwise,0.9229305
+Positive Psychology Therapy,Positive Psychology,0.6956522,BERT Base,Pairwise,0.9203058
+Positive Psychotherapy,Expressive Psychotherapy,0.53846157,BERT Base,Pairwise,0.92133915
+Positive Psychotherapy,Supportive Psychotherapy,0.6,BERT Base,Pairwise,0.92890704
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,BERT Base,Pairwise,0.96512485
+Indigenous Peoples in Canada,Indigenous Peoples in Australia,0.53125,BERT Base,Pairwise,0.928107
+South American Cultural Groups,Central American Cultural Groups,0.6451613,BERT Base,Pairwise,0.9144682
+Immigration (Attitudes Toward),Abortion (Attitudes Toward),0.60714287,BERT Base,Pairwise,0.9166582
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,BERT Base,Pairwise,0.93990344
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,BERT Base,Pairwise,0.96970767
+Type 1 Diabetes,Type II Diabetes,0.53333336,BERT Base,Pairwise,0.93013483
+Skin Neoplasms,Brain Neoplasms,0.64285713,BERT Base,Pairwise,0.92347676
+Emergency Medicine Physicians,Emergency Medicine,0.625,BERT Base,Pairwise,0.92630464
+Radiologists,Radiology,0.54545456,BERT Base,Pairwise,0.9142552
+Neuropsychologists,Neuropsychology,0.7058824,BERT Base,Pairwise,0.94952774
+Cognitive Psychologists,Cognitive Psychology,0.7619048,BERT Base,Pairwise,0.92713535
+Forensic Psychologists,Forensic Psychology,0.75,BERT Base,Pairwise,0.9267507
+Health Psychologists,Health Psychology,0.7222222,BERT Base,Pairwise,0.913979
+Epidemiologists,Epidemiology,0.64285713,BERT Base,Pairwise,0.9396918
+Organizational Support,Organizational Goals,0.5652174,BERT Base,Pairwise,0.92341524
+Business Personnel Attitudes,Health Personnel Attitudes,0.53333336,BERT Base,Pairwise,0.9162164
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,BERT Base,Pairwise,0.9144316
+Developmental Psychologists,Developmental Psychology,0.8,BERT Base,Pairwise,0.9198942
+Organizational Inclusion,Organizational Innovation,0.56,BERT Base,Pairwise,0.9109784
+Workplace Policy,Workplace Politics,0.64705884,BERT Base,Pairwise,0.9320903
+Psychological Flexibility,Psychological Flow,0.5416667,BERT Base,Pairwise,0.9202434
+Flexibility (Personality),Adaptability (Personality),0.5416667,BERT Base,Pairwise,0.91949606
+Gender Diversity,Gender Diverse,0.71428573,BERT Base,Pairwise,0.9186355
+Mental Health Care Access,Mental Health Care Policy,0.53846157,BERT Base,Pairwise,0.93338954
+Police (Attitudes Toward),Aged (Attitudes Toward),0.5652174,BERT Base,Pairwise,0.9224683
+Police (Attitudes Toward),Aging (Attitudes Toward),0.5416667,BERT Base,Pairwise,0.9103281
+Police (Attitudes Toward),Sports (Attitudes Toward),0.52,BERT Base,Pairwise,0.94056296
+Police (Attitudes Toward),Work (Attitudes Toward),0.5652174,BERT Base,Pairwise,0.9317705
+Manipulation (Psychological),Fixation (Psychological),0.61538464,BERT Base,Pairwise,0.9153269
+Manipulation (Psychological),Incorporation (Psychological),0.516129,BERT Base,Pairwise,0.91896576
+Social Emotional Development,Emotional Development,0.75,BERT Base,Pairwise,0.923442
+Ecological Systems Theory,Systems Theory,0.52380955,BERT Base,Pairwise,0.921515
+Psychological Ownership,Psychological Flow,0.5217391,BERT Base,Pairwise,0.9244084
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,BERT Base,Pairwise,0.98837626
+Early Onset (Disorders),Adult Onset (Disorders),0.54545456,BERT Base,Pairwise,0.9769378
+Cognitive Reappraisal,Cognitive Appraisal,0.7894737,BERT Base,Pairwise,0.9369817
+Sensory Processing,Auditory Processing,0.55,BERT Base,Pairwise,0.9178694
+Positive Psychology Interventions,Positive Psychology,0.55172414,BERT Base,Pairwise,0.91906327
+Positive Psychology Measures,Positive Psychology,0.6666667,BERT Base,Pairwise,0.9292733
+Type C Personality,Type D Personality,0.64705884,BERT Base,Pairwise,0.94542515
+Type C Personality,Type B Personality,0.64705884,BERT Base,Pairwise,0.92303157
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,BERT Base,Pairwise,0.91922116
+Tobacco Use Disorder Medications,Tobacco Use Disorder,0.61538464,BERT Base,Pairwise,0.9158673
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,BERT Base,Pairwise,0.97815526
+Public Mental Health,Mental Health,0.625,BERT Base,Pairwise,0.9401741
+Mental Health Care Personnel Measures,Mental Health Personnel,0.5151515,BERT Base,Pairwise,0.9185293
+Internal Validity,External Validity,0.75,BERT Base,Pairwise,0.93603086
+Discriminative Validity,Discriminant Validity,0.5833333,BERT Base,Pairwise,0.91249406
+Applied Behavior Analysis,Behavior Analysis,0.6666667,BERT Base,Pairwise,0.9544394
+Family Work Conflict,Family Conflict,0.5555556,BERT Base,Pairwise,0.92424244
+Abortion (Attitudes Toward),AIDS (Attitudes Toward),0.52,BERT Base,Pairwise,0.93596053
+Absorption (Physiological),Excitation (Physiological),0.5555556,BERT Base,Pairwise,0.9187358
+Academic Achievement Motivation,Academic Achievement Prediction,0.54285717,BERT Base,Pairwise,0.9543098
+Academic Overachievement,Academic Underachievement,0.65384614,BERT Base,Pairwise,0.97014904
+Overachievement (Academic),Underachievement (Academic),0.7916667,BERT Base,Pairwise,0.97937524
+Accommodation (Cognitive Process),Assimilation (Cognitive Process),0.5588235,BERT Base,Pairwise,0.9421331
+Accommodation (Cognitive Process),Classification (Cognitive Process),0.5277778,BERT Base,Pairwise,0.9445796
+Accommodation (Cognitive Process),Rumination (Cognitive Process),0.59375,BERT Base,Pairwise,0.938251
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,BERT Base,Pairwise,0.97599995
+Brief Psychotic Disorder,Shared Psychotic Disorder,0.5769231,BERT Base,Pairwise,0.931358
+Brief Reactive Psychosis,Reactive Psychosis,0.75,BERT Base,Pairwise,0.9316269
+Adlerian Psychotherapy,Jungian Psychotherapy,0.6086956,BERT Base,Pairwise,0.9262068
+Adolescent Fathers,Adolescent Mothers,0.57894737,BERT Base,Pairwise,0.944351
+Adolescent Psychiatry,Adolescent Psychology,0.5652174,BERT Base,Pairwise,0.95395076
+Adrenergic Drugs,Antiadrenergic Drugs,0.7647059,BERT Base,Pairwise,0.936712
+Affective Disorders,Psychotic Affective Disorders,0.64,BERT Base,Pairwise,0.9305172
+African Cultural Groups,Arab Cultural Groups,0.5217391,BERT Base,Pairwise,0.91367376
+Age Discrimination,Job Discrimination,0.6666667,BERT Base,Pairwise,0.9228568
+Age Discrimination,Sex Discrimination,0.6666667,BERT Base,Pairwise,0.93411803
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,BERT Base,Pairwise,0.9499277
+Aged (Attitudes Toward),AIDS (Attitudes Toward),0.61904764,BERT Base,Pairwise,0.9130682
+Aged (Attitudes Toward),Handicapped (Attitudes Toward),0.5769231,BERT Base,Pairwise,0.9495069
+Aged (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,BERT Base,Pairwise,0.9239522
+Aged (Attitudes Toward),Sports (Attitudes Toward),0.5652174,BERT Base,Pairwise,0.92666984
+Aged (Attitudes Toward),Work (Attitudes Toward),0.61904764,BERT Base,Pairwise,0.93482995
+Aging (Attitudes Toward),AIDS (Attitudes Toward),0.59090906,BERT Base,Pairwise,0.95047534
+Aging (Attitudes Toward),Obesity (Attitudes Toward),0.52,BERT Base,Pairwise,0.94558734
+Aging (Attitudes Toward),Sports (Attitudes Toward),0.5416667,BERT Base,Pairwise,0.9370509
+Aging (Attitudes Toward),Work (Attitudes Toward),0.59090906,BERT Base,Pairwise,0.93920434
+AIDS (Attitudes Toward),Obesity (Attitudes Toward),0.5416667,BERT Base,Pairwise,0.9417304
+AIDS (Attitudes Toward),Sports (Attitudes Toward),0.6363636,BERT Base,Pairwise,0.93130577
+AIDS (Attitudes Toward),Work (Attitudes Toward),0.61904764,BERT Base,Pairwise,0.92428374
+Alcohol Intoxication,Intoxication,0.5882353,BERT Base,Pairwise,0.943017
+Homeopathic Medicine,Osteopathic Medicine,0.7,BERT Base,Pairwise,0.91370225
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,BERT Base,Pairwise,0.9346036
+Amine Oxidase Inhibitors,Monoamine Oxidase Inhibitors,0.8333333,BERT Base,Pairwise,0.9268266
+Amobarbital,Secobarbital,0.5833333,BERT Base,Pairwise,0.9390764
+Antagonists (CNS Depressant Drugs),CNS Depressant Drugs,0.61538464,BERT Base,Pairwise,0.9175715
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,BERT Base,Pairwise,0.92573553
+Animal Biological Rhythms,Human Biological Rhythms,0.5769231,BERT Base,Pairwise,0.94533646
+Circadian Rhythms (Animal),Circadian Rhythms (Human),0.56,BERT Base,Pairwise,0.9765823
+Drinking Behavior (Animal),Feeding Behavior (Animal),0.625,BERT Base,Pairwise,0.95209354
+Drinking Behavior (Animal),Grooming Behavior (Animal),0.6,BERT Base,Pairwise,0.9217329
+Drinking Behavior (Animal),Hoarding Behavior (Animal),0.6,BERT Base,Pairwise,0.9437947
+Drinking Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Pairwise,0.93099517
+Animal Feeding Behavior,Animal Licking Behavior,0.52,BERT Base,Pairwise,0.9205152
+Feeding Behavior (Animal),Grooming Behavior (Animal),0.625,BERT Base,Pairwise,0.9457337
+Feeding Behavior (Animal),Hoarding Behavior (Animal),0.6956522,BERT Base,Pairwise,0.93041223
+Feeding Behavior (Animal),Mating Behavior (Animal),0.6818182,BERT Base,Pairwise,0.9612057
+Grooming Behavior (Animal),Hoarding Behavior (Animal),0.6,BERT Base,Pairwise,0.92469263
+Grooming Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Pairwise,0.93373346
+Hoarding Behavior (Animal),Mating Behavior (Animal),0.65217394,BERT Base,Pairwise,0.9246381
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,BERT Base,Pairwise,0.9720534
+Maternal Behavior (Animal),Mating Behavior (Animal),0.52,BERT Base,Pairwise,0.9310746
+Maternal Behavior (Animal),Nocturnal Behavior (Animal),0.64,BERT Base,Pairwise,0.9165823
+Maternal Behavior (Animal),Innate Behavior (Animal),0.52,BERT Base,Pairwise,0.9444028
+Maternal Behavior (Animal),Maternal Behavior (Human),0.56,BERT Base,Pairwise,0.96837586
+Nocturnal Behavior (Animal),Parental Behavior (Animal),0.5185185,BERT Base,Pairwise,0.9302975
+Animal Physical Appearance,Physical Appearance,0.72727275,BERT Base,Pairwise,0.9120342
+Animal Sex Differences,Human Sex Differences,0.5217391,BERT Base,Pairwise,0.9440954
+Sex Differences (Animal),Strain Differences (Animal),0.625,BERT Base,Pairwise,0.9130893
+Sex Differences (Animal),Sex Differences (Human),0.5217391,BERT Base,Pairwise,0.9351429
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,BERT Base,Pairwise,0.92515063
+Androgen Antagonists,Estrogen Antagonists,0.7,BERT Base,Pairwise,0.9519206
+Antiestrogens,Estrogens,0.6363636,BERT Base,Pairwise,0.92884326
+Antisocial Behavior,Antisocial Behavior Measures,0.6666667,BERT Base,Pairwise,0.9329855
+Antisocial Behavior,Prosocial Behavior,0.6315789,BERT Base,Pairwise,0.9387673
+Parasympatholytic Drugs,Parasympathomimetic Drugs,0.61538464,BERT Base,Pairwise,0.91068465
+Parasympatholytic Drugs,Sympatholytic Drugs,0.8,BERT Base,Pairwise,0.9535891
+Apolipoproteins,Lipoproteins,0.7692308,BERT Base,Pairwise,0.9169662
+Arm (Anatomy),Palm (Anatomy),0.54545456,BERT Base,Pairwise,0.93597543
+Artificial Neural Networks,Neural Networks,0.6,BERT Base,Pairwise,0.94047093
+Assimilation (Cognitive Process),Classification (Cognitive Process),0.6363636,BERT Base,Pairwise,0.9148177
+Assimilation (Cognitive Process),Rumination (Cognitive Process),0.61290324,BERT Base,Pairwise,0.92556643
+Attention,Intention,0.5555556,BERT Base,Pairwise,0.9220209
+Minimal Brain Disorders,Brain Disorders,0.6315789,BERT Base,Pairwise,0.926296
+Opinion Questionnaires,Questionnaires,0.6666667,BERT Base,Pairwise,0.9495722
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,BERT Base,Pairwise,0.96935654
+Autonomic Nervous System,Autonomic Nervous System Disorders,0.6896552,BERT Base,Pairwise,0.9284089
+Avoidant Personality Disorder,Dependent Personality Disorder,0.59375,BERT Base,Pairwise,0.9275008
+Avoidant Personality Disorder,Paranoid Personality Disorder,0.5625,BERT Base,Pairwise,0.9180739
+Behavioral Inhibition,Behavioral Inhibition System,0.75,BERT Base,Pairwise,0.92623603
+Biological Psychology,Biological Psychiatry,0.61904764,BERT Base,Pairwise,0.93358177
+Biological Psychology,Medical Psychology,0.6315789,BERT Base,Pairwise,0.9115525
+Biological Psychology,Physiological Psychology,0.75,BERT Base,Pairwise,0.9297912
+Biopsychology,Ecopsychology,0.6923077,BERT Base,Pairwise,0.9255316
+Biopsychology,Metapsychology,0.53333336,BERT Base,Pairwise,0.9210888
+Biopsychology,Parapsychology,0.53333336,BERT Base,Pairwise,0.930099
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,BERT Base,Pairwise,0.96721804
+Between Subjects Design,Within Subjects Design,0.5416667,BERT Base,Pairwise,0.9283817
+Bipolar I Disorder,Bipolar II Disorder,0.8125,BERT Base,Pairwise,0.94719493
+Blue Collar Workers,White Collar Workers,0.6315789,BERT Base,Pairwise,0.95512545
+Pygmy Chimpanzees,Chimpanzees,0.64285713,BERT Base,Pairwise,0.93513274
+Brief Psychotherapy,Group Psychotherapy,0.52380955,BERT Base,Pairwise,0.93350255
+Organizational Ethics,Organizational Politics,0.52,BERT Base,Pairwise,0.91184974
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,BERT Base,Pairwise,0.9270338
+Central Nervous System,Central Nervous System Drugs,0.7826087,BERT Base,Pairwise,0.9238622
+Central Nervous System,Peripheral Nervous System,0.56,BERT Base,Pairwise,0.92854536
+Peroneal Muscular Atrophy,Muscular Atrophy,0.61904764,BERT Base,Pairwise,0.9129499
+Cheating,Eating,0.6666667,BERT Base,Pairwise,0.9145284
+Chemical Brain Stimulation,Deep Brain Stimulation,0.53846157,BERT Base,Pairwise,0.9216846
+Chemical Brain Stimulation,Electrical Brain Stimulation,0.64285713,BERT Base,Pairwise,0.93949753
+Child Psychotherapy,Group Psychotherapy,0.52380955,BERT Base,Pairwise,0.92387915
+Childhood Development,Childhood Play Development,0.6666667,BERT Base,Pairwise,0.9354795
+Childhood Play Development,Early Childhood Development,0.55172414,BERT Base,Pairwise,0.9258336
+Infantile Psychosis,Senile Psychosis,0.5263158,BERT Base,Pairwise,0.92970955
+Chinese Cultural Groups,Japanese Cultural Groups,0.6956522,BERT Base,Pairwise,0.931111
+Chinese Cultural Groups,Vietnamese Cultural Groups,0.5769231,BERT Base,Pairwise,0.9359466
+Cholinesterase,Cholinesterase Inhibitors,0.54545456,BERT Base,Pairwise,0.9184532
+Parasympathomimetic Drugs,Sympathomimetic Drugs,0.8181818,BERT Base,Pairwise,0.9535925
+Christianity,Christians,0.6363636,BERT Base,Pairwise,0.9253223
+Classification (Cognitive Process),Rumination (Cognitive Process),0.57575756,BERT Base,Pairwise,0.9262631
+Classroom Behavior,Classroom Behavior Modification,0.5555556,BERT Base,Pairwise,0.93518203
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,BERT Base,Pairwise,0.9319037
+Cognitive Ability,Cognitive Flexibility,0.52380955,BERT Base,Pairwise,0.940571
+Cognitive Neuroscience,Social Cognitive Neuroscience,0.76,BERT Base,Pairwise,0.946839
+Communication Skills,Communication Skills Training,0.68,BERT Base,Pairwise,0.9182979
+Community Mental Health,Community Mental Health Services,0.7037037,BERT Base,Pairwise,0.92854583
+Community Mental Health,Community Mental Health Training,0.7037037,BERT Base,Pairwise,0.9111444
+Public Welfare Services,Social Welfare Services,0.52,BERT Base,Pairwise,0.93050283
+Comparative Psychology,Comparative Psychiatry,0.5833333,BERT Base,Pairwise,0.94628644
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,BERT Base,Pairwise,0.9902158
+Computer Based Training,Computer Training,0.5714286,BERT Base,Pairwise,0.91988766
+Connective Tissue Cells,Connective Tissues,0.7,BERT Base,Pairwise,0.913053
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,BERT Base,Pairwise,0.9727727
+Conservatism,Political Conservatism,0.5263158,BERT Base,Pairwise,0.96083224
+Ethical Consumerism,Consumerism,0.5625,BERT Base,Pairwise,0.91547656
+Counselor Education,Educational Counseling,0.5217391,BERT Base,Pairwise,0.9154679
+Cross Cultural Counseling,Multicultural Counseling,0.64,BERT Base,Pairwise,0.91384536
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,BERT Base,Pairwise,0.9234296
+Culture (Anthropological),Race (Anthropological),0.6086956,BERT Base,Pairwise,0.92757106
+Deep Neural Networks,Neural Networks,0.75,BERT Base,Pairwise,0.9570062
+Dental Students,Medical Students,0.53333336,BERT Base,Pairwise,0.9315696
+Dependent Variables,Independent Variables,0.9411765,BERT Base,Pairwise,0.9520035
+Depersonalization,Depersonalization Disorder,0.65217394,BERT Base,Pairwise,0.9281318
+Derealization Disorder,Somatization Disorder,0.59090906,BERT Base,Pairwise,0.91779387
+Desipramine,Imipramine,0.54545456,BERT Base,Pairwise,0.9208983
+Developed Countries,Developing Countries,0.5714286,BERT Base,Pairwise,0.9597453
+Developmental Psychology,Experimental Psychology,0.5185185,BERT Base,Pairwise,0.91375494
+Diagnostic Criteria,Research Diagnostic Criteria,0.6666667,BERT Base,Pairwise,0.9241277
+Diastolic Pressure,Systolic Pressure,0.7058824,BERT Base,Pairwise,0.9402753
+Diencephalon,Rhinencephalon,0.5714286,BERT Base,Pairwise,0.9258095
+Web-Based Interventions,Video-Based Interventions,0.6666667,BERT Base,Pairwise,0.9155132
+Direction Perception,Motion Perception,0.5882353,BERT Base,Pairwise,0.9239325
+Dopamine Agonists,Dopamine Antagonists,0.7222222,BERT Base,Pairwise,0.9415281
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,BERT Base,Pairwise,0.9515082
+Drinking Behavior,Driving Behavior,0.5882353,BERT Base,Pairwise,0.9112793
+Substance Abuse,Substance Abuse Prevention,0.54545456,BERT Base,Pairwise,0.9208559
+Ecopsychology,Metapsychology,0.53333336,BERT Base,Pairwise,0.9298594
+Ecopsychology,Parapsychology,0.53333336,BERT Base,Pairwise,0.9158255
+Educational Counseling,Vocational Counseling,0.7619048,BERT Base,Pairwise,0.93260515
+Educational Program Evaluation,Educational Program Planning,0.516129,BERT Base,Pairwise,0.9500691
+Educational Psychologists,Educational Psychology,0.7826087,BERT Base,Pairwise,0.9104822
+Educational Psychology,Organizational Psychology,0.5769231,BERT Base,Pairwise,0.9201408
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,BERT Base,Pairwise,0.9683062
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,BERT Base,Pairwise,0.9481638
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Pairwise,0.96783787
+EOG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Pairwise,0.95091337
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,BERT Base,Pairwise,0.96586233
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Pairwise,0.98635316
+EKG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Pairwise,0.9616861
+Electroencephalography,Magnetoencephalography,0.53846157,BERT Base,Pairwise,0.9295087
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,BERT Base,Pairwise,0.96524656
+EEG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Pairwise,0.93372047
+EMG (Electrophysiology),GSR (Electrophysiology),0.71428573,BERT Base,Pairwise,0.96693444
+Immaturity (Emotional),Insecurity (Emotional),0.54545456,BERT Base,Pairwise,0.9520254
+Inferiority (Emotional),Superiority (Emotional),0.71428573,BERT Base,Pairwise,0.9314817
+Emotional Instability,Emotional Stability,0.7,BERT Base,Pairwise,0.91041726
+Instability (Emotional),Stability (Emotional),0.8888889,BERT Base,Pairwise,0.9428428
+Maturity (Emotional),Security (Emotional),0.6666667,BERT Base,Pairwise,0.9254596
+Emotionality (Personality),Rigidity (Personality),0.52380955,BERT Base,Pairwise,0.9303613
+Empathy,Sympathy,0.5714286,BERT Base,Pairwise,0.91491944
+Employee Attitudes,Employer Attitudes,0.6666667,BERT Base,Pairwise,0.94140226
+Employee Characteristics,Job Characteristics,0.5416667,BERT Base,Pairwise,0.9269161
+Job Discrimination,Sex Discrimination,0.6666667,BERT Base,Pairwise,0.93466794
+Endocytosis,Exocytosis,0.54545456,BERT Base,Pairwise,0.954265
+Endogamous Marriage,Exogamous Marriage,0.7222222,BERT Base,Pairwise,0.942212
+Epinephrine,Norepinephrine,0.72727275,BERT Base,Pairwise,0.9110122
+Social Equity,Social Equality,0.5714286,BERT Base,Pairwise,0.9180542
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,BERT Base,Pairwise,0.93253803
+Expectant Fathers,Expectant Mothers,0.5555556,BERT Base,Pairwise,0.92967725
+Explicit Attitudes,Implicit Attitudes,0.7647059,BERT Base,Pairwise,0.94575214
+Explicit Memory,Implicit Memory,0.71428573,BERT Base,Pairwise,0.9323052
+External Rewards,Internal Rewards,0.73333335,BERT Base,Pairwise,0.9361494
+Externalization,Internalization,0.73333335,BERT Base,Pairwise,0.9310578
+Externalizing Problems,Internalizing Problems,0.8095238,BERT Base,Pairwise,0.93975663
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,BERT Base,Pairwise,0.95508355
+Eye (Anatomy),Face (Anatomy),0.54545456,BERT Base,Pairwise,0.94551265
+Family Systems Theory,Systems Theory,0.64705884,BERT Base,Pairwise,0.9260094
+Father Absence,Mother Absence,0.6923077,BERT Base,Pairwise,0.94618773
+Father Child Communication,Mother Child Communication,0.8333333,BERT Base,Pairwise,0.95967287
+Father Child Relations,Mother Child Relations,0.8,BERT Base,Pairwise,0.9661035
+Female Animals,Male Animals,0.8,BERT Base,Pairwise,0.9639009
+Female Attitudes,Male Attitudes,0.84615386,BERT Base,Pairwise,0.9579675
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,BERT Base,Pairwise,0.9852667
+Female Criminals,Male Criminals,0.84615386,BERT Base,Pairwise,0.9604928
+Female Delinquency,Male Delinquency,0.8666667,BERT Base,Pairwise,0.9812664
+Female Genitalia,Male Genitalia,0.84615386,BERT Base,Pairwise,0.98234963
+Female Genitalia,Genitalia (Male),0.6,BERT Base,Pairwise,0.92836964
+Genitalia (Female),Genitalia (Male),0.6,BERT Base,Pairwise,0.9865415
+Female Orgasm,Male Orgasm,0.8,BERT Base,Pairwise,0.96560216
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,BERT Base,Pairwise,0.9243456
+Fixation (Psychological),Incorporation (Psychological),0.5925926,BERT Base,Pairwise,0.91001225
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,BERT Base,Pairwise,0.933805
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,BERT Base,Pairwise,0.9302799
+Flunitrazepam,Nitrazepam,0.72727275,BERT Base,Pairwise,0.956394
+Fluphenazine,Perphenazine,0.53846157,BERT Base,Pairwise,0.9493105
+Forced Choice (Testing Method),Multiple Choice (Testing Method),0.5483871,BERT Base,Pairwise,0.9540785
+Forensic Psychiatry,Forensic Psychology,0.52380955,BERT Base,Pairwise,0.9401783
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,BERT Base,Pairwise,0.96274555
+Gender Role Attitudes,Sex Role Attitudes,0.55,BERT Base,Pairwise,0.96912616
+General Anesthetics,Local Anesthetics,0.57894737,BERT Base,Pairwise,0.9582386
+Geriatric Psychiatry,Geriatric Psychology,0.6,BERT Base,Pairwise,0.94451725
+Geriatric Psychotherapy,Geriatric Psychology,0.5416667,BERT Base,Pairwise,0.9212826
+Graduate Education,Undergraduate Education,0.75,BERT Base,Pairwise,0.9296829
+Graduate Students,Postgraduate Students,0.7777778,BERT Base,Pairwise,0.9503331
+Health Attitude Measures,Health Attitudes,0.5714286,BERT Base,Pairwise,0.91224784
+Mental Health Care Costs,Mental Health Care Barriers,0.5185185,BERT Base,Pairwise,0.9412646
+Health Psychology,Health Psychology Assessment,0.5833333,BERT Base,Pairwise,0.9377092
+Health Psychology,Occupational Health Psychology,0.53846157,BERT Base,Pairwise,0.9400861
+Heart Rate,Rapid Heart Rate,0.5833333,BERT Base,Pairwise,0.92326266
+Heterozygotic Twins,Monozygotic Twins,0.57894737,BERT Base,Pairwise,0.91267955
+Dizygotic Twins,Monozygotic Twins,0.625,BERT Base,Pairwise,0.9679389
+High School Education,Middle School Education,0.5652174,BERT Base,Pairwise,0.961321
+High School Students,Junior High School Students,0.72727275,BERT Base,Pairwise,0.94056
+High School Students,Middle School Students,0.54545456,BERT Base,Pairwise,0.96536636
+High School Teachers,Junior High School Teachers,0.72727275,BERT Base,Pairwise,0.95194626
+High School Teachers,Middle School Teachers,0.54545456,BERT Base,Pairwise,0.9676657
+High Schools,Junior High Schools,0.6,BERT Base,Pairwise,0.91688
+Hospitalization,Partial Hospitalization,0.65,BERT Base,Pairwise,0.9306124
+Human Computer Interaction,Human Computer Interaction Measures,0.7241379,BERT Base,Pairwise,0.9303851
+Females (Human),Males (Human),0.8,BERT Base,Pairwise,0.9772453
+Personnel Management,Management Personnel,0.7894737,BERT Base,Pairwise,0.9243629
+Humanistic Psychology,Humanistic Psychotherapy,0.56,BERT Base,Pairwise,0.9273095
+Hydrocephaly,Microcephaly,0.53846157,BERT Base,Pairwise,0.91815376
+High Blood Sugar,Low Blood Sugar,0.53333336,BERT Base,Pairwise,0.9729197
+Hyperthyroidism,Hyperparathyroidism,0.57894737,BERT Base,Pairwise,0.95792717
+Hypnotherapists,Hypnotherapy,0.64285713,BERT Base,Pairwise,0.915232
+Hypothyroidism,Hypoparathyroidism,0.5555556,BERT Base,Pairwise,0.9115716
+Brief Visual Memory,Visual Memory,0.6666667,BERT Base,Pairwise,0.9115237
+Identification (Defense Mechanism),Isolation (Defense Mechanism),0.59375,BERT Base,Pairwise,0.94658303
+Identification (Defense Mechanism),Projection (Defense Mechanism),0.5294118,BERT Base,Pairwise,0.9314215
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,BERT Base,Pairwise,0.94907606
+Inferior Colliculus,Superior Colliculus,0.68421054,BERT Base,Pairwise,0.9787115
+Intellectualism,Intellectualization,0.57894737,BERT Base,Pairwise,0.9207313
+Intention,Intervention,0.54545456,BERT Base,Pairwise,0.93734086
+Intention,Retention,0.5555556,BERT Base,Pairwise,0.9181652
+International Organizations,Professional Organizations,0.53571427,BERT Base,Pairwise,0.9132338
+Isolation (Defense Mechanism),Projection (Defense Mechanism),0.62068963,BERT Base,Pairwise,0.9309632
+Isolation (Defense Mechanism),Repression (Defense Mechanism),0.56666666,BERT Base,Pairwise,0.9268848
+Isolation (Defense Mechanism),Suppression (Defense Mechanism),0.5483871,BERT Base,Pairwise,0.94446385
+Female Homosexuality,Male Homosexuality,0.88235295,BERT Base,Pairwise,0.9614717
+Linear Regression,Nonlinear Regression,0.8235294,BERT Base,Pairwise,0.9287025
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,BERT Base,Pairwise,0.92592514
+Long-term Potentiation,Short Term Potentiation,0.6086956,BERT Base,Pairwise,0.92738986
+Long Term Potentiation,Short Term Potentiation,0.6086956,BERT Base,Pairwise,0.9771648
+Lower Income Level,Upper Income Level,0.64705884,BERT Base,Pairwise,0.9385588
+Masochism,Sexual Masochism,0.53846157,BERT Base,Pairwise,0.94171166
+Materialism (Philosophy),Realism (Philosophy),0.61904764,BERT Base,Pairwise,0.96145564
+Medical Personnel,Medical Personnel Supply,0.7,BERT Base,Pairwise,0.9211347
+Mental Health Personnel,Mental Health Personnel Supply,0.76,BERT Base,Pairwise,0.9453447
+Mental Illness (Attitudes Toward),Physical Illness (Attitudes Toward),0.6875,BERT Base,Pairwise,0.97228014
+Metapsychology,Parapsychology,0.6,BERT Base,Pairwise,0.95823854
+Military Psychologists,Military Psychology,0.75,BERT Base,Pairwise,0.9345827
+Minor Tranquilizers,Major Tranquilizers,0.68421054,BERT Base,Pairwise,0.9437958
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,BERT Base,Pairwise,0.93105066
+Atrophy (Muscular),Dystrophy (Muscular),0.75,BERT Base,Pairwise,0.92604554
+Narcotic Agonists,Narcotic Antagonists,0.7222222,BERT Base,Pairwise,0.9149965
+Negative Emotions,Positive Emotions,0.5555556,BERT Base,Pairwise,0.95029414
+Negative Reinforcement,Positive Reinforcement,0.65217394,BERT Base,Pairwise,0.94301236
+Negative Transfer,Positive Transfer,0.5555556,BERT Base,Pairwise,0.94923663
+Neuroregeneration,Neurodegeneration,0.6666667,BERT Base,Pairwise,0.96983945
+Neural Transplantation,Organ Transplantation,0.5652174,BERT Base,Pairwise,0.9147559
+Neural Transplantation,Renal Transplantation,0.6818182,BERT Base,Pairwise,0.9243686
+Neurobiology,Neurology,0.54545456,BERT Base,Pairwise,0.92445827
+Neurodegeneration,Neurodegenerative Diseases,0.52,BERT Base,Pairwise,0.91082335
+Neuroethology,Neuropathology,0.53333336,BERT Base,Pairwise,0.91687524
+Neuroimmunology,Psychoneuroimmunology,0.68421054,BERT Base,Pairwise,0.93574035
+Neurolinguistics,Psycholinguistics,0.5263158,BERT Base,Pairwise,0.91920304
+Neurologists,Neurology,0.54545456,BERT Base,Pairwise,0.93070626
+Neuropathologists,Neuropathology,0.6875,BERT Base,Pairwise,0.93655205
+Neuropharmacology,Psychopharmacology,0.55,BERT Base,Pairwise,0.9147399
+Neurosurgery,Neurosurgeons,0.61538464,BERT Base,Pairwise,0.91727227
+Neurotransmitter Transporters,Neurotransmitters,0.6818182,BERT Base,Pairwise,0.949773
+Nonprofessional Personnel,Paraprofessional Personnel,0.7307692,BERT Base,Pairwise,0.9222348
+Nonsubstance Related Addiction Measures,Nonsubstance Related Addictions,0.7647059,BERT Base,Pairwise,0.9112637
+Obesity (Attitudes Toward),Work (Attitudes Toward),0.5416667,BERT Base,Pairwise,0.92256635
+Objectivity,Subjectivity,0.72727275,BERT Base,Pairwise,0.9358504
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,BERT Base,Pairwise,0.9697608
+Career Counseling,Peer Counseling,0.73333335,BERT Base,Pairwise,0.9240031
+Odor Discrimination,Taste Discrimination,0.5714286,BERT Base,Pairwise,0.91043365
+Change (Organizational),Climate (Organizational),0.5416667,BERT Base,Pairwise,0.937379
+Organizational Climate,Organizational Crises,0.5416667,BERT Base,Pairwise,0.91732997
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,BERT Base,Pairwise,0.95737076
+Pattern Recognition (Cognitive Process),Rumination (Cognitive Process),0.54545456,BERT Base,Pairwise,0.91647476
+Perceptual Measures,Perceptual Motor Measures,0.6818182,BERT Base,Pairwise,0.95516026
+Performance Tests,Test Performance,0.6875,BERT Base,Pairwise,0.92855144
+Pharmacokinetics,Pharmacogenetics,0.5555556,BERT Base,Pairwise,0.9780165
+Phosphorylases,Phosphorylation,0.53333336,BERT Base,Pairwise,0.914248
+Physical Disabilities (Attitudes Toward),Sensory Disabilities (Attitudes Toward),0.625,BERT Base,Pairwise,0.9644891
+Physical Handicaps (Attitudes Toward),Physical Illness (Attitudes Toward),0.5405405,BERT Base,Pairwise,0.9441937
+Physical Handicaps (Attitudes Toward),Sensory Handicaps (Attitudes Toward),0.6111111,BERT Base,Pairwise,0.9443251
+Place Disorientation,Time Disorientation,0.65,BERT Base,Pairwise,0.9158764
+Disorientation (Place),Disorientation (Time),0.5714286,BERT Base,Pairwise,0.93848515
+Pneumoencephalography,Rheoencephalography,0.6363636,BERT Base,Pairwise,0.9407676
+Liberalism (Political),Radicalism (Political),0.6,BERT Base,Pairwise,0.9245389
+Dementia (Presenile),Dementia (Senile),0.5882353,BERT Base,Pairwise,0.9278785
+Early Onset Dementia,Late Onset Dementia,0.55,BERT Base,Pairwise,0.97573173
+Primary Reinforcement,Secondary Reinforcement,0.5833333,BERT Base,Pairwise,0.95163935
+Inhibition (Proactive),Inhibition (Retroactive),0.6363636,BERT Base,Pairwise,0.9623803
+Probability,Probability Judgment,0.5294118,BERT Base,Pairwise,0.92382956
+Projection (Defense Mechanism),Rationalization (Defense Mechanism),0.5625,BERT Base,Pairwise,0.9193047
+Projection (Defense Mechanism),Repression (Defense Mechanism),0.5483871,BERT Base,Pairwise,0.9314896
+Projection (Defense Mechanism),Suppression (Defense Mechanism),0.53125,BERT Base,Pairwise,0.95524836
+Protein Deficiency Disorders,Vitamin Deficiency Disorders,0.6551724,BERT Base,Pairwise,0.91643864
+Psychoanalytic Therapy,Psychoanalytic Theory,0.6818182,BERT Base,Pairwise,0.92646486
+Psycholinguistics,Sociolinguistics,0.5263158,BERT Base,Pairwise,0.9402338
+Psychology of Men,Psychology of Women,0.64705884,BERT Base,Pairwise,0.94532824
+Psychophysiology,Systemic Psychophysiology,0.6363636,BERT Base,Pairwise,0.9378991
+Resistance (Psychotherapeutic),Transference (Psychotherapeutic),0.5294118,BERT Base,Pairwise,0.9544285
+Psychotherapy,Psychotherapy Training,0.57894737,BERT Base,Pairwise,0.93094546
+Rapid Eye Movement,Rapid Eye Movement Dreams,0.7,BERT Base,Pairwise,0.91904545
+Rapid Eye Movement,Rapid Eye Movement Sleep,0.7368421,BERT Base,Pairwise,0.91429394
+Rationalization (Defense Mechanism),Regression (Defense Mechanism),0.5151515,BERT Base,Pairwise,0.92262936
+Rationalization (Defense Mechanism),Repression (Defense Mechanism),0.5151515,BERT Base,Pairwise,0.9215407
+Rapid Eye Movement Dreams,Rapid Eye Movement Sleep,0.56,BERT Base,Pairwise,0.9161173
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,BERT Base,Pairwise,0.9533118
+Repression Sensitization,Repression Sensitization Scale,0.8333333,BERT Base,Pairwise,0.92905545
+Sensitization Repression,Repression Sensitization Scale,0.6923077,BERT Base,Pairwise,0.91953003
+Frequency (Response),Latency (Response),0.5555556,BERT Base,Pairwise,0.92435604
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,BERT Base,Pairwise,0.94328165
+Adaptation (Sensory),Adaptation (Social),0.5263158,BERT Base,Pairwise,0.92029953
+Serotonin Agonists,Serotonin Antagonists,0.7222222,BERT Base,Pairwise,0.95024705
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,BERT Base,Pairwise,0.9425358
+Sexual Masochism Disorder,Sexual Sadism Disorder,0.52,BERT Base,Pairwise,0.93745136
+Simulation,Stimulation,0.7,BERT Base,Pairwise,0.9201751
+Social Psychologists,Social Psychology,0.7222222,BERT Base,Pairwise,0.9207449
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,BERT Base,Pairwise,0.92699623
+Spatial Perception,Visual Perception,0.5263158,BERT Base,Pairwise,0.9215528
+Sports (Attitudes Toward),Work (Attitudes Toward),0.5652174,BERT Base,Pairwise,0.95710075
+Norms (Statistical),Tests (Statistical),0.5555556,BERT Base,Pairwise,0.92708844
+Suburban Environments,Urban Environments,0.8333333,BERT Base,Pairwise,0.9294549
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,BERT Base,Pairwise,0.93633175
+Type A Personality,Type B Personality,0.64705884,BERT Base,Pairwise,0.95225155
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,BERT Base,Pairwise,0.9813429
+Upward Bound,Outward Bound,0.5833333,BERT Base,Pairwise,0.91206104
+Vaccination,Vaccination Attitudes,0.5294118,BERT Base,Pairwise,0.9136075
+Vocational Education,Vocational Education Teachers,0.61904764,BERT Base,Pairwise,0.9156515
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,BERT Base,Pairwise,0.9427335
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,BERT Base,Pairwise,0.9218924

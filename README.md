@@ -7,12 +7,13 @@ This project benchmarks machine learning models for concept harmonization: mergi
 | Tag | Commit | Corresponds to |
 |-----|--------|----------------|
 | `v1.0-submission` | `36c33ab` | Results reported in the initial submission to *Communications Psychology* (archived on Zenodo, doi:10.5281/zenodo.24355576) |
-| `main` after the revision | to be tagged | Revised pair construction, seed sampler, baseline and diagnostics (see below) |
+| `v2.0` | this release | Results reported in the revised manuscript: revised pair construction, seed sampler, character 3-gram baseline and diagnostics (archived on Zenodo, doi:10.5281/zenodo.24355575) |
 
 Check out a tag to obtain the exact code, settings and results behind a manuscript version:
 
 ```bash
-git checkout v1.0-submission
+git checkout v1.0-submission   # initial submission
+git checkout v2.0              # revised manuscript
 ```
 
 ## Data
@@ -22,7 +23,7 @@ git checkout v1.0-submission
 | ELSST (European Language Social Science Thesaurus), release used: `ELSST_R5.rdf` | Calibration (train split) and held-out test (test split) | CC BY-SA 4.0, included in `datasets/raw_datasets/`; also at https://elsst.cessda.eu |
 | APA Thesaurus of Psychological Index Terms (Zthes XML) | Out-of-distribution evaluation only; never used for calibration | Rights belong to the American Psychological Association. Not redistributed here. Request access from psycinfo@apa.org |
 
-To reproduce the APA analyses, place the APA Zthes export at `datasets/raw_datasets/APA.xml`.
+The processed ELSST pairs used in the paper are included in `datasets/processed_datasets/elsst/` (Parquet, CC BY-SA 4.0), so the ELSST analyses can start at step 3 below. To reproduce the APA analyses, place the APA Zthes export at `datasets/raw_datasets/APA.xml` and run step 2.
 
 ## Reproducing the results
 
@@ -52,7 +53,7 @@ Further outputs: false-positive rate and F1 at the ELSST test prevalence, broade
 
 Definitions of the techniques, metrics and diagnostic tests are in [`analysis/methodology.md`](analysis/methodology.md). The audit-set thresholds are explained in [`analysis/sampling_threshold_logic.md`](analysis/sampling_threshold_logic.md).
 
-Result CSVs in `analysis/results/` are stored with Git LFS. Run `git lfs pull` after cloning.
+All result CSVs are in `analysis/results/` as regular files; Git LFS is not needed. The v1.0-submission tag still stores them with Git LFS.
 
 ## Interactive demo
 

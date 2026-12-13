@@ -1,3 +1,1298 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d17b076d80fdc110f9ad2131a3e49e3e2805153477cca06fddf7447c3630615d
-size 78975
+term1,term2,model,technique
+Middle Eastern and North African Cultural Groups,MENA,MPNet-Personality,Clustering
+Middle Eastern and North African Cultural Groups,Palestinians,MPNet-Personality,Clustering
+MENA,North African Cultural Groups,MPNet-Personality,Clustering
+MENA,Palestinians,MPNet-Personality,Clustering
+North African Cultural Groups,Palestinians,MPNet-Personality,Clustering
+Illness Anxiety Disorder,Hypochondriasis,MPNet-Personality,Clustering
+Extreme Weather,Hurricanes,MPNet-Personality,Clustering
+Extreme Weather,Tornadoes,MPNet-Personality,Clustering
+Human Displacement,Eviction,MPNet-Personality,Clustering
+Human Displacement,Forced Migration,MPNet-Personality,Clustering
+Disaster Displacement,Eviction,MPNet-Personality,Clustering
+Disaster Displacement,Forced Migration,MPNet-Personality,Clustering
+Displaced People,Eviction,MPNet-Personality,Clustering
+Displacement (Human),Eviction,MPNet-Personality,Clustering
+Displacement (Human),Forced Migration,MPNet-Personality,Clustering
+C-Reactive Protein,CRP,MPNet-Personality,Clustering
+C-Reactive Protein,hs-CRP,MPNet-Personality,Clustering
+Alcohol Withdrawal Syndrome,Delirium Tremens,MPNet-Personality,Clustering
+Alcoholic Hallucinosis,Delirium Tremens,MPNet-Personality,Clustering
+Incarcerated,Prisoners,MPNet-Personality,Clustering
+Hepatotoxicity,Drug Induced Liver Injury,MPNet-Personality,Clustering
+Drug Induced Liver Injury,Toxic Hepatitis,MPNet-Personality,Clustering
+Dihydroxyphenylalanine,DOPA,MPNet-Personality,Clustering
+Prion Diseases,Transmissible Spongiform Encephalopathies,MPNet-Personality,Clustering
+Olfactory Disorders,Hyposmia,MPNet-Personality,Clustering
+Hyposmia,Olfactory Dysfunction,MPNet-Personality,Clustering
+Hyposmia,Olfactory Impairment,MPNet-Personality,Clustering
+Americans with Disabilities Act,ADA,MPNet-Personality,Clustering
+Nature-Based Interventions,Ecotherapy,MPNet-Personality,Clustering
+Indigenous Peoples in Canada,Métis,MPNet-Personality,Clustering
+First Nations,Métis,MPNet-Personality,Clustering
+Childhood Neoplasms,Pediatric Cancer,MPNet-Personality,Clustering
+Childhood Malignant Neoplasms,Pediatric Cancer,MPNet-Personality,Clustering
+"Equity, Diversity, and Inclusion",DEI,MPNet-Personality,Clustering
+"Equity, Diversity, and Inclusion",EDI,MPNet-Personality,Clustering
+DEI,EDI,MPNet-Personality,Clustering
+Weight-Based Discrimination,Sizeism,MPNet-Personality,Clustering
+Sizeism,Weight Bias,MPNet-Personality,Clustering
+Digestive System Neoplasms,Gastric Cancer,MPNet-Personality,Clustering
+Digestive System Neoplasms,Pancreatic Cancer,MPNet-Personality,Clustering
+Administrators,Office Personnel,MPNet-Personality,Clustering
+Emergency Medical Technicians,EMT,MPNet-Personality,Clustering
+Direct Care Workers,Certified Nursing Assistants,MPNet-Personality,Clustering
+Certified Nursing Assistants,Residential Care Aides,MPNet-Personality,Clustering
+Massive Open Online Courses,MOOC,MPNet-Personality,Clustering
+Measures,Tests,MPNet-Personality,Clustering
+Computed Tomography,CAT Scan,MPNet-Personality,Clustering
+Fear of Failure,Atychiphobia,MPNet-Personality,Clustering
+Brain Fitness,Cognitive Health,MPNet-Personality,Clustering
+Macular Degeneration,Geographic Atrophy,MPNet-Personality,Clustering
+Age-Related Macular Degeneration,Geographic Atrophy,MPNet-Personality,Clustering
+Dry Macular Degeneration,Geographic Atrophy,MPNet-Personality,Clustering
+Geographic Atrophy,Wet Macular Degeneration,MPNet-Personality,Clustering
+Online Fraud,Phishing,MPNet-Personality,Clustering
+Tobacco Use Disorder Medications,Nicotine Replacement Therapy,MPNet-Personality,Clustering
+Tobacco Use Disorder Medications,Varenicline,MPNet-Personality,Clustering
+Nicotine Replacement Therapy,Smoking Cessation Medications,MPNet-Personality,Clustering
+Smoking Cessation Medications,Varenicline,MPNet-Personality,Clustering
+Late Adulthood,Old Age,MPNet-Personality,Clustering
+Middle East Respiratory Syndrome,MERS,MPNet-Personality,Clustering
+Affordable Care Act,ACA,MPNet-Personality,Clustering
+Severe Acute Respiratory Syndrome,SARS,MPNet-Personality,Clustering
+Employee Health,Workplace Well Being,MPNet-Personality,Clustering
+Generational Cohorts,Baby Boomers,MPNet-Personality,Clustering
+Baby Boomers,Generation X,MPNet-Personality,Clustering
+Baby Boomers,Generation Y,MPNet-Personality,Clustering
+Abandonment,Desertion,MPNet-Personality,Clustering
+Ability,Aptitude,MPNet-Personality,Clustering
+Ability,Skills,MPNet-Personality,Clustering
+Ability,Talent,MPNet-Personality,Clustering
+Aptitude,Skills,MPNet-Personality,Clustering
+Aptitude,Talent,MPNet-Personality,Clustering
+Skills,Talent,MPNet-Personality,Clustering
+Abortion (Attitudes Toward),Pro Choice,MPNet-Personality,Clustering
+Abortion (Attitudes Toward),Pro Life,MPNet-Personality,Clustering
+Gradepoint Average,Scholastic Achievement,MPNet-Personality,Clustering
+Gradepoint Average,School Achievement,MPNet-Personality,Clustering
+Academia,Educational Environment,MPNet-Personality,Clustering
+Academic Specialization,College Major,MPNet-Personality,Clustering
+College Major,Specialization (Academic),MPNet-Personality,Clustering
+Acceptance and Commitment Therapy,ACT,MPNet-Personality,Clustering
+Acetaldehyde,Ethanal,MPNet-Personality,Clustering
+Acetic Aldehyde,Ethanal,MPNet-Personality,Clustering
+Achievement,Success,MPNet-Personality,Clustering
+Accomplishment,Success,MPNet-Personality,Clustering
+Attainment (Achievement),Success,MPNet-Personality,Clustering
+Acoustics,Sound Waves,MPNet-Personality,Clustering
+Fat Cells,Lipocytes,MPNet-Personality,Clustering
+Adjudication,Sentencing,MPNet-Personality,Clustering
+Sentencing,Verdict Determination,MPNet-Personality,Clustering
+Adrenergic Antagonists,Beta Blockers,MPNet-Personality,Clustering
+Adult Education,High School Equivalency,MPNet-Personality,Clustering
+Adult Offspring,Grown Children,MPNet-Personality,Clustering
+Advance Directives,DNR,MPNet-Personality,Clustering
+Advance Directives,Do Not Resuscitate,MPNet-Personality,Clustering
+Advance Directives,Living Wills,MPNet-Personality,Clustering
+DNR,Do Not Resuscitate,MPNet-Personality,Clustering
+DNR,Living Wills,MPNet-Personality,Clustering
+Do Not Resuscitate,Living Wills,MPNet-Personality,Clustering
+Advance Organizers,Structured Overview,MPNet-Personality,Clustering
+Affection,Liking,MPNet-Personality,Clustering
+Affective Computing,Emotion AI,MPNet-Personality,Clustering
+Afterimage,Successive Contrast,MPNet-Personality,Clustering
+Aggressive Behavior,Fighting,MPNet-Personality,Clustering
+Agonistic Behavior,Fighting,MPNet-Personality,Clustering
+Aggressive Driving Behavior,Road Rage,MPNet-Personality,Clustering
+Agriculture,Farming,MPNet-Personality,Clustering
+Agricultural Science,Farming,MPNet-Personality,Clustering
+Farming,Industrial Agriculture,MPNet-Personality,Clustering
+Farming,Organic Agriculture,MPNet-Personality,Clustering
+Farming,Sustainable Agriculture,MPNet-Personality,Clustering
+AIDS,Acquired Immune Deficiency Syndrome,MPNet-Personality,Clustering
+AIDS Dementia Complex,HIV-Associated Neurocognitive Disorder,MPNet-Personality,Clustering
+Aircraft Pilots,Aviators,MPNet-Personality,Clustering
+Aviators,Pilots (Aircraft),MPNet-Personality,Clustering
+Alcohol Abuse,Problem Drinking,MPNet-Personality,Clustering
+Alcohol Intoxication,Drunkenness,MPNet-Personality,Clustering
+Drunkenness,Intoxication (Alcohol),MPNet-Personality,Clustering
+Alcohol Treatment,Alanon,MPNet-Personality,Clustering
+Alcohol Treatment,Alateen,MPNet-Personality,Clustering
+Alanon,Alcohol Rehabilitation,MPNet-Personality,Clustering
+Alateen,Alcohol Rehabilitation,MPNet-Personality,Clustering
+Alexia,Word Blindness,MPNet-Personality,Clustering
+Acquired Dyslexia,Word Blindness,MPNet-Personality,Clustering
+Alkaloids,Homatropine,MPNet-Personality,Clustering
+Alkaloids,Quinidine,MPNet-Personality,Clustering
+Alkaloids,Rauwolfia,MPNet-Personality,Clustering
+Homatropine,Rauwolfia,MPNet-Personality,Clustering
+Quinidine,Rauwolfia,MPNet-Personality,Clustering
+American Psychological Association,APA,MPNet-Personality,Clustering
+Amitriptyline,Elavil,MPNet-Personality,Clustering
+AMPA,Alpha-Amino-3-Hydroxy-5-Methyl-4-Isoxazolepropionic Acid,MPNet-Personality,Clustering
+Amyloid Precursor Protein,ABPP,MPNet-Personality,Clustering
+Amyloid Precursor Protein,APP,MPNet-Personality,Clustering
+ABPP,APP,MPNet-Personality,Clustering
+ABPP,Amyloid-beta Precusor Protein,MPNet-Personality,Clustering
+ABPP,Beta-amyloid Precursor Protein,MPNet-Personality,Clustering
+APP,Amyloid-beta Precusor Protein,MPNet-Personality,Clustering
+APP,Beta-amyloid Precursor Protein,MPNet-Personality,Clustering
+Amyotrophic Lateral Sclerosis,Lou Gehrig's Disease,MPNet-Personality,Clustering
+ALS,Lou Gehrig's Disease,MPNet-Personality,Clustering
+Analgesic Drugs,Anodynes,MPNet-Personality,Clustering
+Anodynes,Pain Relieving Drugs,MPNet-Personality,Clustering
+Analysis of Variance,ANOVA (Statistics),MPNet-Personality,Clustering
+Anaphylactic Shock,Protein Sensitization,MPNet-Personality,Clustering
+Anaphylactic Shock,Sensitization (Protein),MPNet-Personality,Clustering
+Anaphylaxis,Protein Sensitization,MPNet-Personality,Clustering
+Anaphylaxis,Sensitization (Protein),MPNet-Personality,Clustering
+Ancestors,Great Grandparents,MPNet-Personality,Clustering
+Animal Captivity,Zoo Environment,MPNet-Personality,Clustering
+Captivity (Animal),Zoo Environment,MPNet-Personality,Clustering
+Animal Dominance,Pecking Order,MPNet-Personality,Clustering
+Dominance (Animal),Pecking Order,MPNet-Personality,Clustering
+Animal Limb,Paw,MPNet-Personality,Clustering
+Animal Limb,Wing,MPNet-Personality,Clustering
+Paw,Wing,MPNet-Personality,Clustering
+Anoxia,Suffocation,MPNet-Personality,Clustering
+Hypoxia,Suffocation,MPNet-Personality,Clustering
+Anticonvulsive Drugs,Paraldehyde,MPNet-Personality,Clustering
+Antiepileptic Drugs,Paraldehyde,MPNet-Personality,Clustering
+Antidepressant Drugs,Deanol,MPNet-Personality,Clustering
+Antihypertensive Drugs,Hydralazine,MPNet-Personality,Clustering
+Deviant Behavior,Sociopathology,MPNet-Personality,Clustering
+Antisocial Personality Disorder,Psychopath,MPNet-Personality,Clustering
+Anxiety,Angst,MPNet-Personality,Clustering
+Anxiety,Apprehension,MPNet-Personality,Clustering
+Anxiety,Worry,MPNet-Personality,Clustering
+Angst,Anxiousness,MPNet-Personality,Clustering
+Angst,Apprehension,MPNet-Personality,Clustering
+Angst,Worry,MPNet-Personality,Clustering
+Anxiousness,Apprehension,MPNet-Personality,Clustering
+Anxiousness,Worry,MPNet-Personality,Clustering
+Apprehension,Worry,MPNet-Personality,Clustering
+Aphasia,Agrammatism,MPNet-Personality,Clustering
+Aphasia,Word Deafness,MPNet-Personality,Clustering
+Agrammatism,Word Deafness,MPNet-Personality,Clustering
+Apparatus,Devices (Experimental),MPNet-Personality,Clustering
+Apparatus,Equipment,MPNet-Personality,Clustering
+Apparatus,Volt Meters,MPNet-Personality,Clustering
+Devices (Experimental),Transistors (Apparatus),MPNet-Personality,Clustering
+Devices (Experimental),Volt Meters,MPNet-Personality,Clustering
+Equipment,Transistors (Apparatus),MPNet-Personality,Clustering
+Equipment,Volt Meters,MPNet-Personality,Clustering
+Experimental Apparatus,Volt Meters,MPNet-Personality,Clustering
+Transistors (Apparatus),Volt Meters,MPNet-Personality,Clustering
+Apraxia,Akinesia,MPNet-Personality,Clustering
+Arachnida,Spiders,MPNet-Personality,Clustering
+Armed Services Vocational Aptitude Battery,ASVAB,MPNet-Personality,Clustering
+Arteries (Anatomy),Coronary Vessels,MPNet-Personality,Clustering
+Arteries (Anatomy),Retinal Vessels,MPNet-Personality,Clustering
+Artificial Respiration,Mechanical Ventilators,MPNet-Personality,Clustering
+Ascorbic Acid,Vitamin C,MPNet-Personality,Clustering
+Aspirin,Acetylsalicylic Acid,MPNet-Personality,Clustering
+Ataxia,Dysmetria,MPNet-Personality,Clustering
+Atmospheric Conditions,Wind Speed,MPNet-Personality,Clustering
+Barometric Pressure,Weather,MPNet-Personality,Clustering
+Barometric Pressure,Wind Speed,MPNet-Personality,Clustering
+Weather,Wind Speed,MPNet-Personality,Clustering
+Attention Deficit Disorder with Hyperactivity,ADHD,MPNet-Personality,Clustering
+ADHD,Minimal Brain Disorders,MPNet-Personality,Clustering
+Allport Vernon Lindzey Study Values,Wilson Patterson Conservatism Scale,MPNet-Personality,Clustering
+Attitude Measurement,Opinion Questionnaires,MPNet-Personality,Clustering
+Minnesota Teacher Attitude Inventory,Opinion Questionnaires,MPNet-Personality,Clustering
+Minnesota Teacher Attitude Inventory,Opinion Surveys,MPNet-Personality,Clustering
+Opinion Questionnaires,Wilson Patterson Conservatism Scale,MPNet-Personality,Clustering
+Attitudes,Beliefs (Nonreligious),MPNet-Personality,Clustering
+Attitudes,Opinions,MPNet-Personality,Clustering
+Beliefs (Nonreligious),Opinions,MPNet-Personality,Clustering
+Auditory Perception,Listening,MPNet-Personality,Clustering
+Audition,Listening,MPNet-Personality,Clustering
+Auditory Stimulation,Noise (Sound),MPNet-Personality,Clustering
+Auditory Stimulation,Sound,MPNet-Personality,Clustering
+Acoustic Stimuli,Noise (Sound),MPNet-Personality,Clustering
+Acoustic Stimuli,Sound,MPNet-Personality,Clustering
+Authoritarianism,Domination,MPNet-Personality,Clustering
+Aspergers Syndrome,Autism,MPNet-Personality,Clustering
+Aspergers Syndrome,Autistic Children,MPNet-Personality,Clustering
+Aspergers Syndrome,Autistic Psychopathy,MPNet-Personality,Clustering
+Aspergers Syndrome,Early Infantile Autism,MPNet-Personality,Clustering
+Autism,Pervasive Developmental Disorders,MPNet-Personality,Clustering
+Autistic Children,Pervasive Developmental Disorders,MPNet-Personality,Clustering
+Autistic Psychopathy,Pervasive Developmental Disorders,MPNet-Personality,Clustering
+Early Infantile Autism,Pervasive Developmental Disorders,MPNet-Personality,Clustering
+Autonomic Ganglia,Hypogastric Plexus,MPNet-Personality,Clustering
+Autonomic Ganglia,Myenteric Plexus,MPNet-Personality,Clustering
+Autonomic Ganglia,Submucous Plexus,MPNet-Personality,Clustering
+Celiac Plexus,Postganglionic Autonomic Fibers,MPNet-Personality,Clustering
+Celiac Plexus,Preganglionic Autonomic Fibers,MPNet-Personality,Clustering
+Celiac Plexus,Stellate Ganglion,MPNet-Personality,Clustering
+Hypogastric Plexus,Postganglionic Autonomic Fibers,MPNet-Personality,Clustering
+Hypogastric Plexus,Preganglionic Autonomic Fibers,MPNet-Personality,Clustering
+Hypogastric Plexus,Stellate Ganglion,MPNet-Personality,Clustering
+Myenteric Plexus,Postganglionic Autonomic Fibers,MPNet-Personality,Clustering
+Myenteric Plexus,Preganglionic Autonomic Fibers,MPNet-Personality,Clustering
+Myenteric Plexus,Stellate Ganglion,MPNet-Personality,Clustering
+Postganglionic Autonomic Fibers,Submucous Plexus,MPNet-Personality,Clustering
+Preganglionic Autonomic Fibers,Submucous Plexus,MPNet-Personality,Clustering
+Stellate Ganglion,Submucous Plexus,MPNet-Personality,Clustering
+Aversion,Antipathy,MPNet-Personality,Clustering
+Aversion,Dislike,MPNet-Personality,Clustering
+Antipathy,Dislike,MPNet-Personality,Clustering
+Avoidance,Escape,MPNet-Personality,Clustering
+Awards (Merit),Honors,MPNet-Personality,Clustering
+Awareness,Sentience,MPNet-Personality,Clustering
+Basal Ganglia,Corpus Striatum,MPNet-Personality,Clustering
+Basal Ganglia,Ventral Striatum,MPNet-Personality,Clustering
+Bats,Chiroptera,MPNet-Personality,Clustering
+Behavior Problems,Misconduct,MPNet-Personality,Clustering
+Disruptive Behavior,Misconduct,MPNet-Personality,Clustering
+Behavioral Neuroscience,Biological Psychology,MPNet-Personality,Clustering
+Behavioral Neuroscience,Biopsychology,MPNet-Personality,Clustering
+Bereavement,Mourning,MPNet-Personality,Clustering
+Beverages (Nonalcoholic),Coffee,MPNet-Personality,Clustering
+Beverages (Nonalcoholic),Tea,MPNet-Personality,Clustering
+Biological Family,Birth Parents,MPNet-Personality,Clustering
+Birth Parents,Natural Family,MPNet-Personality,Clustering
+Biological Symbiosis,Parasitism,MPNet-Personality,Clustering
+Parasitism,Symbiosis (Biological),MPNet-Personality,Clustering
+Biosynthesis,Anabolism,MPNet-Personality,Clustering
+Bipolar Disorder,Manic Depression,MPNet-Personality,Clustering
+Bipolar Disorder,Manic Depressive Psychosis,MPNet-Personality,Clustering
+Bipolar Affective Disorder,Manic Depression,MPNet-Personality,Clustering
+Bipolar Mood Disorder,Manic Depression,MPNet-Personality,Clustering
+Bipolar Mood Disorder,Manic Depressive Psychosis,MPNet-Personality,Clustering
+Birds,Fowl,MPNet-Personality,Clustering
+Birth,Parturition,MPNet-Personality,Clustering
+Childbirth,Parturition,MPNet-Personality,Clustering
+Birth Control,Rhythm Method,MPNet-Personality,Clustering
+Contraception,Rhythm Method,MPNet-Personality,Clustering
+Population Control,Rhythm Method,MPNet-Personality,Clustering
+Body Fat,Adipose Tissue,MPNet-Personality,Clustering
+Body Language,Kinesics,MPNet-Personality,Clustering
+Body Modification,Piercings,MPNet-Personality,Clustering
+Body Modification,Tattoos,MPNet-Personality,Clustering
+Body Art,Piercings,MPNet-Personality,Clustering
+Body Art,Tattoos,MPNet-Personality,Clustering
+Bonobos,Pygmy Chimpanzees,MPNet-Personality,Clustering
+Brain Derived Neurotrophic Factor,BDNF,MPNet-Personality,Clustering
+Bruxism,Nocturnal Teeth Grinding,MPNet-Personality,Clustering
+Bruxism,Teeth Grinding,MPNet-Personality,Clustering
+Bruxism,Temporomandibular Disorder,MPNet-Personality,Clustering
+Business,Industry,MPNet-Personality,Clustering
+Business,Manufacturing,MPNet-Personality,Clustering
+Industry,Manufacturing,MPNet-Personality,Clustering
+Cabaser,Dostinex,MPNet-Personality,Clustering
+Cachexia,Wasting Syndrome,MPNet-Personality,Clustering
+Canids,Coyotes,MPNet-Personality,Clustering
+Coronary Disorders,Vasculitis,MPNet-Personality,Clustering
+Raynauds Disease,Vasculitis,MPNet-Personality,Clustering
+Career Transitions,Management Development,MPNet-Personality,Clustering
+Catharsis,Abreaction,MPNet-Personality,Clustering
+Cattle,Bulls,MPNet-Personality,Clustering
+Bulls,Cows,MPNet-Personality,Clustering
+Celiac Disease,Gluten Enteropathy,MPNet-Personality,Clustering
+Celiac Disease,Gluten-Sensitive Enteropathy,MPNet-Personality,Clustering
+Celiac Disease,Nontropical Sprue,MPNet-Personality,Clustering
+Celiac Disease,Sprue,MPNet-Personality,Clustering
+Celiac Sprue,Gluten Enteropathy,MPNet-Personality,Clustering
+Celiac Sprue,Gluten-Sensitive Enteropathy,MPNet-Personality,Clustering
+Gluten Enteropathy,Sprue,MPNet-Personality,Clustering
+Gluten-Sensitive Enteropathy,Sprue,MPNet-Personality,Clustering
+Central Pattern Generator,CPG,MPNet-Personality,Clustering
+Cerebral Ventricles,Choroid Plexus,MPNet-Personality,Clustering
+Cerebral Ventricles,Ependyma,MPNet-Personality,Clustering
+Cerebral Aqueduct,Choroid Plexus,MPNet-Personality,Clustering
+Cerebral Aqueduct,Ependyma,MPNet-Personality,Clustering
+Choroid Plexus,Ependyma,MPNet-Personality,Clustering
+Choroid Plexus,Ventricles (Cerebral),MPNet-Personality,Clustering
+Ependyma,Ventricles (Cerebral),MPNet-Personality,Clustering
+Cerebrovascular Accidents,Apoplexy,MPNet-Personality,Clustering
+Apoplexy,Stroke (Cerebrum),MPNet-Personality,Clustering
+Cerebrum,Telencephalon,MPNet-Personality,Clustering
+Charcot-Marie-Tooth Disease,Hereditary Motor and Sensory Neuropathy,MPNet-Personality,Clustering
+Charcot-Marie-Tooth Disease,Peroneal Muscular Atrophy,MPNet-Personality,Clustering
+Charitable Behavior,Donations,MPNet-Personality,Clustering
+Charitable Behavior,Philanthropy,MPNet-Personality,Clustering
+Donations,Generosity,MPNet-Personality,Clustering
+Generosity,Philanthropy,MPNet-Personality,Clustering
+Chewing,Mastication,MPNet-Personality,Clustering
+Child Care,Babysitting,MPNet-Personality,Clustering
+Chlordiazepoxide,Librium,MPNet-Personality,Clustering
+Cholecystokinin,Pancreozymin,MPNet-Personality,Clustering
+Karyotype Disorders,Mosaicism,MPNet-Personality,Clustering
+Cingulate Cortex,Callosal Gyrus,MPNet-Personality,Clustering
+Clerical Personnel,Typists,MPNet-Personality,Clustering
+Keypunch Operators,Typists,MPNet-Personality,Clustering
+Client Education,Pretraining (Therapy),MPNet-Personality,Clustering
+Patient Education,Pretraining (Therapy),MPNet-Personality,Clustering
+Client Records,HIPAA,MPNet-Personality,Clustering
+HIPAA,Patient Records,MPNet-Personality,Clustering
+Clients,Counselees,MPNet-Personality,Clustering
+CNS Stimulating Drugs,Pipradrol,MPNet-Personality,Clustering
+Pipradrol,Psychostimulant Drugs,MPNet-Personality,Clustering
+Pipradrol,Stimulants of CNS,MPNet-Personality,Clustering
+Cochlea,Organ of Corti,MPNet-Personality,Clustering
+Code Switching,Language Alternation,MPNet-Personality,Clustering
+Cognitions,Thought Content,MPNet-Personality,Clustering
+Cognitive Ability,Intellectual Functioning,MPNet-Personality,Clustering
+College Entrance Examination Board Scholastic Aptitude Test,SAT,MPNet-Personality,Clustering
+Preliminary Scholastic Aptitude Test,SAT,MPNet-Personality,Clustering
+SAT,Scholastic Aptitude Test,MPNet-Personality,Clustering
+College Students,Coeds,MPNet-Personality,Clustering
+College Students,Undergraduates,MPNet-Personality,Clustering
+Coeds,Undergraduates,MPNet-Personality,Clustering
+College Teachers,Professors,MPNet-Personality,Clustering
+Colleges,Universities,MPNet-Personality,Clustering
+Color Perception,Spectral Sensitivity,MPNet-Personality,Clustering
+Coma,Persistent Vegetative State,MPNet-Personality,Clustering
+Corpus Callosotomy,Split Brain,MPNet-Personality,Clustering
+Community Involvement,Citizen Participation,MPNet-Personality,Clustering
+Community Involvement,Civic Behavior,MPNet-Personality,Clustering
+Citizen Participation,Civic Behavior,MPNet-Personality,Clustering
+Complex Regional Pain Syndrome (Type I),CRPS-I,MPNet-Personality,Clustering
+CRPS-I,Reflex Sympathetic Dystrophy,MPNet-Personality,Clustering
+Comprehension,Understanding,MPNet-Personality,Clustering
+Compulsive Shopping,Oniomania,MPNet-Personality,Clustering
+Compulsive Buying,Oniomania,MPNet-Personality,Clustering
+Compulsive Buying,Shopaholism,MPNet-Personality,Clustering
+Oniomania,Pathological Shopping,MPNet-Personality,Clustering
+Oniomania,Shopaholism,MPNet-Personality,Clustering
+Oniomania,Shopping Addiction,MPNet-Personality,Clustering
+Computer Assisted Language Learning,CALL,MPNet-Personality,Clustering
+Computer Mediated Communication,Email,MPNet-Personality,Clustering
+Computer Programming Languages,FORTRAN,MPNet-Personality,Clustering
+FORTRAN,Programming Languages (Computer),MPNet-Personality,Clustering
+Conservation (Ecological Behavior),Recycling,MPNet-Personality,Clustering
+Consumer Behavior,Buying,MPNet-Personality,Clustering
+Ethical Shopping,Green Consumerism,MPNet-Personality,Clustering
+Cornelia De Lange Syndrome,Amsterdam Dwarfism,MPNet-Personality,Clustering
+Amsterdam Dwarfism,Bushy Syndrome,MPNet-Personality,Clustering
+Corticobasal Degeneration,CBD,MPNet-Personality,Clustering
+CBD,Corticobasal Ganglia Degeneration,MPNet-Personality,Clustering
+CBD,Corticobasal Ganglionic Degeneration,MPNet-Personality,Clustering
+Corticotropin,ACTH (Hormone),MPNet-Personality,Clustering
+ACTH (Hormone),Adrenocorticotropin,MPNet-Personality,Clustering
+Costs and Cost Analysis,Price,MPNet-Personality,Clustering
+Cost Effectiveness,Price,MPNet-Personality,Clustering
+Couples Therapy,Relationship Education,MPNet-Personality,Clustering
+Innovativeness,Originality,MPNet-Personality,Clustering
+CREB Activation,cAMP-response Element Binding Protein,MPNet-Personality,Clustering
+CREB Pathway,cAMP-response Element Binding Protein,MPNet-Personality,Clustering
+Crime,Felonies,MPNet-Personality,Clustering
+Crime,Misdemeanors,MPNet-Personality,Clustering
+Criminals,Offenders (Adult),MPNet-Personality,Clustering
+Crocodilians,Alligators,MPNet-Personality,Clustering
+Cushings Syndrome,Hypercortisolism,MPNet-Personality,Clustering
+Cutaneous Receptive Fields,Dermatomes,MPNet-Personality,Clustering
+Cutaneous Sense,Haptic Perception,MPNet-Personality,Clustering
+Death Education,Thanatology,MPNet-Personality,Clustering
+Death Instinct,Thanatos,MPNet-Personality,Clustering
+Death Rites,Funerals,MPNet-Personality,Clustering
+Deep Neural Networks,Multilayer Perceptron,MPNet-Personality,Clustering
+Deep Learning,Multilayer Perceptron,MPNet-Personality,Clustering
+Dementia,Major Neurocognitive Disorder,MPNet-Personality,Clustering
+Development,Growth,MPNet-Personality,Clustering
+Development,Ontogeny,MPNet-Personality,Clustering
+Growth,Ontogeny,MPNet-Personality,Clustering
+Developmental Coordination Disorder,Clumsy Child Syndrome,MPNet-Personality,Clustering
+Developmental Coordination Disorder,Dyspraxia,MPNet-Personality,Clustering
+Clumsy Child Syndrome,Developmental Dyspraxia,MPNet-Personality,Clustering
+Clumsy Child Syndrome,Dyspraxia,MPNet-Personality,Clustering
+Diagnosis Related Groups,DRGs,MPNet-Personality,Clustering
+Diagnostic and Statistical Manual,DSM,MPNet-Personality,Clustering
+Diazepam,Valium,MPNet-Personality,Clustering
+Diffusion Tensor Imaging,DTI,MPNet-Personality,Clustering
+Digital Images,Selfie,MPNet-Personality,Clustering
+Digital Health Services,Internet-Based Treatment,MPNet-Personality,Clustering
+Digital Therapeutics,Internet-Based Treatment,MPNet-Personality,Clustering
+Digital Therapeutics,Web-Based Interventions,MPNet-Personality,Clustering
+Dihydroxyphenylacetic Acid,DOPAC,MPNet-Personality,Clustering
+Diphenhydramine,Benadryl,MPNet-Personality,Clustering
+Dilantin,Phenytoin,MPNet-Personality,Clustering
+Diptera,Flies,MPNet-Personality,Clustering
+Disabilities,Exceptional Children (Handicapped),MPNet-Personality,Clustering
+Disabilities,Handicaps,MPNet-Personality,Clustering
+Disability Discrimination,Ableism,MPNet-Personality,Clustering
+Dissociative Neurosis,Ganser Syndrome,MPNet-Personality,Clustering
+Dissociative Patterns,Ganser Syndrome,MPNet-Personality,Clustering
+Ganser Syndrome,Hysterical Neurosis (Dissociation),MPNet-Personality,Clustering
+Disulfiram,Antabuse,MPNet-Personality,Clustering
+DNA,Deoxyribonucleic Acid,MPNet-Personality,Clustering
+Domestic Service Personnel,Maids,MPNet-Personality,Clustering
+Down's Syndrome,Mongolism,MPNet-Personality,Clustering
+Down's Syndrome,Trisomy 21,MPNet-Personality,Clustering
+Down Syndrome,Mongolism,MPNet-Personality,Clustering
+Down Syndrome,Trisomy 21,MPNet-Personality,Clustering
+Downs Syndrome,Mongolism,MPNet-Personality,Clustering
+Downs Syndrome,Trisomy 21,MPNet-Personality,Clustering
+Mongolism,Trisomy 21,MPNet-Personality,Clustering
+Drug Dependency,Toxicomania,MPNet-Personality,Clustering
+Dependency (Drug),Toxicomania,MPNet-Personality,Clustering
+Drug Therapy,Medication,MPNet-Personality,Clustering
+Medication,Pharmacotherapy,MPNet-Personality,Clustering
+Medication,Therapy (Drug),MPNet-Personality,Clustering
+Dualism,Mind Body,MPNet-Personality,Clustering
+Dysexecutive Syndrome,Frontal Lobe Disorder,MPNet-Personality,Clustering
+Dyspepsia,Indigestion,MPNet-Personality,Clustering
+Dysphonia,Voice Disorders,MPNet-Personality,Clustering
+Ear Disorders,Otosclerosis,MPNet-Personality,Clustering
+Echinodermata,Starfish,MPNet-Personality,Clustering
+Ecological Momentary Assessment,Experience Sampling,MPNet-Personality,Clustering
+Edema,Dropsy,MPNet-Personality,Clustering
+Educational Financial Assistance,Scholarships,MPNet-Personality,Clustering
+Educational Financial Assistance,Stipends,MPNet-Personality,Clustering
+Financial Assistance (Educational),Scholarships,MPNet-Personality,Clustering
+Financial Assistance (Educational),Stipends,MPNet-Personality,Clustering
+Scholarships,Stipends,MPNet-Personality,Clustering
+School Federal Aid,Stipends,MPNet-Personality,Clustering
+School Financial Assistance,Stipends,MPNet-Personality,Clustering
+Educational Measures,School and College Ability Test,MPNet-Personality,Clustering
+Educational Personnel,Faculty,MPNet-Personality,Clustering
+Eidetic Imagery,Photographic Memory,MPNet-Personality,Clustering
+Electrolytes,Ions,MPNet-Personality,Clustering
+Electronic Cigarettes,Personal Vaporizer,MPNet-Personality,Clustering
+Electronic Nicotine Delivery System,Personal Vaporizer,MPNet-Personality,Clustering
+Personal Vaporizer,e-Cig,MPNet-Personality,Clustering
+Personal Vaporizer,e-Cigarette,MPNet-Personality,Clustering
+Electronic Commerce,Internet Shopping,MPNet-Personality,Clustering
+Electronic Commerce,Online Shopping,MPNet-Personality,Clustering
+Electronic Commerce,Virtual Markets,MPNet-Personality,Clustering
+E-Commerce,Internet Shopping,MPNet-Personality,Clustering
+E-Commerce,Online Shopping,MPNet-Personality,Clustering
+E-Commerce,Virtual Markets,MPNet-Personality,Clustering
+Online Shopping,Virtual Markets,MPNet-Personality,Clustering
+Electronic Learning,Online Education,MPNet-Personality,Clustering
+Online Education,Web-Based Learning,MPNet-Personality,Clustering
+Online Education,e-Learning,MPNet-Personality,Clustering
+Emergency Dispatchers,9-1-1 Telecommunicators,MPNet-Personality,Clustering
+Emergency Dispatchers,Public Safety Telecommunicators,MPNet-Personality,Clustering
+Emotional States,Moods,MPNet-Personality,Clustering
+Emotions,Feelings,MPNet-Personality,Clustering
+Annual Leave,Vacation Benefits,MPNet-Personality,Clustering
+Sick Leave,Vacation Benefits,MPNet-Personality,Clustering
+Empty Nest,Return to Home,MPNet-Personality,Clustering
+Energy Expenditure,Effort,MPNet-Personality,Clustering
+English as Second Language,ESL,MPNet-Personality,Clustering
+Enthusiasm,Eagerness,MPNet-Personality,Clustering
+Enzymes,Aldolases,MPNet-Personality,Clustering
+Enzymes,Carbonic Anhydrase,MPNet-Personality,Clustering
+Equilibrium,Balance (Motor Processes),MPNet-Personality,Clustering
+Erectile Dysfunction,Impotence,MPNet-Personality,Clustering
+Erythrocytes,Red Blood Cells,MPNet-Personality,Clustering
+Ethanol,Alcohol (Grain),MPNet-Personality,Clustering
+Etiology,Pathogenesis,MPNet-Personality,Clustering
+Aetiology,Pathogenesis,MPNet-Personality,Clustering
+Euthanasia,Mercy Killing,MPNet-Personality,Clustering
+Excitatory Postsynaptic Potentials,EPSPs,MPNet-Personality,Clustering
+Executive Function,Higher Order Processes,MPNet-Personality,Clustering
+Executive Functioning,Higher Order Processes,MPNet-Personality,Clustering
+Expatriates,Foreign Nationals,MPNet-Personality,Clustering
+Experimental Attrition,Research Dropouts,MPNet-Personality,Clustering
+Attrition (Experimental),Research Dropouts,MPNet-Personality,Clustering
+Experiment Volunteers,Research Subjects,MPNet-Personality,Clustering
+Research Subjects,Volunteers (Experiment),MPNet-Personality,Clustering
+Experimentation,Research,MPNet-Personality,Clustering
+Investigation,Research,MPNet-Personality,Clustering
+Extramarital Intercourse,Affairs (Sexual),MPNet-Personality,Clustering
+Extramarital Intercourse,Mate Swapping,MPNet-Personality,Clustering
+Adultery,Affairs (Sexual),MPNet-Personality,Clustering
+Adultery,Mate Swapping,MPNet-Personality,Clustering
+Affairs (Sexual),Mate Swapping,MPNet-Personality,Clustering
+Extrasensory Perception,ESP (Parapsychology),MPNet-Personality,Clustering
+Eye (Anatomy),Choroid,MPNet-Personality,Clustering
+Eye (Anatomy),Sclera,MPNet-Personality,Clustering
+Choroid,Sclera,MPNet-Personality,Clustering
+Eye Fixation,Gazing,MPNet-Personality,Clustering
+Gazing,Ocular Fixation,MPNet-Personality,Clustering
+Gazing,Visual Fixation,MPNet-Personality,Clustering
+Eye Movement Desensitization Therapy,EMDR,MPNet-Personality,Clustering
+Eye Movements,Oculomotor Response,MPNet-Personality,Clustering
+Oculomotor Response,Saccadic Eye Movements,MPNet-Personality,Clustering
+Facilities,Buildings,MPNet-Personality,Clustering
+Fame,Celebrity,MPNet-Personality,Clustering
+Felids,Lions,MPNet-Personality,Clustering
+Felids,Tigers,MPNet-Personality,Clustering
+Lions,Tigers,MPNet-Personality,Clustering
+Female Sexual Dysfunction,Frigidity,MPNet-Personality,Clustering
+Figurative Language,Simile,MPNet-Personality,Clustering
+Figures of Speech,Simile,MPNet-Personality,Clustering
+Financial Strain,Debt,MPNet-Personality,Clustering
+Debt,Financial Instability,MPNet-Personality,Clustering
+Debt,Financial Problems,MPNet-Personality,Clustering
+Debt,Financial Stress,MPNet-Personality,Clustering
+Flunitrazepam,Rohypnol,MPNet-Personality,Clustering
+Fluoxetine,Prozac,MPNet-Personality,Clustering
+Fluphenazine,Prolixin,MPNet-Personality,Clustering
+Forebrain,Prosencephalon,MPNet-Personality,Clustering
+Form and Shape Perception,Contour,MPNet-Personality,Clustering
+Contour,Form Perception,MPNet-Personality,Clustering
+Contour,Shape Perception,MPNet-Personality,Clustering
+Fornix,Hippocampal Commissure,MPNet-Personality,Clustering
+Fornix,Trigonum Cerebrale,MPNet-Personality,Clustering
+Hippocampal Commissure,Trigonum Cerebrale,MPNet-Personality,Clustering
+Fundamental Interpersonal Relation Orientation Behavior Ques,FIRO-B,MPNet-Personality,Clustering
+Fundraising,Monetary Contributions,MPNet-Personality,Clustering
+Galvanic Skin Response,GSR (Electrophysiology),MPNet-Personality,Clustering
+Electrodermal Response,Psychogalvanic Reflex,MPNet-Personality,Clustering
+GSR (Electrophysiology),Psychogalvanic Reflex,MPNet-Personality,Clustering
+Gamma Hydroxybutyrate,GHB,MPNet-Personality,Clustering
+GHB,Sodium Oxybate,MPNet-Personality,Clustering
+Genetics,Heredity,MPNet-Personality,Clustering
+Gifted,Geniuses,MPNet-Personality,Clustering
+Exceptional Children (Gifted),Geniuses,MPNet-Personality,Clustering
+Geniuses,Intellectually Gifted,MPNet-Personality,Clustering
+Geniuses,Talented,MPNet-Personality,Clustering
+Goals,Objectives,MPNet-Personality,Clustering
+Gray Matter,Substantia Grisea,MPNet-Personality,Clustering
+Grey Matter,Substantia Grisea,MPNet-Personality,Clustering
+Greed,Avarice,MPNet-Personality,Clustering
+Groupware,Computer Supported Cooperative Work,MPNet-Personality,Clustering
+Guided Imagery,Directed Reverie Therapy,MPNet-Personality,Clustering
+Directed Reverie Therapy,Guided Fantasy,MPNet-Personality,Clustering
+Guillain-Barre Syndrome,Acute Polyneuropathy,MPNet-Personality,Clustering
+Guillain-Barre Syndrome,Ascending Paralysis,MPNet-Personality,Clustering
+Acute Polyneuropathy,Ascending Paralysis,MPNet-Personality,Clustering
+Habits,Mannerisms,MPNet-Personality,Clustering
+Handedness,Ambidexterity,MPNet-Personality,Clustering
+Handwriting,Graphology,MPNet-Personality,Clustering
+Graphology,Writing (Handwriting),MPNet-Personality,Clustering
+Hay Fever,Seasonal Allergic Rhinitis,MPNet-Personality,Clustering
+Hazardous Materials,Asbestos,MPNet-Personality,Clustering
+Hazardous Materials,Toxic Waste,MPNet-Personality,Clustering
+Asbestos,Toxic Waste,MPNet-Personality,Clustering
+Head Injuries,Craniocerebral Trauma,MPNet-Personality,Clustering
+Closed Head Injuries,Craniocerebral Trauma,MPNet-Personality,Clustering
+Health Impairments,Frail,MPNet-Personality,Clustering
+Health Maintenance Organizations,HMO,MPNet-Personality,Clustering
+Group Health Plans,HMO,MPNet-Personality,Clustering
+Hearing Disorders,Aurally Handicapped,MPNet-Personality,Clustering
+Heart Disorders,Cardiac Arrest,MPNet-Personality,Clustering
+Heart Disorders,Cardiomyopathy,MPNet-Personality,Clustering
+Cardiac Rate,Heart Beat,MPNet-Personality,Clustering
+Cardiac Rate,Heartbeat,MPNet-Personality,Clustering
+Heroin,Diacetylmorphine,MPNet-Personality,Clustering
+Hindbrain,Rhombencephalon,MPNet-Personality,Clustering
+HIV,Human Immunodeficiency Virus,MPNet-Personality,Clustering
+Homemakers,Housewives,MPNet-Personality,Clustering
+Homeostasis,Autoregulation,MPNet-Personality,Clustering
+LGBTQ (Attitudes Toward),Heterosexism,MPNet-Personality,Clustering
+LGBTQ (Attitudes Toward),Homophobia,MPNet-Personality,Clustering
+Heterosexism,Homophobia,MPNet-Personality,Clustering
+Hospitals,Infirmaries,MPNet-Personality,Clustering
+Hostility,Antagonism,MPNet-Personality,Clustering
+Hostility,Resentment,MPNet-Personality,Clustering
+Antagonism,Resentment,MPNet-Personality,Clustering
+Household Management,Homemaking,MPNet-Personality,Clustering
+Homemaking,Housework,MPNet-Personality,Clustering
+Human Biological Rhythms,Diurnal Variations,MPNet-Personality,Clustering
+Circadian Rhythms (Human),Diurnal Variations,MPNet-Personality,Clustering
+Human Development,Maturation,MPNet-Personality,Clustering
+Human Factors Engineering,Ergonomics,MPNet-Personality,Clustering
+Human Factors Engineering,Usability (Systems),MPNet-Personality,Clustering
+Ergonomics,Usability (Systems),MPNet-Personality,Clustering
+Human Females,Girls,MPNet-Personality,Clustering
+Human Females,Women,MPNet-Personality,Clustering
+Females (Human),Girls,MPNet-Personality,Clustering
+Females (Human),Women,MPNet-Personality,Clustering
+Girls,Women,MPNet-Personality,Clustering
+Human Information Storage,Decoding,MPNet-Personality,Clustering
+Human Information Storage,Encoding,MPNet-Personality,Clustering
+Decoding,Information Storage (Human),MPNet-Personality,Clustering
+Encoding,Information Storage (Human),MPNet-Personality,Clustering
+Human Males,Boys,MPNet-Personality,Clustering
+Boys,Males (Human),MPNet-Personality,Clustering
+Boys,Men,MPNet-Personality,Clustering
+Human Potential Movement,Personal Growth Techniques,MPNet-Personality,Clustering
+Human Relations Training,T Groups,MPNet-Personality,Clustering
+Hydroxyindoleacetic Acid (5-),5-HIAA,MPNet-Personality,Clustering
+Hyperglycemia,High Blood Sugar,MPNet-Personality,Clustering
+Hypericum Perforatum,Saint John's Wort,MPNet-Personality,Clustering
+Hypericum Perforatum,St. John's Wort,MPNet-Personality,Clustering
+Hyperthermia,Fever,MPNet-Personality,Clustering
+Hypnotic Drugs,Chloralose,MPNet-Personality,Clustering
+Hypoglycemia,Low Blood Sugar,MPNet-Personality,Clustering
+Hypophysectomy,Pituitary Gland Surgery,MPNet-Personality,Clustering
+HPA Axis,Hypothalamo Pituitary Adrenal System,MPNet-Personality,Clustering
+Hypothyroidism,Myxedema,MPNet-Personality,Clustering
+Functional Visual Symptoms,Hysterical Blindness,MPNet-Personality,Clustering
+Imagery,Visualization,MPNet-Personality,Clustering
+Imipramine,Tofranil,MPNet-Personality,Clustering
+Individual Education Programs,IEP,MPNet-Personality,Clustering
+IEP,Individualized Educational Plans,MPNet-Personality,Clustering
+Individualized Instruction,Self-Directed Learning,MPNet-Personality,Clustering
+Independent Study,Self-Directed Learning,MPNet-Personality,Clustering
+Independent Study,Self-Instruction,MPNet-Personality,Clustering
+Inductive Logic Programming,ILP,MPNet-Personality,Clustering
+Infant Vocalization,Babbling,MPNet-Personality,Clustering
+Babbling,Vocalization (Infant),MPNet-Personality,Clustering
+Communicable Diseases,Infections,MPNet-Personality,Clustering
+Informants,Whistleblowing,MPNet-Personality,Clustering
+Information and Communication Technology,ICT,MPNet-Personality,Clustering
+ICT,Information Technology,MPNet-Personality,Clustering
+Ingestion,Cecotrophy,MPNet-Personality,Clustering
+Ingestion,Coprophagia,MPNet-Personality,Clustering
+Inhibitory Postsynaptic Potentials,IPSPs,MPNet-Personality,Clustering
+Injuries,Physical Trauma,MPNet-Personality,Clustering
+Injuries,Trauma (Physical),MPNet-Personality,Clustering
+Insecticides,Dieldrin,MPNet-Personality,Clustering
+DDT (Insecticide),Dieldrin,MPNet-Personality,Clustering
+Insomnia,Sleeplessness,MPNet-Personality,Clustering
+Insomnia Disorder,Sleeplessness,MPNet-Personality,Clustering
+Insula,Central Lobe,MPNet-Personality,Clustering
+Insula,Island of Reil,MPNet-Personality,Clustering
+Central Lobe,Insular Cortex,MPNet-Personality,Clustering
+Central Lobe,Island of Reil,MPNet-Personality,Clustering
+Insular Cortex,Island of Reil,MPNet-Personality,Clustering
+Insulin-like Growth Factor,Somatomedin,MPNet-Personality,Clustering
+Intellectual Development Disorder,Oligophrenia,MPNet-Personality,Clustering
+Intellectual Development Disorder,Slow Learners,MPNet-Personality,Clustering
+Borderline Mental Retardation,Intellectual Disability,MPNet-Personality,Clustering
+Borderline Mental Retardation,Oligophrenia,MPNet-Personality,Clustering
+Borderline Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Educable Mentally Retarded,Intellectual Disability,MPNet-Personality,Clustering
+Educable Mentally Retarded,Oligophrenia,MPNet-Personality,Clustering
+Educable Mentally Retarded,Slow Learners,MPNet-Personality,Clustering
+Home Reared Mentally Retarded,Intellectual Disability,MPNet-Personality,Clustering
+Home Reared Mentally Retarded,Oligophrenia,MPNet-Personality,Clustering
+Institutionalized Mentally Retarded,Intellectual Disability,MPNet-Personality,Clustering
+Institutionalized Mentally Retarded,Oligophrenia,MPNet-Personality,Clustering
+Institutionalized Mentally Retarded,Slow Learners,MPNet-Personality,Clustering
+Intellectual Disability,Mental Retardation,MPNet-Personality,Clustering
+Intellectual Disability,Mild Mental Retardation,MPNet-Personality,Clustering
+Intellectual Disability,Moderate Mental Retardation,MPNet-Personality,Clustering
+Intellectual Disability,Oligophrenia,MPNet-Personality,Clustering
+Intellectual Disability,Profound Mental Retardation,MPNet-Personality,Clustering
+Intellectual Disability,Psychosocial Mental Retardation,MPNet-Personality,Clustering
+Intellectual Disability,Retardation (Mental),MPNet-Personality,Clustering
+Intellectual Disability,Severe Mental Retardation,MPNet-Personality,Clustering
+Intellectual Disability,Slow Learners,MPNet-Personality,Clustering
+Intellectual Disability,Trainable Mentally Retarded,MPNet-Personality,Clustering
+Mental Retardation,Oligophrenia,MPNet-Personality,Clustering
+Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Mild Mental Retardation,Oligophrenia,MPNet-Personality,Clustering
+Mild Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Moderate Mental Retardation,Oligophrenia,MPNet-Personality,Clustering
+Moderate Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Oligophrenia,Profound Mental Retardation,MPNet-Personality,Clustering
+Oligophrenia,Psychosocial Mental Retardation,MPNet-Personality,Clustering
+Oligophrenia,Retardation (Mental),MPNet-Personality,Clustering
+Oligophrenia,Severe Mental Retardation,MPNet-Personality,Clustering
+Oligophrenia,Slow Learners,MPNet-Personality,Clustering
+Oligophrenia,Trainable Mentally Retarded,MPNet-Personality,Clustering
+Profound Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Psychosocial Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Retardation (Mental),Slow Learners,MPNet-Personality,Clustering
+Severe Mental Retardation,Slow Learners,MPNet-Personality,Clustering
+Slow Learners,Trainable Mentally Retarded,MPNet-Personality,Clustering
+Henmon Nelson Tests of Mental Ability,Temporal Spatial Concept Scale,MPNet-Personality,Clustering
+Temporal Spatial Concept Scale,Vane Kindergarten Test,MPNet-Personality,Clustering
+Incorporation (Psychological),Internalizing Problems,MPNet-Personality,Clustering
+International Classification of Diseases,ICD,MPNet-Personality,Clustering
+Internet,World Wide Web (WWW),MPNet-Personality,Clustering
+Interpersonal Control,Power,MPNet-Personality,Clustering
+Interpersonal Interaction,Rapport,MPNet-Personality,Clustering
+Interaction (Interpersonal),Rapport,MPNet-Personality,Clustering
+Intestines,Duodenum,MPNet-Personality,Clustering
+Intestines,Ileum,MPNet-Personality,Clustering
+Duodenum,Ileum,MPNet-Personality,Clustering
+Item Response Theory,Logistic Models,MPNet-Personality,Clustering
+Item Response Theory,Rasch Model,MPNet-Personality,Clustering
+Latent Trait Theory,Logistic Models,MPNet-Personality,Clustering
+Latent Trait Theory,Rasch Model,MPNet-Personality,Clustering
+Jaw,Mandibula,MPNet-Personality,Clustering
+Jaw,Maxilla,MPNet-Personality,Clustering
+Mandibula,Maxilla,MPNet-Personality,Clustering
+Journal Writing,Diaries,MPNet-Personality,Clustering
+Journal Writing,Diary Method,MPNet-Personality,Clustering
+Diaries,Journaling,MPNet-Personality,Clustering
+Diary Method,Journaling,MPNet-Personality,Clustering
+Labyrinth (Anatomy),Inner Ear,MPNet-Personality,Clustering
+Latent Class Analysis,Growth Mixture Modeling,MPNet-Personality,Clustering
+Lateral Dominance,Hemispheric Specialization,MPNet-Personality,Clustering
+Latinos/Latinas,Cuban Americans,MPNet-Personality,Clustering
+Latinos/Latinas,Puerto Rican Americans,MPNet-Personality,Clustering
+Cuban Americans,Hispanics,MPNet-Personality,Clustering
+Cuban Americans,Latinx,MPNet-Personality,Clustering
+Hispanics,Puerto Rican Americans,MPNet-Personality,Clustering
+Latinx,Puerto Rican Americans,MPNet-Personality,Clustering
+Law (Government),Jurisprudence,MPNet-Personality,Clustering
+Lesbianism,Female Homosexuality,MPNet-Personality,Clustering
+Leucocytes,White Blood Cells,MPNet-Personality,Clustering
+Leukocytes,White Blood Cells,MPNet-Personality,Clustering
+Leukoencephalopathy,Multifocal Demyelinating Disease,MPNet-Personality,Clustering
+Leukoencephalopathies,Multifocal Demyelinating Disease,MPNet-Personality,Clustering
+LGBTQ,Gender Questioning,MPNet-Personality,Clustering
+LGBTQ,Queer,MPNet-Personality,Clustering
+Gender Questioning,LGBTQIA+,MPNet-Personality,Clustering
+LGBTQIA+,Queer,MPNet-Personality,Clustering
+Literature,Fiction,MPNet-Personality,Clustering
+Living Arrangements,Household Structure,MPNet-Personality,Clustering
+Logical Thinking,Ratiocination,MPNet-Personality,Clustering
+Lysergic Acid Diethylamide,LSD (Drug),MPNet-Personality,Clustering
+Magnetic Resonance Imaging,MRI,MPNet-Personality,Clustering
+Major Depression,Dysphoria,MPNet-Personality,Clustering
+Major Depression,Melancholia,MPNet-Personality,Clustering
+Agitated Depression,Dysphoria,MPNet-Personality,Clustering
+Agitated Depression,Melancholia,MPNet-Personality,Clustering
+Depressive Reaction (Neurotic),Dysphoria,MPNet-Personality,Clustering
+Depressive Reaction (Neurotic),Melancholia,MPNet-Personality,Clustering
+Dysphoria,Major Depressive Disorder,MPNet-Personality,Clustering
+Dysphoria,Major Depressive Episode,MPNet-Personality,Clustering
+Dysphoria,Melancholia,MPNet-Personality,Clustering
+Dysphoria,Neurotic Depressive Reaction,MPNet-Personality,Clustering
+Dysphoria,Psychotic Depressive Reaction,MPNet-Personality,Clustering
+Dysphoria,Unipolar Depression,MPNet-Personality,Clustering
+Major Depressive Disorder,Melancholia,MPNet-Personality,Clustering
+Major Depressive Episode,Melancholia,MPNet-Personality,Clustering
+Melancholia,Neurotic Depressive Reaction,MPNet-Personality,Clustering
+Melancholia,Unipolar Depression,MPNet-Personality,Clustering
+Male Orgasm,Ejaculation,MPNet-Personality,Clustering
+Collective Hysteria,Mass Psychogenic Illness,MPNet-Personality,Clustering
+Epidemic Hysteria,Mass Psychogenic Illness,MPNet-Personality,Clustering
+Mazes,Labyrinth (Apparatus),MPNet-Personality,Clustering
+Medical Personnel,Hospital Staff,MPNet-Personality,Clustering
+MELAS,"Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes",MPNet-Personality,Clustering
+Memory,Deja Vu,MPNet-Personality,Clustering
+Mental Disorders,Insanity,MPNet-Personality,Clustering
+Mental Disorders,Nervous Breakdown,MPNet-Personality,Clustering
+Insanity,Mental Illness,MPNet-Personality,Clustering
+Insanity,Nervous Breakdown,MPNet-Personality,Clustering
+Insanity,Psychiatric Disorders,MPNet-Personality,Clustering
+Mental Illness,Nervous Breakdown,MPNet-Personality,Clustering
+Mental Illness,Psychiatric Disorders,MPNet-Personality,Clustering
+Nervous Breakdown,Psychiatric Disorders,MPNet-Personality,Clustering
+Mesencephalon,Midbrain,MPNet-Personality,Clustering
+Mesencephalon,Red Nucleus,MPNet-Personality,Clustering
+Midbrain,Red Nucleus,MPNet-Personality,Clustering
+Meta Analysis,Data Pooling,MPNet-Personality,Clustering
+Metabolism Disorders,Hypercholesterolemia,MPNet-Personality,Clustering
+"Methoxyhydroxyphenylglycol (3,4)",MHPG,MPNet-Personality,Clustering
+Methylenedioxymethamphetamine,Ecstasy (Drug),MPNet-Personality,Clustering
+Methylenedioxymethamphetamine,MDMA,MPNet-Personality,Clustering
+Ecstasy (Drug),MDMA,MPNet-Personality,Clustering
+Methylphenidate,Ritalin,MPNet-Personality,Clustering
+Methylphenyltetrahydropyridine,MPTP,MPNet-Personality,Clustering
+Microorganisms,Bacteria,MPNet-Personality,Clustering
+Microorganisms,Fungi,MPNet-Personality,Clustering
+Microorganisms,Viruses,MPNet-Personality,Clustering
+Bacteria,Fungi,MPNet-Personality,Clustering
+Bacteria,Single Cell Organisms,MPNet-Personality,Clustering
+Bacteria,Viruses,MPNet-Personality,Clustering
+Fungi,Single Cell Organisms,MPNet-Personality,Clustering
+Fungi,Viruses,MPNet-Personality,Clustering
+Single Cell Organisms,Viruses,MPNet-Personality,Clustering
+Middle Ear,Eustachian Tube,MPNet-Personality,Clustering
+Middle Ear,Tympanic Membrane,MPNet-Personality,Clustering
+Ear Ossicles,Eustachian Tube,MPNet-Personality,Clustering
+Ear Ossicles,Tympanic Membrane,MPNet-Personality,Clustering
+Eustachian Tube,Tympanic Membrane,MPNet-Personality,Clustering
+Active Duty,Military Reserves,MPNet-Personality,Clustering
+Mind,Psyche,MPNet-Personality,Clustering
+Ministers (Religion),Pastors,MPNet-Personality,Clustering
+Minnesota Multiphasic Personality Inventory,MMPI,MPNet-Personality,Clustering
+Mismatch Negativity,MMF,MPNet-Personality,Clustering
+Mismatch Negativity,MMN,MPNet-Personality,Clustering
+MMF,Mismatch Field,MPNet-Personality,Clustering
+MMF,Mismatched Negativity Response,MPNet-Personality,Clustering
+MMN,Mismatch Field,MPNet-Personality,Clustering
+MMN,Mismatched Negativity Response,MPNet-Personality,Clustering
+Mitogen Activated Protein Kinase,MAPK,MPNet-Personality,Clustering
+Mobility Aids,Tactual Maps,MPNet-Personality,Clustering
+Mobility Aids,Wheelchairs,MPNet-Personality,Clustering
+Tactual Maps,Wheelchairs,MPNet-Personality,Clustering
+Monoamine Oxidases,MAOs,MPNet-Personality,Clustering
+Monogamy,Marital Fidelity,MPNet-Personality,Clustering
+Mood Stabilizers,Antimanic Drugs,MPNet-Personality,Clustering
+Mood Stabilizers,Bipolar Drugs,MPNet-Personality,Clustering
+Mother Child Relations,Maternal Behavior (Human),MPNet-Personality,Clustering
+Motivation,Drive,MPNet-Personality,Clustering
+Motor Vehicles,Buses,MPNet-Personality,Clustering
+Motor Vehicles,Trucks,MPNet-Personality,Clustering
+Buses,Motorcycles,MPNet-Personality,Clustering
+Buses,Trucks,MPNet-Personality,Clustering
+Motorcycles,Trucks,MPNet-Personality,Clustering
+Multiple System Atrophy,Neurologic Orthostatic Hypotension,MPNet-Personality,Clustering
+Multiple System Atrophy,Parkinsons Plus Syndrome,MPNet-Personality,Clustering
+Multiple System Atrophy,Shy-Drager Syndrome,MPNet-Personality,Clustering
+Multiple System Atrophy,Shy-McGee-Drager Syndrome,MPNet-Personality,Clustering
+Multisystem Atrophy,Neurologic Orthostatic Hypotension,MPNet-Personality,Clustering
+Multisystem Atrophy,Parkinsons Plus Syndrome,MPNet-Personality,Clustering
+Multisystem Atrophy,Shy-Drager Syndrome,MPNet-Personality,Clustering
+Multisystem Atrophy,Shy-McGee-Drager Syndrome,MPNet-Personality,Clustering
+Neurologic Orthostatic Hypotension,Parkinsons Plus Syndrome,MPNet-Personality,Clustering
+Neurologic Orthostatic Hypotension,Shy-Drager Syndrome,MPNet-Personality,Clustering
+Neurologic Orthostatic Hypotension,Shy-McGee-Drager Syndrome,MPNet-Personality,Clustering
+Parkinsons Plus Syndrome,Sporadic Olivopontocerebellar Atrophy,MPNet-Personality,Clustering
+Shy-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,MPNet-Personality,Clustering
+Shy-McGee-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,MPNet-Personality,Clustering
+Multivariate Analysis,Canonical Correlation,MPNet-Personality,Clustering
+Muricide,Mouse Killing,MPNet-Personality,Clustering
+Muscimol,Pantherine,MPNet-Personality,Clustering
+Muscle Relaxing Drugs,Mephenesin,MPNet-Personality,Clustering
+Muscle Relaxing Drugs,Methyldiphenylhydramine,MPNet-Personality,Clustering
+Muscle Relaxing Drugs,Orphenadrine,MPNet-Personality,Clustering
+Mephenesin,Neuromuscular Blocking Drugs,MPNet-Personality,Clustering
+Methyldiphenylhydramine,Neuromuscular Blocking Drugs,MPNet-Personality,Clustering
+Neuromuscular Blocking Drugs,Orphenadrine,MPNet-Personality,Clustering
+Muscular Disorders,Dystonia,MPNet-Personality,Clustering
+Cramps (Muscle),Duchennes Disease,MPNet-Personality,Clustering
+Cramps (Muscle),Dystonia,MPNet-Personality,Clustering
+Duchennes Disease,Dystonia,MPNet-Personality,Clustering
+Duchennes Disease,Muscle Cramps,MPNet-Personality,Clustering
+Dystonia,Muscle Cramps,MPNet-Personality,Clustering
+Musculoskeletal Disorders,Temporomandibular Joint Syndrome,MPNet-Personality,Clustering
+Musical Instruments,Piano,MPNet-Personality,Clustering
+Mutations,Genetic Variants,MPNet-Personality,Clustering
+Myocardial Infarctions,Heart Attacks,MPNet-Personality,Clustering
+Heart Attacks,Infarctions (Myocardial),MPNet-Personality,Clustering
+Myopia,Nearsightedness,MPNet-Personality,Clustering
+N-Methyl-D-Aspartate,NMDA,MPNet-Personality,Clustering
+Narcolepsy,Paroxysmal Sleep,MPNet-Personality,Clustering
+Natural Disasters,Earthquakes,MPNet-Personality,Clustering
+Natural Disasters,Tsunami,MPNet-Personality,Clustering
+Earthquakes,Tsunami,MPNet-Personality,Clustering
+Necrosis,Gangrene,MPNet-Personality,Clustering
+Isocortex,Neopallium,MPNet-Personality,Clustering
+Neoplasms,Cancers,MPNet-Personality,Clustering
+Neoplasms,Sarcomas,MPNet-Personality,Clustering
+Neoplasms,Tumors,MPNet-Personality,Clustering
+Cancers,Carcinomas,MPNet-Personality,Clustering
+Cancers,Malignant Neoplasms,MPNet-Personality,Clustering
+Cancers,Sarcomas,MPNet-Personality,Clustering
+Carcinomas,Tumors,MPNet-Personality,Clustering
+Malignant Neoplasms,Sarcomas,MPNet-Personality,Clustering
+Malignant Neoplasms,Tumors,MPNet-Personality,Clustering
+Sarcomas,Tumors,MPNet-Personality,Clustering
+Nervous System Disorders,Neuroinfections,MPNet-Personality,Clustering
+Neuralgia,CRPS-II,MPNet-Personality,Clustering
+Neuralgia,Complex Regional Pain Syndrome (Type II),MPNet-Personality,Clustering
+CRPS-II,Causalgia,MPNet-Personality,Clustering
+CRPS-II,Complex Regional Pain Syndrome (Type II),MPNet-Personality,Clustering
+Causalgia,Complex Regional Pain Syndrome (Type II),MPNet-Personality,Clustering
+Neurochemistry,Brain Metabolism,MPNet-Personality,Clustering
+Neuroleptic Drugs,Major Tranquilizers,MPNet-Personality,Clustering
+Antipsychotic Drugs,Major Tranquilizers,MPNet-Personality,Clustering
+Antischizophrenic Drugs,Major Tranquilizers,MPNet-Personality,Clustering
+Neurons,Nerve Cells,MPNet-Personality,Clustering
+Neurotherapy,EEG Biofeedback,MPNet-Personality,Clustering
+Nicotine,Tobacco (Drug),MPNet-Personality,Clustering
+Nonsuicidal Self-Injury,Autotomy,MPNet-Personality,Clustering
+Autotomy,Mutilation (Self),MPNet-Personality,Clustering
+Autotomy,Nonsuicidal Self-Injury Disorder,MPNet-Personality,Clustering
+Autotomy,Self-Injurious Behavior,MPNet-Personality,Clustering
+Autotomy,Self-Mutilation,MPNet-Personality,Clustering
+Nonprojective Personality Measures,Authoritarianism Rebellion Scale,MPNet-Personality,Clustering
+Nonprojective Personality Measures,White Betz A B Scale,MPNet-Personality,Clustering
+Authoritarianism Rebellion Scale,Differential Personality Inventory,MPNet-Personality,Clustering
+Authoritarianism Rebellion Scale,Mooney Problem Check List,MPNet-Personality,Clustering
+Differential Personality Inventory,Mooney Problem Check List,MPNet-Personality,Clustering
+Differential Personality Inventory,White Betz A B Scale,MPNet-Personality,Clustering
+Edwards Social Desirability Scale,Kirton Adaption Innovation Inventory,MPNet-Personality,Clustering
+Edwards Social Desirability Scale,Mooney Problem Check List,MPNet-Personality,Clustering
+Kirton Adaption Innovation Inventory,Mooney Problem Check List,MPNet-Personality,Clustering
+Kirton Adaption Innovation Inventory,White Betz A B Scale,MPNet-Personality,Clustering
+Kupfer Detre Self Rating Scale,Mooney Problem Check List,MPNet-Personality,Clustering
+Mooney Problem Check List,White Betz A B Scale,MPNet-Personality,Clustering
+Nontraditional Education,Magnet Schools,MPNet-Personality,Clustering
+Magnet Schools,Open Universities,MPNet-Personality,Clustering
+Obedience,Submissiveness,MPNet-Personality,Clustering
+Object Relations,Fairbairnian Theory,MPNet-Personality,Clustering
+Object Relations,Winnicottian Theory,MPNet-Personality,Clustering
+Observation Methods,Field Experiment,MPNet-Personality,Clustering
+Field Experiment,Naturalistic Observation,MPNet-Personality,Clustering
+Obstetrical Complications,Erythroblastosis Fetalis,MPNet-Personality,Clustering
+Erythroblastosis Fetalis,Incompatibility (Rh),MPNet-Personality,Clustering
+Erythroblastosis Fetalis,Rh Incompatibility,MPNet-Personality,Clustering
+Occupational Aspirations,Career Goals,MPNet-Personality,Clustering
+Career Goals,Vocational Aspirations,MPNet-Personality,Clustering
+Career Choice,Job Selection,MPNet-Personality,Clustering
+Occupational Guidance,Career Counseling,MPNet-Personality,Clustering
+Career Counseling,Guidance (Occupational),MPNet-Personality,Clustering
+Career Counseling,Vocational Guidance,MPNet-Personality,Clustering
+Career Guidance,Vocational Counseling,MPNet-Personality,Clustering
+Job Status,Prestige (Occupational),MPNet-Personality,Clustering
+Occupations,Careers,MPNet-Personality,Clustering
+Occupations,Jobs,MPNet-Personality,Clustering
+Careers,Jobs,MPNet-Personality,Clustering
+Careers,Vocations,MPNet-Personality,Clustering
+Jobs,Vocations,MPNet-Personality,Clustering
+Eye Accommodation,Focusing (Visual),MPNet-Personality,Clustering
+Cybercounseling,E-Therapy,MPNet-Personality,Clustering
+Cybercounseling,Teletherapy,MPNet-Personality,Clustering
+E-Therapy,Internet Counseling,MPNet-Personality,Clustering
+Internet Counseling,Teletherapy,MPNet-Personality,Clustering
+Optical Aids,Corrective Lenses,MPNet-Personality,Clustering
+Oral Communication,Speech,MPNet-Personality,Clustering
+Speech,Verbalization,MPNet-Personality,Clustering
+Organizations,Agencies (Groups),MPNet-Personality,Clustering
+Outpatient Treatment,Ambulatory Care,MPNet-Personality,Clustering
+Pacific Islanders,Māori,MPNet-Personality,Clustering
+Pain,Aches,MPNet-Personality,Clustering
+Paradoxical Techniques,Reframing,MPNet-Personality,Clustering
+Paradoxical Techniques,Symptom Prescription,MPNet-Personality,Clustering
+Paradigmatic Techniques,Reframing,MPNet-Personality,Clustering
+Paradigmatic Techniques,Symptom Prescription,MPNet-Personality,Clustering
+Paradoxical Interventions,Reframing,MPNet-Personality,Clustering
+Reframing,Symptom Prescription,MPNet-Personality,Clustering
+Parallel Distributed Processing,PDP,MPNet-Personality,Clustering
+Paralysis,Palsy,MPNet-Personality,Clustering
+Paraphilias,Deviations (Sexual),MPNet-Personality,Clustering
+Paraphilias,Sexual Deviations,MPNet-Personality,Clustering
+Parent School Relationship,PTA,MPNet-Personality,Clustering
+Partial Hospitalization,Day Care (Treatment),MPNet-Personality,Clustering
+Participative Management,Quality Circles,MPNet-Personality,Clustering
+Patient Safety,Healthcare Errors,MPNet-Personality,Clustering
+Patient Safety,Medical Errors,MPNet-Personality,Clustering
+Peptides,Galanin,MPNet-Personality,Clustering
+Peripheral Nerve Disorders,Polyneuropathy,MPNet-Personality,Clustering
+Personality,Character,MPNet-Personality,Clustering
+Personality,Disposition,MPNet-Personality,Clustering
+Character,Disposition,MPNet-Personality,Clustering
+Character,Temperament,MPNet-Personality,Clustering
+Disposition,Temperament,MPNet-Personality,Clustering
+Personality Development,Character Formation,MPNet-Personality,Clustering
+Personnel,Employees,MPNet-Personality,Clustering
+Personnel Selection,Hiring,MPNet-Personality,Clustering
+Employee Selection,Hiring,MPNet-Personality,Clustering
+Hiring,Selection (Personnel),MPNet-Personality,Clustering
+Personnel Supply,Manpower,MPNet-Personality,Clustering
+Personnel Supply,Workforce Availability,MPNet-Personality,Clustering
+Manpower,Workforce Availability,MPNet-Personality,Clustering
+Job Training,Personnel Development,MPNet-Personality,Clustering
+Job Training,Personnel Education,MPNet-Personality,Clustering
+Personnel Development,Workplace Training,MPNet-Personality,Clustering
+Personnel Education,Workplace Training,MPNet-Personality,Clustering
+Pets,Companion Animals,MPNet-Personality,Clustering
+Phencyclidine,PCP,MPNet-Personality,Clustering
+Phenylketonuria,PKU (Hereditary Disorder),MPNet-Personality,Clustering
+Oligophrenia (Phenylpyruvic),PKU (Hereditary Disorder),MPNet-Personality,Clustering
+Physical Treatment Methods,Organic Therapies,MPNet-Personality,Clustering
+Organic Therapies,Treatment Methods (Physical),MPNet-Personality,Clustering
+Piperazines,MCPP,MPNet-Personality,Clustering
+Chlorophenylpiperazine,MCPP,MPNet-Personality,Clustering
+Pleasure,Enjoyment,MPNet-Personality,Clustering
+Poliomyelitis,Infantile Paralysis,MPNet-Personality,Clustering
+Poliomyelitis,Paralysis (Infantile),MPNet-Personality,Clustering
+Polyphenol,Tannins,MPNet-Personality,Clustering
+Flavonoids,Polyhydroxlphenols,MPNet-Personality,Clustering
+Flavonoids,Tannins,MPNet-Personality,Clustering
+Polyhydroxlphenols,Tannins,MPNet-Personality,Clustering
+Polyphenols,Tannins,MPNet-Personality,Clustering
+Polysomnography,Sleep Monitoring,MPNet-Personality,Clustering
+Pornography,X Rated Materials,MPNet-Personality,Clustering
+Positron Emission Tomography,PET Imaging,MPNet-Personality,Clustering
+Positron Emission Tomography,PET Scan,MPNet-Personality,Clustering
+Posttraumatic Stress Disorder,PTSD,MPNet-Personality,Clustering
+Posttraumatic Stress Disorder,Shell Shock,MPNet-Personality,Clustering
+PTSD,Shell Shock,MPNet-Personality,Clustering
+Posttreatment Followup,Catamnesis,MPNet-Personality,Clustering
+Catamnesis,Followup (Posttreatment),MPNet-Personality,Clustering
+Practice,Rehearsal,MPNet-Personality,Clustering
+Experience (Practice),Rehearsal,MPNet-Personality,Clustering
+Practice Effects,Rehearsal,MPNet-Personality,Clustering
+Preeclampsia,Toxemia,MPNet-Personality,Clustering
+Pregnancy,Gestation,MPNet-Personality,Clustering
+Premenstrual Syndrome,PMS,MPNet-Personality,Clustering
+PMS,Premenstrual Tension,MPNet-Personality,Clustering
+Primates (Nonhuman),Apes,MPNet-Personality,Clustering
+Primates (Nonhuman),Bush Babies,MPNet-Personality,Clustering
+Apes,Bush Babies,MPNet-Personality,Clustering
+Prisons,Penitentiaries,MPNet-Personality,Clustering
+Jails,Penitentiaries,MPNet-Personality,Clustering
+Professional Liability,Malpractice,MPNet-Personality,Clustering
+Professional Liability,Medical Malpractice,MPNet-Personality,Clustering
+Legal Liability (Professional),Malpractice,MPNet-Personality,Clustering
+Legal Liability (Professional),Medical Malpractice,MPNet-Personality,Clustering
+Projective Personality Measures,Color Pyramid Test,MPNet-Personality,Clustering
+Projective Personality Measures,Onomatopoeia and Images Test,MPNet-Personality,Clustering
+Sex Work,Prostitution,MPNet-Personality,Clustering
+Commerical Sex,Prostitution,MPNet-Personality,Clustering
+Protein Deficiency Disorders,Kwashiorkor,MPNet-Personality,Clustering
+Protestants,Baptists,MPNet-Personality,Clustering
+Protestants,Episcopalians,MPNet-Personality,Clustering
+Protestants,Lutherans,MPNet-Personality,Clustering
+Protestants,Methodists,MPNet-Personality,Clustering
+Protestants,Presbyterians,MPNet-Personality,Clustering
+Baptists,Lutherans,MPNet-Personality,Clustering
+Lutherans,Methodists,MPNet-Personality,Clustering
+Pruritus,Itching,MPNet-Personality,Clustering
+Pseudocyesis,False Pregnancy,MPNet-Personality,Clustering
+Pseudocyesis,Pregnancy (False),MPNet-Personality,Clustering
+Psychedelic Drugs,Ibogaine,MPNet-Personality,Clustering
+Hallucinogenic Drugs,Ibogaine,MPNet-Personality,Clustering
+Psychiatric Hospitals,Asylums,MPNet-Personality,Clustering
+Asylums,Mental Hospitals,MPNet-Personality,Clustering
+Asylums,State Hospitals,MPNet-Personality,Clustering
+Psychosexual Behavior,Apotemnophilia,MPNet-Personality,Clustering
+Apotemnophilia,Sexual Behavior,MPNet-Personality,Clustering
+Psychosurgery,Leukotomy,MPNet-Personality,Clustering
+Psychosurgery,Lobectomy,MPNet-Personality,Clustering
+Psychosurgery,Lobotomy,MPNet-Personality,Clustering
+Pyromania,Firesetting,MPNet-Personality,Clustering
+Rank Difference Correlation,Spearman Rho,MPNet-Personality,Clustering
+Rapid Eye Movement,REM,MPNet-Personality,Clustering
+Reaction Time,RT (Response),MPNet-Personality,Clustering
+Reaction Time,Response Lag,MPNet-Personality,Clustering
+Reaction Time,Response Speed,MPNet-Personality,Clustering
+Reaction Time,Speed (Response),MPNet-Personality,Clustering
+Recreation,Play,MPNet-Personality,Clustering
+Reintegration,Reentry,MPNet-Personality,Clustering
+Religious Buildings,Churches,MPNet-Personality,Clustering
+Religious Practices,Worship,MPNet-Personality,Clustering
+Rites (Religion),Worship,MPNet-Personality,Clustering
+Rituals (Religion),Worship,MPNet-Personality,Clustering
+Repeated Measures,Within Subjects Design,MPNet-Personality,Clustering
+Reporting Standards,JARS,MPNet-Personality,Clustering
+JARS,Journal Article Reporting Standards,MPNet-Personality,Clustering
+Reproductive Technology,Artificial Insemination,MPNet-Personality,Clustering
+Reproductive Technology,In Vitro Fertilization,MPNet-Personality,Clustering
+Reproductive Technology,Test Tube Babies,MPNet-Personality,Clustering
+Artificial Insemination,Assisted Reproductive Technology,MPNet-Personality,Clustering
+Artificial Insemination,Test Tube Babies,MPNet-Personality,Clustering
+Assisted Reproductive Technology,In Vitro Fertilization,MPNet-Personality,Clustering
+Assisted Reproductive Technology,Test Tube Babies,MPNet-Personality,Clustering
+In Vitro Fertilization,Test Tube Babies,MPNet-Personality,Clustering
+Research Diagnostic Criteria,RDC,MPNet-Personality,Clustering
+Research Setting,Experimental Environment,MPNet-Personality,Clustering
+Resilience (Psychological),Hardiness,MPNet-Personality,Clustering
+Emotional Resilience,Hardiness,MPNet-Personality,Clustering
+Respiration,Breathing,MPNet-Personality,Clustering
+Retention,Remembering,MPNet-Personality,Clustering
+Roentgenography,X Ray Diagnosis,MPNet-Personality,Clustering
+Radiography,X Ray Diagnosis,MPNet-Personality,Clustering
+Role Playing Games,RPG,MPNet-Personality,Clustering
+Gipsies,Roma,MPNet-Personality,Clustering
+Gipsies,Romanis,MPNet-Personality,Clustering
+Gipsies,Romany,MPNet-Personality,Clustering
+Gypsies,Romany,MPNet-Personality,Clustering
+Rubella,German Measles,MPNet-Personality,Clustering
+Safety Devices,Helmets,MPNet-Personality,Clustering
+Salaries,Pay,MPNet-Personality,Clustering
+Pay,Salary,MPNet-Personality,Clustering
+Pay,Wages,MPNet-Personality,Clustering
+Sales Personnel,Insurance Agents,MPNet-Personality,Clustering
+Insurance Agents,Retail Personnel,MPNet-Personality,Clustering
+Satisfaction,Fulfillment,MPNet-Personality,Clustering
+Schema,Scripts,MPNet-Personality,Clustering
+Schizophrenia,Dementia Praecox,MPNet-Personality,Clustering
+Chronic Schizophrenia,Dementia Praecox,MPNet-Personality,Clustering
+Dementia Praecox,Pseudopsychopathic Schizophrenia,MPNet-Personality,Clustering
+Dementia Praecox,Reactive Schizophrenia,MPNet-Personality,Clustering
+Dementia Praecox,Schizophrenia (Residual Type),MPNet-Personality,Clustering
+Dementia Praecox,Schizophrenia Spectrum Disorders,MPNet-Personality,Clustering
+Dementia Praecox,Schizophrenogenic Family,MPNet-Personality,Clustering
+Dementia Praecox,Schizophrenogenic Mothers,MPNet-Personality,Clustering
+Dementia Praecox,Simple Schizophrenia,MPNet-Personality,Clustering
+School Enrollment,Matriculation,MPNet-Personality,Clustering
+Enrollment (School),Matriculation,MPNet-Personality,Clustering
+Seasonal Affective Disorder,SAD,MPNet-Personality,Clustering
+SAD,Seasonal Depression,MPNet-Personality,Clustering
+SAD,Winter Depression,MPNet-Personality,Clustering
+Sedatives,Glutethimide,MPNet-Personality,Clustering
+Sedatives,Phenaglycodol,MPNet-Personality,Clustering
+Glutethimide,Phenaglycodol,MPNet-Personality,Clustering
+Seizures,Convulsions,MPNet-Personality,Clustering
+Self-Care Skills,Independent Living,MPNet-Personality,Clustering
+Self-Concept,Identity (Personal),MPNet-Personality,Clustering
+Identity (Personal),Self-Image,MPNet-Personality,Clustering
+Self-Control,Willpower,MPNet-Personality,Clustering
+Control (Self),Willpower,MPNet-Personality,Clustering
+Self-Fulfilling Prophecies,Pygmalion Effect,MPNet-Personality,Clustering
+Self-Preservation,Survival Instinct,MPNet-Personality,Clustering
+Self-Talk,Inner Speech,MPNet-Personality,Clustering
+Late Onset Dementia,Senile Psychosis,MPNet-Personality,Clustering
+Sequelae,Complications (Disorders),MPNet-Personality,Clustering
+Serotonin,Hydroxytryptamine (5-),MPNet-Personality,Clustering
+Serotonin Norepinephrine Reuptake Inhibitors,SNRI,MPNet-Personality,Clustering
+Dual Reuptake Inhibitors,SNRI,MPNet-Personality,Clustering
+Serotonin Reuptake Inhibitors,SSRI,MPNet-Personality,Clustering
+SSRI,Selective Serotonin Reuptake Inhibitors,MPNet-Personality,Clustering
+Service Animals,Seeing Eye Dogs,MPNet-Personality,Clustering
+Emotional Support Animals,Seeing Eye Dogs,MPNet-Personality,Clustering
+Seeing Eye Dogs,Support Animals,MPNet-Personality,Clustering
+Seeing Eye Dogs,Therapy Animals,MPNet-Personality,Clustering
+Sexual Abstinence,Celibacy,MPNet-Personality,Clustering
+Abstinence (Sexual),Celibacy,MPNet-Personality,Clustering
+Sexual Addiction,Nymphomania,MPNet-Personality,Clustering
+Compulsive Sexual Behavior,Nymphomania,MPNet-Personality,Clustering
+Hypersexuality,Nymphomania,MPNet-Personality,Clustering
+Nymphomania,Sexual Compulsivity,MPNet-Personality,Clustering
+Sexual Aids,Vibrators,MPNet-Personality,Clustering
+Sex Toys,Vibrators,MPNet-Personality,Clustering
+Sexual Development,Pubescence,MPNet-Personality,Clustering
+Sexual Intercourse (Human),Coitus,MPNet-Personality,Clustering
+Sexual Intercourse (Human),Copulation,MPNet-Personality,Clustering
+Coitus,Copulation,MPNet-Personality,Clustering
+Coitus,Intercourse (Sexual),MPNet-Personality,Clustering
+Copulation,Intercourse (Sexual),MPNet-Personality,Clustering
+Shared Paranoid Disorder,Folie A Deux,MPNet-Personality,Clustering
+Folie A Deux,Shared Psychotic Disorder,MPNet-Personality,Clustering
+Simulation,Modeling,MPNet-Personality,Clustering
+Modeling,Simulators,MPNet-Personality,Clustering
+Single Photon Emission Computed Tomography,SPECT,MPNet-Personality,Clustering
+Skin (Anatomy),Endothelium,MPNet-Personality,Clustering
+Skin (Anatomy),Epithelium,MPNet-Personality,Clustering
+Sleepwalking,Somnambulism,MPNet-Personality,Clustering
+Smokeless Tobacco,Snuff,MPNet-Personality,Clustering
+Chewing Tobacco,Snuff,MPNet-Personality,Clustering
+Snuff,Tobacco (Smokeless),MPNet-Personality,Clustering
+Snails,Aplysia,MPNet-Personality,Clustering
+Sobriety,Alcohol Abstinence,MPNet-Personality,Clustering
+Social Demonstrations,Picketing,MPNet-Personality,Clustering
+Demonstrations (Social),Picketing,MPNet-Personality,Clustering
+Social Groups,Cadres,MPNet-Personality,Clustering
+Social Groups,Cliques,MPNet-Personality,Clustering
+Cadres,Cliques,MPNet-Personality,Clustering
+Cadres,Groups (Social),MPNet-Personality,Clustering
+Cliques,Groups (Social),MPNet-Personality,Clustering
+Social Isolation,Ostracism,MPNet-Personality,Clustering
+Isolation (Social),Ostracism,MPNet-Personality,Clustering
+Social Skills,Interpersonal Competence,MPNet-Personality,Clustering
+Socioeconomic Status,Material Wealth,MPNet-Personality,Clustering
+Somatosensory Disorders,Hyperalgesia,MPNet-Personality,Clustering
+Somatosensory Disorders,Hyperesthesia,MPNet-Personality,Clustering
+Somatosensory Disorders,Hypesthesia,MPNet-Personality,Clustering
+Somatosensory Disorders,Paresthesia,MPNet-Personality,Clustering
+Somatostatin,Growth Hormone Inhibitor,MPNet-Personality,Clustering
+Somatotropin,Growth Hormone,MPNet-Personality,Clustering
+Specific Language Impairment,SLI,MPNet-Personality,Clustering
+Speech Anxiety,Communication Apprehension,MPNet-Personality,Clustering
+Communication Apprehension,Fear of Public Speaking,MPNet-Personality,Clustering
+Spina Bifida,Meningomyelocele,MPNet-Personality,Clustering
+Spina Bifida,Myelomeningocele,MPNet-Personality,Clustering
+Spinal Nerves,Brachial Plexus,MPNet-Personality,Clustering
+Spinal Nerves,Lumbrosacral Plexus,MPNet-Personality,Clustering
+Brachial Plexus,Cauda Equina,MPNet-Personality,Clustering
+Brachial Plexus,Femoral Nerve,MPNet-Personality,Clustering
+Brachial Plexus,Median Nerve,MPNet-Personality,Clustering
+Brachial Plexus,Musculocutaneous Nerve,MPNet-Personality,Clustering
+Brachial Plexus,Nerves (Spinal),MPNet-Personality,Clustering
+Brachial Plexus,Obturator Nerve,MPNet-Personality,Clustering
+Brachial Plexus,Phrenic Nerve,MPNet-Personality,Clustering
+Brachial Plexus,Sciatic Nerve,MPNet-Personality,Clustering
+Brachial Plexus,Ulnar Nerve,MPNet-Personality,Clustering
+Cauda Equina,Cervical Plexus,MPNet-Personality,Clustering
+Cauda Equina,Femoral Nerve,MPNet-Personality,Clustering
+Cauda Equina,Lumbrosacral Plexus,MPNet-Personality,Clustering
+Cauda Equina,Median Nerve,MPNet-Personality,Clustering
+Cauda Equina,Musculocutaneous Nerve,MPNet-Personality,Clustering
+Cauda Equina,Obturator Nerve,MPNet-Personality,Clustering
+Cauda Equina,Phrenic Nerve,MPNet-Personality,Clustering
+Cauda Equina,Radial Nerve,MPNet-Personality,Clustering
+Cauda Equina,Sciatic Nerve,MPNet-Personality,Clustering
+Cauda Equina,Thoracic Nerves,MPNet-Personality,Clustering
+Cauda Equina,Ulnar Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Median Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Musculocutaneous Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Nerves (Spinal),MPNet-Personality,Clustering
+Lumbrosacral Plexus,Obturator Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Phrenic Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Radial Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Sciatic Nerve,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Thoracic Nerves,MPNet-Personality,Clustering
+Lumbrosacral Plexus,Ulnar Nerve,MPNet-Personality,Clustering
+Spontaneous Abortion,Miscarriage,MPNet-Personality,Clustering
+Abortion (Spontaneous),Miscarriage,MPNet-Personality,Clustering
+Spouses,Married Couples,MPNet-Personality,Clustering
+Spouses,Mates (Humans),MPNet-Personality,Clustering
+Married Couples,Mates (Humans),MPNet-Personality,Clustering
+Standard Scores,Deviation IQ,MPNet-Personality,Clustering
+Deviation IQ,Stanines,MPNet-Personality,Clustering
+Deviation IQ,Z Scores,MPNet-Personality,Clustering
+Stanines,Z Scores,MPNet-Personality,Clustering
+State Dependent Learning,Drug Dissociation,MPNet-Personality,Clustering
+Statins,Hydroxymethylglutaryl-CoA Reductase Inhibitors,MPNet-Personality,Clustering
+Status Epilepticus,Prolonged Seizures,MPNet-Personality,Clustering
+Status Epilepticus,Serial Seizures,MPNet-Personality,Clustering
+Stereotaxic Atlas,Brain Mapping,MPNet-Personality,Clustering
+Stereotaxic Atlas,Brain Maps,MPNet-Personality,Clustering
+Stereotyped Behavior,Punding,MPNet-Personality,Clustering
+Punding,Stereotypy,MPNet-Personality,Clustering
+Strabismus,Crossed Eyes,MPNet-Personality,Clustering
+Structured Clinical Interview,SCID,MPNet-Personality,Clustering
+Stuttering,Childhood Onset Fluency Disorder,MPNet-Personality,Clustering
+Childhood Onset Fluency Disorder,Developmental Stuttering,MPNet-Personality,Clustering
+Childhood Onset Fluency Disorder,Stammering,MPNet-Personality,Clustering
+Subculture (Anthropological),Hippies,MPNet-Personality,Clustering
+Substance Use Treatment,Drug Rehabilitation,MPNet-Personality,Clustering
+Substance Use Treatment,Rehabilitation (Drug),MPNet-Personality,Clustering
+Subthalamic Nucleus,STN,MPNet-Personality,Clustering
+Supervisors,First Line Managers,MPNet-Personality,Clustering
+Suprachiasmatic Nucleus,SCN,MPNet-Personality,Clustering
+Swallowing,Deglutition,MPNet-Personality,Clustering
+Syncope,Fainting,MPNet-Personality,Clustering
+Tachycardia,Rapid Heart Rate,MPNet-Personality,Clustering
+Tactual Perception,Touch,MPNet-Personality,Clustering
+Tactual Discrimination,Touch,MPNet-Personality,Clustering
+Taste Perception,Bitterness,MPNet-Personality,Clustering
+Taste Perception,Saltiness,MPNet-Personality,Clustering
+Taste Perception,Sourness,MPNet-Personality,Clustering
+Taste Perception,Sweetness,MPNet-Personality,Clustering
+Bitterness,Gustatory Perception,MPNet-Personality,Clustering
+Bitterness,Taste Discrimination,MPNet-Personality,Clustering
+Gustatory Perception,Saltiness,MPNet-Personality,Clustering
+Gustatory Perception,Sourness,MPNet-Personality,Clustering
+Gustatory Perception,Sweetness,MPNet-Personality,Clustering
+Saltiness,Taste Discrimination,MPNet-Personality,Clustering
+Sourness,Taste Discrimination,MPNet-Personality,Clustering
+Sweetness,Taste Discrimination,MPNet-Personality,Clustering
+Taxonomies,Classification Systems,MPNet-Personality,Clustering
+Classification Systems,Typologies (General),MPNet-Personality,Clustering
+Teachers,Instructors,MPNet-Personality,Clustering
+Teachers,Tutors,MPNet-Personality,Clustering
+Classroom Teachers,Instructors,MPNet-Personality,Clustering
+Classroom Teachers,Tutors,MPNet-Personality,Clustering
+Teaching,Classroom Instruction,MPNet-Personality,Clustering
+Teaching,Instruction,MPNet-Personality,Clustering
+Teaching,Pedagogy,MPNet-Personality,Clustering
+Classroom Instruction,Pedagogy,MPNet-Personality,Clustering
+Instruction,Pedagogy,MPNet-Personality,Clustering
+Telecommuting,Remote Work,MPNet-Personality,Clustering
+Telecommuting,Work at Home,MPNet-Personality,Clustering
+Temperature Effects,Thermal Factors,MPNet-Personality,Clustering
+Territoriality,Habitat Selection,MPNet-Personality,Clustering
+Test Specificity,True Negative Rate,MPNet-Personality,Clustering
+Eclectic Psychology,Professional Orientation,MPNet-Personality,Clustering
+Thioridazine,Mellaril,MPNet-Personality,Clustering
+Thorax,Chest,MPNet-Personality,Clustering
+Thresholds,Differential Limen,MPNet-Personality,Clustering
+Thresholds,Limen,MPNet-Personality,Clustering
+Timidity,Shyness,MPNet-Personality,Clustering
+Top Level Managers,Executives,MPNet-Personality,Clustering
+Torticollis,Wryneck,MPNet-Personality,Clustering
+Barbiturate Poisoning,Intoxication,MPNet-Personality,Clustering
+Intoxication,Poisoning,MPNet-Personality,Clustering
+Intoxication,Substance Induced Disorders,MPNet-Personality,Clustering
+Traditions,Customs,MPNet-Personality,Clustering
+Transtheoretical Model,Maintenance Stage,MPNet-Personality,Clustering
+Transvestism,Cross Dressing,MPNet-Personality,Clustering
+Treatment,Therapy,MPNet-Personality,Clustering
+Treatment Duration,Length of Stay,MPNet-Personality,Clustering
+Triazolam,Halcion,MPNet-Personality,Clustering
+Trichotillomania,Hair Pulling,MPNet-Personality,Clustering
+Trigeminal Neuralgia,Tic Doloureux,MPNet-Personality,Clustering
+Twelve Step Programs,Gamblers Anonymous,MPNet-Personality,Clustering
+Twelve Step Programs,Narcotics Anonymous,MPNet-Personality,Clustering
+Urban Environments,Inner City,MPNet-Personality,Clustering
+Urinary Incontinence,Enuresis,MPNet-Personality,Clustering
+Bedwetting,Enuresis,MPNet-Personality,Clustering
+Enuresis,Incontinence (Urinary),MPNet-Personality,Clustering
+Values,Mores,MPNet-Personality,Clustering
+Velocity,Speed,MPNet-Personality,Clustering
+Vibration,Resonance,MPNet-Personality,Clustering
+Video Displays,CRT,MPNet-Personality,Clustering
+Video Displays,Cathode Ray Tubes,MPNet-Personality,Clustering
+CRT,Cathode Ray Tubes,MPNet-Personality,Clustering
+Vomiting,Regurgitation,MPNet-Personality,Clustering
+Whiplash,Cervical Sprain Syndrome,MPNet-Personality,Clustering
+Wilderness Experience,Outward Bound,MPNet-Personality,Clustering
+Outward Bound,Wilderness Programs,MPNet-Personality,Clustering
+Working Conditions,Factory Environments,MPNet-Personality,Clustering
+World View,Philosophy of Life,MPNet-Personality,Clustering
+Zidovudine,AZT,MPNet-Personality,Clustering
+AZT,Azidothymidine,MPNet-Personality,Clustering
+Nonsteroidal Anti Inflammatory Drugs,Ibuprofen,MPNet-Personality,Clustering
+Nonsteroidal Anti Inflammatory Drugs,NSAID,MPNet-Personality,Clustering
+Anti-Asthmatic Drugs,Bronchodilators,MPNet-Personality,Clustering

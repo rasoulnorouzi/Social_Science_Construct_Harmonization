@@ -1,3 +1,1421 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:29a4d707a53ad7291849fc43aace612241ddaf9b8f97337c3392ee480c1fb192
-size 86193
+term1,term2,similarity,model,technique
+Middle Eastern and North African Cultural Groups,MENA,0.41323367,BERT Base,Pairwise
+Middle Eastern and North African Cultural Groups,Palestinians,0.41788486,BERT Base,Pairwise
+MENA,North African Cultural Groups,0.5664128,BERT Base,Pairwise
+MENA,Palestinians,0.6834025,BERT Base,Pairwise
+North African Cultural Groups,Palestinians,0.5560284,BERT Base,Pairwise
+Illness Anxiety Disorder,Hypochondriasis,0.64171875,BERT Base,Pairwise
+Extreme Weather,Hurricanes,0.7321835,BERT Base,Pairwise
+Extreme Weather,Tornadoes,0.7702174,BERT Base,Pairwise
+Hurricanes,Tornadoes,0.8920907,BERT Base,Pairwise
+Human Displacement,Eviction,0.6121383,BERT Base,Pairwise
+Human Displacement,Forced Migration,0.821558,BERT Base,Pairwise
+Disaster Displacement,Eviction,0.58484215,BERT Base,Pairwise
+Disaster Displacement,Forced Migration,0.7830836,BERT Base,Pairwise
+Displaced People,Eviction,0.6014093,BERT Base,Pairwise
+Displacement (Human),Eviction,0.52613336,BERT Base,Pairwise
+Displacement (Human),Forced Migration,0.72505635,BERT Base,Pairwise
+Pathological Grief,Persistent Complex Bereavement Disorder,0.64093506,BERT Base,Pairwise
+C-Reactive Protein,CRP,0.5310441,BERT Base,Pairwise
+C-Reactive Protein,hs-CRP,0.6313679,BERT Base,Pairwise
+Alcohol Withdrawal Syndrome,Delirium Tremens,0.53567946,BERT Base,Pairwise
+Alcoholic Hallucinosis,Delirium Tremens,0.55229855,BERT Base,Pairwise
+Incarcerated,Prisoners,0.8794763,BERT Base,Pairwise
+Cannabis Use,Marijuana Usage,0.8960923,BERT Base,Pairwise
+Hepatotoxicity,Drug Induced Liver Injury,0.6364637,BERT Base,Pairwise
+Drug Induced Liver Injury,Toxic Hepatitis,0.75809497,BERT Base,Pairwise
+Dihydroxyphenylalanine,DOPA,0.33199686,BERT Base,Pairwise
+Low Vision,Partially Sighted,0.6888168,BERT Base,Pairwise
+Prion Diseases,Transmissible Spongiform Encephalopathies,0.658452,BERT Base,Pairwise
+Olfactory Disorders,Hyposmia,0.49372295,BERT Base,Pairwise
+Hyposmia,Olfactory Dysfunction,0.5111602,BERT Base,Pairwise
+Hyposmia,Olfactory Impairment,0.50236654,BERT Base,Pairwise
+Americans with Disabilities Act,ADA,0.28317708,BERT Base,Pairwise
+Dental Disorders,Gingivitis,0.6363988,BERT Base,Pairwise
+Gingivitis,Periodontal Disease,0.7502434,BERT Base,Pairwise
+Gingivitis,Tooth Disease,0.67412025,BERT Base,Pairwise
+Decision Tree Algorithms,Random Forest,0.6557194,BERT Base,Pairwise
+Nature-Based Interventions,Ecotherapy,0.6378439,BERT Base,Pairwise
+Indigenous Peoples in Canada,First Nations,0.6716319,BERT Base,Pairwise
+Indigenous Peoples in Canada,Métis,0.44378537,BERT Base,Pairwise
+First Nations,Métis,0.490865,BERT Base,Pairwise
+Childhood Neoplasms,Pediatric Cancer,0.6125078,BERT Base,Pairwise
+Childhood Malignant Neoplasms,Pediatric Cancer,0.5964159,BERT Base,Pairwise
+"Equity, Diversity, and Inclusion",DEI,0.3222205,BERT Base,Pairwise
+"Equity, Diversity, and Inclusion",EDI,0.3470029,BERT Base,Pairwise
+DEI,EDI,0.74523973,BERT Base,Pairwise
+Weight-Based Discrimination,Sizeism,0.566301,BERT Base,Pairwise
+Sizeism,Weight Bias,0.76114726,BERT Base,Pairwise
+Digestive System Neoplasms,Gastric Cancer,0.716435,BERT Base,Pairwise
+Digestive System Neoplasms,Pancreatic Cancer,0.77213323,BERT Base,Pairwise
+Administrators,Office Personnel,0.7868407,BERT Base,Pairwise
+Emergency Medical Technicians,EMT,0.7292436,BERT Base,Pairwise
+Direct Care Workers,Certified Nursing Assistants,0.7694536,BERT Base,Pairwise
+Certified Nursing Assistants,Residential Care Aides,0.78767663,BERT Base,Pairwise
+Massive Open Online Courses,MOOC,0.46439695,BERT Base,Pairwise
+Black People,African Americans,0.7831676,BERT Base,Pairwise
+African Americans,Blacks,0.6236425,BERT Base,Pairwise
+White People,Caucasians,0.8383734,BERT Base,Pairwise
+Caucasians,Whites,0.82450974,BERT Base,Pairwise
+Measures,Tests,0.8957263,BERT Base,Pairwise
+Computed Tomography,CAT Scan,0.5236308,BERT Base,Pairwise
+Computed Tomography,CT Scan,0.7983611,BERT Base,Pairwise
+Fear of Failure,Atychiphobia,0.46974632,BERT Base,Pairwise
+Brain Fitness,Cognitive Health,0.8607971,BERT Base,Pairwise
+Macular Degeneration,Geographic Atrophy,0.594699,BERT Base,Pairwise
+Age-Related Macular Degeneration,Geographic Atrophy,0.5956067,BERT Base,Pairwise
+Dry Macular Degeneration,Geographic Atrophy,0.61591434,BERT Base,Pairwise
+Geographic Atrophy,Wet Macular Degeneration,0.61217904,BERT Base,Pairwise
+Online Fraud,Phishing,0.73808223,BERT Base,Pairwise
+Tobacco Use Disorder Medications,Nicotine Replacement Therapy,0.7517421,BERT Base,Pairwise
+Tobacco Use Disorder Medications,Varenicline,0.50468165,BERT Base,Pairwise
+Nicotine Replacement Therapy,Smoking Cessation Medications,0.768725,BERT Base,Pairwise
+Smoking Cessation Medications,Varenicline,0.48772293,BERT Base,Pairwise
+Late Adulthood,Old Age,0.73263216,BERT Base,Pairwise
+Middle East Respiratory Syndrome,MERS,0.39695016,BERT Base,Pairwise
+Affordable Care Act,ACA,0.4077925,BERT Base,Pairwise
+Severe Acute Respiratory Syndrome,SARS,0.4386779,BERT Base,Pairwise
+Employee Health,Workplace Well Being,0.78116614,BERT Base,Pairwise
+Generational Cohorts,Baby Boomers,0.59201884,BERT Base,Pairwise
+Baby Boomers,Generation X,0.5775006,BERT Base,Pairwise
+Baby Boomers,Generation Y,0.6411622,BERT Base,Pairwise
+Abandonment,Desertion,0.78838897,BERT Base,Pairwise
+Ability,Aptitude,0.6228649,BERT Base,Pairwise
+Ability,Skills,0.89321995,BERT Base,Pairwise
+Ability,Talent,0.87457454,BERT Base,Pairwise
+Aptitude,Skills,0.7019456,BERT Base,Pairwise
+Aptitude,Talent,0.66138655,BERT Base,Pairwise
+Skills,Talent,0.87829924,BERT Base,Pairwise
+Abortion (Attitudes Toward),Pro Choice,0.5508666,BERT Base,Pairwise
+Abortion (Attitudes Toward),Pro Life,0.58905506,BERT Base,Pairwise
+Gradepoint Average,Scholastic Achievement,0.7255137,BERT Base,Pairwise
+Gradepoint Average,School Achievement,0.779897,BERT Base,Pairwise
+Academia,Educational Environment,0.6455053,BERT Base,Pairwise
+Academic Specialization,College Major,0.8730955,BERT Base,Pairwise
+College Major,Specialization (Academic),0.7783036,BERT Base,Pairwise
+Acceptance and Commitment Therapy,ACT,0.44084165,BERT Base,Pairwise
+Acetaldehyde,Ethanal,0.34376553,BERT Base,Pairwise
+Acetic Aldehyde,Ethanal,0.36314097,BERT Base,Pairwise
+Achievement,Success,0.8092556,BERT Base,Pairwise
+Accomplishment,Success,0.8922705,BERT Base,Pairwise
+Attainment (Achievement),Success,0.52572167,BERT Base,Pairwise
+Acoustics,Sound Waves,0.7367047,BERT Base,Pairwise
+Adipocytes,Fat Cells,0.71534395,BERT Base,Pairwise
+Fat Cells,Lipocytes,0.83042943,BERT Base,Pairwise
+Adjudication,Sentencing,0.5215832,BERT Base,Pairwise
+Sentencing,Verdict Determination,0.72035664,BERT Base,Pairwise
+Adrenergic Antagonists,Beta Blockers,0.77477765,BERT Base,Pairwise
+Adult Education,High School Equivalency,0.6267012,BERT Base,Pairwise
+Adult Offspring,Grown Children,0.7368952,BERT Base,Pairwise
+Advance Directives,DNR,0.51627237,BERT Base,Pairwise
+Advance Directives,Do Not Resuscitate,0.5181775,BERT Base,Pairwise
+Advance Directives,Living Wills,0.6141457,BERT Base,Pairwise
+DNR,Do Not Resuscitate,0.47513574,BERT Base,Pairwise
+DNR,Living Wills,0.49049652,BERT Base,Pairwise
+Do Not Resuscitate,Living Wills,0.4496378,BERT Base,Pairwise
+Advance Organizers,Structured Overview,0.74494475,BERT Base,Pairwise
+Affection,Liking,0.8714695,BERT Base,Pairwise
+Affective Computing,Emotion AI,0.6901479,BERT Base,Pairwise
+Afterimage,Successive Contrast,0.6129359,BERT Base,Pairwise
+Aggressive Behavior,Fighting,0.68960404,BERT Base,Pairwise
+Agonistic Behavior,Fighting,0.43902162,BERT Base,Pairwise
+Aggressive Driving Behavior,Road Rage,0.6739938,BERT Base,Pairwise
+Agriculture,Farming,0.9087927,BERT Base,Pairwise
+Agricultural Science,Farming,0.800903,BERT Base,Pairwise
+Farming,Industrial Agriculture,0.8039454,BERT Base,Pairwise
+Farming,Organic Agriculture,0.799595,BERT Base,Pairwise
+Farming,Sustainable Agriculture,0.699966,BERT Base,Pairwise
+AIDS,Acquired Immune Deficiency Syndrome,0.6261817,BERT Base,Pairwise
+AIDS Dementia Complex,HIV-Associated Neurocognitive Disorder,0.5639572,BERT Base,Pairwise
+Aircraft Pilots,Aviators,0.7631461,BERT Base,Pairwise
+Aviators,Pilots (Aircraft),0.70329195,BERT Base,Pairwise
+Alcohol Abuse,Problem Drinking,0.57395947,BERT Base,Pairwise
+Alcohol Intoxication,Drunkenness,0.7395135,BERT Base,Pairwise
+Drunkenness,Intoxication (Alcohol),0.6778584,BERT Base,Pairwise
+Alcohol Treatment,Alanon,0.5698565,BERT Base,Pairwise
+Alcohol Treatment,Alateen,0.57153225,BERT Base,Pairwise
+Alanon,Alcohol Rehabilitation,0.6543532,BERT Base,Pairwise
+Alateen,Alcohol Rehabilitation,0.6394231,BERT Base,Pairwise
+Alexia,Word Blindness,0.7283353,BERT Base,Pairwise
+Acquired Dyslexia,Word Blindness,0.31318173,BERT Base,Pairwise
+Alkaloids,Homatropine,0.56203926,BERT Base,Pairwise
+Alkaloids,Quinidine,0.6146157,BERT Base,Pairwise
+Alkaloids,Rauwolfia,0.4830149,BERT Base,Pairwise
+Homatropine,Rauwolfia,0.51267326,BERT Base,Pairwise
+Quinidine,Rauwolfia,0.50577044,BERT Base,Pairwise
+Alopecia,Baldness,0.5928384,BERT Base,Pairwise
+Alopecia,Hair Loss,0.5574234,BERT Base,Pairwise
+Baldness,Hair Loss,0.81896424,BERT Base,Pairwise
+American Psychological Association,APA,0.49344596,BERT Base,Pairwise
+Amitriptyline,Elavil,0.39428025,BERT Base,Pairwise
+AMPA,Alpha-Amino-3-Hydroxy-5-Methyl-4-Isoxazolepropionic Acid,0.19346465,BERT Base,Pairwise
+Amyloid Precursor Protein,ABPP,0.41934046,BERT Base,Pairwise
+Amyloid Precursor Protein,APP,0.39038533,BERT Base,Pairwise
+ABPP,APP,0.7155759,BERT Base,Pairwise
+ABPP,Amyloid-beta Precusor Protein,0.3078609,BERT Base,Pairwise
+ABPP,Beta-amyloid Precursor Protein,0.38596517,BERT Base,Pairwise
+APP,Amyloid-beta Precusor Protein,0.24421303,BERT Base,Pairwise
+APP,Beta-amyloid Precursor Protein,0.3387948,BERT Base,Pairwise
+Amyotrophic Lateral Sclerosis,Lou Gehrig's Disease,0.7082575,BERT Base,Pairwise
+ALS,Lou Gehrig's Disease,0.3268252,BERT Base,Pairwise
+Analgesic Drugs,Anodynes,0.5813184,BERT Base,Pairwise
+Anodynes,Pain Relieving Drugs,0.5702903,BERT Base,Pairwise
+Analysis of Variance,ANOVA (Statistics),0.58035386,BERT Base,Pairwise
+Anaphylactic Shock,Protein Sensitization,0.52511764,BERT Base,Pairwise
+Anaphylactic Shock,Sensitization (Protein),0.56205946,BERT Base,Pairwise
+Anaphylaxis,Protein Sensitization,0.54042405,BERT Base,Pairwise
+Anaphylaxis,Sensitization (Protein),0.6111352,BERT Base,Pairwise
+Ancestors,Great Grandparents,0.8018488,BERT Base,Pairwise
+Animal Captivity,Zoo Environment,0.85457563,BERT Base,Pairwise
+Captivity (Animal),Zoo Environment,0.7485135,BERT Base,Pairwise
+Animal Dominance,Pecking Order,0.5363207,BERT Base,Pairwise
+Dominance (Animal),Pecking Order,0.5150868,BERT Base,Pairwise
+Animal Limb,Paw,0.6152816,BERT Base,Pairwise
+Animal Limb,Wing,0.6576154,BERT Base,Pairwise
+Paw,Wing,0.7824231,BERT Base,Pairwise
+Anoxia,Suffocation,0.6153054,BERT Base,Pairwise
+Asphyxia,Suffocation,0.6743343,BERT Base,Pairwise
+Hypoxia,Suffocation,0.5588811,BERT Base,Pairwise
+Anticonvulsive Drugs,Paraldehyde,0.5341743,BERT Base,Pairwise
+Antiepileptic Drugs,Paraldehyde,0.5703857,BERT Base,Pairwise
+Antidepressant Drugs,Deanol,0.25752234,BERT Base,Pairwise
+Antihypertensive Drugs,Hydralazine,0.52057385,BERT Base,Pairwise
+Deviant Behavior,Sociopathology,0.7135072,BERT Base,Pairwise
+Antisocial Personality Disorder,Psychopath,0.7525967,BERT Base,Pairwise
+Anxiety,Angst,0.69926834,BERT Base,Pairwise
+Anxiety,Apprehension,0.8809422,BERT Base,Pairwise
+Anxiety,Worry,0.88785535,BERT Base,Pairwise
+Angst,Anxiousness,0.6760237,BERT Base,Pairwise
+Angst,Apprehension,0.7394491,BERT Base,Pairwise
+Angst,Worry,0.7049665,BERT Base,Pairwise
+Anxiousness,Apprehension,0.78289306,BERT Base,Pairwise
+Anxiousness,Worry,0.7873288,BERT Base,Pairwise
+Apprehension,Worry,0.8722115,BERT Base,Pairwise
+Apathy,Indifference,0.80415,BERT Base,Pairwise
+Aphasia,Agrammatism,0.5085923,BERT Base,Pairwise
+Aphasia,Word Deafness,0.6099833,BERT Base,Pairwise
+Agrammatism,Word Deafness,0.57497823,BERT Base,Pairwise
+Apoptosis,Programmed Cell Death,0.76726925,BERT Base,Pairwise
+Apparatus,Devices (Experimental),0.70873064,BERT Base,Pairwise
+Apparatus,Equipment,0.8694258,BERT Base,Pairwise
+Apparatus,Volt Meters,0.6627123,BERT Base,Pairwise
+Devices (Experimental),Transistors (Apparatus),0.8262782,BERT Base,Pairwise
+Devices (Experimental),Volt Meters,0.61812216,BERT Base,Pairwise
+Equipment,Transistors (Apparatus),0.6605018,BERT Base,Pairwise
+Equipment,Volt Meters,0.61429584,BERT Base,Pairwise
+Experimental Apparatus,Volt Meters,0.64166266,BERT Base,Pairwise
+Transistors (Apparatus),Volt Meters,0.6199449,BERT Base,Pairwise
+Apraxia,Akinesia,0.81415874,BERT Base,Pairwise
+Arachnida,Spiders,0.55373996,BERT Base,Pairwise
+Armed Services Vocational Aptitude Battery,ASVAB,0.53349483,BERT Base,Pairwise
+Arteries (Anatomy),Coronary Vessels,0.6668304,BERT Base,Pairwise
+Arteries (Anatomy),Retinal Vessels,0.66501486,BERT Base,Pairwise
+Artificial Respiration,Mechanical Ventilators,0.71027565,BERT Base,Pairwise
+Ascorbic Acid,Vitamin C,0.5852973,BERT Base,Pairwise
+Aspirin,Acetylsalicylic Acid,0.52547705,BERT Base,Pairwise
+Ataxia,Dysmetria,0.6797992,BERT Base,Pairwise
+Atmospheric Conditions,Wind Speed,0.75882924,BERT Base,Pairwise
+Barometric Pressure,Weather,0.59808135,BERT Base,Pairwise
+Barometric Pressure,Wind Speed,0.6162795,BERT Base,Pairwise
+Weather,Wind Speed,0.76189446,BERT Base,Pairwise
+Attention Deficit Disorder with Hyperactivity,ADHD,0.45039806,BERT Base,Pairwise
+ADHD,Minimal Brain Disorders,0.5275887,BERT Base,Pairwise
+Allport Vernon Lindzey Study Values,Wilson Patterson Conservatism Scale,0.59305686,BERT Base,Pairwise
+Attitude Measurement,Opinion Questionnaires,0.66654074,BERT Base,Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Questionnaires,0.6995381,BERT Base,Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Surveys,0.6032206,BERT Base,Pairwise
+Opinion Questionnaires,Wilson Patterson Conservatism Scale,0.50744975,BERT Base,Pairwise
+Attitudes,Beliefs (Nonreligious),0.41891235,BERT Base,Pairwise
+Attitudes,Opinions,0.90295476,BERT Base,Pairwise
+Beliefs (Nonreligious),Opinions,0.46629918,BERT Base,Pairwise
+Auditory Perception,Listening,0.61541647,BERT Base,Pairwise
+Audition,Listening,0.76393026,BERT Base,Pairwise
+Auditory Stimulation,Noise (Sound),0.72575986,BERT Base,Pairwise
+Auditory Stimulation,Sound,0.71909225,BERT Base,Pairwise
+Acoustic Stimuli,Noise (Sound),0.7740079,BERT Base,Pairwise
+Acoustic Stimuli,Sound,0.8012779,BERT Base,Pairwise
+Authoritarianism,Domination,0.6688394,BERT Base,Pairwise
+Aspergers Syndrome,Autism,0.37550274,BERT Base,Pairwise
+Aspergers Syndrome,Autistic Children,0.5561786,BERT Base,Pairwise
+Aspergers Syndrome,Autistic Psychopathy,0.5837076,BERT Base,Pairwise
+Aspergers Syndrome,Early Infantile Autism,0.6218471,BERT Base,Pairwise
+Autism,Pervasive Developmental Disorders,0.31792927,BERT Base,Pairwise
+Autistic Children,Pervasive Developmental Disorders,0.6707442,BERT Base,Pairwise
+Autistic Psychopathy,Pervasive Developmental Disorders,0.71158123,BERT Base,Pairwise
+Early Infantile Autism,Pervasive Developmental Disorders,0.74279326,BERT Base,Pairwise
+Autonomic Ganglia,Hypogastric Plexus,0.7468959,BERT Base,Pairwise
+Autonomic Ganglia,Myenteric Plexus,0.72710323,BERT Base,Pairwise
+Autonomic Ganglia,Submucous Plexus,0.70079255,BERT Base,Pairwise
+Celiac Plexus,Postganglionic Autonomic Fibers,0.7189149,BERT Base,Pairwise
+Celiac Plexus,Preganglionic Autonomic Fibers,0.72952247,BERT Base,Pairwise
+Celiac Plexus,Stellate Ganglion,0.6665551,BERT Base,Pairwise
+Hypogastric Plexus,Postganglionic Autonomic Fibers,0.73135835,BERT Base,Pairwise
+Hypogastric Plexus,Preganglionic Autonomic Fibers,0.7306538,BERT Base,Pairwise
+Hypogastric Plexus,Stellate Ganglion,0.7886727,BERT Base,Pairwise
+Myenteric Plexus,Postganglionic Autonomic Fibers,0.7320046,BERT Base,Pairwise
+Myenteric Plexus,Preganglionic Autonomic Fibers,0.7428584,BERT Base,Pairwise
+Myenteric Plexus,Stellate Ganglion,0.7492065,BERT Base,Pairwise
+Postganglionic Autonomic Fibers,Submucous Plexus,0.65552586,BERT Base,Pairwise
+Preganglionic Autonomic Fibers,Submucous Plexus,0.65136755,BERT Base,Pairwise
+Stellate Ganglion,Submucous Plexus,0.75957304,BERT Base,Pairwise
+Aversion,Antipathy,0.72428477,BERT Base,Pairwise
+Aversion,Dislike,0.61723876,BERT Base,Pairwise
+Antipathy,Dislike,0.80434376,BERT Base,Pairwise
+Aviation Personnel,Aircraft Crew,0.7815609,BERT Base,Pairwise
+Aviation Personnel,Flight Attendants,0.7750199,BERT Base,Pairwise
+Aircraft Crew,Flight Attendants,0.68401027,BERT Base,Pairwise
+Flight Attendants,Navigators (Aircraft),0.66524017,BERT Base,Pairwise
+Avoidance,Escape,0.8897152,BERT Base,Pairwise
+Awards (Merit),Honors,0.7036854,BERT Base,Pairwise
+Awareness,Sentience,0.8333026,BERT Base,Pairwise
+Basal Ganglia,Corpus Striatum,0.6636394,BERT Base,Pairwise
+Basal Ganglia,Ventral Striatum,0.73338395,BERT Base,Pairwise
+Bats,Chiroptera,0.52842665,BERT Base,Pairwise
+Behavior Problems,Misconduct,0.72424513,BERT Base,Pairwise
+Disruptive Behavior,Misconduct,0.63490623,BERT Base,Pairwise
+Behavioral Neuroscience,Biological Psychology,0.88047314,BERT Base,Pairwise
+Behavioral Neuroscience,Biopsychology,0.7060474,BERT Base,Pairwise
+Bereavement,Mourning,0.4679129,BERT Base,Pairwise
+Beverages (Nonalcoholic),Coffee,0.37179482,BERT Base,Pairwise
+Beverages (Nonalcoholic),Tea,0.28065062,BERT Base,Pairwise
+Biological Family,Birth Parents,0.8346251,BERT Base,Pairwise
+Birth Parents,Natural Family,0.7696579,BERT Base,Pairwise
+Biological Symbiosis,Parasitism,0.65821654,BERT Base,Pairwise
+Parasitism,Symbiosis (Biological),0.6447575,BERT Base,Pairwise
+Biosynthesis,Anabolism,0.55399364,BERT Base,Pairwise
+Bipolar Disorder,Manic Depression,0.8034994,BERT Base,Pairwise
+Bipolar Disorder,Manic Depressive Psychosis,0.7675884,BERT Base,Pairwise
+Bipolar Affective Disorder,Manic Depression,0.79712325,BERT Base,Pairwise
+Bipolar Mood Disorder,Manic Depression,0.7900152,BERT Base,Pairwise
+Bipolar Mood Disorder,Manic Depressive Psychosis,0.84672654,BERT Base,Pairwise
+Birds,Fowl,0.6941121,BERT Base,Pairwise
+Birth,Parturition,0.62111515,BERT Base,Pairwise
+Childbirth,Parturition,0.56880045,BERT Base,Pairwise
+Birth Control,Rhythm Method,0.56973386,BERT Base,Pairwise
+Contraception,Rhythm Method,0.5385612,BERT Base,Pairwise
+Population Control,Rhythm Method,0.4800585,BERT Base,Pairwise
+Body Fat,Adipose Tissue,0.712564,BERT Base,Pairwise
+Body Language,Kinesics,0.62435913,BERT Base,Pairwise
+Body Modification,Piercings,0.67538697,BERT Base,Pairwise
+Body Modification,Tattoos,0.6731156,BERT Base,Pairwise
+Body Art,Piercings,0.72359514,BERT Base,Pairwise
+Body Art,Tattoos,0.6722889,BERT Base,Pairwise
+Piercings,Tattoos,0.7798182,BERT Base,Pairwise
+Bonobos,Pygmy Chimpanzees,0.6000062,BERT Base,Pairwise
+Brain Derived Neurotrophic Factor,BDNF,0.41511595,BERT Base,Pairwise
+Bruxism,Nocturnal Teeth Grinding,0.5488696,BERT Base,Pairwise
+Bruxism,Teeth Grinding,0.55725145,BERT Base,Pairwise
+Bruxism,Temporomandibular Disorder,0.4016164,BERT Base,Pairwise
+Business,Industry,0.84448504,BERT Base,Pairwise
+Business,Manufacturing,0.86733735,BERT Base,Pairwise
+Companies,Corporations,0.90113056,BERT Base,Pairwise
+Cabaser,Dostinex,0.48972237,BERT Base,Pairwise
+Cachexia,Wasting Syndrome,0.73796856,BERT Base,Pairwise
+Caesarean Birth,C-Section,0.44975668,BERT Base,Pairwise
+Canids,Coyotes,0.7259134,BERT Base,Pairwise
+Capital Punishment,Death Penalty,0.861452,BERT Base,Pairwise
+Death Penalty,Punishment (Capital),0.779939,BERT Base,Pairwise
+Coronary Disorders,Vasculitis,0.731772,BERT Base,Pairwise
+Raynauds Disease,Vasculitis,0.6502217,BERT Base,Pairwise
+Career Transitions,Management Development,0.6922612,BERT Base,Pairwise
+Catharsis,Abreaction,0.5486622,BERT Base,Pairwise
+Cattle,Bulls,0.7550416,BERT Base,Pairwise
+Bulls,Cows,0.79620564,BERT Base,Pairwise
+Celiac Disease,Gluten Enteropathy,0.6928397,BERT Base,Pairwise
+Celiac Disease,Gluten-Sensitive Enteropathy,0.726345,BERT Base,Pairwise
+Celiac Disease,Nontropical Sprue,0.40226242,BERT Base,Pairwise
+Celiac Disease,Sprue,0.42533547,BERT Base,Pairwise
+Celiac Sprue,Gluten Enteropathy,0.64714694,BERT Base,Pairwise
+Celiac Sprue,Gluten-Sensitive Enteropathy,0.6760503,BERT Base,Pairwise
+Gluten Enteropathy,Sprue,0.44722715,BERT Base,Pairwise
+Gluten-Sensitive Enteropathy,Sprue,0.40573588,BERT Base,Pairwise
+Central Pattern Generator,CPG,0.59858465,BERT Base,Pairwise
+Cerebral Ventricles,Choroid Plexus,0.67427963,BERT Base,Pairwise
+Cerebral Ventricles,Ependyma,0.43813187,BERT Base,Pairwise
+Cerebral Aqueduct,Choroid Plexus,0.6539134,BERT Base,Pairwise
+Cerebral Aqueduct,Ependyma,0.4791638,BERT Base,Pairwise
+Choroid Plexus,Ependyma,0.6311326,BERT Base,Pairwise
+Choroid Plexus,Ventricles (Cerebral),0.6612521,BERT Base,Pairwise
+Ependyma,Ventricles (Cerebral),0.46436912,BERT Base,Pairwise
+Cerebrovascular Accidents,Apoplexy,0.5850277,BERT Base,Pairwise
+Apoplexy,Stroke (Cerebrum),0.54077137,BERT Base,Pairwise
+Cerebrum,Telencephalon,0.53449214,BERT Base,Pairwise
+Chance (Fortune),Luck,0.71303976,BERT Base,Pairwise
+Charcot-Marie-Tooth Disease,Hereditary Motor and Sensory Neuropathy,0.6001258,BERT Base,Pairwise
+Charcot-Marie-Tooth Disease,Peroneal Muscular Atrophy,0.55502564,BERT Base,Pairwise
+Charitable Behavior,Donations,0.7023976,BERT Base,Pairwise
+Charitable Behavior,Generosity,0.83623964,BERT Base,Pairwise
+Charitable Behavior,Philanthropy,0.8131583,BERT Base,Pairwise
+Donations,Generosity,0.83752453,BERT Base,Pairwise
+Donations,Philanthropy,0.8014115,BERT Base,Pairwise
+Generosity,Philanthropy,0.89758325,BERT Base,Pairwise
+Chewing,Mastication,0.64041734,BERT Base,Pairwise
+Child Care,Babysitting,0.6532061,BERT Base,Pairwise
+Chlordiazepoxide,Librium,0.41661057,BERT Base,Pairwise
+Cholecystokinin,Pancreozymin,0.82981116,BERT Base,Pairwise
+Karyotype Disorders,Mosaicism,0.5520691,BERT Base,Pairwise
+Chronic Obstructive Pulmonary Disease,COPD,0.28760362,BERT Base,Pairwise
+Cingulate Cortex,Callosal Gyrus,0.79029477,BERT Base,Pairwise
+Clerical Personnel,Typists,0.7488706,BERT Base,Pairwise
+Keypunch Operators,Typists,0.5862872,BERT Base,Pairwise
+Client Education,Pretraining (Therapy),0.69302714,BERT Base,Pairwise
+Patient Education,Pretraining (Therapy),0.7366659,BERT Base,Pairwise
+Client Records,HIPAA,0.60129625,BERT Base,Pairwise
+HIPAA,Patient Records,0.5358186,BERT Base,Pairwise
+Clients,Counselees,0.7925308,BERT Base,Pairwise
+CNS Stimulating Drugs,Pipradrol,0.50591063,BERT Base,Pairwise
+Pipradrol,Psychostimulant Drugs,0.5370487,BERT Base,Pairwise
+Pipradrol,Stimulants of CNS,0.4493675,BERT Base,Pairwise
+Cochlea,Organ of Corti,0.5790586,BERT Base,Pairwise
+Code Switching,Language Alternation,0.7205999,BERT Base,Pairwise
+Cognitions,Thought Content,0.81658053,BERT Base,Pairwise
+Cognitive Ability,Intellectual Functioning,0.843276,BERT Base,Pairwise
+College Entrance Examination Board Scholastic Aptitude Test,SAT,0.33790722,BERT Base,Pairwise
+Preliminary Scholastic Aptitude Test,SAT,0.37570125,BERT Base,Pairwise
+SAT,Scholastic Aptitude Test,0.4082939,BERT Base,Pairwise
+College Students,Coeds,0.7884059,BERT Base,Pairwise
+College Students,Undergraduates,0.8603528,BERT Base,Pairwise
+Coeds,Undergraduates,0.77064085,BERT Base,Pairwise
+College Teachers,Professors,0.7458244,BERT Base,Pairwise
+Colleges,Universities,0.8681511,BERT Base,Pairwise
+Color Perception,Spectral Sensitivity,0.76334274,BERT Base,Pairwise
+Coma,Persistent Vegetative State,0.38881415,BERT Base,Pairwise
+Commerce,Exchange (Business),0.67077243,BERT Base,Pairwise
+Commerce,Trade (Business),0.72412777,BERT Base,Pairwise
+Corpus Callosotomy,Split Brain,0.47069484,BERT Base,Pairwise
+Community Involvement,Citizen Participation,0.88106173,BERT Base,Pairwise
+Community Involvement,Civic Behavior,0.8064661,BERT Base,Pairwise
+Citizen Participation,Civic Behavior,0.75097275,BERT Base,Pairwise
+Complex Regional Pain Syndrome (Type I),CRPS-I,0.4507377,BERT Base,Pairwise
+CRPS-I,Reflex Sympathetic Dystrophy,0.3529452,BERT Base,Pairwise
+Compulsive Shopping,Oniomania,0.49877536,BERT Base,Pairwise
+Compulsive Buying,Oniomania,0.54706925,BERT Base,Pairwise
+Compulsive Buying,Shopaholism,0.5359367,BERT Base,Pairwise
+Oniomania,Pathological Shopping,0.66546607,BERT Base,Pairwise
+Oniomania,Shopaholism,0.517241,BERT Base,Pairwise
+Oniomania,Shopping Addiction,0.56634307,BERT Base,Pairwise
+Computer Assisted Language Learning,CALL,0.44938397,BERT Base,Pairwise
+Computer Mediated Communication,Email,0.59054404,BERT Base,Pairwise
+Computer Programming Languages,FORTRAN,0.67517614,BERT Base,Pairwise
+FORTRAN,Programming Languages (Computer),0.6101507,BERT Base,Pairwise
+Congenital Disorders,Birth Defects,0.80518734,BERT Base,Pairwise
+Birth Defects,Congenital Abnormalities,0.79432905,BERT Base,Pairwise
+Birth Defects,Congenitally Handicapped,0.63077736,BERT Base,Pairwise
+Conservation (Ecological Behavior),Recycling,0.61763525,BERT Base,Pairwise
+Consumer Behavior,Buying,0.5987526,BERT Base,Pairwise
+Ethical Shopping,Green Consumerism,0.7405589,BERT Base,Pairwise
+Cornelia De Lange Syndrome,Amsterdam Dwarfism,0.62310153,BERT Base,Pairwise
+Amsterdam Dwarfism,Bushy Syndrome,0.63654566,BERT Base,Pairwise
+Corticobasal Degeneration,CBD,0.41175902,BERT Base,Pairwise
+CBD,Corticobasal Ganglia Degeneration,0.36960202,BERT Base,Pairwise
+CBD,Corticobasal Ganglionic Degeneration,0.3529327,BERT Base,Pairwise
+Corticotropin,ACTH (Hormone),0.6841701,BERT Base,Pairwise
+ACTH (Hormone),Adrenocorticotropin,0.69391495,BERT Base,Pairwise
+Costs and Cost Analysis,Price,0.59771043,BERT Base,Pairwise
+Cost Effectiveness,Price,0.6654899,BERT Base,Pairwise
+Couples Therapy,Relationship Education,0.8152095,BERT Base,Pairwise
+Courage,Bravery,0.9034871,BERT Base,Pairwise
+CPR,Cardiopulmonary Resuscitation,0.50796795,BERT Base,Pairwise
+Innovativeness,Originality,0.84666145,BERT Base,Pairwise
+CREB Activation,cAMP-response Element Binding Protein,0.7289793,BERT Base,Pairwise
+CREB Pathway,cAMP-response Element Binding Protein,0.5954809,BERT Base,Pairwise
+Crime,Felonies,0.6775605,BERT Base,Pairwise
+Crime,Misdemeanors,0.44738862,BERT Base,Pairwise
+Felonies,Misdemeanors,0.726704,BERT Base,Pairwise
+Criminals,Offenders (Adult),0.6775158,BERT Base,Pairwise
+Criminal History,Prison Record,0.75412965,BERT Base,Pairwise
+Crocodilians,Alligators,0.5860367,BERT Base,Pairwise
+Cushings Syndrome,Hypercortisolism,0.6472588,BERT Base,Pairwise
+Customer Relationship Management,CRM,0.5436429,BERT Base,Pairwise
+Cutaneous Receptive Fields,Dermatomes,0.6454287,BERT Base,Pairwise
+Cutaneous Sense,Haptic Perception,0.78103423,BERT Base,Pairwise
+Dance,Ballet,0.87463176,BERT Base,Pairwise
+Death and Dying,Mortality,0.67013454,BERT Base,Pairwise
+Dying,Mortality,0.771871,BERT Base,Pairwise
+Death Education,Thanatology,0.5633882,BERT Base,Pairwise
+Death Instinct,Thanatos,0.54315126,BERT Base,Pairwise
+Death Rites,Funerals,0.81845486,BERT Base,Pairwise
+Deception,Lying,0.8622037,BERT Base,Pairwise
+Deep Neural Networks,Multilayer Perceptron,0.6355263,BERT Base,Pairwise
+Deep Learning,Multilayer Perceptron,0.5273231,BERT Base,Pairwise
+Dementia,Major Neurocognitive Disorder,0.3206693,BERT Base,Pairwise
+Development,Growth,0.8855754,BERT Base,Pairwise
+Development,Ontogeny,0.7014033,BERT Base,Pairwise
+Growth,Ontogeny,0.7596338,BERT Base,Pairwise
+Developmental Coordination Disorder,Clumsy Child Syndrome,0.77091837,BERT Base,Pairwise
+Developmental Coordination Disorder,Dyspraxia,0.6532976,BERT Base,Pairwise
+Clumsy Child Syndrome,Developmental Dyspraxia,0.55686903,BERT Base,Pairwise
+Clumsy Child Syndrome,Dyspraxia,0.6030141,BERT Base,Pairwise
+Diagnosis Related Groups,DRGs,0.57527953,BERT Base,Pairwise
+Diagnostic and Statistical Manual,DSM,0.5688195,BERT Base,Pairwise
+Diazepam,Valium,0.5715388,BERT Base,Pairwise
+Diffusion Tensor Imaging,DTI,0.5436681,BERT Base,Pairwise
+Digital Images,Selfie,0.63747054,BERT Base,Pairwise
+Digital Health Services,Internet-Based Treatment,0.6682115,BERT Base,Pairwise
+Digital Therapeutics,Internet-Based Treatment,0.70816875,BERT Base,Pairwise
+Digital Therapeutics,Web-Based Interventions,0.6653895,BERT Base,Pairwise
+Dihydroxyphenylacetic Acid,DOPAC,0.2720156,BERT Base,Pairwise
+Diphenhydramine,Benadryl,0.44126257,BERT Base,Pairwise
+Dilantin,Phenytoin,0.71415126,BERT Base,Pairwise
+Diptera,Flies,0.6705897,BERT Base,Pairwise
+Disabilities,Exceptional Children (Handicapped),0.60600877,BERT Base,Pairwise
+Disabilities,Handicaps,0.74776155,BERT Base,Pairwise
+Disability Discrimination,Ableism,0.6289784,BERT Base,Pairwise
+Dissociative Neurosis,Ganser Syndrome,0.613585,BERT Base,Pairwise
+Dissociative Patterns,Ganser Syndrome,0.6209066,BERT Base,Pairwise
+Ganser Syndrome,Hysterical Neurosis (Dissociation),0.63861483,BERT Base,Pairwise
+Disulfiram,Antabuse,0.5522145,BERT Base,Pairwise
+DNA,Deoxyribonucleic Acid,0.32156467,BERT Base,Pairwise
+Domestic Service Personnel,Maids,0.6241823,BERT Base,Pairwise
+Dormitories,Residence Halls,0.7759205,BERT Base,Pairwise
+Down's Syndrome,Mongolism,0.5218627,BERT Base,Pairwise
+Down's Syndrome,Trisomy 21,0.58554995,BERT Base,Pairwise
+Down Syndrome,Mongolism,0.6850581,BERT Base,Pairwise
+Down Syndrome,Trisomy 21,0.573098,BERT Base,Pairwise
+Downs Syndrome,Mongolism,0.665735,BERT Base,Pairwise
+Downs Syndrome,Trisomy 21,0.591112,BERT Base,Pairwise
+Mongolism,Trisomy 21,0.49930692,BERT Base,Pairwise
+Drosophila,Fruit Fly,0.67121786,BERT Base,Pairwise
+Drug Dependency,Toxicomania,0.70375735,BERT Base,Pairwise
+Dependency (Drug),Toxicomania,0.6925404,BERT Base,Pairwise
+Drug Therapy,Medication,0.75016034,BERT Base,Pairwise
+Medication,Pharmacotherapy,0.5033465,BERT Base,Pairwise
+Medication,Therapy (Drug),0.6659417,BERT Base,Pairwise
+Dualism,Mind Body,0.56537783,BERT Base,Pairwise
+Dysexecutive Syndrome,Frontal Lobe Disorder,0.67798924,BERT Base,Pairwise
+Dyspepsia,Indigestion,0.66599214,BERT Base,Pairwise
+Dysphonia,Voice Disorders,0.53333855,BERT Base,Pairwise
+Ear Disorders,Otosclerosis,0.6178105,BERT Base,Pairwise
+Echinodermata,Starfish,0.53894174,BERT Base,Pairwise
+Ecological Momentary Assessment,Experience Sampling,0.73924994,BERT Base,Pairwise
+Edema,Dropsy,0.6709896,BERT Base,Pairwise
+Educational Financial Assistance,Scholarships,0.656006,BERT Base,Pairwise
+Educational Financial Assistance,Stipends,0.70721596,BERT Base,Pairwise
+Financial Assistance (Educational),Scholarships,0.62707925,BERT Base,Pairwise
+Financial Assistance (Educational),Stipends,0.6504401,BERT Base,Pairwise
+Scholarships,Stipends,0.64328897,BERT Base,Pairwise
+School Federal Aid,Stipends,0.5965981,BERT Base,Pairwise
+School Financial Assistance,Stipends,0.65822023,BERT Base,Pairwise
+Educational Measures,School and College Ability Test,0.6257744,BERT Base,Pairwise
+Educational Personnel,Faculty,0.7634615,BERT Base,Pairwise
+Eidetic Imagery,Photographic Memory,0.6185757,BERT Base,Pairwise
+Electrolytes,Ions,0.70307076,BERT Base,Pairwise
+Electronic Cigarettes,Personal Vaporizer,0.7165928,BERT Base,Pairwise
+Electronic Nicotine Delivery System,Personal Vaporizer,0.6863296,BERT Base,Pairwise
+Electronic Nicotine Delivery System,e-Cig,0.46452355,BERT Base,Pairwise
+Electronic Nicotine Delivery System,e-Cigarette,0.62830514,BERT Base,Pairwise
+Personal Vaporizer,e-Cig,0.593184,BERT Base,Pairwise
+Personal Vaporizer,e-Cigarette,0.6631645,BERT Base,Pairwise
+Electronic Commerce,Internet Shopping,0.7394441,BERT Base,Pairwise
+Electronic Commerce,Online Shopping,0.77176946,BERT Base,Pairwise
+Electronic Commerce,Virtual Markets,0.675241,BERT Base,Pairwise
+E-Commerce,Internet Shopping,0.7765209,BERT Base,Pairwise
+E-Commerce,Online Shopping,0.81885767,BERT Base,Pairwise
+E-Commerce,Virtual Markets,0.64283514,BERT Base,Pairwise
+Online Shopping,Virtual Markets,0.7087864,BERT Base,Pairwise
+Electronic Learning,Online Education,0.851313,BERT Base,Pairwise
+Online Education,Web-Based Learning,0.6611826,BERT Base,Pairwise
+Online Education,e-Learning,0.8185319,BERT Base,Pairwise
+Emergency Dispatchers,9-1-1 Telecommunicators,0.5840998,BERT Base,Pairwise
+Emergency Dispatchers,Public Safety Telecommunicators,0.66160655,BERT Base,Pairwise
+Emotional States,Moods,0.6820635,BERT Base,Pairwise
+Emotions,Feelings,0.8995019,BERT Base,Pairwise
+Annual Leave,Vacation Benefits,0.7661436,BERT Base,Pairwise
+Sick Leave,Vacation Benefits,0.75637865,BERT Base,Pairwise
+Empty Nest,Return to Home,0.6511563,BERT Base,Pairwise
+Energy Expenditure,Effort,0.60587966,BERT Base,Pairwise
+English as Second Language,ESL,0.5584967,BERT Base,Pairwise
+Enthusiasm,Eagerness,0.7153095,BERT Base,Pairwise
+Enzymes,Aldolases,0.66444975,BERT Base,Pairwise
+Enzymes,Carbonic Anhydrase,0.3940781,BERT Base,Pairwise
+Equilibrium,Balance (Motor Processes),0.5491118,BERT Base,Pairwise
+Erectile Dysfunction,Impotence,0.63954103,BERT Base,Pairwise
+Errors,Mistakes,0.7440389,BERT Base,Pairwise
+Erythrocytes,Red Blood Cells,0.7624055,BERT Base,Pairwise
+Ethanol,Alcohol (Grain),0.6393523,BERT Base,Pairwise
+Etiology,Pathogenesis,0.7028379,BERT Base,Pairwise
+Aetiology,Pathogenesis,0.6158429,BERT Base,Pairwise
+Etymology,Word Origins,0.6988898,BERT Base,Pairwise
+Euthanasia,Mercy Killing,0.54695153,BERT Base,Pairwise
+Excitatory Postsynaptic Potentials,EPSPs,0.38294908,BERT Base,Pairwise
+Executive Function,Higher Order Processes,0.5921128,BERT Base,Pairwise
+Executive Functioning,Higher Order Processes,0.6110027,BERT Base,Pairwise
+Expatriates,Foreign Nationals,0.62592894,BERT Base,Pairwise
+Experimental Attrition,Research Dropouts,0.7340219,BERT Base,Pairwise
+Attrition (Experimental),Research Dropouts,0.6844909,BERT Base,Pairwise
+Experiment Volunteers,Research Subjects,0.7412631,BERT Base,Pairwise
+Research Subjects,Volunteers (Experiment),0.7272357,BERT Base,Pairwise
+Experimentation,Research,0.8576612,BERT Base,Pairwise
+Investigation,Research,0.85430926,BERT Base,Pairwise
+Extramarital Intercourse,Affairs (Sexual),0.6724731,BERT Base,Pairwise
+Extramarital Intercourse,Mate Swapping,0.5856525,BERT Base,Pairwise
+Adultery,Affairs (Sexual),0.5609295,BERT Base,Pairwise
+Adultery,Mate Swapping,0.57657504,BERT Base,Pairwise
+Affairs (Sexual),Mate Swapping,0.5623521,BERT Base,Pairwise
+Extrasensory Perception,ESP (Parapsychology),0.5127821,BERT Base,Pairwise
+Eye (Anatomy),Choroid,0.6170174,BERT Base,Pairwise
+Eye (Anatomy),Sclera,0.54251623,BERT Base,Pairwise
+Choroid,Sclera,0.6571504,BERT Base,Pairwise
+Eye Fixation,Gazing,0.5696175,BERT Base,Pairwise
+Gazing,Ocular Fixation,0.42701483,BERT Base,Pairwise
+Gazing,Visual Fixation,0.60488564,BERT Base,Pairwise
+Eye Movement Desensitization Therapy,EMDR,0.35978976,BERT Base,Pairwise
+Eye Movements,Oculomotor Response,0.4833287,BERT Base,Pairwise
+Oculomotor Response,Saccadic Eye Movements,0.6631732,BERT Base,Pairwise
+Facilities,Buildings,0.7429331,BERT Base,Pairwise
+Fame,Celebrity,0.85693896,BERT Base,Pairwise
+Fatigue,Exhaustion,0.88361216,BERT Base,Pairwise
+Fatigue,Tiredness,0.7162691,BERT Base,Pairwise
+Exhaustion,Tiredness,0.8517527,BERT Base,Pairwise
+Felids,Lions,0.6704186,BERT Base,Pairwise
+Felids,Tigers,0.68401366,BERT Base,Pairwise
+Lions,Tigers,0.88647425,BERT Base,Pairwise
+Female Sexual Dysfunction,Frigidity,0.58221537,BERT Base,Pairwise
+Figurative Language,Simile,0.68671525,BERT Base,Pairwise
+Figures of Speech,Simile,0.5667912,BERT Base,Pairwise
+Films,Motion Pictures,0.6540639,BERT Base,Pairwise
+Cinema,Motion Pictures,0.5351618,BERT Base,Pairwise
+Cinema,Movies,0.82570004,BERT Base,Pairwise
+Motion Pictures,Movies,0.72025996,BERT Base,Pairwise
+Financial Strain,Debt,0.78041553,BERT Base,Pairwise
+Debt,Financial Instability,0.76515007,BERT Base,Pairwise
+Debt,Financial Problems,0.7509615,BERT Base,Pairwise
+Debt,Financial Stress,0.8284495,BERT Base,Pairwise
+Firearms,Guns,0.80475914,BERT Base,Pairwise
+Flunitrazepam,Rohypnol,0.6731405,BERT Base,Pairwise
+Fluoxetine,Prozac,0.3839194,BERT Base,Pairwise
+Fluphenazine,Prolixin,0.6557105,BERT Base,Pairwise
+Folklore,Fairy Tales,0.7614174,BERT Base,Pairwise
+Food Preparation,Cooking,0.8304006,BERT Base,Pairwise
+Cooking,Meal Preparation,0.81491154,BERT Base,Pairwise
+Forebrain,Prosencephalon,0.43568566,BERT Base,Pairwise
+Form and Shape Perception,Contour,0.66095,BERT Base,Pairwise
+Contour,Form Perception,0.7366691,BERT Base,Pairwise
+Contour,Shape Perception,0.75229406,BERT Base,Pairwise
+Fornix,Hippocampal Commissure,0.43234515,BERT Base,Pairwise
+Fornix,Trigonum Cerebrale,0.6608382,BERT Base,Pairwise
+Hippocampal Commissure,Trigonum Cerebrale,0.55619186,BERT Base,Pairwise
+Functional Magnetic Resonance Imaging,fMRI,0.44329217,BERT Base,Pairwise
+Fundamental Interpersonal Relation Orientation Behavior Ques,FIRO-B,0.46117836,BERT Base,Pairwise
+Funding,Grants,0.8679706,BERT Base,Pairwise
+Fundraising,Monetary Contributions,0.7330098,BERT Base,Pairwise
+Galvanic Skin Response,GSR (Electrophysiology),0.6409724,BERT Base,Pairwise
+Electrodermal Response,Psychogalvanic Reflex,0.72900224,BERT Base,Pairwise
+GSR (Electrophysiology),Psychogalvanic Reflex,0.6609429,BERT Base,Pairwise
+Gamma Hydroxybutyrate,GHB,0.54645425,BERT Base,Pairwise
+GHB,Sodium Oxybate,0.6064863,BERT Base,Pairwise
+Gender Reassignment,Sex Change,0.6179531,BERT Base,Pairwise
+Genetics,Heredity,0.76893735,BERT Base,Pairwise
+Gifted,Geniuses,0.73110116,BERT Base,Pairwise
+Exceptional Children (Gifted),Geniuses,0.6076652,BERT Base,Pairwise
+Geniuses,Intellectually Gifted,0.69678193,BERT Base,Pairwise
+Geniuses,Talented,0.7184572,BERT Base,Pairwise
+Goals,Objectives,0.70656395,BERT Base,Pairwise
+Government Personnel,Civil Servants,0.8391825,BERT Base,Pairwise
+Gratitude,Thankfulness,0.82458085,BERT Base,Pairwise
+Gray Matter,Substantia Grisea,0.43177134,BERT Base,Pairwise
+Gray Substance,Grey Matter,0.7504946,BERT Base,Pairwise
+Grey Matter,Substantia Grisea,0.45721805,BERT Base,Pairwise
+Greed,Avarice,0.722377,BERT Base,Pairwise
+Groupware,Computer Supported Cooperative Work,0.65869135,BERT Base,Pairwise
+Guided Imagery,Directed Reverie Therapy,0.4887794,BERT Base,Pairwise
+Directed Reverie Therapy,Guided Fantasy,0.74686164,BERT Base,Pairwise
+Guillain-Barre Syndrome,Acute Polyneuropathy,0.7006913,BERT Base,Pairwise
+Guillain-Barre Syndrome,Ascending Paralysis,0.49939403,BERT Base,Pairwise
+Acute Polyneuropathy,Ascending Paralysis,0.6074013,BERT Base,Pairwise
+Gun Violence,Mass Shootings,0.8513942,BERT Base,Pairwise
+Habits,Mannerisms,0.6101531,BERT Base,Pairwise
+Handedness,Ambidexterity,0.57987237,BERT Base,Pairwise
+Handwriting,Graphology,0.6704781,BERT Base,Pairwise
+Graphology,Writing (Handwriting),0.66681993,BERT Base,Pairwise
+Hay Fever,Seasonal Allergic Rhinitis,0.63931316,BERT Base,Pairwise
+Hazardous Materials,Asbestos,0.67172134,BERT Base,Pairwise
+Hazardous Materials,Toxic Waste,0.8691099,BERT Base,Pairwise
+Asbestos,Toxic Waste,0.74349403,BERT Base,Pairwise
+Head Injuries,Craniocerebral Trauma,0.62912846,BERT Base,Pairwise
+Closed Head Injuries,Craniocerebral Trauma,0.627496,BERT Base,Pairwise
+Health,Wellness,0.8053787,BERT Base,Pairwise
+Health Impairments,Frail,0.50067836,BERT Base,Pairwise
+Health Maintenance Organizations,HMO,0.56228566,BERT Base,Pairwise
+Group Health Plans,HMO,0.5455203,BERT Base,Pairwise
+Hearing Disorders,Aurally Handicapped,0.6564654,BERT Base,Pairwise
+Heart Disorders,Cardiac Arrest,0.7673057,BERT Base,Pairwise
+Heart Disorders,Cardiomyopathy,0.7537314,BERT Base,Pairwise
+Cardiac Rate,Heart Beat,0.7267753,BERT Base,Pairwise
+Cardiac Rate,Heartbeat,0.7460289,BERT Base,Pairwise
+Heroin,Diacetylmorphine,0.4503217,BERT Base,Pairwise
+Hindbrain,Rhombencephalon,0.48785973,BERT Base,Pairwise
+HIV,Human Immunodeficiency Virus,0.44158113,BERT Base,Pairwise
+Homemakers,Housewives,0.75333655,BERT Base,Pairwise
+Homeostasis,Autoregulation,0.7281549,BERT Base,Pairwise
+Homicide,Murder,0.8411627,BERT Base,Pairwise
+LGBTQ (Attitudes Toward),Heterosexism,0.5575818,BERT Base,Pairwise
+LGBTQ (Attitudes Toward),Homophobia,0.66883457,BERT Base,Pairwise
+Heterosexism,Homophobia,0.6201396,BERT Base,Pairwise
+Hospitals,Infirmaries,0.6490549,BERT Base,Pairwise
+Hostility,Antagonism,0.6799759,BERT Base,Pairwise
+Hostility,Resentment,0.90121865,BERT Base,Pairwise
+Antagonism,Resentment,0.61017627,BERT Base,Pairwise
+Household Management,Homemaking,0.7773638,BERT Base,Pairwise
+Homemaking,Housework,0.8170897,BERT Base,Pairwise
+Human Biological Rhythms,Diurnal Variations,0.6479531,BERT Base,Pairwise
+Circadian Rhythms (Human),Diurnal Variations,0.69182724,BERT Base,Pairwise
+Human Development,Maturation,0.61334497,BERT Base,Pairwise
+Human Factors Engineering,Ergonomics,0.78450525,BERT Base,Pairwise
+Human Factors Engineering,Usability (Systems),0.6659552,BERT Base,Pairwise
+Ergonomics,Usability (Systems),0.6153666,BERT Base,Pairwise
+Human Females,Girls,0.6195619,BERT Base,Pairwise
+Human Females,Women,0.6719004,BERT Base,Pairwise
+Females (Human),Girls,0.6119623,BERT Base,Pairwise
+Females (Human),Women,0.6669226,BERT Base,Pairwise
+Girls,Women,0.8649967,BERT Base,Pairwise
+Human Information Storage,Decoding,0.68563664,BERT Base,Pairwise
+Human Information Storage,Encoding,0.6348363,BERT Base,Pairwise
+Decoding,Information Storage (Human),0.63181907,BERT Base,Pairwise
+Encoding,Information Storage (Human),0.4857567,BERT Base,Pairwise
+Human Males,Boys,0.6523918,BERT Base,Pairwise
+Human Males,Men,0.6451894,BERT Base,Pairwise
+Boys,Males (Human),0.62294865,BERT Base,Pairwise
+Boys,Men,0.86984915,BERT Base,Pairwise
+Males (Human),Men,0.6275346,BERT Base,Pairwise
+Human Papillomavirus,HPV,0.45567417,BERT Base,Pairwise
+Human Potential Movement,Personal Growth Techniques,0.736116,BERT Base,Pairwise
+Human Relations Training,T Groups,0.4920488,BERT Base,Pairwise
+Hydroxyindoleacetic Acid (5-),5-HIAA,0.4356944,BERT Base,Pairwise
+Hyperglycemia,High Blood Sugar,0.6342169,BERT Base,Pairwise
+Hypericum Perforatum,Saint John's Wort,0.49223936,BERT Base,Pairwise
+Hypericum Perforatum,St. John's Wort,0.4845774,BERT Base,Pairwise
+Hypertension,High Blood Pressure,0.802671,BERT Base,Pairwise
+Hyperthermia,Fever,0.5840219,BERT Base,Pairwise
+Hypnotic Drugs,Chloralose,0.57274634,BERT Base,Pairwise
+Hypoglycemia,Low Blood Sugar,0.56060207,BERT Base,Pairwise
+Hypophysectomy,Pituitary Gland Surgery,0.6885002,BERT Base,Pairwise
+HPA Axis,Hypothalamo Pituitary Adrenal System,0.42686635,BERT Base,Pairwise
+Hypothyroidism,Myxedema,0.650607,BERT Base,Pairwise
+Functional Visual Symptoms,Hysterical Blindness,0.691816,BERT Base,Pairwise
+Imagery,Visualization,0.72867614,BERT Base,Pairwise
+Imipramine,Tofranil,0.5579156,BERT Base,Pairwise
+Individual Education Programs,IEP,0.5553289,BERT Base,Pairwise
+IEP,Individualized Educational Plans,0.47221184,BERT Base,Pairwise
+Individualized Instruction,Self-Directed Learning,0.82405055,BERT Base,Pairwise
+Independent Study,Self-Directed Learning,0.6131594,BERT Base,Pairwise
+Independent Study,Self-Instruction,0.7131083,BERT Base,Pairwise
+Inductive Logic Programming,ILP,0.4905359,BERT Base,Pairwise
+Infant Vocalization,Babbling,0.5871701,BERT Base,Pairwise
+Babbling,Vocalization (Infant),0.58804387,BERT Base,Pairwise
+Communicable Diseases,Infections,0.4997881,BERT Base,Pairwise
+Informants,Whistleblowing,0.58815897,BERT Base,Pairwise
+Information and Communication Technology,ICT,0.5034576,BERT Base,Pairwise
+ICT,Information Technology,0.68118817,BERT Base,Pairwise
+Ingestion,Cecotrophy,0.5693082,BERT Base,Pairwise
+Ingestion,Coprophagia,0.54779917,BERT Base,Pairwise
+Inhibitory Postsynaptic Potentials,IPSPs,0.4530209,BERT Base,Pairwise
+Injuries,Physical Trauma,0.7734995,BERT Base,Pairwise
+Injuries,Trauma (Physical),0.6575069,BERT Base,Pairwise
+Insecticides,Dieldrin,0.4471782,BERT Base,Pairwise
+DDT (Insecticide),Dieldrin,0.4699193,BERT Base,Pairwise
+Insomnia,Sleeplessness,0.6568798,BERT Base,Pairwise
+Insomnia Disorder,Sleeplessness,0.6439747,BERT Base,Pairwise
+Insula,Central Lobe,0.7249884,BERT Base,Pairwise
+Insula,Island of Reil,0.56159616,BERT Base,Pairwise
+Central Lobe,Insular Cortex,0.72555745,BERT Base,Pairwise
+Central Lobe,Island of Reil,0.48085102,BERT Base,Pairwise
+Insular Cortex,Island of Reil,0.51962996,BERT Base,Pairwise
+Insulin-like Growth Factor,Somatomedin,0.6545915,BERT Base,Pairwise
+Intellectual Development Disorder,Oligophrenia,0.5396646,BERT Base,Pairwise
+Intellectual Development Disorder,Slow Learners,0.59980035,BERT Base,Pairwise
+Borderline Mental Retardation,Intellectual Disability,0.5595295,BERT Base,Pairwise
+Borderline Mental Retardation,Oligophrenia,0.59727305,BERT Base,Pairwise
+Borderline Mental Retardation,Slow Learners,0.3852427,BERT Base,Pairwise
+Educable Mentally Retarded,Intellectual Disability,0.5035986,BERT Base,Pairwise
+Educable Mentally Retarded,Oligophrenia,0.6014756,BERT Base,Pairwise
+Educable Mentally Retarded,Slow Learners,0.4841938,BERT Base,Pairwise
+Home Reared Mentally Retarded,Intellectual Disability,0.55258834,BERT Base,Pairwise
+Home Reared Mentally Retarded,Oligophrenia,0.53743553,BERT Base,Pairwise
+Institutionalized Mentally Retarded,Intellectual Disability,0.57065105,BERT Base,Pairwise
+Institutionalized Mentally Retarded,Oligophrenia,0.54745644,BERT Base,Pairwise
+Institutionalized Mentally Retarded,Slow Learners,0.44590604,BERT Base,Pairwise
+Intellectual Disability,Mental Retardation,0.67678815,BERT Base,Pairwise
+Intellectual Disability,Mild Mental Retardation,0.5982716,BERT Base,Pairwise
+Intellectual Disability,Moderate Mental Retardation,0.6397136,BERT Base,Pairwise
+Intellectual Disability,Oligophrenia,0.51627105,BERT Base,Pairwise
+Intellectual Disability,Profound Mental Retardation,0.6758408,BERT Base,Pairwise
+Intellectual Disability,Psychosocial Mental Retardation,0.5667911,BERT Base,Pairwise
+Intellectual Disability,Retardation (Mental),0.70401645,BERT Base,Pairwise
+Intellectual Disability,Severe Mental Retardation,0.638744,BERT Base,Pairwise
+Intellectual Disability,Slow Learners,0.5539501,BERT Base,Pairwise
+Intellectual Disability,Trainable Mentally Retarded,0.583295,BERT Base,Pairwise
+Mental Retardation,Oligophrenia,0.57302845,BERT Base,Pairwise
+Mental Retardation,Slow Learners,0.42826122,BERT Base,Pairwise
+Mild Mental Retardation,Oligophrenia,0.579924,BERT Base,Pairwise
+Mild Mental Retardation,Slow Learners,0.42351723,BERT Base,Pairwise
+Moderate Mental Retardation,Oligophrenia,0.56803083,BERT Base,Pairwise
+Moderate Mental Retardation,Slow Learners,0.4472481,BERT Base,Pairwise
+Oligophrenia,Profound Mental Retardation,0.5901445,BERT Base,Pairwise
+Oligophrenia,Psychosocial Mental Retardation,0.5696969,BERT Base,Pairwise
+Oligophrenia,Retardation (Mental),0.5715719,BERT Base,Pairwise
+Oligophrenia,Severe Mental Retardation,0.5798603,BERT Base,Pairwise
+Oligophrenia,Slow Learners,0.4631131,BERT Base,Pairwise
+Oligophrenia,Trainable Mentally Retarded,0.5433568,BERT Base,Pairwise
+Profound Mental Retardation,Slow Learners,0.4284763,BERT Base,Pairwise
+Psychosocial Mental Retardation,Slow Learners,0.3523322,BERT Base,Pairwise
+Retardation (Mental),Slow Learners,0.5133714,BERT Base,Pairwise
+Severe Mental Retardation,Slow Learners,0.41201892,BERT Base,Pairwise
+Slow Learners,Trainable Mentally Retarded,0.53059447,BERT Base,Pairwise
+Henmon Nelson Tests of Mental Ability,Temporal Spatial Concept Scale,0.5902904,BERT Base,Pairwise
+Temporal Spatial Concept Scale,Vane Kindergarten Test,0.5530526,BERT Base,Pairwise
+Incorporation (Psychological),Internalizing Problems,0.7532512,BERT Base,Pairwise
+International Classification of Diseases,ICD,0.5922453,BERT Base,Pairwise
+Internet,World Wide Web (WWW),0.63917047,BERT Base,Pairwise
+Interpersonal Control,Power,0.6519932,BERT Base,Pairwise
+Interpersonal Interaction,Rapport,0.53808826,BERT Base,Pairwise
+Interaction (Interpersonal),Rapport,0.4958866,BERT Base,Pairwise
+Intestines,Duodenum,0.5769389,BERT Base,Pairwise
+Intestines,Ileum,0.74496806,BERT Base,Pairwise
+Duodenum,Ileum,0.77662355,BERT Base,Pairwise
+Inuit,Eskimos,0.5666869,BERT Base,Pairwise
+Item Response Theory,Logistic Models,0.7832194,BERT Base,Pairwise
+Item Response Theory,Rasch Model,0.56206703,BERT Base,Pairwise
+Latent Trait Theory,Logistic Models,0.7479333,BERT Base,Pairwise
+Latent Trait Theory,Rasch Model,0.50326467,BERT Base,Pairwise
+Jaw,Mandibula,0.5316666,BERT Base,Pairwise
+Jaw,Maxilla,0.50200677,BERT Base,Pairwise
+Mandibula,Maxilla,0.73434436,BERT Base,Pairwise
+Journal Writing,Diaries,0.73867595,BERT Base,Pairwise
+Journal Writing,Diary Method,0.71265745,BERT Base,Pairwise
+Diaries,Journaling,0.70646864,BERT Base,Pairwise
+Diary Method,Journaling,0.68850374,BERT Base,Pairwise
+Kidnapping,Child Abduction,0.76951545,BERT Base,Pairwise
+Labyrinth (Anatomy),Inner Ear,0.5851777,BERT Base,Pairwise
+Latent Class Analysis,Growth Mixture Modeling,0.73125005,BERT Base,Pairwise
+Lateral Dominance,Hemispheric Specialization,0.656817,BERT Base,Pairwise
+Latinos/Latinas,Cuban Americans,0.65519,BERT Base,Pairwise
+Latinos/Latinas,Hispanics,0.78662556,BERT Base,Pairwise
+Latinos/Latinas,Puerto Rican Americans,0.64145577,BERT Base,Pairwise
+Latinos/Latinas,Spanish Americans,0.6155284,BERT Base,Pairwise
+Cuban Americans,Hispanics,0.7016311,BERT Base,Pairwise
+Cuban Americans,Latinx,0.4825771,BERT Base,Pairwise
+Hispanics,Latinx,0.5487262,BERT Base,Pairwise
+Hispanics,Puerto Rican Americans,0.6518937,BERT Base,Pairwise
+Latinx,Puerto Rican Americans,0.49781933,BERT Base,Pairwise
+Latinx,Spanish Americans,0.50612074,BERT Base,Pairwise
+Law (Government),Jurisprudence,0.7407894,BERT Base,Pairwise
+Lesbianism,Female Homosexuality,0.7999287,BERT Base,Pairwise
+Leucocytes,White Blood Cells,0.77588475,BERT Base,Pairwise
+Leukocytes,White Blood Cells,0.7912609,BERT Base,Pairwise
+Leukoencephalopathy,Multifocal Demyelinating Disease,0.7404669,BERT Base,Pairwise
+Leukoencephalopathies,Multifocal Demyelinating Disease,0.72314775,BERT Base,Pairwise
+LGBTQ,Gender Questioning,0.69827497,BERT Base,Pairwise
+LGBTQ,Queer,0.61146325,BERT Base,Pairwise
+Gender Questioning,LGBTQIA+,0.6404344,BERT Base,Pairwise
+LGBTQIA+,Queer,0.58551335,BERT Base,Pairwise
+Life Expectancy,Longevity,0.60782474,BERT Base,Pairwise
+Living Arrangements,Household Structure,0.75953066,BERT Base,Pairwise
+Logical Thinking,Ratiocination,0.6804302,BERT Base,Pairwise
+Lysergic Acid Diethylamide,LSD (Drug),0.56903625,BERT Base,Pairwise
+Magnetic Resonance Imaging,MRI,0.546926,BERT Base,Pairwise
+Major Depression,Dysphoria,0.5173913,BERT Base,Pairwise
+Major Depression,Melancholia,0.59459853,BERT Base,Pairwise
+Agitated Depression,Dysphoria,0.56686753,BERT Base,Pairwise
+Agitated Depression,Melancholia,0.63062567,BERT Base,Pairwise
+Depressive Reaction (Neurotic),Dysphoria,0.6475343,BERT Base,Pairwise
+Depressive Reaction (Neurotic),Melancholia,0.6821592,BERT Base,Pairwise
+Dysphoria,Major Depressive Disorder,0.68854165,BERT Base,Pairwise
+Dysphoria,Major Depressive Episode,0.6910242,BERT Base,Pairwise
+Dysphoria,Melancholia,0.68796384,BERT Base,Pairwise
+Dysphoria,Neurotic Depressive Reaction,0.70675075,BERT Base,Pairwise
+Dysphoria,Psychotic Depressive Reaction,0.693935,BERT Base,Pairwise
+Dysphoria,Unipolar Depression,0.6093222,BERT Base,Pairwise
+Major Depressive Disorder,Melancholia,0.739076,BERT Base,Pairwise
+Major Depressive Episode,Melancholia,0.71163946,BERT Base,Pairwise
+Melancholia,Neurotic Depressive Reaction,0.6950265,BERT Base,Pairwise
+Melancholia,Unipolar Depression,0.62906945,BERT Base,Pairwise
+Male Orgasm,Ejaculation,0.6810917,BERT Base,Pairwise
+Martial Arts,Karate,0.7481665,BERT Base,Pairwise
+Collective Hysteria,Mass Psychogenic Illness,0.6764511,BERT Base,Pairwise
+Epidemic Hysteria,Mass Psychogenic Illness,0.6977264,BERT Base,Pairwise
+Mazes,Labyrinth (Apparatus),0.7397909,BERT Base,Pairwise
+Medical Personnel,Hospital Staff,0.8061055,BERT Base,Pairwise
+MELAS,"Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes",0.24525434,BERT Base,Pairwise
+Memory,Deja Vu,0.5668607,BERT Base,Pairwise
+Mental Disorders,Insanity,0.60215497,BERT Base,Pairwise
+Mental Disorders,Nervous Breakdown,0.77418244,BERT Base,Pairwise
+Insanity,Mental Illness,0.58922905,BERT Base,Pairwise
+Insanity,Nervous Breakdown,0.5984245,BERT Base,Pairwise
+Insanity,Psychiatric Disorders,0.6168888,BERT Base,Pairwise
+Mental Illness,Nervous Breakdown,0.7985989,BERT Base,Pairwise
+Mental Illness,Psychiatric Disorders,0.8629179,BERT Base,Pairwise
+Nervous Breakdown,Psychiatric Disorders,0.7455999,BERT Base,Pairwise
+Mesencephalon,Midbrain,0.56061506,BERT Base,Pairwise
+Mesencephalon,Red Nucleus,0.5164697,BERT Base,Pairwise
+Midbrain,Red Nucleus,0.5766903,BERT Base,Pairwise
+Meta Analysis,Data Pooling,0.8372179,BERT Base,Pairwise
+Metabolism Disorders,Hypercholesterolemia,0.6095889,BERT Base,Pairwise
+"Methoxyhydroxyphenylglycol (3,4)",MHPG,0.28744474,BERT Base,Pairwise
+Methylenedioxymethamphetamine,Ecstasy (Drug),0.4459115,BERT Base,Pairwise
+Methylenedioxymethamphetamine,MDMA,0.41167808,BERT Base,Pairwise
+Ecstasy (Drug),MDMA,0.6696155,BERT Base,Pairwise
+Methylphenidate,Ritalin,0.5401101,BERT Base,Pairwise
+Methylphenyltetrahydropyridine,MPTP,0.18972144,BERT Base,Pairwise
+Microorganisms,Bacteria,0.5456385,BERT Base,Pairwise
+Microorganisms,Fungi,0.53580314,BERT Base,Pairwise
+Microorganisms,Viruses,0.56419414,BERT Base,Pairwise
+Bacteria,Single Cell Organisms,0.78690505,BERT Base,Pairwise
+Bacteria,Viruses,0.8399409,BERT Base,Pairwise
+Fungi,Single Cell Organisms,0.7527965,BERT Base,Pairwise
+Fungi,Viruses,0.7947744,BERT Base,Pairwise
+Single Cell Organisms,Viruses,0.7107373,BERT Base,Pairwise
+Middle Ear,Eustachian Tube,0.56588805,BERT Base,Pairwise
+Middle Ear,Tympanic Membrane,0.5858003,BERT Base,Pairwise
+Ear Ossicles,Eustachian Tube,0.6553931,BERT Base,Pairwise
+Ear Ossicles,Tympanic Membrane,0.7471976,BERT Base,Pairwise
+Eustachian Tube,Tympanic Membrane,0.7027831,BERT Base,Pairwise
+Active Duty,Military Reserves,0.73644906,BERT Base,Pairwise
+Mind,Psyche,0.82702374,BERT Base,Pairwise
+Ministers (Religion),Pastors,0.6050231,BERT Base,Pairwise
+Minnesota Multiphasic Personality Inventory,MMPI,0.38425174,BERT Base,Pairwise
+Mismatch Negativity,MMF,0.44740576,BERT Base,Pairwise
+Mismatch Negativity,MMN,0.4958285,BERT Base,Pairwise
+MMF,MMN,0.88401353,BERT Base,Pairwise
+MMF,Mismatch Field,0.5200298,BERT Base,Pairwise
+MMF,Mismatched Negativity Response,0.44691074,BERT Base,Pairwise
+MMN,Mismatch Field,0.54423577,BERT Base,Pairwise
+MMN,Mismatched Negativity Response,0.49098822,BERT Base,Pairwise
+Mitogen Activated Protein Kinase,MAPK,0.42657095,BERT Base,Pairwise
+Mobility Aids,Tactual Maps,0.66837776,BERT Base,Pairwise
+Mobility Aids,Wheelchairs,0.7819076,BERT Base,Pairwise
+Tactual Maps,Wheelchairs,0.6626649,BERT Base,Pairwise
+Mollusca,Gastropods,0.79837346,BERT Base,Pairwise
+Monoamine Oxidases,MAOs,0.39476195,BERT Base,Pairwise
+Monogamy,Marital Fidelity,0.7002784,BERT Base,Pairwise
+Mood Stabilizers,Antimanic Drugs,0.61794174,BERT Base,Pairwise
+Mood Stabilizers,Bipolar Drugs,0.59944654,BERT Base,Pairwise
+Mother Child Relations,Maternal Behavior (Human),0.7231574,BERT Base,Pairwise
+Motivation,Drive,0.8949474,BERT Base,Pairwise
+Motor Vehicles,Buses,0.64163506,BERT Base,Pairwise
+Motor Vehicles,Trucks,0.64836097,BERT Base,Pairwise
+Buses,Motorcycles,0.8104174,BERT Base,Pairwise
+Buses,Trucks,0.8696227,BERT Base,Pairwise
+Motorcycles,Trucks,0.8114642,BERT Base,Pairwise
+Multiple System Atrophy,Neurologic Orthostatic Hypotension,0.71143335,BERT Base,Pairwise
+Multiple System Atrophy,Parkinsons Plus Syndrome,0.65477204,BERT Base,Pairwise
+Multiple System Atrophy,Shy-Drager Syndrome,0.6689631,BERT Base,Pairwise
+Multiple System Atrophy,Shy-McGee-Drager Syndrome,0.6527924,BERT Base,Pairwise
+Multisystem Atrophy,Neurologic Orthostatic Hypotension,0.75733095,BERT Base,Pairwise
+Multisystem Atrophy,Parkinsons Plus Syndrome,0.5885674,BERT Base,Pairwise
+Multisystem Atrophy,Shy-Drager Syndrome,0.5889098,BERT Base,Pairwise
+Multisystem Atrophy,Shy-McGee-Drager Syndrome,0.58052284,BERT Base,Pairwise
+Neurologic Orthostatic Hypotension,Parkinsons Plus Syndrome,0.5867484,BERT Base,Pairwise
+Neurologic Orthostatic Hypotension,Shy-Drager Syndrome,0.5948852,BERT Base,Pairwise
+Neurologic Orthostatic Hypotension,Shy-McGee-Drager Syndrome,0.6010212,BERT Base,Pairwise
+Parkinsons Plus Syndrome,Sporadic Olivopontocerebellar Atrophy,0.52910835,BERT Base,Pairwise
+Shy-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.5652545,BERT Base,Pairwise
+Shy-McGee-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.57319236,BERT Base,Pairwise
+Multivariate Analysis,Canonical Correlation,0.67694044,BERT Base,Pairwise
+Muricide,Mouse Killing,0.6444218,BERT Base,Pairwise
+Muscimol,Pantherine,0.578994,BERT Base,Pairwise
+Muscle Relaxing Drugs,Mephenesin,0.5805929,BERT Base,Pairwise
+Muscle Relaxing Drugs,Methyldiphenylhydramine,0.42673886,BERT Base,Pairwise
+Muscle Relaxing Drugs,Orphenadrine,0.48610148,BERT Base,Pairwise
+Mephenesin,Neuromuscular Blocking Drugs,0.6561322,BERT Base,Pairwise
+Methyldiphenylhydramine,Neuromuscular Blocking Drugs,0.54248196,BERT Base,Pairwise
+Neuromuscular Blocking Drugs,Orphenadrine,0.64624906,BERT Base,Pairwise
+Muscular Disorders,Dystonia,0.56696224,BERT Base,Pairwise
+Cramps (Muscle),Duchennes Disease,0.5894565,BERT Base,Pairwise
+Cramps (Muscle),Dystonia,0.5245095,BERT Base,Pairwise
+Duchennes Disease,Dystonia,0.58772385,BERT Base,Pairwise
+Duchennes Disease,Muscle Cramps,0.56027037,BERT Base,Pairwise
+Dystonia,Muscle Cramps,0.46069193,BERT Base,Pairwise
+Musculoskeletal Disorders,Temporomandibular Joint Syndrome,0.82898986,BERT Base,Pairwise
+Music,Songs,0.86750615,BERT Base,Pairwise
+Musical Instruments,Piano,0.7291607,BERT Base,Pairwise
+Muslims,Moslems,0.5678263,BERT Base,Pairwise
+Mutations,Genetic Variants,0.68888545,BERT Base,Pairwise
+Myocardial Infarctions,Heart Attacks,0.51012826,BERT Base,Pairwise
+Heart Attacks,Infarctions (Myocardial),0.5252343,BERT Base,Pairwise
+Myopia,Nearsightedness,0.5532769,BERT Base,Pairwise
+N-Methyl-D-Aspartate,NMDA,0.46838444,BERT Base,Pairwise
+Narcolepsy,Paroxysmal Sleep,0.8290789,BERT Base,Pairwise
+Natural Disasters,Earthquakes,0.84655285,BERT Base,Pairwise
+Natural Disasters,Tsunami,0.80534106,BERT Base,Pairwise
+Earthquakes,Tsunami,0.888131,BERT Base,Pairwise
+Navigation Technology,GPS,0.7759763,BERT Base,Pairwise
+Necrosis,Gangrene,0.6779382,BERT Base,Pairwise
+Isocortex,Neopallium,0.67395073,BERT Base,Pairwise
+Neonatal Intensive Care,NICU,0.3918147,BERT Base,Pairwise
+Neoplasms,Cancers,0.5235658,BERT Base,Pairwise
+Neoplasms,Carcinomas,0.61949766,BERT Base,Pairwise
+Neoplasms,Sarcomas,0.72305787,BERT Base,Pairwise
+Neoplasms,Tumors,0.5061142,BERT Base,Pairwise
+Cancers,Carcinomas,0.5465778,BERT Base,Pairwise
+Cancers,Malignant Neoplasms,0.46455032,BERT Base,Pairwise
+Cancers,Sarcomas,0.6622887,BERT Base,Pairwise
+Carcinomas,Malignant Neoplasms,0.7399552,BERT Base,Pairwise
+Carcinomas,Tumors,0.47672236,BERT Base,Pairwise
+Malignant Neoplasms,Sarcomas,0.6285291,BERT Base,Pairwise
+Malignant Neoplasms,Tumors,0.41850442,BERT Base,Pairwise
+Sarcomas,Tumors,0.64217764,BERT Base,Pairwise
+Nervous System Disorders,Neuroinfections,0.73144144,BERT Base,Pairwise
+Neuralgia,CRPS-II,0.5184912,BERT Base,Pairwise
+Neuralgia,Complex Regional Pain Syndrome (Type II),0.65486693,BERT Base,Pairwise
+CRPS-II,Causalgia,0.53954196,BERT Base,Pairwise
+CRPS-II,Complex Regional Pain Syndrome (Type II),0.5305099,BERT Base,Pairwise
+Causalgia,Complex Regional Pain Syndrome (Type II),0.49048895,BERT Base,Pairwise
+Neurochemistry,Brain Metabolism,0.667994,BERT Base,Pairwise
+Neuroleptic Drugs,Major Tranquilizers,0.66013575,BERT Base,Pairwise
+Antipsychotic Drugs,Major Tranquilizers,0.65974164,BERT Base,Pairwise
+Antischizophrenic Drugs,Major Tranquilizers,0.70553875,BERT Base,Pairwise
+Neurons,Nerve Cells,0.83413684,BERT Base,Pairwise
+Neurotherapy,EEG Biofeedback,0.5092287,BERT Base,Pairwise
+Nicotine,Tobacco (Drug),0.64401746,BERT Base,Pairwise
+Nonsuicidal Self-Injury,Autotomy,0.5913703,BERT Base,Pairwise
+Autotomy,Mutilation (Self),0.5859709,BERT Base,Pairwise
+Autotomy,Nonsuicidal Self-Injury Disorder,0.5914888,BERT Base,Pairwise
+Autotomy,Self-Injurious Behavior,0.47924095,BERT Base,Pairwise
+Autotomy,Self-Mutilation,0.5515009,BERT Base,Pairwise
+Nonprojective Personality Measures,Authoritarianism Rebellion Scale,0.5774066,BERT Base,Pairwise
+Nonprojective Personality Measures,White Betz A B Scale,0.5337359,BERT Base,Pairwise
+Authoritarianism Rebellion Scale,Differential Personality Inventory,0.572202,BERT Base,Pairwise
+Authoritarianism Rebellion Scale,Mooney Problem Check List,0.54852855,BERT Base,Pairwise
+Differential Personality Inventory,Mooney Problem Check List,0.56474346,BERT Base,Pairwise
+Differential Personality Inventory,White Betz A B Scale,0.45540065,BERT Base,Pairwise
+Edwards Social Desirability Scale,Kirton Adaption Innovation Inventory,0.640737,BERT Base,Pairwise
+Edwards Social Desirability Scale,Mooney Problem Check List,0.6340407,BERT Base,Pairwise
+Kirton Adaption Innovation Inventory,Mooney Problem Check List,0.66929436,BERT Base,Pairwise
+Kirton Adaption Innovation Inventory,White Betz A B Scale,0.6000324,BERT Base,Pairwise
+Kupfer Detre Self Rating Scale,Mooney Problem Check List,0.6016467,BERT Base,Pairwise
+Mooney Problem Check List,White Betz A B Scale,0.64123905,BERT Base,Pairwise
+Nontraditional Education,Magnet Schools,0.7202278,BERT Base,Pairwise
+Magnet Schools,Open Universities,0.7502492,BERT Base,Pairwise
+Numbers (Numerals),Digits (Mathematics),0.7992932,BERT Base,Pairwise
+Obedience,Submissiveness,0.6356715,BERT Base,Pairwise
+Object Relations,Fairbairnian Theory,0.62030107,BERT Base,Pairwise
+Object Relations,Winnicottian Theory,0.5765948,BERT Base,Pairwise
+Observation Methods,Field Experiment,0.8173939,BERT Base,Pairwise
+Field Experiment,Naturalistic Observation,0.7301011,BERT Base,Pairwise
+Obstetrical Complications,Erythroblastosis Fetalis,0.6926863,BERT Base,Pairwise
+Erythroblastosis Fetalis,Incompatibility (Rh),0.525766,BERT Base,Pairwise
+Erythroblastosis Fetalis,Rh Incompatibility,0.5104936,BERT Base,Pairwise
+Occupational Aspirations,Career Goals,0.6176361,BERT Base,Pairwise
+Career Goals,Vocational Aspirations,0.5967434,BERT Base,Pairwise
+Career Choice,Job Selection,0.7458619,BERT Base,Pairwise
+Occupational Guidance,Career Counseling,0.8392278,BERT Base,Pairwise
+Career Counseling,Guidance (Occupational),0.80437005,BERT Base,Pairwise
+Career Counseling,Vocational Guidance,0.88397634,BERT Base,Pairwise
+Career Guidance,Vocational Counseling,0.80804217,BERT Base,Pairwise
+Job Status,Prestige (Occupational),0.723815,BERT Base,Pairwise
+Occupations,Careers,0.7010598,BERT Base,Pairwise
+Careers,Jobs,0.69102097,BERT Base,Pairwise
+Careers,Vocations,0.58537525,BERT Base,Pairwise
+Jobs,Vocations,0.6103205,BERT Base,Pairwise
+Eye Accommodation,Focusing (Visual),0.70741594,BERT Base,Pairwise
+Cybercounseling,E-Therapy,0.6350337,BERT Base,Pairwise
+Cybercounseling,Teletherapy,0.66835773,BERT Base,Pairwise
+E-Therapy,Internet Counseling,0.79987574,BERT Base,Pairwise
+Internet Counseling,Teletherapy,0.67203087,BERT Base,Pairwise
+Optical Aids,Corrective Lenses,0.76267165,BERT Base,Pairwise
+Oral Communication,Speech,0.76691633,BERT Base,Pairwise
+Speech,Verbalization,0.77302915,BERT Base,Pairwise
+Organizations,Agencies (Groups),0.7330756,BERT Base,Pairwise
+Orgasm,Climax (Sexual),0.66152215,BERT Base,Pairwise
+Outpatient Treatment,Ambulatory Care,0.7497168,BERT Base,Pairwise
+Ownership,Possession,0.84058344,BERT Base,Pairwise
+Ownership,Property,0.90674806,BERT Base,Pairwise
+Possession,Property,0.8438567,BERT Base,Pairwise
+P300,P3,0.7964949,BERT Base,Pairwise
+Pacific Islanders,Māori,0.64126897,BERT Base,Pairwise
+Pain,Aches,0.7513618,BERT Base,Pairwise
+Paradoxical Techniques,Reframing,0.48577392,BERT Base,Pairwise
+Paradoxical Techniques,Symptom Prescription,0.5986473,BERT Base,Pairwise
+Paradigmatic Techniques,Reframing,0.4817363,BERT Base,Pairwise
+Paradigmatic Techniques,Symptom Prescription,0.56359667,BERT Base,Pairwise
+Paradoxical Interventions,Reframing,0.45634395,BERT Base,Pairwise
+Reframing,Symptom Prescription,0.5338775,BERT Base,Pairwise
+Parallel Distributed Processing,PDP,0.52826,BERT Base,Pairwise
+Paralysis,Palsy,0.7328509,BERT Base,Pairwise
+Paraphilias,Deviations (Sexual),0.69819236,BERT Base,Pairwise
+Paraphilias,Sexual Deviations,0.6968328,BERT Base,Pairwise
+Parent School Relationship,PTA,0.5957864,BERT Base,Pairwise
+Partial Hospitalization,Day Care (Treatment),0.6608564,BERT Base,Pairwise
+Participative Management,Quality Circles,0.55067146,BERT Base,Pairwise
+Patient Safety,Healthcare Errors,0.79431224,BERT Base,Pairwise
+Patient Safety,Medical Errors,0.8029429,BERT Base,Pairwise
+Adverse Healthcare Events,Medical Errors,0.82868767,BERT Base,Pairwise
+Peptides,Galanin,0.6385983,BERT Base,Pairwise
+Peripheral Nerve Disorders,Polyneuropathy,0.7761266,BERT Base,Pairwise
+Personality,Character,0.88076216,BERT Base,Pairwise
+Personality,Disposition,0.7055986,BERT Base,Pairwise
+Character,Disposition,0.6386721,BERT Base,Pairwise
+Character,Temperament,0.82766783,BERT Base,Pairwise
+Disposition,Temperament,0.68253636,BERT Base,Pairwise
+Personality Development,Character Formation,0.8418009,BERT Base,Pairwise
+Personnel,Employees,0.78608596,BERT Base,Pairwise
+Personnel Selection,Hiring,0.7762339,BERT Base,Pairwise
+Employee Selection,Hiring,0.82378286,BERT Base,Pairwise
+Hiring,Selection (Personnel),0.6809583,BERT Base,Pairwise
+Personnel Supply,Manpower,0.75671756,BERT Base,Pairwise
+Personnel Supply,Workforce Availability,0.7539467,BERT Base,Pairwise
+Manpower,Workforce Availability,0.66264623,BERT Base,Pairwise
+Job Training,Personnel Development,0.84295213,BERT Base,Pairwise
+Job Training,Personnel Education,0.8593844,BERT Base,Pairwise
+Personnel Development,Workplace Training,0.82889986,BERT Base,Pairwise
+Personnel Education,Workplace Training,0.88121057,BERT Base,Pairwise
+Pets,Companion Animals,0.77054083,BERT Base,Pairwise
+Phencyclidine,PCP,0.4083985,BERT Base,Pairwise
+Phenylketonuria,PKU (Hereditary Disorder),0.5117231,BERT Base,Pairwise
+Oligophrenia (Phenylpyruvic),PKU (Hereditary Disorder),0.5981755,BERT Base,Pairwise
+Physical Contact,Touching,0.6590809,BERT Base,Pairwise
+Physical Treatment Methods,Organic Therapies,0.70430404,BERT Base,Pairwise
+Organic Therapies,Treatment Methods (Physical),0.663779,BERT Base,Pairwise
+Physicians,Doctors,0.87545407,BERT Base,Pairwise
+Piperazines,MCPP,0.28430447,BERT Base,Pairwise
+Chlorophenylpiperazine,MCPP,0.20288336,BERT Base,Pairwise
+Pleasure,Enjoyment,0.9074601,BERT Base,Pairwise
+Poliomyelitis,Infantile Paralysis,0.6252324,BERT Base,Pairwise
+Poliomyelitis,Paralysis (Infantile),0.6070237,BERT Base,Pairwise
+Polyphenol,Flavonoids,0.61840785,BERT Base,Pairwise
+Polyphenol,Tannins,0.63310444,BERT Base,Pairwise
+Flavonoids,Polyhydroxlphenols,0.55222183,BERT Base,Pairwise
+Flavonoids,Polyphenols,0.6914035,BERT Base,Pairwise
+Flavonoids,Tannins,0.6177274,BERT Base,Pairwise
+Polyhydroxlphenols,Tannins,0.42823023,BERT Base,Pairwise
+Polyphenols,Tannins,0.69017816,BERT Base,Pairwise
+Polysomnography,Sleep Monitoring,0.59651417,BERT Base,Pairwise
+Pornography,X Rated Materials,0.67371225,BERT Base,Pairwise
+Positron Emission Tomography,PET Imaging,0.5257729,BERT Base,Pairwise
+Positron Emission Tomography,PET Scan,0.40435144,BERT Base,Pairwise
+Posttraumatic Stress Disorder,PTSD,0.5644445,BERT Base,Pairwise
+Posttraumatic Stress Disorder,Shell Shock,0.49521518,BERT Base,Pairwise
+PTSD,Shell Shock,0.63291574,BERT Base,Pairwise
+Posttreatment Followup,Catamnesis,0.5446352,BERT Base,Pairwise
+Catamnesis,Followup (Posttreatment),0.59271485,BERT Base,Pairwise
+Practice,Rehearsal,0.8949463,BERT Base,Pairwise
+Experience (Practice),Rehearsal,0.61071295,BERT Base,Pairwise
+Practice Effects,Rehearsal,0.73627204,BERT Base,Pairwise
+Preeclampsia,Toxemia,0.6804384,BERT Base,Pairwise
+Pregnancy,Gestation,0.78624564,BERT Base,Pairwise
+Premenstrual Syndrome,PMS,0.4577685,BERT Base,Pairwise
+PMS,Premenstrual Tension,0.50308084,BERT Base,Pairwise
+Primates (Nonhuman),Apes,0.3616559,BERT Base,Pairwise
+Primates (Nonhuman),Bush Babies,0.37801474,BERT Base,Pairwise
+Apes,Bush Babies,0.7953248,BERT Base,Pairwise
+Prisons,Jails,0.80761,BERT Base,Pairwise
+Prisons,Penitentiaries,0.5887546,BERT Base,Pairwise
+Jails,Penitentiaries,0.55294704,BERT Base,Pairwise
+Professional Liability,Malpractice,0.636065,BERT Base,Pairwise
+Professional Liability,Medical Malpractice,0.6011009,BERT Base,Pairwise
+Legal Liability (Professional),Malpractice,0.6344285,BERT Base,Pairwise
+Legal Liability (Professional),Medical Malpractice,0.6265246,BERT Base,Pairwise
+Projective Personality Measures,Color Pyramid Test,0.6990394,BERT Base,Pairwise
+Projective Personality Measures,Onomatopoeia and Images Test,0.59445184,BERT Base,Pairwise
+Prostheses,Artificial Limbs,0.66447896,BERT Base,Pairwise
+Sex Work,Prostitution,0.7936182,BERT Base,Pairwise
+Commerical Sex,Prostitution,0.5591333,BERT Base,Pairwise
+Protein Deficiency Disorders,Kwashiorkor,0.49433678,BERT Base,Pairwise
+Protestants,Baptists,0.7474996,BERT Base,Pairwise
+Protestants,Episcopalians,0.7523243,BERT Base,Pairwise
+Protestants,Lutherans,0.87326205,BERT Base,Pairwise
+Protestants,Methodists,0.7513475,BERT Base,Pairwise
+Protestants,Presbyterians,0.86314315,BERT Base,Pairwise
+Baptists,Episcopalians,0.78826237,BERT Base,Pairwise
+Baptists,Lutherans,0.83694327,BERT Base,Pairwise
+Baptists,Presbyterians,0.89695716,BERT Base,Pairwise
+Episcopalians,Methodists,0.75503254,BERT Base,Pairwise
+Lutherans,Methodists,0.8531651,BERT Base,Pairwise
+Methodists,Presbyterians,0.876362,BERT Base,Pairwise
+Pruritus,Itching,0.5257916,BERT Base,Pairwise
+Pseudocyesis,False Pregnancy,0.68273145,BERT Base,Pairwise
+Pseudocyesis,Pregnancy (False),0.6322537,BERT Base,Pairwise
+Psychedelic Drugs,Ibogaine,0.50682414,BERT Base,Pairwise
+Hallucinogenic Drugs,Ibogaine,0.4591195,BERT Base,Pairwise
+Psychiatric Hospitals,Asylums,0.8725758,BERT Base,Pairwise
+Asylums,Mental Hospitals,0.8597665,BERT Base,Pairwise
+Asylums,State Hospitals,0.82071257,BERT Base,Pairwise
+Psychosexual Behavior,Apotemnophilia,0.5958046,BERT Base,Pairwise
+Apotemnophilia,Sexual Behavior,0.5125693,BERT Base,Pairwise
+Psychosurgery,Leukotomy,0.62142634,BERT Base,Pairwise
+Psychosurgery,Lobectomy,0.54951173,BERT Base,Pairwise
+Psychosurgery,Lobotomy,0.6340947,BERT Base,Pairwise
+Pyromania,Firesetting,0.58246595,BERT Base,Pairwise
+Rank Difference Correlation,Spearman Rho,0.5845634,BERT Base,Pairwise
+Rapid Eye Movement,REM,0.57114744,BERT Base,Pairwise
+Reaction Time,RT (Response),0.70257765,BERT Base,Pairwise
+Reaction Time,Response Lag,0.8156203,BERT Base,Pairwise
+Reaction Time,Response Speed,0.8769418,BERT Base,Pairwise
+Reaction Time,Speed (Response),0.779276,BERT Base,Pairwise
+Recreation,Play,0.79715383,BERT Base,Pairwise
+Reintegration,Reentry,0.67191947,BERT Base,Pairwise
+Religious Buildings,Churches,0.7929738,BERT Base,Pairwise
+Religious Practices,Worship,0.6510291,BERT Base,Pairwise
+Rites (Religion),Worship,0.6643463,BERT Base,Pairwise
+Rituals (Religion),Worship,0.628556,BERT Base,Pairwise
+Repeated Measures,Within Subjects Design,0.65861565,BERT Base,Pairwise
+Reporting Standards,JARS,0.6986127,BERT Base,Pairwise
+JARS,Journal Article Reporting Standards,0.5252619,BERT Base,Pairwise
+Reproductive Technology,Artificial Insemination,0.6022322,BERT Base,Pairwise
+Reproductive Technology,In Vitro Fertilization,0.6448201,BERT Base,Pairwise
+Reproductive Technology,Test Tube Babies,0.70292854,BERT Base,Pairwise
+Artificial Insemination,Assisted Reproductive Technology,0.7200907,BERT Base,Pairwise
+Artificial Insemination,Test Tube Babies,0.48846674,BERT Base,Pairwise
+Assisted Reproductive Technology,In Vitro Fertilization,0.7014586,BERT Base,Pairwise
+Assisted Reproductive Technology,Test Tube Babies,0.60637486,BERT Base,Pairwise
+In Vitro Fertilization,Test Tube Babies,0.53475213,BERT Base,Pairwise
+Research Diagnostic Criteria,RDC,0.72274953,BERT Base,Pairwise
+Research Setting,Experimental Environment,0.84444696,BERT Base,Pairwise
+Resilience (Psychological),Hardiness,0.5050423,BERT Base,Pairwise
+Emotional Resilience,Hardiness,0.51667446,BERT Base,Pairwise
+Respiration,Breathing,0.63083595,BERT Base,Pairwise
+Retention,Remembering,0.81480587,BERT Base,Pairwise
+Roentgenography,X Ray Diagnosis,0.6071292,BERT Base,Pairwise
+Radiography,X Ray Diagnosis,0.6476407,BERT Base,Pairwise
+Role Playing Games,RPG,0.61470675,BERT Base,Pairwise
+Gipsies,Roma,0.5821842,BERT Base,Pairwise
+Gipsies,Romanis,0.6320194,BERT Base,Pairwise
+Gipsies,Romany,0.71615934,BERT Base,Pairwise
+Gypsies,Roma,0.37123376,BERT Base,Pairwise
+Gypsies,Romanis,0.5704792,BERT Base,Pairwise
+Gypsies,Romany,0.49645266,BERT Base,Pairwise
+Rubella,German Measles,0.50172335,BERT Base,Pairwise
+Sadness,Melancholy,0.8981757,BERT Base,Pairwise
+Safety Devices,Helmets,0.7916335,BERT Base,Pairwise
+Salaries,Pay,0.75227344,BERT Base,Pairwise
+Salaries,Wages,0.851334,BERT Base,Pairwise
+Pay,Salary,0.7922503,BERT Base,Pairwise
+Pay,Wages,0.7814782,BERT Base,Pairwise
+Salary,Wages,0.8613982,BERT Base,Pairwise
+Sales Personnel,Insurance Agents,0.7758639,BERT Base,Pairwise
+Insurance Agents,Retail Personnel,0.80513394,BERT Base,Pairwise
+Satisfaction,Fulfillment,0.87254715,BERT Base,Pairwise
+Schema,Scripts,0.8028536,BERT Base,Pairwise
+Schizophrenia,Dementia Praecox,0.47277975,BERT Base,Pairwise
+Chronic Schizophrenia,Dementia Praecox,0.5742528,BERT Base,Pairwise
+Dementia Praecox,Pseudopsychopathic Schizophrenia,0.6814164,BERT Base,Pairwise
+Dementia Praecox,Reactive Schizophrenia,0.49984807,BERT Base,Pairwise
+Dementia Praecox,Schizophrenia (Residual Type),0.63547546,BERT Base,Pairwise
+Dementia Praecox,Schizophrenia Spectrum Disorders,0.63354564,BERT Base,Pairwise
+Dementia Praecox,Schizophrenogenic Family,0.5706111,BERT Base,Pairwise
+Dementia Praecox,Schizophrenogenic Mothers,0.65006936,BERT Base,Pairwise
+Dementia Praecox,Simple Schizophrenia,0.4059844,BERT Base,Pairwise
+School Enrollment,Matriculation,0.48174322,BERT Base,Pairwise
+Enrollment (School),Matriculation,0.47670275,BERT Base,Pairwise
+Seasonal Affective Disorder,SAD,0.4666506,BERT Base,Pairwise
+SAD,Seasonal Depression,0.53794247,BERT Base,Pairwise
+SAD,Winter Depression,0.6450205,BERT Base,Pairwise
+Sedatives,Glutethimide,0.59380376,BERT Base,Pairwise
+Sedatives,Phenaglycodol,0.607475,BERT Base,Pairwise
+Glutethimide,Phenaglycodol,0.77456737,BERT Base,Pairwise
+Seizures,Convulsions,0.44842508,BERT Base,Pairwise
+Self-Care Skills,Independent Living,0.5754672,BERT Base,Pairwise
+Self-Concept,Identity (Personal),0.7881415,BERT Base,Pairwise
+Identity (Personal),Self-Image,0.80463076,BERT Base,Pairwise
+Self-Control,Willpower,0.64223266,BERT Base,Pairwise
+Control (Self),Willpower,0.6597372,BERT Base,Pairwise
+Self-Fulfilling Prophecies,Pygmalion Effect,0.5393066,BERT Base,Pairwise
+Self-Preservation,Survival Instinct,0.7604921,BERT Base,Pairwise
+Self-Talk,Inner Speech,0.8459979,BERT Base,Pairwise
+Late Onset Dementia,Senile Psychosis,0.7221472,BERT Base,Pairwise
+Sentiment Analysis,Opinion Mining,0.7690991,BERT Base,Pairwise
+Sequelae,Complications (Disorders),0.64259386,BERT Base,Pairwise
+Serotonin,Hydroxytryptamine (5-),0.4220732,BERT Base,Pairwise
+Serotonin Norepinephrine Reuptake Inhibitors,SNRI,0.24323976,BERT Base,Pairwise
+Dual Reuptake Inhibitors,SNRI,0.433159,BERT Base,Pairwise
+Serotonin Reuptake Inhibitors,SSRI,0.26040408,BERT Base,Pairwise
+SSRI,Selective Serotonin Reuptake Inhibitors,0.28760123,BERT Base,Pairwise
+Service Animals,Seeing Eye Dogs,0.6731653,BERT Base,Pairwise
+Emotional Support Animals,Seeing Eye Dogs,0.663768,BERT Base,Pairwise
+Seeing Eye Dogs,Support Animals,0.6584435,BERT Base,Pairwise
+Seeing Eye Dogs,Therapy Animals,0.70202833,BERT Base,Pairwise
+Sexual Abstinence,Celibacy,0.78796387,BERT Base,Pairwise
+Abstinence (Sexual),Celibacy,0.7334715,BERT Base,Pairwise
+Sexual Addiction,Nymphomania,0.57325923,BERT Base,Pairwise
+Compulsive Sexual Behavior,Nymphomania,0.5321732,BERT Base,Pairwise
+Hypersexuality,Nymphomania,0.553995,BERT Base,Pairwise
+Nymphomania,Sexual Compulsivity,0.5567075,BERT Base,Pairwise
+Sexual Aids,Vibrators,0.623607,BERT Base,Pairwise
+Sex Toys,Vibrators,0.67531896,BERT Base,Pairwise
+Sexual Development,Pubescence,0.72364163,BERT Base,Pairwise
+Sexual Intercourse (Human),Coitus,0.55845815,BERT Base,Pairwise
+Sexual Intercourse (Human),Copulation,0.64248854,BERT Base,Pairwise
+Coitus,Copulation,0.53858733,BERT Base,Pairwise
+Coitus,Intercourse (Sexual),0.58552027,BERT Base,Pairwise
+Copulation,Intercourse (Sexual),0.64154315,BERT Base,Pairwise
+Shared Paranoid Disorder,Folie A Deux,0.45612982,BERT Base,Pairwise
+Folie A Deux,Shared Psychotic Disorder,0.47438097,BERT Base,Pairwise
+Sildenafil,Viagra,0.47573936,BERT Base,Pairwise
+Modeling,Simulators,0.77912617,BERT Base,Pairwise
+Sincerity,Genuineness,0.8476558,BERT Base,Pairwise
+Single Photon Emission Computed Tomography,SPECT,0.38880366,BERT Base,Pairwise
+Skin (Anatomy),Endothelium,0.5561786,BERT Base,Pairwise
+Skin (Anatomy),Epithelium,0.50413585,BERT Base,Pairwise
+Sleepwalking,Somnambulism,0.5402064,BERT Base,Pairwise
+Smokeless Tobacco,Snuff,0.5680127,BERT Base,Pairwise
+Chewing Tobacco,Snuff,0.57168245,BERT Base,Pairwise
+Snuff,Tobacco (Smokeless),0.46361065,BERT Base,Pairwise
+Snails,Aplysia,0.4588219,BERT Base,Pairwise
+Sobriety,Alcohol Abstinence,0.598629,BERT Base,Pairwise
+Social Demonstrations,Picketing,0.81060165,BERT Base,Pairwise
+Demonstrations (Social),Picketing,0.68686366,BERT Base,Pairwise
+Social Groups,Cadres,0.63426363,BERT Base,Pairwise
+Social Groups,Cliques,0.71836483,BERT Base,Pairwise
+Cadres,Cliques,0.70793754,BERT Base,Pairwise
+Cadres,Groups (Social),0.50739187,BERT Base,Pairwise
+Cliques,Groups (Social),0.58224106,BERT Base,Pairwise
+Social Isolation,Ostracism,0.6182897,BERT Base,Pairwise
+Isolation (Social),Ostracism,0.63644695,BERT Base,Pairwise
+Social Skills,Interpersonal Competence,0.76449966,BERT Base,Pairwise
+Socioeconomic Status,Material Wealth,0.4355277,BERT Base,Pairwise
+Somatosensory Disorders,Hyperalgesia,0.7347724,BERT Base,Pairwise
+Somatosensory Disorders,Hyperesthesia,0.5336088,BERT Base,Pairwise
+Somatosensory Disorders,Hypesthesia,0.541666,BERT Base,Pairwise
+Somatosensory Disorders,Paresthesia,0.53219783,BERT Base,Pairwise
+Somatostatin,Growth Hormone Inhibitor,0.7142873,BERT Base,Pairwise
+Somatotropin,Growth Hormone,0.53141415,BERT Base,Pairwise
+Specific Language Impairment,SLI,0.488806,BERT Base,Pairwise
+Speech Anxiety,Communication Apprehension,0.7050165,BERT Base,Pairwise
+Communication Apprehension,Fear of Public Speaking,0.63239,BERT Base,Pairwise
+Spina Bifida,Meningomyelocele,0.5991286,BERT Base,Pairwise
+Spina Bifida,Myelomeningocele,0.5291643,BERT Base,Pairwise
+Spinal Nerves,Brachial Plexus,0.5775006,BERT Base,Pairwise
+Spinal Nerves,Lumbrosacral Plexus,0.5296814,BERT Base,Pairwise
+Brachial Plexus,Cauda Equina,0.5757103,BERT Base,Pairwise
+Brachial Plexus,Femoral Nerve,0.66832733,BERT Base,Pairwise
+Brachial Plexus,Median Nerve,0.65859216,BERT Base,Pairwise
+Brachial Plexus,Musculocutaneous Nerve,0.7186633,BERT Base,Pairwise
+Brachial Plexus,Nerves (Spinal),0.5900661,BERT Base,Pairwise
+Brachial Plexus,Obturator Nerve,0.6655297,BERT Base,Pairwise
+Brachial Plexus,Phrenic Nerve,0.6310758,BERT Base,Pairwise
+Brachial Plexus,Sciatic Nerve,0.62046516,BERT Base,Pairwise
+Brachial Plexus,Ulnar Nerve,0.676828,BERT Base,Pairwise
+Cauda Equina,Cervical Plexus,0.58793896,BERT Base,Pairwise
+Cauda Equina,Femoral Nerve,0.5609312,BERT Base,Pairwise
+Cauda Equina,Lumbrosacral Plexus,0.61118686,BERT Base,Pairwise
+Cauda Equina,Median Nerve,0.55131626,BERT Base,Pairwise
+Cauda Equina,Musculocutaneous Nerve,0.5377714,BERT Base,Pairwise
+Cauda Equina,Obturator Nerve,0.5930891,BERT Base,Pairwise
+Cauda Equina,Phrenic Nerve,0.52094144,BERT Base,Pairwise
+Cauda Equina,Radial Nerve,0.5455167,BERT Base,Pairwise
+Cauda Equina,Sciatic Nerve,0.5367328,BERT Base,Pairwise
+Cauda Equina,Thoracic Nerves,0.47882888,BERT Base,Pairwise
+Cauda Equina,Ulnar Nerve,0.5448842,BERT Base,Pairwise
+Lumbrosacral Plexus,Median Nerve,0.59871304,BERT Base,Pairwise
+Lumbrosacral Plexus,Musculocutaneous Nerve,0.71169317,BERT Base,Pairwise
+Lumbrosacral Plexus,Nerves (Spinal),0.49873835,BERT Base,Pairwise
+Lumbrosacral Plexus,Obturator Nerve,0.66714084,BERT Base,Pairwise
+Lumbrosacral Plexus,Phrenic Nerve,0.5831535,BERT Base,Pairwise
+Lumbrosacral Plexus,Radial Nerve,0.49423167,BERT Base,Pairwise
+Lumbrosacral Plexus,Sciatic Nerve,0.6275722,BERT Base,Pairwise
+Lumbrosacral Plexus,Thoracic Nerves,0.6573264,BERT Base,Pairwise
+Lumbrosacral Plexus,Ulnar Nerve,0.6131131,BERT Base,Pairwise
+Spontaneous Abortion,Miscarriage,0.7246528,BERT Base,Pairwise
+Abortion (Spontaneous),Miscarriage,0.61927986,BERT Base,Pairwise
+Spouses,Married Couples,0.7843778,BERT Base,Pairwise
+Spouses,Mates (Humans),0.6583442,BERT Base,Pairwise
+Married Couples,Mates (Humans),0.5532679,BERT Base,Pairwise
+Standard Scores,Deviation IQ,0.74834585,BERT Base,Pairwise
+Deviation IQ,Stanines,0.7113141,BERT Base,Pairwise
+Deviation IQ,Z Scores,0.6931257,BERT Base,Pairwise
+Stanines,Z Scores,0.5913745,BERT Base,Pairwise
+State Dependent Learning,Drug Dissociation,0.5944371,BERT Base,Pairwise
+Statins,Hydroxymethylglutaryl-CoA Reductase Inhibitors,0.36920804,BERT Base,Pairwise
+Status Epilepticus,Prolonged Seizures,0.67990386,BERT Base,Pairwise
+Status Epilepticus,Serial Seizures,0.6760734,BERT Base,Pairwise
+Stereotaxic Atlas,Brain Mapping,0.636068,BERT Base,Pairwise
+Stereotaxic Atlas,Brain Maps,0.6078412,BERT Base,Pairwise
+Stereotyped Behavior,Punding,0.5802914,BERT Base,Pairwise
+Punding,Stereotypy,0.6160628,BERT Base,Pairwise
+Strabismus,Crossed Eyes,0.5319393,BERT Base,Pairwise
+Structured Clinical Interview,SCID,0.46119878,BERT Base,Pairwise
+Stuttering,Childhood Onset Fluency Disorder,0.5355543,BERT Base,Pairwise
+Childhood Onset Fluency Disorder,Developmental Stuttering,0.7513571,BERT Base,Pairwise
+Childhood Onset Fluency Disorder,Stammering,0.5744286,BERT Base,Pairwise
+Subculture (Anthropological),Hippies,0.6406116,BERT Base,Pairwise
+Substance Use Treatment,Drug Rehabilitation,0.7828758,BERT Base,Pairwise
+Substance Use Treatment,Rehabilitation (Drug),0.72249055,BERT Base,Pairwise
+Subthalamic Nucleus,STN,0.3783816,BERT Base,Pairwise
+Supervisors,First Line Managers,0.65817034,BERT Base,Pairwise
+Suprachiasmatic Nucleus,SCN,0.35904998,BERT Base,Pairwise
+Swallowing,Deglutition,0.5339307,BERT Base,Pairwise
+Sweat,Perspiration,0.5154845,BERT Base,Pairwise
+Syncope,Fainting,0.6646663,BERT Base,Pairwise
+Tablet Computers,iPads,0.83831835,BERT Base,Pairwise
+Tachycardia,Rapid Heart Rate,0.572726,BERT Base,Pairwise
+Tactual Perception,Touch,0.5431982,BERT Base,Pairwise
+Tactual Discrimination,Touch,0.54645,BERT Base,Pairwise
+Taste Perception,Bitterness,0.68714553,BERT Base,Pairwise
+Taste Perception,Saltiness,0.8010514,BERT Base,Pairwise
+Taste Perception,Sourness,0.7672802,BERT Base,Pairwise
+Taste Perception,Sweetness,0.67676973,BERT Base,Pairwise
+Bitterness,Gustatory Perception,0.5988611,BERT Base,Pairwise
+Bitterness,Taste Discrimination,0.6932938,BERT Base,Pairwise
+Gustatory Perception,Saltiness,0.6783407,BERT Base,Pairwise
+Gustatory Perception,Sourness,0.67814744,BERT Base,Pairwise
+Gustatory Perception,Sweetness,0.5729412,BERT Base,Pairwise
+Saltiness,Taste Discrimination,0.78103733,BERT Base,Pairwise
+Sourness,Taste Discrimination,0.78081393,BERT Base,Pairwise
+Sweetness,Taste Discrimination,0.6424898,BERT Base,Pairwise
+Taxonomies,Classification Systems,0.66643214,BERT Base,Pairwise
+Classification Systems,Typologies (General),0.6464952,BERT Base,Pairwise
+Teachers,Instructors,0.8393103,BERT Base,Pairwise
+Teachers,Tutors,0.78195995,BERT Base,Pairwise
+Classroom Teachers,Instructors,0.64568096,BERT Base,Pairwise
+Classroom Teachers,Tutors,0.66340894,BERT Base,Pairwise
+Teaching,Classroom Instruction,0.72486734,BERT Base,Pairwise
+Teaching,Pedagogy,0.5461052,BERT Base,Pairwise
+Classroom Instruction,Pedagogy,0.547552,BERT Base,Pairwise
+Instruction,Pedagogy,0.4840806,BERT Base,Pairwise
+Telecommuting,Remote Work,0.72893524,BERT Base,Pairwise
+Telecommuting,Work at Home,0.6549914,BERT Base,Pairwise
+Television Advertising,Commercials,0.852836,BERT Base,Pairwise
+Temperature Effects,Thermal Factors,0.90555364,BERT Base,Pairwise
+Territoriality,Habitat Selection,0.66810596,BERT Base,Pairwise
+Test Specificity,True Negative Rate,0.61912656,BERT Base,Pairwise
+Theatre,Stage Plays,0.82629216,BERT Base,Pairwise
+Robbery,Stealing,0.8561033,BERT Base,Pairwise
+Eclectic Psychology,Professional Orientation,0.7267995,BERT Base,Pairwise
+Thioridazine,Mellaril,0.52502143,BERT Base,Pairwise
+Thorax,Chest,0.4422105,BERT Base,Pairwise
+Thresholds,Differential Limen,0.6139508,BERT Base,Pairwise
+Thresholds,Limen,0.56957257,BERT Base,Pairwise
+Timidity,Shyness,0.68406427,BERT Base,Pairwise
+Top Level Managers,Executives,0.6714572,BERT Base,Pairwise
+Torticollis,Wryneck,0.59444886,BERT Base,Pairwise
+Barbiturate Poisoning,Intoxication,0.646176,BERT Base,Pairwise
+Intoxication,Poisoning,0.51184523,BERT Base,Pairwise
+Intoxication,Substance Induced Disorders,0.6269098,BERT Base,Pairwise
+Toxins,Poisons,0.8983439,BERT Base,Pairwise
+Traditions,Customs,0.78634125,BERT Base,Pairwise
+Transtheoretical Model,Maintenance Stage,0.50919646,BERT Base,Pairwise
+Transvestism,Cross Dressing,0.5510463,BERT Base,Pairwise
+Treatment,Therapy,0.87948704,BERT Base,Pairwise
+Treatment Duration,Length of Stay,0.71502006,BERT Base,Pairwise
+Triazolam,Halcion,0.510978,BERT Base,Pairwise
+Trichotillomania,Hair Pulling,0.47849685,BERT Base,Pairwise
+Trigeminal Neuralgia,Tic Doloureux,0.43414572,BERT Base,Pairwise
+Turtles,Tortoises,0.59356225,BERT Base,Pairwise
+Twelve Step Programs,Gamblers Anonymous,0.5693456,BERT Base,Pairwise
+Twelve Step Programs,Narcotics Anonymous,0.56035805,BERT Base,Pairwise
+Urban Environments,Cities,0.68226695,BERT Base,Pairwise
+Urban Environments,Inner City,0.7573544,BERT Base,Pairwise
+Urinary Incontinence,Enuresis,0.41550326,BERT Base,Pairwise
+Bedwetting,Enuresis,0.5390765,BERT Base,Pairwise
+Enuresis,Incontinence (Urinary),0.48031616,BERT Base,Pairwise
+Values,Mores,0.71510595,BERT Base,Pairwise
+Velocity,Speed,0.86375964,BERT Base,Pairwise
+Vertigo,Dizziness,0.720685,BERT Base,Pairwise
+Video Displays,CRT,0.7310752,BERT Base,Pairwise
+Video Displays,Cathode Ray Tubes,0.58274424,BERT Base,Pairwise
+CRT,Cathode Ray Tubes,0.45445892,BERT Base,Pairwise
+Vomiting,Regurgitation,0.5428146,BERT Base,Pairwise
+Whiplash,Cervical Sprain Syndrome,0.5565429,BERT Base,Pairwise
+Wilderness Experience,Outward Bound,0.6453291,BERT Base,Pairwise
+Outward Bound,Wilderness Programs,0.583742,BERT Base,Pairwise
+Working Conditions,Factory Environments,0.66640234,BERT Base,Pairwise
+Working Conditions,Office Environment,0.769908,BERT Base,Pairwise
+World View,Philosophy of Life,0.6266887,BERT Base,Pairwise
+Writers,Authors,0.8834297,BERT Base,Pairwise
+Zidovudine,AZT,0.3421511,BERT Base,Pairwise
+AZT,Azidothymidine,0.3007396,BERT Base,Pairwise
+Nonsteroidal Anti Inflammatory Drugs,Ibuprofen,0.70579034,BERT Base,Pairwise
+Nonsteroidal Anti Inflammatory Drugs,NSAID,0.56845295,BERT Base,Pairwise
+Ibuprofen,NSAID,0.51041263,BERT Base,Pairwise
+Anti-Asthmatic Drugs,Bronchodilators,0.6266284,BERT Base,Pairwise

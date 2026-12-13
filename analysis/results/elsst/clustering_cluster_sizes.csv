@@ -1,3 +1,1789 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f618bcb541c2d0f5a771b84b55868c8b4bf787ee4c4f8c8dabd3f98633cecfb0
-size 55851
+model,cluster_id,cluster_size,noise_count,total_terms
+All-MPNet-Base-v2,0,2,472,1876
+All-MPNet-Base-v2,1,3,472,1876
+All-MPNet-Base-v2,2,2,472,1876
+All-MPNet-Base-v2,3,2,472,1876
+All-MPNet-Base-v2,4,2,472,1876
+All-MPNet-Base-v2,5,2,472,1876
+All-MPNet-Base-v2,6,2,472,1876
+All-MPNet-Base-v2,7,2,472,1876
+All-MPNet-Base-v2,8,3,472,1876
+All-MPNet-Base-v2,9,2,472,1876
+All-MPNet-Base-v2,10,2,472,1876
+All-MPNet-Base-v2,11,2,472,1876
+All-MPNet-Base-v2,12,2,472,1876
+All-MPNet-Base-v2,13,2,472,1876
+All-MPNet-Base-v2,14,3,472,1876
+All-MPNet-Base-v2,15,3,472,1876
+All-MPNet-Base-v2,16,2,472,1876
+All-MPNet-Base-v2,17,2,472,1876
+All-MPNet-Base-v2,18,2,472,1876
+All-MPNet-Base-v2,19,3,472,1876
+All-MPNet-Base-v2,20,2,472,1876
+All-MPNet-Base-v2,21,2,472,1876
+All-MPNet-Base-v2,22,2,472,1876
+All-MPNet-Base-v2,23,5,472,1876
+All-MPNet-Base-v2,24,2,472,1876
+All-MPNet-Base-v2,25,2,472,1876
+All-MPNet-Base-v2,26,2,472,1876
+All-MPNet-Base-v2,27,4,472,1876
+All-MPNet-Base-v2,28,2,472,1876
+All-MPNet-Base-v2,29,2,472,1876
+All-MPNet-Base-v2,30,2,472,1876
+All-MPNet-Base-v2,31,2,472,1876
+All-MPNet-Base-v2,32,2,472,1876
+All-MPNet-Base-v2,33,3,472,1876
+All-MPNet-Base-v2,34,8,472,1876
+All-MPNet-Base-v2,35,2,472,1876
+All-MPNet-Base-v2,36,2,472,1876
+All-MPNet-Base-v2,37,2,472,1876
+All-MPNet-Base-v2,38,3,472,1876
+All-MPNet-Base-v2,39,3,472,1876
+All-MPNet-Base-v2,40,3,472,1876
+All-MPNet-Base-v2,41,4,472,1876
+All-MPNet-Base-v2,42,3,472,1876
+All-MPNet-Base-v2,43,2,472,1876
+All-MPNet-Base-v2,44,2,472,1876
+All-MPNet-Base-v2,45,2,472,1876
+All-MPNet-Base-v2,46,2,472,1876
+All-MPNet-Base-v2,47,2,472,1876
+All-MPNet-Base-v2,48,4,472,1876
+All-MPNet-Base-v2,49,2,472,1876
+All-MPNet-Base-v2,50,2,472,1876
+All-MPNet-Base-v2,51,2,472,1876
+All-MPNet-Base-v2,52,2,472,1876
+All-MPNet-Base-v2,53,2,472,1876
+All-MPNet-Base-v2,54,3,472,1876
+All-MPNet-Base-v2,55,3,472,1876
+All-MPNet-Base-v2,56,2,472,1876
+All-MPNet-Base-v2,57,4,472,1876
+All-MPNet-Base-v2,58,2,472,1876
+All-MPNet-Base-v2,59,3,472,1876
+All-MPNet-Base-v2,60,2,472,1876
+All-MPNet-Base-v2,61,3,472,1876
+All-MPNet-Base-v2,62,2,472,1876
+All-MPNet-Base-v2,63,2,472,1876
+All-MPNet-Base-v2,64,3,472,1876
+All-MPNet-Base-v2,65,2,472,1876
+All-MPNet-Base-v2,66,2,472,1876
+All-MPNet-Base-v2,67,2,472,1876
+All-MPNet-Base-v2,68,2,472,1876
+All-MPNet-Base-v2,69,2,472,1876
+All-MPNet-Base-v2,70,2,472,1876
+All-MPNet-Base-v2,71,2,472,1876
+All-MPNet-Base-v2,72,4,472,1876
+All-MPNet-Base-v2,73,3,472,1876
+All-MPNet-Base-v2,74,2,472,1876
+All-MPNet-Base-v2,75,3,472,1876
+All-MPNet-Base-v2,76,2,472,1876
+All-MPNet-Base-v2,77,4,472,1876
+All-MPNet-Base-v2,78,2,472,1876
+All-MPNet-Base-v2,79,2,472,1876
+All-MPNet-Base-v2,80,2,472,1876
+All-MPNet-Base-v2,81,2,472,1876
+All-MPNet-Base-v2,82,5,472,1876
+All-MPNet-Base-v2,83,2,472,1876
+All-MPNet-Base-v2,84,2,472,1876
+All-MPNet-Base-v2,85,2,472,1876
+All-MPNet-Base-v2,86,3,472,1876
+All-MPNet-Base-v2,87,4,472,1876
+All-MPNet-Base-v2,88,9,472,1876
+All-MPNet-Base-v2,89,3,472,1876
+All-MPNet-Base-v2,90,2,472,1876
+All-MPNet-Base-v2,91,2,472,1876
+All-MPNet-Base-v2,92,5,472,1876
+All-MPNet-Base-v2,93,2,472,1876
+All-MPNet-Base-v2,94,2,472,1876
+All-MPNet-Base-v2,95,2,472,1876
+All-MPNet-Base-v2,96,3,472,1876
+All-MPNet-Base-v2,97,4,472,1876
+All-MPNet-Base-v2,98,6,472,1876
+All-MPNet-Base-v2,99,3,472,1876
+All-MPNet-Base-v2,100,2,472,1876
+All-MPNet-Base-v2,101,2,472,1876
+All-MPNet-Base-v2,102,3,472,1876
+All-MPNet-Base-v2,103,3,472,1876
+All-MPNet-Base-v2,104,3,472,1876
+All-MPNet-Base-v2,105,2,472,1876
+All-MPNet-Base-v2,106,2,472,1876
+All-MPNet-Base-v2,107,3,472,1876
+All-MPNet-Base-v2,108,2,472,1876
+All-MPNet-Base-v2,109,4,472,1876
+All-MPNet-Base-v2,110,2,472,1876
+All-MPNet-Base-v2,111,5,472,1876
+All-MPNet-Base-v2,112,2,472,1876
+All-MPNet-Base-v2,113,3,472,1876
+All-MPNet-Base-v2,114,2,472,1876
+All-MPNet-Base-v2,115,5,472,1876
+All-MPNet-Base-v2,116,3,472,1876
+All-MPNet-Base-v2,117,3,472,1876
+All-MPNet-Base-v2,118,2,472,1876
+All-MPNet-Base-v2,119,2,472,1876
+All-MPNet-Base-v2,120,3,472,1876
+All-MPNet-Base-v2,121,3,472,1876
+All-MPNet-Base-v2,122,3,472,1876
+All-MPNet-Base-v2,123,4,472,1876
+All-MPNet-Base-v2,124,2,472,1876
+All-MPNet-Base-v2,125,3,472,1876
+All-MPNet-Base-v2,126,2,472,1876
+All-MPNet-Base-v2,127,2,472,1876
+All-MPNet-Base-v2,128,3,472,1876
+All-MPNet-Base-v2,129,2,472,1876
+All-MPNet-Base-v2,130,3,472,1876
+All-MPNet-Base-v2,131,3,472,1876
+All-MPNet-Base-v2,132,4,472,1876
+All-MPNet-Base-v2,133,2,472,1876
+All-MPNet-Base-v2,134,2,472,1876
+All-MPNet-Base-v2,135,2,472,1876
+All-MPNet-Base-v2,136,4,472,1876
+All-MPNet-Base-v2,137,3,472,1876
+All-MPNet-Base-v2,138,3,472,1876
+All-MPNet-Base-v2,139,3,472,1876
+All-MPNet-Base-v2,140,2,472,1876
+All-MPNet-Base-v2,141,2,472,1876
+All-MPNet-Base-v2,142,2,472,1876
+All-MPNet-Base-v2,143,2,472,1876
+All-MPNet-Base-v2,144,3,472,1876
+All-MPNet-Base-v2,145,3,472,1876
+All-MPNet-Base-v2,146,2,472,1876
+All-MPNet-Base-v2,147,3,472,1876
+All-MPNet-Base-v2,148,2,472,1876
+All-MPNet-Base-v2,149,2,472,1876
+All-MPNet-Base-v2,150,2,472,1876
+All-MPNet-Base-v2,151,3,472,1876
+All-MPNet-Base-v2,152,2,472,1876
+All-MPNet-Base-v2,153,2,472,1876
+All-MPNet-Base-v2,154,3,472,1876
+All-MPNet-Base-v2,155,3,472,1876
+All-MPNet-Base-v2,156,2,472,1876
+All-MPNet-Base-v2,157,2,472,1876
+All-MPNet-Base-v2,158,3,472,1876
+All-MPNet-Base-v2,159,2,472,1876
+All-MPNet-Base-v2,160,2,472,1876
+All-MPNet-Base-v2,161,2,472,1876
+All-MPNet-Base-v2,162,4,472,1876
+All-MPNet-Base-v2,163,2,472,1876
+All-MPNet-Base-v2,164,6,472,1876
+All-MPNet-Base-v2,165,2,472,1876
+All-MPNet-Base-v2,166,3,472,1876
+All-MPNet-Base-v2,167,4,472,1876
+All-MPNet-Base-v2,168,2,472,1876
+All-MPNet-Base-v2,169,2,472,1876
+All-MPNet-Base-v2,170,2,472,1876
+All-MPNet-Base-v2,171,3,472,1876
+All-MPNet-Base-v2,172,8,472,1876
+All-MPNet-Base-v2,173,2,472,1876
+All-MPNet-Base-v2,174,2,472,1876
+All-MPNet-Base-v2,175,4,472,1876
+All-MPNet-Base-v2,176,2,472,1876
+All-MPNet-Base-v2,177,2,472,1876
+All-MPNet-Base-v2,178,2,472,1876
+All-MPNet-Base-v2,179,2,472,1876
+All-MPNet-Base-v2,180,2,472,1876
+All-MPNet-Base-v2,181,2,472,1876
+All-MPNet-Base-v2,182,2,472,1876
+All-MPNet-Base-v2,183,2,472,1876
+All-MPNet-Base-v2,184,2,472,1876
+All-MPNet-Base-v2,185,3,472,1876
+All-MPNet-Base-v2,186,4,472,1876
+All-MPNet-Base-v2,187,2,472,1876
+All-MPNet-Base-v2,188,2,472,1876
+All-MPNet-Base-v2,189,2,472,1876
+All-MPNet-Base-v2,190,4,472,1876
+All-MPNet-Base-v2,191,2,472,1876
+All-MPNet-Base-v2,192,2,472,1876
+All-MPNet-Base-v2,193,4,472,1876
+All-MPNet-Base-v2,194,2,472,1876
+All-MPNet-Base-v2,195,6,472,1876
+All-MPNet-Base-v2,196,3,472,1876
+All-MPNet-Base-v2,197,4,472,1876
+All-MPNet-Base-v2,198,2,472,1876
+All-MPNet-Base-v2,199,2,472,1876
+All-MPNet-Base-v2,200,2,472,1876
+All-MPNet-Base-v2,201,4,472,1876
+All-MPNet-Base-v2,202,2,472,1876
+All-MPNet-Base-v2,203,2,472,1876
+All-MPNet-Base-v2,204,2,472,1876
+All-MPNet-Base-v2,205,3,472,1876
+All-MPNet-Base-v2,206,3,472,1876
+All-MPNet-Base-v2,207,2,472,1876
+All-MPNet-Base-v2,208,4,472,1876
+All-MPNet-Base-v2,209,3,472,1876
+All-MPNet-Base-v2,210,2,472,1876
+All-MPNet-Base-v2,211,2,472,1876
+All-MPNet-Base-v2,212,5,472,1876
+All-MPNet-Base-v2,213,3,472,1876
+All-MPNet-Base-v2,214,2,472,1876
+All-MPNet-Base-v2,215,3,472,1876
+All-MPNet-Base-v2,216,3,472,1876
+All-MPNet-Base-v2,217,2,472,1876
+All-MPNet-Base-v2,218,3,472,1876
+All-MPNet-Base-v2,219,2,472,1876
+All-MPNet-Base-v2,220,2,472,1876
+All-MPNet-Base-v2,221,2,472,1876
+All-MPNet-Base-v2,222,2,472,1876
+All-MPNet-Base-v2,223,2,472,1876
+All-MPNet-Base-v2,224,8,472,1876
+All-MPNet-Base-v2,225,3,472,1876
+All-MPNet-Base-v2,226,2,472,1876
+All-MPNet-Base-v2,227,5,472,1876
+All-MPNet-Base-v2,228,3,472,1876
+All-MPNet-Base-v2,229,2,472,1876
+All-MPNet-Base-v2,230,2,472,1876
+All-MPNet-Base-v2,231,3,472,1876
+All-MPNet-Base-v2,232,5,472,1876
+All-MPNet-Base-v2,233,3,472,1876
+All-MPNet-Base-v2,234,8,472,1876
+All-MPNet-Base-v2,235,5,472,1876
+All-MPNet-Base-v2,236,3,472,1876
+All-MPNet-Base-v2,237,3,472,1876
+All-MPNet-Base-v2,238,4,472,1876
+All-MPNet-Base-v2,239,2,472,1876
+All-MPNet-Base-v2,240,4,472,1876
+All-MPNet-Base-v2,241,2,472,1876
+All-MPNet-Base-v2,242,4,472,1876
+All-MPNet-Base-v2,243,4,472,1876
+All-MPNet-Base-v2,244,4,472,1876
+All-MPNet-Base-v2,245,2,472,1876
+All-MPNet-Base-v2,246,2,472,1876
+All-MPNet-Base-v2,247,2,472,1876
+All-MPNet-Base-v2,248,3,472,1876
+All-MPNet-Base-v2,249,4,472,1876
+All-MPNet-Base-v2,250,3,472,1876
+All-MPNet-Base-v2,251,3,472,1876
+All-MPNet-Base-v2,252,2,472,1876
+All-MPNet-Base-v2,253,5,472,1876
+All-MPNet-Base-v2,254,2,472,1876
+All-MPNet-Base-v2,255,3,472,1876
+All-MPNet-Base-v2,256,2,472,1876
+All-MPNet-Base-v2,257,2,472,1876
+All-MPNet-Base-v2,258,2,472,1876
+All-MPNet-Base-v2,259,2,472,1876
+All-MPNet-Base-v2,260,2,472,1876
+All-MPNet-Base-v2,261,3,472,1876
+All-MPNet-Base-v2,262,3,472,1876
+All-MPNet-Base-v2,263,2,472,1876
+All-MPNet-Base-v2,264,2,472,1876
+All-MPNet-Base-v2,265,2,472,1876
+All-MPNet-Base-v2,266,2,472,1876
+All-MPNet-Base-v2,267,2,472,1876
+All-MPNet-Base-v2,268,2,472,1876
+All-MPNet-Base-v2,269,6,472,1876
+All-MPNet-Base-v2,270,2,472,1876
+All-MPNet-Base-v2,271,2,472,1876
+All-MPNet-Base-v2,272,2,472,1876
+All-MPNet-Base-v2,273,2,472,1876
+All-MPNet-Base-v2,274,5,472,1876
+All-MPNet-Base-v2,275,2,472,1876
+All-MPNet-Base-v2,276,2,472,1876
+All-MPNet-Base-v2,277,2,472,1876
+All-MPNet-Base-v2,278,3,472,1876
+All-MPNet-Base-v2,279,4,472,1876
+All-MPNet-Base-v2,280,2,472,1876
+All-MPNet-Base-v2,281,4,472,1876
+All-MPNet-Base-v2,282,6,472,1876
+All-MPNet-Base-v2,283,2,472,1876
+All-MPNet-Base-v2,284,2,472,1876
+All-MPNet-Base-v2,285,3,472,1876
+All-MPNet-Base-v2,286,3,472,1876
+All-MPNet-Base-v2,287,3,472,1876
+All-MPNet-Base-v2,288,2,472,1876
+All-MPNet-Base-v2,289,3,472,1876
+All-MPNet-Base-v2,290,2,472,1876
+All-MPNet-Base-v2,291,6,472,1876
+All-MPNet-Base-v2,292,3,472,1876
+All-MPNet-Base-v2,293,2,472,1876
+All-MPNet-Base-v2,294,3,472,1876
+All-MPNet-Base-v2,295,3,472,1876
+All-MPNet-Base-v2,296,2,472,1876
+All-MPNet-Base-v2,297,4,472,1876
+All-MPNet-Base-v2,298,2,472,1876
+All-MPNet-Base-v2,299,3,472,1876
+All-MPNet-Base-v2,300,2,472,1876
+All-MPNet-Base-v2,301,2,472,1876
+All-MPNet-Base-v2,302,3,472,1876
+All-MPNet-Base-v2,303,2,472,1876
+All-MPNet-Base-v2,304,4,472,1876
+All-MPNet-Base-v2,305,4,472,1876
+All-MPNet-Base-v2,306,2,472,1876
+All-MPNet-Base-v2,307,2,472,1876
+All-MPNet-Base-v2,308,2,472,1876
+All-MPNet-Base-v2,309,2,472,1876
+All-MPNet-Base-v2,310,3,472,1876
+All-MPNet-Base-v2,311,3,472,1876
+All-MPNet-Base-v2,312,2,472,1876
+All-MPNet-Base-v2,313,3,472,1876
+All-MPNet-Base-v2,314,2,472,1876
+All-MPNet-Base-v2,315,2,472,1876
+All-MPNet-Base-v2,316,2,472,1876
+All-MPNet-Base-v2,317,2,472,1876
+All-MPNet-Base-v2,318,3,472,1876
+All-MPNet-Base-v2,319,4,472,1876
+All-MPNet-Base-v2,320,2,472,1876
+All-MPNet-Base-v2,321,3,472,1876
+All-MPNet-Base-v2,322,2,472,1876
+All-MPNet-Base-v2,323,3,472,1876
+All-MPNet-Base-v2,324,3,472,1876
+All-MPNet-Base-v2,325,2,472,1876
+All-MPNet-Base-v2,326,3,472,1876
+All-MPNet-Base-v2,327,2,472,1876
+All-MPNet-Base-v2,328,3,472,1876
+All-MPNet-Base-v2,329,6,472,1876
+All-MPNet-Base-v2,330,3,472,1876
+All-MPNet-Base-v2,331,2,472,1876
+All-MPNet-Base-v2,332,3,472,1876
+All-MPNet-Base-v2,333,2,472,1876
+All-MPNet-Base-v2,334,3,472,1876
+All-MPNet-Base-v2,335,8,472,1876
+All-MPNet-Base-v2,336,3,472,1876
+All-MPNet-Base-v2,337,6,472,1876
+All-MPNet-Base-v2,338,2,472,1876
+All-MPNet-Base-v2,339,2,472,1876
+All-MPNet-Base-v2,340,3,472,1876
+All-MPNet-Base-v2,341,2,472,1876
+All-MPNet-Base-v2,342,2,472,1876
+All-MPNet-Base-v2,343,2,472,1876
+All-MPNet-Base-v2,344,3,472,1876
+All-MPNet-Base-v2,345,2,472,1876
+All-MPNet-Base-v2,346,3,472,1876
+All-MPNet-Base-v2,347,3,472,1876
+All-MPNet-Base-v2,348,2,472,1876
+All-MPNet-Base-v2,349,2,472,1876
+All-MPNet-Base-v2,350,2,472,1876
+All-MPNet-Base-v2,351,3,472,1876
+All-MPNet-Base-v2,352,4,472,1876
+All-MPNet-Base-v2,353,2,472,1876
+All-MPNet-Base-v2,354,2,472,1876
+All-MPNet-Base-v2,355,2,472,1876
+All-MPNet-Base-v2,356,2,472,1876
+All-MPNet-Base-v2,357,5,472,1876
+All-MPNet-Base-v2,358,2,472,1876
+All-MPNet-Base-v2,359,2,472,1876
+All-MPNet-Base-v2,360,2,472,1876
+All-MPNet-Base-v2,361,2,472,1876
+All-MPNet-Base-v2,362,2,472,1876
+All-MPNet-Base-v2,363,4,472,1876
+All-MPNet-Base-v2,364,2,472,1876
+All-MPNet-Base-v2,365,2,472,1876
+All-MPNet-Base-v2,366,2,472,1876
+All-MPNet-Base-v2,367,4,472,1876
+All-MPNet-Base-v2,368,2,472,1876
+All-MPNet-Base-v2,369,4,472,1876
+All-MPNet-Base-v2,370,2,472,1876
+All-MPNet-Base-v2,371,5,472,1876
+All-MPNet-Base-v2,372,2,472,1876
+All-MPNet-Base-v2,373,2,472,1876
+All-MPNet-Base-v2,374,3,472,1876
+All-MPNet-Base-v2,375,2,472,1876
+All-MPNet-Base-v2,376,3,472,1876
+All-MPNet-Base-v2,377,2,472,1876
+All-MPNet-Base-v2,378,3,472,1876
+All-MPNet-Base-v2,379,4,472,1876
+All-MPNet-Base-v2,380,2,472,1876
+All-MPNet-Base-v2,381,3,472,1876
+All-MPNet-Base-v2,382,4,472,1876
+All-MPNet-Base-v2,383,3,472,1876
+All-MPNet-Base-v2,384,3,472,1876
+All-MPNet-Base-v2,385,4,472,1876
+All-MPNet-Base-v2,386,5,472,1876
+All-MPNet-Base-v2,387,2,472,1876
+All-MPNet-Base-v2,388,3,472,1876
+All-MPNet-Base-v2,389,2,472,1876
+All-MPNet-Base-v2,390,4,472,1876
+All-MPNet-Base-v2,391,3,472,1876
+All-MPNet-Base-v2,392,2,472,1876
+All-MPNet-Base-v2,393,2,472,1876
+All-MPNet-Base-v2,394,4,472,1876
+All-MPNet-Base-v2,395,2,472,1876
+All-MPNet-Base-v2,396,3,472,1876
+All-MPNet-Base-v2,397,4,472,1876
+All-MPNet-Base-v2,398,3,472,1876
+All-MPNet-Base-v2,399,2,472,1876
+All-MPNet-Base-v2,400,6,472,1876
+All-MPNet-Base-v2,401,6,472,1876
+All-MPNet-Base-v2,402,2,472,1876
+All-MPNet-Base-v2,403,5,472,1876
+All-MPNet-Base-v2,404,2,472,1876
+All-MPNet-Base-v2,405,8,472,1876
+All-MPNet-Base-v2,406,6,472,1876
+All-MPNet-Base-v2,407,3,472,1876
+All-MPNet-Base-v2,408,3,472,1876
+All-MPNet-Base-v2,409,2,472,1876
+All-MPNet-Base-v2,410,4,472,1876
+All-MPNet-Base-v2,411,2,472,1876
+All-MPNet-Base-v2,412,4,472,1876
+All-MPNet-Base-v2,413,2,472,1876
+All-MPNet-Base-v2,414,2,472,1876
+All-MPNet-Base-v2,415,3,472,1876
+All-MPNet-Base-v2,416,2,472,1876
+All-MPNet-Base-v2,417,3,472,1876
+All-MPNet-Base-v2,418,3,472,1876
+All-MPNet-Base-v2,419,2,472,1876
+All-MPNet-Base-v2,420,2,472,1876
+All-MPNet-Base-v2,421,3,472,1876
+All-MPNet-Base-v2,422,3,472,1876
+All-MPNet-Base-v2,423,3,472,1876
+All-MPNet-Base-v2,424,3,472,1876
+All-MPNet-Base-v2,425,5,472,1876
+All-MPNet-Base-v2,426,2,472,1876
+All-MPNet-Base-v2,427,2,472,1876
+All-MPNet-Base-v2,428,4,472,1876
+All-MPNet-Base-v2,429,3,472,1876
+All-MPNet-Base-v2,430,7,472,1876
+All-MPNet-Base-v2,431,2,472,1876
+All-MPNet-Base-v2,432,3,472,1876
+All-MPNet-Base-v2,433,2,472,1876
+All-MPNet-Base-v2,434,4,472,1876
+All-MPNet-Base-v2,435,3,472,1876
+All-MPNet-Base-v2,436,7,472,1876
+All-MPNet-Base-v2,437,2,472,1876
+All-MPNet-Base-v2,438,5,472,1876
+All-MPNet-Base-v2,439,3,472,1876
+All-MPNet-Base-v2,440,4,472,1876
+All-MPNet-Base-v2,441,5,472,1876
+All-MPNet-Base-v2,442,2,472,1876
+All-MPNet-Base-v2,443,3,472,1876
+All-MPNet-Base-v2,444,2,472,1876
+All-MPNet-Base-v2,445,2,472,1876
+All-MPNet-Base-v2,446,2,472,1876
+All-MPNet-Base-v2,447,5,472,1876
+All-MPNet-Base-v2,448,3,472,1876
+All-MPNet-Base-v2,449,3,472,1876
+All-MPNet-Base-v2,450,2,472,1876
+All-MPNet-Base-v2,451,3,472,1876
+All-MPNet-Base-v2,452,7,472,1876
+All-MPNet-Base-v2,453,4,472,1876
+All-MPNet-Base-v2,454,5,472,1876
+All-MPNet-Base-v2,455,3,472,1876
+All-MPNet-Base-v2,456,6,472,1876
+All-MPNet-Base-v2,457,2,472,1876
+All-MPNet-Base-v2,458,2,472,1876
+All-MPNet-Base-v2,459,2,472,1876
+All-MPNet-Base-v2,460,2,472,1876
+All-MPNet-Base-v2,461,3,472,1876
+All-MPNet-Base-v2,462,2,472,1876
+All-MPNet-Base-v2,463,2,472,1876
+All-MPNet-Base-v2,464,5,472,1876
+All-MPNet-Base-v2,465,3,472,1876
+All-MPNet-Base-v2,466,2,472,1876
+All-MPNet-Base-v2,467,3,472,1876
+All-MPNet-Base-v2,468,2,472,1876
+All-MPNet-Base-v2,469,9,472,1876
+All-MPNet-Base-v2,470,2,472,1876
+All-MPNet-Base-v2,471,3,472,1876
+All-MPNet-Base-v2,472,5,472,1876
+All-MPNet-Base-v2,473,2,472,1876
+All-MPNet-Base-v2,474,7,472,1876
+All-MPNet-Base-v2,475,2,472,1876
+All-MPNet-Base-v2,476,4,472,1876
+All-MPNet-Base-v2,477,2,472,1876
+All-MPNet-Base-v2,478,2,472,1876
+All-MPNet-Base-v2,479,2,472,1876
+All-MPNet-Base-v2,480,4,472,1876
+All-MPNet-Base-v2,481,3,472,1876
+All-MPNet-Base-v2,482,3,472,1876
+All-MPNet-Base-v2,483,3,472,1876
+All-MPNet-Base-v2,484,2,472,1876
+All-MPNet-Base-v2,485,2,472,1876
+All-MPNet-Base-v2,486,2,472,1876
+All-MPNet-Base-v2,487,2,472,1876
+All-MPNet-Base-v2,488,2,472,1876
+All-MPNet-Base-v2,489,5,472,1876
+All-MPNet-Base-v2,490,2,472,1876
+All-MPNet-Base-v2,491,2,472,1876
+MPNet-Personality,0,2,487,1876
+MPNet-Personality,1,2,487,1876
+MPNet-Personality,2,2,487,1876
+MPNet-Personality,3,3,487,1876
+MPNet-Personality,4,2,487,1876
+MPNet-Personality,5,2,487,1876
+MPNet-Personality,6,2,487,1876
+MPNet-Personality,7,4,487,1876
+MPNet-Personality,8,4,487,1876
+MPNet-Personality,9,2,487,1876
+MPNet-Personality,10,2,487,1876
+MPNet-Personality,11,3,487,1876
+MPNet-Personality,12,2,487,1876
+MPNet-Personality,13,2,487,1876
+MPNet-Personality,14,2,487,1876
+MPNet-Personality,15,2,487,1876
+MPNet-Personality,16,2,487,1876
+MPNet-Personality,17,2,487,1876
+MPNet-Personality,18,2,487,1876
+MPNet-Personality,19,2,487,1876
+MPNet-Personality,20,2,487,1876
+MPNet-Personality,21,2,487,1876
+MPNet-Personality,22,2,487,1876
+MPNet-Personality,23,3,487,1876
+MPNet-Personality,24,2,487,1876
+MPNet-Personality,25,2,487,1876
+MPNet-Personality,26,3,487,1876
+MPNet-Personality,27,3,487,1876
+MPNet-Personality,28,3,487,1876
+MPNet-Personality,29,2,487,1876
+MPNet-Personality,30,2,487,1876
+MPNet-Personality,31,2,487,1876
+MPNet-Personality,32,2,487,1876
+MPNet-Personality,33,2,487,1876
+MPNet-Personality,34,2,487,1876
+MPNet-Personality,35,2,487,1876
+MPNet-Personality,36,2,487,1876
+MPNet-Personality,37,3,487,1876
+MPNet-Personality,38,3,487,1876
+MPNet-Personality,39,2,487,1876
+MPNet-Personality,40,2,487,1876
+MPNet-Personality,41,2,487,1876
+MPNet-Personality,42,4,487,1876
+MPNet-Personality,43,4,487,1876
+MPNet-Personality,44,2,487,1876
+MPNet-Personality,45,3,487,1876
+MPNet-Personality,46,2,487,1876
+MPNet-Personality,47,2,487,1876
+MPNet-Personality,48,3,487,1876
+MPNet-Personality,49,2,487,1876
+MPNet-Personality,50,3,487,1876
+MPNet-Personality,51,2,487,1876
+MPNet-Personality,52,3,487,1876
+MPNet-Personality,53,3,487,1876
+MPNet-Personality,54,7,487,1876
+MPNet-Personality,55,4,487,1876
+MPNet-Personality,56,3,487,1876
+MPNet-Personality,57,3,487,1876
+MPNet-Personality,58,2,487,1876
+MPNet-Personality,59,3,487,1876
+MPNet-Personality,60,3,487,1876
+MPNet-Personality,61,3,487,1876
+MPNet-Personality,62,3,487,1876
+MPNet-Personality,63,2,487,1876
+MPNet-Personality,64,3,487,1876
+MPNet-Personality,65,3,487,1876
+MPNet-Personality,66,5,487,1876
+MPNet-Personality,67,2,487,1876
+MPNet-Personality,68,3,487,1876
+MPNet-Personality,69,2,487,1876
+MPNet-Personality,70,2,487,1876
+MPNet-Personality,71,3,487,1876
+MPNet-Personality,72,5,487,1876
+MPNet-Personality,73,2,487,1876
+MPNet-Personality,74,3,487,1876
+MPNet-Personality,75,2,487,1876
+MPNet-Personality,76,2,487,1876
+MPNet-Personality,77,3,487,1876
+MPNet-Personality,78,2,487,1876
+MPNet-Personality,79,5,487,1876
+MPNet-Personality,80,2,487,1876
+MPNet-Personality,81,4,487,1876
+MPNet-Personality,82,7,487,1876
+MPNet-Personality,83,3,487,1876
+MPNet-Personality,84,3,487,1876
+MPNet-Personality,85,6,487,1876
+MPNet-Personality,86,2,487,1876
+MPNet-Personality,87,2,487,1876
+MPNet-Personality,88,4,487,1876
+MPNet-Personality,89,8,487,1876
+MPNet-Personality,90,2,487,1876
+MPNet-Personality,91,2,487,1876
+MPNet-Personality,92,2,487,1876
+MPNet-Personality,93,5,487,1876
+MPNet-Personality,94,2,487,1876
+MPNet-Personality,95,2,487,1876
+MPNet-Personality,96,2,487,1876
+MPNet-Personality,97,5,487,1876
+MPNet-Personality,98,3,487,1876
+MPNet-Personality,99,5,487,1876
+MPNet-Personality,100,4,487,1876
+MPNet-Personality,101,4,487,1876
+MPNet-Personality,102,4,487,1876
+MPNet-Personality,103,2,487,1876
+MPNet-Personality,104,5,487,1876
+MPNet-Personality,105,4,487,1876
+MPNet-Personality,106,7,487,1876
+MPNet-Personality,107,2,487,1876
+MPNet-Personality,108,2,487,1876
+MPNet-Personality,109,2,487,1876
+MPNet-Personality,110,3,487,1876
+MPNet-Personality,111,3,487,1876
+MPNet-Personality,112,2,487,1876
+MPNet-Personality,113,3,487,1876
+MPNet-Personality,114,2,487,1876
+MPNet-Personality,115,6,487,1876
+MPNet-Personality,116,2,487,1876
+MPNet-Personality,117,4,487,1876
+MPNet-Personality,118,3,487,1876
+MPNet-Personality,119,2,487,1876
+MPNet-Personality,120,2,487,1876
+MPNet-Personality,121,2,487,1876
+MPNet-Personality,122,3,487,1876
+MPNet-Personality,123,4,487,1876
+MPNet-Personality,124,4,487,1876
+MPNet-Personality,125,4,487,1876
+MPNet-Personality,126,2,487,1876
+MPNet-Personality,127,2,487,1876
+MPNet-Personality,128,2,487,1876
+MPNet-Personality,129,3,487,1876
+MPNet-Personality,130,2,487,1876
+MPNet-Personality,131,2,487,1876
+MPNet-Personality,132,4,487,1876
+MPNet-Personality,133,2,487,1876
+MPNet-Personality,134,3,487,1876
+MPNet-Personality,135,2,487,1876
+MPNet-Personality,136,4,487,1876
+MPNet-Personality,137,2,487,1876
+MPNet-Personality,138,2,487,1876
+MPNet-Personality,139,4,487,1876
+MPNet-Personality,140,2,487,1876
+MPNet-Personality,141,3,487,1876
+MPNet-Personality,142,2,487,1876
+MPNet-Personality,143,3,487,1876
+MPNet-Personality,144,2,487,1876
+MPNet-Personality,145,6,487,1876
+MPNet-Personality,146,3,487,1876
+MPNet-Personality,147,5,487,1876
+MPNet-Personality,148,2,487,1876
+MPNet-Personality,149,2,487,1876
+MPNet-Personality,150,2,487,1876
+MPNet-Personality,151,3,487,1876
+MPNet-Personality,152,4,487,1876
+MPNet-Personality,153,2,487,1876
+MPNet-Personality,154,3,487,1876
+MPNet-Personality,155,3,487,1876
+MPNet-Personality,156,7,487,1876
+MPNet-Personality,157,2,487,1876
+MPNet-Personality,158,4,487,1876
+MPNet-Personality,159,6,487,1876
+MPNet-Personality,160,4,487,1876
+MPNet-Personality,161,2,487,1876
+MPNet-Personality,162,2,487,1876
+MPNet-Personality,163,3,487,1876
+MPNet-Personality,164,2,487,1876
+MPNet-Personality,165,3,487,1876
+MPNet-Personality,166,2,487,1876
+MPNet-Personality,167,2,487,1876
+MPNet-Personality,168,2,487,1876
+MPNet-Personality,169,5,487,1876
+MPNet-Personality,170,2,487,1876
+MPNet-Personality,171,2,487,1876
+MPNet-Personality,172,5,487,1876
+MPNet-Personality,173,2,487,1876
+MPNet-Personality,174,2,487,1876
+MPNet-Personality,175,2,487,1876
+MPNet-Personality,176,2,487,1876
+MPNet-Personality,177,2,487,1876
+MPNet-Personality,178,2,487,1876
+MPNet-Personality,179,4,487,1876
+MPNet-Personality,180,4,487,1876
+MPNet-Personality,181,2,487,1876
+MPNet-Personality,182,3,487,1876
+MPNet-Personality,183,5,487,1876
+MPNet-Personality,184,2,487,1876
+MPNet-Personality,185,3,487,1876
+MPNet-Personality,186,2,487,1876
+MPNet-Personality,187,3,487,1876
+MPNet-Personality,188,2,487,1876
+MPNet-Personality,189,2,487,1876
+MPNet-Personality,190,3,487,1876
+MPNet-Personality,191,3,487,1876
+MPNet-Personality,192,3,487,1876
+MPNet-Personality,193,2,487,1876
+MPNet-Personality,194,2,487,1876
+MPNet-Personality,195,3,487,1876
+MPNet-Personality,196,3,487,1876
+MPNet-Personality,197,3,487,1876
+MPNet-Personality,198,2,487,1876
+MPNet-Personality,199,2,487,1876
+MPNet-Personality,200,3,487,1876
+MPNet-Personality,201,2,487,1876
+MPNet-Personality,202,4,487,1876
+MPNet-Personality,203,2,487,1876
+MPNet-Personality,204,2,487,1876
+MPNet-Personality,205,3,487,1876
+MPNet-Personality,206,2,487,1876
+MPNet-Personality,207,3,487,1876
+MPNet-Personality,208,5,487,1876
+MPNet-Personality,209,2,487,1876
+MPNet-Personality,210,4,487,1876
+MPNet-Personality,211,2,487,1876
+MPNet-Personality,212,2,487,1876
+MPNet-Personality,213,2,487,1876
+MPNet-Personality,214,6,487,1876
+MPNet-Personality,215,2,487,1876
+MPNet-Personality,216,4,487,1876
+MPNet-Personality,217,2,487,1876
+MPNet-Personality,218,2,487,1876
+MPNet-Personality,219,3,487,1876
+MPNet-Personality,220,4,487,1876
+MPNet-Personality,221,3,487,1876
+MPNet-Personality,222,2,487,1876
+MPNet-Personality,223,2,487,1876
+MPNet-Personality,224,2,487,1876
+MPNet-Personality,225,2,487,1876
+MPNet-Personality,226,2,487,1876
+MPNet-Personality,227,2,487,1876
+MPNet-Personality,228,2,487,1876
+MPNet-Personality,229,4,487,1876
+MPNet-Personality,230,2,487,1876
+MPNet-Personality,231,6,487,1876
+MPNet-Personality,232,2,487,1876
+MPNet-Personality,233,3,487,1876
+MPNet-Personality,234,3,487,1876
+MPNet-Personality,235,5,487,1876
+MPNet-Personality,236,2,487,1876
+MPNet-Personality,237,2,487,1876
+MPNet-Personality,238,2,487,1876
+MPNet-Personality,239,2,487,1876
+MPNet-Personality,240,4,487,1876
+MPNet-Personality,241,3,487,1876
+MPNet-Personality,242,2,487,1876
+MPNet-Personality,243,2,487,1876
+MPNet-Personality,244,2,487,1876
+MPNet-Personality,245,2,487,1876
+MPNet-Personality,246,2,487,1876
+MPNet-Personality,247,2,487,1876
+MPNet-Personality,248,3,487,1876
+MPNet-Personality,249,2,487,1876
+MPNet-Personality,250,2,487,1876
+MPNet-Personality,251,7,487,1876
+MPNet-Personality,252,3,487,1876
+MPNet-Personality,253,2,487,1876
+MPNet-Personality,254,2,487,1876
+MPNet-Personality,255,3,487,1876
+MPNet-Personality,256,4,487,1876
+MPNet-Personality,257,4,487,1876
+MPNet-Personality,258,3,487,1876
+MPNet-Personality,259,4,487,1876
+MPNet-Personality,260,2,487,1876
+MPNet-Personality,261,3,487,1876
+MPNet-Personality,262,2,487,1876
+MPNet-Personality,263,3,487,1876
+MPNet-Personality,264,3,487,1876
+MPNet-Personality,265,2,487,1876
+MPNet-Personality,266,2,487,1876
+MPNet-Personality,267,4,487,1876
+MPNet-Personality,268,2,487,1876
+MPNet-Personality,269,2,487,1876
+MPNet-Personality,270,2,487,1876
+MPNet-Personality,271,2,487,1876
+MPNet-Personality,272,3,487,1876
+MPNet-Personality,273,2,487,1876
+MPNet-Personality,274,4,487,1876
+MPNet-Personality,275,2,487,1876
+MPNet-Personality,276,3,487,1876
+MPNet-Personality,277,4,487,1876
+MPNet-Personality,278,4,487,1876
+MPNet-Personality,279,9,487,1876
+MPNet-Personality,280,2,487,1876
+MPNet-Personality,281,3,487,1876
+MPNet-Personality,282,3,487,1876
+MPNet-Personality,283,2,487,1876
+MPNet-Personality,284,3,487,1876
+MPNet-Personality,285,2,487,1876
+MPNet-Personality,286,2,487,1876
+MPNet-Personality,287,4,487,1876
+MPNet-Personality,288,3,487,1876
+MPNet-Personality,289,5,487,1876
+MPNet-Personality,290,2,487,1876
+MPNet-Personality,291,2,487,1876
+MPNet-Personality,292,2,487,1876
+MPNet-Personality,293,3,487,1876
+MPNet-Personality,294,3,487,1876
+MPNet-Personality,295,3,487,1876
+MPNet-Personality,296,2,487,1876
+MPNet-Personality,297,5,487,1876
+MPNet-Personality,298,3,487,1876
+MPNet-Personality,299,2,487,1876
+MPNet-Personality,300,2,487,1876
+MPNet-Personality,301,2,487,1876
+MPNet-Personality,302,3,487,1876
+MPNet-Personality,303,2,487,1876
+MPNet-Personality,304,2,487,1876
+MPNet-Personality,305,2,487,1876
+MPNet-Personality,306,2,487,1876
+MPNet-Personality,307,2,487,1876
+MPNet-Personality,308,3,487,1876
+MPNet-Personality,309,2,487,1876
+MPNet-Personality,310,2,487,1876
+MPNet-Personality,311,3,487,1876
+MPNet-Personality,312,3,487,1876
+MPNet-Personality,313,2,487,1876
+MPNet-Personality,314,3,487,1876
+MPNet-Personality,315,2,487,1876
+MPNet-Personality,316,2,487,1876
+MPNet-Personality,317,3,487,1876
+MPNet-Personality,318,3,487,1876
+MPNet-Personality,319,4,487,1876
+MPNet-Personality,320,5,487,1876
+MPNet-Personality,321,6,487,1876
+MPNet-Personality,322,7,487,1876
+MPNet-Personality,323,2,487,1876
+MPNet-Personality,324,13,487,1876
+MPNet-Personality,325,2,487,1876
+MPNet-Personality,326,2,487,1876
+MPNet-Personality,327,4,487,1876
+MPNet-Personality,328,2,487,1876
+MPNet-Personality,329,3,487,1876
+MPNet-Personality,330,5,487,1876
+MPNet-Personality,331,3,487,1876
+MPNet-Personality,332,3,487,1876
+MPNet-Personality,333,3,487,1876
+MPNet-Personality,334,2,487,1876
+MPNet-Personality,335,2,487,1876
+MPNet-Personality,336,2,487,1876
+MPNet-Personality,337,2,487,1876
+MPNet-Personality,338,8,487,1876
+MPNet-Personality,339,2,487,1876
+MPNet-Personality,340,2,487,1876
+MPNet-Personality,341,5,487,1876
+MPNet-Personality,342,2,487,1876
+MPNet-Personality,343,3,487,1876
+MPNet-Personality,344,2,487,1876
+MPNet-Personality,345,5,487,1876
+MPNet-Personality,346,3,487,1876
+MPNet-Personality,347,2,487,1876
+MPNet-Personality,348,2,487,1876
+MPNet-Personality,349,2,487,1876
+MPNet-Personality,350,4,487,1876
+MPNet-Personality,351,3,487,1876
+MPNet-Personality,352,2,487,1876
+MPNet-Personality,353,5,487,1876
+MPNet-Personality,354,6,487,1876
+MPNet-Personality,355,2,487,1876
+MPNet-Personality,356,2,487,1876
+MPNet-Personality,357,3,487,1876
+MPNet-Personality,358,2,487,1876
+MPNet-Personality,359,5,487,1876
+MPNet-Personality,360,2,487,1876
+MPNet-Personality,361,3,487,1876
+MPNet-Personality,362,2,487,1876
+MPNet-Personality,363,4,487,1876
+MPNet-Personality,364,2,487,1876
+MPNet-Personality,365,2,487,1876
+MPNet-Personality,366,2,487,1876
+MPNet-Personality,367,2,487,1876
+MPNet-Personality,368,3,487,1876
+MPNet-Personality,369,4,487,1876
+MPNet-Personality,370,4,487,1876
+MPNet-Personality,371,2,487,1876
+MPNet-Personality,372,2,487,1876
+MPNet-Personality,373,3,487,1876
+MPNet-Personality,374,2,487,1876
+MPNet-Personality,375,3,487,1876
+MPNet-Personality,376,5,487,1876
+MPNet-Personality,377,2,487,1876
+MPNet-Personality,378,2,487,1876
+MPNet-Personality,379,2,487,1876
+MPNet-Personality,380,2,487,1876
+MPNet-Personality,381,2,487,1876
+MPNet-Personality,382,2,487,1876
+MPNet-Personality,383,3,487,1876
+MPNet-Personality,384,2,487,1876
+MPNet-Personality,385,2,487,1876
+MPNet-Personality,386,3,487,1876
+MPNet-Personality,387,4,487,1876
+MPNet-Personality,388,2,487,1876
+MPNet-Personality,389,2,487,1876
+MPNet-Personality,390,2,487,1876
+MPNet-Personality,391,2,487,1876
+MPNet-Personality,392,2,487,1876
+MPNet-Personality,393,3,487,1876
+MPNet-Personality,394,5,487,1876
+MPNet-Personality,395,4,487,1876
+MPNet-Personality,396,2,487,1876
+MPNet-Personality,397,3,487,1876
+MPNet-Personality,398,4,487,1876
+MPNet-Personality,399,2,487,1876
+MPNet-Personality,400,5,487,1876
+MPNet-Personality,401,4,487,1876
+MPNet-Personality,402,2,487,1876
+MPNet-Personality,403,2,487,1876
+MPNet-Personality,404,2,487,1876
+MPNet-Personality,405,3,487,1876
+MPNet-Personality,406,3,487,1876
+MPNet-Personality,407,3,487,1876
+MPNet-Personality,408,2,487,1876
+MPNet-Personality,409,2,487,1876
+MPNet-Personality,410,3,487,1876
+MPNet-Personality,411,2,487,1876
+MPNet-Personality,412,4,487,1876
+MPNet-Personality,413,2,487,1876
+MPNet-Personality,414,6,487,1876
+MPNet-Personality,415,2,487,1876
+MPNet-Personality,416,5,487,1876
+MPNet-Personality,417,3,487,1876
+MPNet-Personality,418,2,487,1876
+MPNet-Personality,419,5,487,1876
+MPNet-Personality,420,6,487,1876
+MPNet-Personality,421,5,487,1876
+MPNet-Personality,422,5,487,1876
+MPNet-Personality,423,3,487,1876
+MPNet-Personality,424,7,487,1876
+MPNet-Personality,425,2,487,1876
+MPNet-Personality,426,4,487,1876
+MPNet-Personality,427,2,487,1876
+MPNet-Personality,428,2,487,1876
+MPNet-Personality,429,3,487,1876
+MPNet-Personality,430,3,487,1876
+MPNet-Personality,431,2,487,1876
+MPNet-Personality,432,4,487,1876
+MPNet-Personality,433,4,487,1876
+MPNet-Personality,434,2,487,1876
+MPNet-Personality,435,3,487,1876
+MPNet-Personality,436,4,487,1876
+MPNet-Personality,437,2,487,1876
+MPNet-Personality,438,2,487,1876
+MPNet-Personality,439,3,487,1876
+MPNet-Personality,440,3,487,1876
+MPNet-Personality,441,2,487,1876
+MPNet-Personality,442,2,487,1876
+MPNet-Personality,443,3,487,1876
+MPNet-Personality,444,2,487,1876
+MPNet-Personality,445,3,487,1876
+MPNet-Personality,446,2,487,1876
+MPNet-Personality,447,4,487,1876
+MPNet-Personality,448,4,487,1876
+MPNet-Personality,449,3,487,1876
+MPNet-Personality,450,4,487,1876
+MPNet-Personality,451,3,487,1876
+MPNet-Personality,452,5,487,1876
+MPNet-Personality,453,3,487,1876
+MPNet-Personality,454,2,487,1876
+MPNet-Personality,455,2,487,1876
+MPNet-Personality,456,2,487,1876
+MPNet-Personality,457,2,487,1876
+MPNet-Personality,458,2,487,1876
+MPNet-Personality,459,2,487,1876
+MPNet-Personality,460,2,487,1876
+MPNet-Personality,461,7,487,1876
+MPNet-Personality,462,2,487,1876
+MPNet-Personality,463,2,487,1876
+MPNet-Personality,464,3,487,1876
+MPNet-Personality,465,3,487,1876
+MPNet-Personality,466,3,487,1876
+MPNet-Personality,467,3,487,1876
+MPNet-Personality,468,2,487,1876
+MPNet-Personality,469,3,487,1876
+MPNet-Personality,470,3,487,1876
+MPNet-Personality,471,4,487,1876
+MPNet-Personality,472,2,487,1876
+MPNet-Personality,473,2,487,1876
+MPNet-Personality,474,6,487,1876
+MPNet-Personality,475,4,487,1876
+SciBERT (SciVocab),0,2,724,1876
+SciBERT (SciVocab),1,5,724,1876
+SciBERT (SciVocab),2,2,724,1876
+SciBERT (SciVocab),3,2,724,1876
+SciBERT (SciVocab),4,2,724,1876
+SciBERT (SciVocab),5,6,724,1876
+SciBERT (SciVocab),6,2,724,1876
+SciBERT (SciVocab),7,3,724,1876
+SciBERT (SciVocab),8,2,724,1876
+SciBERT (SciVocab),9,3,724,1876
+SciBERT (SciVocab),10,2,724,1876
+SciBERT (SciVocab),11,2,724,1876
+SciBERT (SciVocab),12,2,724,1876
+SciBERT (SciVocab),13,2,724,1876
+SciBERT (SciVocab),14,2,724,1876
+SciBERT (SciVocab),15,3,724,1876
+SciBERT (SciVocab),16,3,724,1876
+SciBERT (SciVocab),17,2,724,1876
+SciBERT (SciVocab),18,2,724,1876
+SciBERT (SciVocab),19,3,724,1876
+SciBERT (SciVocab),20,2,724,1876
+SciBERT (SciVocab),21,2,724,1876
+SciBERT (SciVocab),22,3,724,1876
+SciBERT (SciVocab),23,2,724,1876
+SciBERT (SciVocab),24,2,724,1876
+SciBERT (SciVocab),25,2,724,1876
+SciBERT (SciVocab),26,2,724,1876
+SciBERT (SciVocab),27,2,724,1876
+SciBERT (SciVocab),28,3,724,1876
+SciBERT (SciVocab),29,2,724,1876
+SciBERT (SciVocab),30,2,724,1876
+SciBERT (SciVocab),31,2,724,1876
+SciBERT (SciVocab),32,2,724,1876
+SciBERT (SciVocab),33,3,724,1876
+SciBERT (SciVocab),34,2,724,1876
+SciBERT (SciVocab),35,2,724,1876
+SciBERT (SciVocab),36,2,724,1876
+SciBERT (SciVocab),37,2,724,1876
+SciBERT (SciVocab),38,2,724,1876
+SciBERT (SciVocab),39,2,724,1876
+SciBERT (SciVocab),40,2,724,1876
+SciBERT (SciVocab),41,2,724,1876
+SciBERT (SciVocab),42,2,724,1876
+SciBERT (SciVocab),43,4,724,1876
+SciBERT (SciVocab),44,2,724,1876
+SciBERT (SciVocab),45,2,724,1876
+SciBERT (SciVocab),46,3,724,1876
+SciBERT (SciVocab),47,4,724,1876
+SciBERT (SciVocab),48,2,724,1876
+SciBERT (SciVocab),49,2,724,1876
+SciBERT (SciVocab),50,2,724,1876
+SciBERT (SciVocab),51,2,724,1876
+SciBERT (SciVocab),52,6,724,1876
+SciBERT (SciVocab),53,3,724,1876
+SciBERT (SciVocab),54,2,724,1876
+SciBERT (SciVocab),55,2,724,1876
+SciBERT (SciVocab),56,3,724,1876
+SciBERT (SciVocab),57,2,724,1876
+SciBERT (SciVocab),58,2,724,1876
+SciBERT (SciVocab),59,2,724,1876
+SciBERT (SciVocab),60,2,724,1876
+SciBERT (SciVocab),61,5,724,1876
+SciBERT (SciVocab),62,2,724,1876
+SciBERT (SciVocab),63,3,724,1876
+SciBERT (SciVocab),64,2,724,1876
+SciBERT (SciVocab),65,3,724,1876
+SciBERT (SciVocab),66,2,724,1876
+SciBERT (SciVocab),67,2,724,1876
+SciBERT (SciVocab),68,2,724,1876
+SciBERT (SciVocab),69,2,724,1876
+SciBERT (SciVocab),70,2,724,1876
+SciBERT (SciVocab),71,5,724,1876
+SciBERT (SciVocab),72,2,724,1876
+SciBERT (SciVocab),73,2,724,1876
+SciBERT (SciVocab),74,2,724,1876
+SciBERT (SciVocab),75,3,724,1876
+SciBERT (SciVocab),76,4,724,1876
+SciBERT (SciVocab),77,5,724,1876
+SciBERT (SciVocab),78,2,724,1876
+SciBERT (SciVocab),79,2,724,1876
+SciBERT (SciVocab),80,2,724,1876
+SciBERT (SciVocab),81,2,724,1876
+SciBERT (SciVocab),82,2,724,1876
+SciBERT (SciVocab),83,2,724,1876
+SciBERT (SciVocab),84,2,724,1876
+SciBERT (SciVocab),85,5,724,1876
+SciBERT (SciVocab),86,3,724,1876
+SciBERT (SciVocab),87,3,724,1876
+SciBERT (SciVocab),88,2,724,1876
+SciBERT (SciVocab),89,3,724,1876
+SciBERT (SciVocab),90,3,724,1876
+SciBERT (SciVocab),91,2,724,1876
+SciBERT (SciVocab),92,2,724,1876
+SciBERT (SciVocab),93,3,724,1876
+SciBERT (SciVocab),94,2,724,1876
+SciBERT (SciVocab),95,3,724,1876
+SciBERT (SciVocab),96,4,724,1876
+SciBERT (SciVocab),97,2,724,1876
+SciBERT (SciVocab),98,2,724,1876
+SciBERT (SciVocab),99,2,724,1876
+SciBERT (SciVocab),100,3,724,1876
+SciBERT (SciVocab),101,2,724,1876
+SciBERT (SciVocab),102,5,724,1876
+SciBERT (SciVocab),103,2,724,1876
+SciBERT (SciVocab),104,2,724,1876
+SciBERT (SciVocab),105,2,724,1876
+SciBERT (SciVocab),106,2,724,1876
+SciBERT (SciVocab),107,3,724,1876
+SciBERT (SciVocab),108,5,724,1876
+SciBERT (SciVocab),109,2,724,1876
+SciBERT (SciVocab),110,2,724,1876
+SciBERT (SciVocab),111,2,724,1876
+SciBERT (SciVocab),112,2,724,1876
+SciBERT (SciVocab),113,5,724,1876
+SciBERT (SciVocab),114,3,724,1876
+SciBERT (SciVocab),115,2,724,1876
+SciBERT (SciVocab),116,2,724,1876
+SciBERT (SciVocab),117,2,724,1876
+SciBERT (SciVocab),118,2,724,1876
+SciBERT (SciVocab),119,3,724,1876
+SciBERT (SciVocab),120,5,724,1876
+SciBERT (SciVocab),121,3,724,1876
+SciBERT (SciVocab),122,3,724,1876
+SciBERT (SciVocab),123,2,724,1876
+SciBERT (SciVocab),124,4,724,1876
+SciBERT (SciVocab),125,2,724,1876
+SciBERT (SciVocab),126,3,724,1876
+SciBERT (SciVocab),127,2,724,1876
+SciBERT (SciVocab),128,3,724,1876
+SciBERT (SciVocab),129,2,724,1876
+SciBERT (SciVocab),130,2,724,1876
+SciBERT (SciVocab),131,2,724,1876
+SciBERT (SciVocab),132,3,724,1876
+SciBERT (SciVocab),133,2,724,1876
+SciBERT (SciVocab),134,3,724,1876
+SciBERT (SciVocab),135,2,724,1876
+SciBERT (SciVocab),136,2,724,1876
+SciBERT (SciVocab),137,3,724,1876
+SciBERT (SciVocab),138,2,724,1876
+SciBERT (SciVocab),139,5,724,1876
+SciBERT (SciVocab),140,3,724,1876
+SciBERT (SciVocab),141,2,724,1876
+SciBERT (SciVocab),142,2,724,1876
+SciBERT (SciVocab),143,2,724,1876
+SciBERT (SciVocab),144,2,724,1876
+SciBERT (SciVocab),145,2,724,1876
+SciBERT (SciVocab),146,2,724,1876
+SciBERT (SciVocab),147,2,724,1876
+SciBERT (SciVocab),148,2,724,1876
+SciBERT (SciVocab),149,2,724,1876
+SciBERT (SciVocab),150,2,724,1876
+SciBERT (SciVocab),151,2,724,1876
+SciBERT (SciVocab),152,2,724,1876
+SciBERT (SciVocab),153,2,724,1876
+SciBERT (SciVocab),154,3,724,1876
+SciBERT (SciVocab),155,2,724,1876
+SciBERT (SciVocab),156,2,724,1876
+SciBERT (SciVocab),157,2,724,1876
+SciBERT (SciVocab),158,2,724,1876
+SciBERT (SciVocab),159,2,724,1876
+SciBERT (SciVocab),160,2,724,1876
+SciBERT (SciVocab),161,2,724,1876
+SciBERT (SciVocab),162,5,724,1876
+SciBERT (SciVocab),163,2,724,1876
+SciBERT (SciVocab),164,2,724,1876
+SciBERT (SciVocab),165,2,724,1876
+SciBERT (SciVocab),166,2,724,1876
+SciBERT (SciVocab),167,2,724,1876
+SciBERT (SciVocab),168,2,724,1876
+SciBERT (SciVocab),169,3,724,1876
+SciBERT (SciVocab),170,4,724,1876
+SciBERT (SciVocab),171,3,724,1876
+SciBERT (SciVocab),172,2,724,1876
+SciBERT (SciVocab),173,2,724,1876
+SciBERT (SciVocab),174,2,724,1876
+SciBERT (SciVocab),175,2,724,1876
+SciBERT (SciVocab),176,2,724,1876
+SciBERT (SciVocab),177,2,724,1876
+SciBERT (SciVocab),178,3,724,1876
+SciBERT (SciVocab),179,5,724,1876
+SciBERT (SciVocab),180,2,724,1876
+SciBERT (SciVocab),181,3,724,1876
+SciBERT (SciVocab),182,2,724,1876
+SciBERT (SciVocab),183,2,724,1876
+SciBERT (SciVocab),184,3,724,1876
+SciBERT (SciVocab),185,5,724,1876
+SciBERT (SciVocab),186,2,724,1876
+SciBERT (SciVocab),187,2,724,1876
+SciBERT (SciVocab),188,2,724,1876
+SciBERT (SciVocab),189,2,724,1876
+SciBERT (SciVocab),190,2,724,1876
+SciBERT (SciVocab),191,2,724,1876
+SciBERT (SciVocab),192,2,724,1876
+SciBERT (SciVocab),193,3,724,1876
+SciBERT (SciVocab),194,3,724,1876
+SciBERT (SciVocab),195,3,724,1876
+SciBERT (SciVocab),196,4,724,1876
+SciBERT (SciVocab),197,3,724,1876
+SciBERT (SciVocab),198,2,724,1876
+SciBERT (SciVocab),199,2,724,1876
+SciBERT (SciVocab),200,4,724,1876
+SciBERT (SciVocab),201,3,724,1876
+SciBERT (SciVocab),202,3,724,1876
+SciBERT (SciVocab),203,3,724,1876
+SciBERT (SciVocab),204,4,724,1876
+SciBERT (SciVocab),205,2,724,1876
+SciBERT (SciVocab),206,3,724,1876
+SciBERT (SciVocab),207,4,724,1876
+SciBERT (SciVocab),208,2,724,1876
+SciBERT (SciVocab),209,4,724,1876
+SciBERT (SciVocab),210,2,724,1876
+SciBERT (SciVocab),211,3,724,1876
+SciBERT (SciVocab),212,2,724,1876
+SciBERT (SciVocab),213,2,724,1876
+SciBERT (SciVocab),214,2,724,1876
+SciBERT (SciVocab),215,2,724,1876
+SciBERT (SciVocab),216,3,724,1876
+SciBERT (SciVocab),217,2,724,1876
+SciBERT (SciVocab),218,3,724,1876
+SciBERT (SciVocab),219,2,724,1876
+SciBERT (SciVocab),220,2,724,1876
+SciBERT (SciVocab),221,2,724,1876
+SciBERT (SciVocab),222,2,724,1876
+SciBERT (SciVocab),223,2,724,1876
+SciBERT (SciVocab),224,6,724,1876
+SciBERT (SciVocab),225,3,724,1876
+SciBERT (SciVocab),226,3,724,1876
+SciBERT (SciVocab),227,4,724,1876
+SciBERT (SciVocab),228,4,724,1876
+SciBERT (SciVocab),229,2,724,1876
+SciBERT (SciVocab),230,2,724,1876
+SciBERT (SciVocab),231,2,724,1876
+SciBERT (SciVocab),232,3,724,1876
+SciBERT (SciVocab),233,2,724,1876
+SciBERT (SciVocab),234,2,724,1876
+SciBERT (SciVocab),235,2,724,1876
+SciBERT (SciVocab),236,2,724,1876
+SciBERT (SciVocab),237,3,724,1876
+SciBERT (SciVocab),238,2,724,1876
+SciBERT (SciVocab),239,3,724,1876
+SciBERT (SciVocab),240,2,724,1876
+SciBERT (SciVocab),241,2,724,1876
+SciBERT (SciVocab),242,5,724,1876
+SciBERT (SciVocab),243,2,724,1876
+SciBERT (SciVocab),244,3,724,1876
+SciBERT (SciVocab),245,3,724,1876
+SciBERT (SciVocab),246,8,724,1876
+SciBERT (SciVocab),247,3,724,1876
+SciBERT (SciVocab),248,3,724,1876
+SciBERT (SciVocab),249,2,724,1876
+SciBERT (SciVocab),250,4,724,1876
+SciBERT (SciVocab),251,3,724,1876
+SciBERT (SciVocab),252,2,724,1876
+SciBERT (SciVocab),253,5,724,1876
+SciBERT (SciVocab),254,3,724,1876
+SciBERT (SciVocab),255,4,724,1876
+SciBERT (SciVocab),256,5,724,1876
+SciBERT (SciVocab),257,2,724,1876
+SciBERT (SciVocab),258,3,724,1876
+SciBERT (SciVocab),259,2,724,1876
+SciBERT (SciVocab),260,2,724,1876
+SciBERT (SciVocab),261,4,724,1876
+SciBERT (SciVocab),262,2,724,1876
+SciBERT (SciVocab),263,3,724,1876
+SciBERT (SciVocab),264,6,724,1876
+SciBERT (SciVocab),265,2,724,1876
+SciBERT (SciVocab),266,3,724,1876
+SciBERT (SciVocab),267,2,724,1876
+SciBERT (SciVocab),268,2,724,1876
+SciBERT (SciVocab),269,2,724,1876
+SciBERT (SciVocab),270,6,724,1876
+SciBERT (SciVocab),271,4,724,1876
+SciBERT (SciVocab),272,3,724,1876
+SciBERT (SciVocab),273,7,724,1876
+SciBERT (SciVocab),274,2,724,1876
+SciBERT (SciVocab),275,3,724,1876
+SciBERT (SciVocab),276,6,724,1876
+SciBERT (SciVocab),277,2,724,1876
+SciBERT (SciVocab),278,3,724,1876
+SciBERT (SciVocab),279,5,724,1876
+SciBERT (SciVocab),280,2,724,1876
+SciBERT (SciVocab),281,2,724,1876
+SciBERT (SciVocab),282,2,724,1876
+SciBERT (SciVocab),283,2,724,1876
+SciBERT (SciVocab),284,2,724,1876
+SciBERT (SciVocab),285,4,724,1876
+SciBERT (SciVocab),286,4,724,1876
+SciBERT (SciVocab),287,4,724,1876
+SciBERT (SciVocab),288,2,724,1876
+SciBERT (SciVocab),289,2,724,1876
+SciBERT (SciVocab),290,4,724,1876
+SciBERT (SciVocab),291,3,724,1876
+SciBERT (SciVocab),292,2,724,1876
+SciBERT (SciVocab),293,3,724,1876
+SciBERT (SciVocab),294,5,724,1876
+SciBERT (SciVocab),295,2,724,1876
+SciBERT (SciVocab),296,2,724,1876
+SciBERT (SciVocab),297,6,724,1876
+SciBERT (SciVocab),298,2,724,1876
+SciBERT (SciVocab),299,2,724,1876
+SciBERT (SciVocab),300,3,724,1876
+SciBERT (SciVocab),301,2,724,1876
+SciBERT (SciVocab),302,3,724,1876
+SciBERT (SciVocab),303,2,724,1876
+SciBERT (SciVocab),304,3,724,1876
+SciBERT (SciVocab),305,3,724,1876
+SciBERT (SciVocab),306,2,724,1876
+SciBERT (SciVocab),307,2,724,1876
+SciBERT (SciVocab),308,2,724,1876
+SciBERT (SciVocab),309,2,724,1876
+SciBERT (SciVocab),310,2,724,1876
+SciBERT (SciVocab),311,2,724,1876
+SciBERT (SciVocab),312,2,724,1876
+SciBERT (SciVocab),313,2,724,1876
+SciBERT (SciVocab),314,2,724,1876
+SciBERT (SciVocab),315,2,724,1876
+SciBERT (SciVocab),316,3,724,1876
+SciBERT (SciVocab),317,3,724,1876
+SciBERT (SciVocab),318,2,724,1876
+SciBERT (SciVocab),319,2,724,1876
+SciBERT (SciVocab),320,4,724,1876
+SciBERT (SciVocab),321,4,724,1876
+SciBERT (SciVocab),322,3,724,1876
+SciBERT (SciVocab),323,2,724,1876
+SciBERT (SciVocab),324,2,724,1876
+SciBERT (SciVocab),325,3,724,1876
+SciBERT (SciVocab),326,3,724,1876
+SciBERT (SciVocab),327,2,724,1876
+SciBERT (SciVocab),328,2,724,1876
+SciBERT (SciVocab),329,4,724,1876
+SciBERT (SciVocab),330,2,724,1876
+SciBERT (SciVocab),331,8,724,1876
+SciBERT (SciVocab),332,6,724,1876
+SciBERT (SciVocab),333,4,724,1876
+SciBERT (SciVocab),334,2,724,1876
+SciBERT (SciVocab),335,2,724,1876
+SciBERT (SciVocab),336,3,724,1876
+SciBERT (SciVocab),337,5,724,1876
+SciBERT (SciVocab),338,4,724,1876
+SciBERT (SciVocab),339,2,724,1876
+SciBERT (SciVocab),340,4,724,1876
+SciBERT (SciVocab),341,2,724,1876
+SciBERT (SciVocab),342,2,724,1876
+SciBERT (SciVocab),343,3,724,1876
+SciBERT (SciVocab),344,2,724,1876
+SciBERT (SciVocab),345,2,724,1876
+SciBERT (SciVocab),346,3,724,1876
+SciBERT (SciVocab),347,2,724,1876
+SciBERT (SciVocab),348,9,724,1876
+SciBERT (SciVocab),349,2,724,1876
+SciBERT (SciVocab),350,2,724,1876
+SciBERT (SciVocab),351,5,724,1876
+SciBERT (SciVocab),352,2,724,1876
+SciBERT (SciVocab),353,4,724,1876
+SciBERT (SciVocab),354,2,724,1876
+SciBERT (SciVocab),355,2,724,1876
+SciBERT (SciVocab),356,2,724,1876
+SciBERT (SciVocab),357,4,724,1876
+SciBERT (SciVocab),358,2,724,1876
+SciBERT (SciVocab),359,2,724,1876
+SciBERT (SciVocab),360,3,724,1876
+SciBERT (SciVocab),361,3,724,1876
+SciBERT (SciVocab),362,4,724,1876
+SciBERT (SciVocab),363,2,724,1876
+SciBERT (SciVocab),364,2,724,1876
+SciBERT (SciVocab),365,2,724,1876
+SciBERT (SciVocab),366,3,724,1876
+SciBERT (SciVocab),367,10,724,1876
+SciBERT (SciVocab),368,2,724,1876
+SciBERT (SciVocab),369,2,724,1876
+SciBERT (SciVocab),370,4,724,1876
+SciBERT (SciVocab),371,2,724,1876
+SciBERT (SciVocab),372,4,724,1876
+SciBERT (SciVocab),373,2,724,1876
+SciBERT (SciVocab),374,4,724,1876
+SciBERT (SciVocab),375,4,724,1876
+SciBERT (SciVocab),376,2,724,1876
+SciBERT (SciVocab),377,4,724,1876
+SciBERT (SciVocab),378,2,724,1876
+SciBERT (SciVocab),379,4,724,1876
+SciBERT (SciVocab),380,5,724,1876
+SciBERT (SciVocab),381,2,724,1876
+SciBERT (SciVocab),382,2,724,1876
+SciBERT (SciVocab),383,2,724,1876
+SciBERT (SciVocab),384,3,724,1876
+SciBERT (SciVocab),385,4,724,1876
+SciBERT (SciVocab),386,3,724,1876
+SciBERT (SciVocab),387,3,724,1876
+SciBERT (SciVocab),388,2,724,1876
+SciBERT (SciVocab),389,4,724,1876
+SciBERT (SciVocab),390,2,724,1876
+SciBERT (SciVocab),391,3,724,1876
+SciBERT (SciVocab),392,2,724,1876
+SciBERT (SciVocab),393,2,724,1876
+SciBERT (SciVocab),394,3,724,1876
+SciBERT (SciVocab),395,3,724,1876
+SciBERT (SciVocab),396,5,724,1876
+SciBERT (SciVocab),397,2,724,1876
+SciBERT (SciVocab),398,2,724,1876
+SciBERT (SciVocab),399,2,724,1876
+SciBERT (SciVocab),400,2,724,1876
+SciBERT (SciVocab),401,6,724,1876
+SciBERT (SciVocab),402,2,724,1876
+SciBERT (SciVocab),403,2,724,1876
+SciBERT (SciVocab),404,5,724,1876
+SciBERT (SciVocab),405,3,724,1876
+SciBERT (SciVocab),406,4,724,1876
+SciBERT (SciVocab),407,2,724,1876
+SciBERT (SciVocab),408,6,724,1876
+SciBERT (SciVocab),409,2,724,1876
+SciBERT (SciVocab),410,2,724,1876
+SciBERT (SciVocab),411,2,724,1876
+SciBERT (SciVocab),412,2,724,1876
+SciBERT (SciVocab),413,3,724,1876
+SciBERT (SciVocab),414,2,724,1876
+SciBERT (SciVocab),415,2,724,1876
+SciBERT (SciVocab),416,2,724,1876
+SciBERT (SciVocab),417,2,724,1876
+SciBERT (SciVocab),418,2,724,1876
+SciBERT (SciVocab),419,2,724,1876
+SciBERT (SciVocab),420,2,724,1876
+BERT Base,0,2,755,1876
+BERT Base,1,2,755,1876
+BERT Base,2,2,755,1876
+BERT Base,3,6,755,1876
+BERT Base,4,2,755,1876
+BERT Base,5,2,755,1876
+BERT Base,6,2,755,1876
+BERT Base,7,2,755,1876
+BERT Base,8,2,755,1876
+BERT Base,9,2,755,1876
+BERT Base,10,2,755,1876
+BERT Base,11,2,755,1876
+BERT Base,12,2,755,1876
+BERT Base,13,2,755,1876
+BERT Base,14,2,755,1876
+BERT Base,15,3,755,1876
+BERT Base,16,3,755,1876
+BERT Base,17,2,755,1876
+BERT Base,18,3,755,1876
+BERT Base,19,3,755,1876
+BERT Base,20,2,755,1876
+BERT Base,21,2,755,1876
+BERT Base,22,2,755,1876
+BERT Base,23,3,755,1876
+BERT Base,24,3,755,1876
+BERT Base,25,2,755,1876
+BERT Base,26,3,755,1876
+BERT Base,27,3,755,1876
+BERT Base,28,2,755,1876
+BERT Base,29,2,755,1876
+BERT Base,30,2,755,1876
+BERT Base,31,3,755,1876
+BERT Base,32,2,755,1876
+BERT Base,33,3,755,1876
+BERT Base,34,2,755,1876
+BERT Base,35,2,755,1876
+BERT Base,36,2,755,1876
+BERT Base,37,2,755,1876
+BERT Base,38,4,755,1876
+BERT Base,39,8,755,1876
+BERT Base,40,2,755,1876
+BERT Base,41,2,755,1876
+BERT Base,42,4,755,1876
+BERT Base,43,3,755,1876
+BERT Base,44,2,755,1876
+BERT Base,45,3,755,1876
+BERT Base,46,2,755,1876
+BERT Base,47,2,755,1876
+BERT Base,48,2,755,1876
+BERT Base,49,2,755,1876
+BERT Base,50,2,755,1876
+BERT Base,51,3,755,1876
+BERT Base,52,2,755,1876
+BERT Base,53,3,755,1876
+BERT Base,54,2,755,1876
+BERT Base,55,6,755,1876
+BERT Base,56,2,755,1876
+BERT Base,57,2,755,1876
+BERT Base,58,4,755,1876
+BERT Base,59,4,755,1876
+BERT Base,60,2,755,1876
+BERT Base,61,2,755,1876
+BERT Base,62,4,755,1876
+BERT Base,63,2,755,1876
+BERT Base,64,2,755,1876
+BERT Base,65,2,755,1876
+BERT Base,66,2,755,1876
+BERT Base,67,2,755,1876
+BERT Base,68,2,755,1876
+BERT Base,69,3,755,1876
+BERT Base,70,5,755,1876
+BERT Base,71,3,755,1876
+BERT Base,72,4,755,1876
+BERT Base,73,3,755,1876
+BERT Base,74,2,755,1876
+BERT Base,75,2,755,1876
+BERT Base,76,2,755,1876
+BERT Base,77,2,755,1876
+BERT Base,78,3,755,1876
+BERT Base,79,2,755,1876
+BERT Base,80,2,755,1876
+BERT Base,81,2,755,1876
+BERT Base,82,2,755,1876
+BERT Base,83,9,755,1876
+BERT Base,84,5,755,1876
+BERT Base,85,2,755,1876
+BERT Base,86,2,755,1876
+BERT Base,87,2,755,1876
+BERT Base,88,3,755,1876
+BERT Base,89,2,755,1876
+BERT Base,90,2,755,1876
+BERT Base,91,2,755,1876
+BERT Base,92,2,755,1876
+BERT Base,93,2,755,1876
+BERT Base,94,4,755,1876
+BERT Base,95,2,755,1876
+BERT Base,96,2,755,1876
+BERT Base,97,2,755,1876
+BERT Base,98,3,755,1876
+BERT Base,99,2,755,1876
+BERT Base,100,4,755,1876
+BERT Base,101,3,755,1876
+BERT Base,102,2,755,1876
+BERT Base,103,2,755,1876
+BERT Base,104,5,755,1876
+BERT Base,105,2,755,1876
+BERT Base,106,2,755,1876
+BERT Base,107,2,755,1876
+BERT Base,108,2,755,1876
+BERT Base,109,2,755,1876
+BERT Base,110,2,755,1876
+BERT Base,111,4,755,1876
+BERT Base,112,2,755,1876
+BERT Base,113,5,755,1876
+BERT Base,114,2,755,1876
+BERT Base,115,3,755,1876
+BERT Base,116,2,755,1876
+BERT Base,117,2,755,1876
+BERT Base,118,2,755,1876
+BERT Base,119,4,755,1876
+BERT Base,120,2,755,1876
+BERT Base,121,2,755,1876
+BERT Base,122,2,755,1876
+BERT Base,123,3,755,1876
+BERT Base,124,2,755,1876
+BERT Base,125,6,755,1876
+BERT Base,126,2,755,1876
+BERT Base,127,2,755,1876
+BERT Base,128,5,755,1876
+BERT Base,129,2,755,1876
+BERT Base,130,2,755,1876
+BERT Base,131,5,755,1876
+BERT Base,132,2,755,1876
+BERT Base,133,3,755,1876
+BERT Base,134,3,755,1876
+BERT Base,135,2,755,1876
+BERT Base,136,2,755,1876
+BERT Base,137,2,755,1876
+BERT Base,138,4,755,1876
+BERT Base,139,2,755,1876
+BERT Base,140,5,755,1876
+BERT Base,141,2,755,1876
+BERT Base,142,2,755,1876
+BERT Base,143,2,755,1876
+BERT Base,144,4,755,1876
+BERT Base,145,2,755,1876
+BERT Base,146,3,755,1876
+BERT Base,147,3,755,1876
+BERT Base,148,3,755,1876
+BERT Base,149,2,755,1876
+BERT Base,150,2,755,1876
+BERT Base,151,2,755,1876
+BERT Base,152,2,755,1876
+BERT Base,153,5,755,1876
+BERT Base,154,2,755,1876
+BERT Base,155,6,755,1876
+BERT Base,156,3,755,1876
+BERT Base,157,3,755,1876
+BERT Base,158,2,755,1876
+BERT Base,159,2,755,1876
+BERT Base,160,2,755,1876
+BERT Base,161,2,755,1876
+BERT Base,162,3,755,1876
+BERT Base,163,2,755,1876
+BERT Base,164,2,755,1876
+BERT Base,165,3,755,1876
+BERT Base,166,3,755,1876
+BERT Base,167,3,755,1876
+BERT Base,168,2,755,1876
+BERT Base,169,2,755,1876
+BERT Base,170,2,755,1876
+BERT Base,171,3,755,1876
+BERT Base,172,2,755,1876
+BERT Base,173,3,755,1876
+BERT Base,174,3,755,1876
+BERT Base,175,2,755,1876
+BERT Base,176,2,755,1876
+BERT Base,177,4,755,1876
+BERT Base,178,3,755,1876
+BERT Base,179,3,755,1876
+BERT Base,180,2,755,1876
+BERT Base,181,2,755,1876
+BERT Base,182,3,755,1876
+BERT Base,183,3,755,1876
+BERT Base,184,2,755,1876
+BERT Base,185,3,755,1876
+BERT Base,186,2,755,1876
+BERT Base,187,2,755,1876
+BERT Base,188,3,755,1876
+BERT Base,189,3,755,1876
+BERT Base,190,2,755,1876
+BERT Base,191,3,755,1876
+BERT Base,192,5,755,1876
+BERT Base,193,2,755,1876
+BERT Base,194,2,755,1876
+BERT Base,195,6,755,1876
+BERT Base,196,2,755,1876
+BERT Base,197,3,755,1876
+BERT Base,198,2,755,1876
+BERT Base,199,2,755,1876
+BERT Base,200,2,755,1876
+BERT Base,201,2,755,1876
+BERT Base,202,3,755,1876
+BERT Base,203,3,755,1876
+BERT Base,204,2,755,1876
+BERT Base,205,3,755,1876
+BERT Base,206,4,755,1876
+BERT Base,207,3,755,1876
+BERT Base,208,3,755,1876
+BERT Base,209,2,755,1876
+BERT Base,210,2,755,1876
+BERT Base,211,3,755,1876
+BERT Base,212,2,755,1876
+BERT Base,213,5,755,1876
+BERT Base,214,2,755,1876
+BERT Base,215,3,755,1876
+BERT Base,216,2,755,1876
+BERT Base,217,2,755,1876
+BERT Base,218,2,755,1876
+BERT Base,219,2,755,1876
+BERT Base,220,2,755,1876
+BERT Base,221,3,755,1876
+BERT Base,222,2,755,1876
+BERT Base,223,3,755,1876
+BERT Base,224,2,755,1876
+BERT Base,225,2,755,1876
+BERT Base,226,2,755,1876
+BERT Base,227,2,755,1876
+BERT Base,228,2,755,1876
+BERT Base,229,7,755,1876
+BERT Base,230,2,755,1876
+BERT Base,231,3,755,1876
+BERT Base,232,2,755,1876
+BERT Base,233,2,755,1876
+BERT Base,234,4,755,1876
+BERT Base,235,2,755,1876
+BERT Base,236,2,755,1876
+BERT Base,237,3,755,1876
+BERT Base,238,4,755,1876
+BERT Base,239,2,755,1876
+BERT Base,240,2,755,1876
+BERT Base,241,6,755,1876
+BERT Base,242,3,755,1876
+BERT Base,243,3,755,1876
+BERT Base,244,2,755,1876
+BERT Base,245,2,755,1876
+BERT Base,246,4,755,1876
+BERT Base,247,3,755,1876
+BERT Base,248,2,755,1876
+BERT Base,249,2,755,1876
+BERT Base,250,2,755,1876
+BERT Base,251,2,755,1876
+BERT Base,252,3,755,1876
+BERT Base,253,3,755,1876
+BERT Base,254,3,755,1876
+BERT Base,255,4,755,1876
+BERT Base,256,5,755,1876
+BERT Base,257,2,755,1876
+BERT Base,258,4,755,1876
+BERT Base,259,3,755,1876
+BERT Base,260,3,755,1876
+BERT Base,261,3,755,1876
+BERT Base,262,6,755,1876
+BERT Base,263,2,755,1876
+BERT Base,264,2,755,1876
+BERT Base,265,4,755,1876
+BERT Base,266,2,755,1876
+BERT Base,267,2,755,1876
+BERT Base,268,2,755,1876
+BERT Base,269,5,755,1876
+BERT Base,270,2,755,1876
+BERT Base,271,3,755,1876
+BERT Base,272,3,755,1876
+BERT Base,273,3,755,1876
+BERT Base,274,2,755,1876
+BERT Base,275,2,755,1876
+BERT Base,276,2,755,1876
+BERT Base,277,3,755,1876
+BERT Base,278,2,755,1876
+BERT Base,279,2,755,1876
+BERT Base,280,2,755,1876
+BERT Base,281,2,755,1876
+BERT Base,282,2,755,1876
+BERT Base,283,4,755,1876
+BERT Base,284,3,755,1876
+BERT Base,285,3,755,1876
+BERT Base,286,2,755,1876
+BERT Base,287,2,755,1876
+BERT Base,288,6,755,1876
+BERT Base,289,2,755,1876
+BERT Base,290,2,755,1876
+BERT Base,291,8,755,1876
+BERT Base,292,3,755,1876
+BERT Base,293,3,755,1876
+BERT Base,294,2,755,1876
+BERT Base,295,5,755,1876
+BERT Base,296,2,755,1876
+BERT Base,297,4,755,1876
+BERT Base,298,6,755,1876
+BERT Base,299,3,755,1876
+BERT Base,300,2,755,1876
+BERT Base,301,2,755,1876
+BERT Base,302,6,755,1876
+BERT Base,303,2,755,1876
+BERT Base,304,2,755,1876
+BERT Base,305,3,755,1876
+BERT Base,306,2,755,1876
+BERT Base,307,3,755,1876
+BERT Base,308,4,755,1876
+BERT Base,309,3,755,1876
+BERT Base,310,2,755,1876
+BERT Base,311,5,755,1876
+BERT Base,312,3,755,1876
+BERT Base,313,3,755,1876
+BERT Base,314,2,755,1876
+BERT Base,315,2,755,1876
+BERT Base,316,3,755,1876
+BERT Base,317,2,755,1876
+BERT Base,318,3,755,1876
+BERT Base,319,9,755,1876
+BERT Base,320,7,755,1876
+BERT Base,321,6,755,1876
+BERT Base,322,4,755,1876
+BERT Base,323,4,755,1876
+BERT Base,324,2,755,1876
+BERT Base,325,2,755,1876
+BERT Base,326,2,755,1876
+BERT Base,327,3,755,1876
+BERT Base,328,2,755,1876
+BERT Base,329,2,755,1876
+BERT Base,330,2,755,1876
+BERT Base,331,4,755,1876
+BERT Base,332,4,755,1876
+BERT Base,333,2,755,1876
+BERT Base,334,14,755,1876
+BERT Base,335,3,755,1876
+BERT Base,336,4,755,1876
+BERT Base,337,2,755,1876
+BERT Base,338,2,755,1876
+BERT Base,339,2,755,1876
+BERT Base,340,2,755,1876
+BERT Base,341,3,755,1876
+BERT Base,342,3,755,1876
+BERT Base,343,2,755,1876
+BERT Base,344,3,755,1876
+BERT Base,345,3,755,1876
+BERT Base,346,2,755,1876
+BERT Base,347,2,755,1876
+BERT Base,348,3,755,1876
+BERT Base,349,2,755,1876
+BERT Base,350,2,755,1876
+BERT Base,351,3,755,1876
+BERT Base,352,3,755,1876
+BERT Base,353,3,755,1876
+BERT Base,354,2,755,1876
+BERT Base,355,5,755,1876
+BERT Base,356,2,755,1876
+BERT Base,357,3,755,1876
+BERT Base,358,2,755,1876
+BERT Base,359,2,755,1876
+BERT Base,360,2,755,1876
+BERT Base,361,3,755,1876
+BERT Base,362,2,755,1876
+BERT Base,363,2,755,1876
+BERT Base,364,3,755,1876
+BERT Base,365,3,755,1876
+BERT Base,366,2,755,1876
+BERT Base,367,2,755,1876
+BERT Base,368,2,755,1876
+BERT Base,369,3,755,1876
+BERT Base,370,2,755,1876
+BERT Base,371,3,755,1876
+BERT Base,372,3,755,1876
+BERT Base,373,2,755,1876
+BERT Base,374,2,755,1876
+BERT Base,375,2,755,1876
+BERT Base,376,5,755,1876
+BERT Base,377,2,755,1876
+BERT Base,378,2,755,1876
+BERT Base,379,2,755,1876
+BERT Base,380,2,755,1876
+BERT Base,381,3,755,1876
+BERT Base,382,2,755,1876
+BERT Base,383,3,755,1876
+BERT Base,384,2,755,1876
+BERT Base,385,2,755,1876
+BERT Base,386,2,755,1876
+BERT Base,387,2,755,1876
+BERT Base,388,3,755,1876
+BERT Base,389,2,755,1876
+BERT Base,390,2,755,1876
+BERT Base,391,2,755,1876
+BERT Base,392,2,755,1876
+BERT Base,393,2,755,1876
+BERT Base,394,3,755,1876
+BERT Base,395,2,755,1876
+BERT Base,396,2,755,1876
+BERT Base,397,26,755,1876
+BERT Base,398,2,755,1876

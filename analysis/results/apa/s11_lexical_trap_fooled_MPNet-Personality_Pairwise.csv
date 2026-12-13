@@ -1,3 +1,645 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4852c319e074b61a4d4ee41ecdd3857a6f1a467409bca9c6ed3d6f1d2a83f798
-size 57891
+term1,term2,jaccard,model,technique,similarity
+Chronic Traumatic Encephalopathy,Chronic Toxic Encephalopathy,0.625,MPNet-Personality,Pairwise,0.79113704
+Endocannabinoid System,Cannabinoids,0.5263158,MPNet-Personality,Pairwise,0.72575
+Mental Health Attitude Measures,Mental Health (Attitudes Toward),0.54545456,MPNet-Personality,Pairwise,0.7522647
+Mental Health Attitude Measures,Mental Health Measures,0.5714286,MPNet-Personality,Pairwise,0.81859094
+Culturally Responsive Interventions,Culturally Responsive Education,0.5405405,MPNet-Personality,Pairwise,0.7897701
+Psychoeducational Assessment,Psychoeducation,0.52,MPNet-Personality,Pairwise,0.76126415
+Undergraduate Psychology Education,Graduate Psychology Education,0.8333333,MPNet-Personality,Pairwise,0.85959566
+School Based Behavioral Health Services,Behavioral Health Services,0.6666667,MPNet-Personality,Pairwise,0.74659467
+North African Cultural Groups,African Cultural Groups,0.7916667,MPNet-Personality,Pairwise,0.8936635
+North African Cultural Groups,South African Cultural Groups,0.7777778,MPNet-Personality,Pairwise,0.72866607
+Illness Anxiety Disorder,Anxiety Disorders,0.61904764,MPNet-Personality,Pairwise,0.8685176
+Social Class Bias,Social Class,0.6923077,MPNet-Personality,Pairwise,0.7111654
+Female Employees,Male Employees,0.84615386,MPNet-Personality,Pairwise,0.7544782
+Cannabis Use,Cannabis,0.6666667,MPNet-Personality,Pairwise,0.91689
+Cannabis Use,Cannabis Use Disorder,0.5294118,MPNet-Personality,Pairwise,0.83619165
+Marijuana Usage,Marijuana,0.5833333,MPNet-Personality,Pairwise,0.9043688
+Dihydroxyphenylalanine,Phenylalanine,0.55,MPNet-Personality,Pairwise,0.8079907
+Experimental Psychologists,Experimental Psychology,0.7916667,MPNet-Personality,Pairwise,0.8902229
+Heroin Addiction,Addiction,0.53846157,MPNet-Personality,Pairwise,0.7195568
+Tape Recorders,Videotape Recorders,0.6875,MPNet-Personality,Pairwise,0.7562176
+Lower Socioeconomic Status,Lower Socioeconomic Status Attitudes,0.7096774,MPNet-Personality,Pairwise,0.7719502
+Lower Socioeconomic Status,Middle Socioeconomic Status,0.60714287,MPNet-Personality,Pairwise,0.7418
+Lower Socioeconomic Status Attitudes,Middle Socioeconomic Status Attitudes,0.7027027,MPNet-Personality,Pairwise,0.7994082
+Lower Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.8235294,MPNet-Personality,Pairwise,0.78952706
+Lower Class Attitudes,Middle Class Attitudes,0.5217391,MPNet-Personality,Pairwise,0.72563386
+Lower Class Attitudes,Upper Class Attitudes,0.7,MPNet-Personality,Pairwise,0.8017409
+Middle Socioeconomic Status,Middle Socioeconomic Status Attitudes,0.71875,MPNet-Personality,Pairwise,0.8377429
+Middle Socioeconomic Status,Upper Socioeconomic Status,0.60714287,MPNet-Personality,Pairwise,0.7837191
+Middle Socioeconomic Status,Family Socioeconomic Status,0.5862069,MPNet-Personality,Pairwise,0.73902065
+Middle Socioeconomic Status Attitudes,Upper Socioeconomic Status Attitudes,0.7027027,MPNet-Personality,Pairwise,0.8414902
+Middle Class Attitudes,Upper Class Attitudes,0.5217391,MPNet-Personality,Pairwise,0.73031867
+Upper Socioeconomic Status,Upper Socioeconomic Status Attitudes,0.7096774,MPNet-Personality,Pairwise,0.8126682
+Persistent Depressive Disorder,Major Depressive Disorder,0.55172414,MPNet-Personality,Pairwise,0.8439207
+Persistent Depressive Disorder,Recurrent Depressive Disorder,0.59375,MPNet-Personality,Pairwise,0.9073032
+Chronic Major Depressive Disorder,Major Depressive Disorder,0.7307692,MPNet-Personality,Pairwise,0.9026123
+Rapid Eye Movement Sleep Behavior Disorder,Rapid Eye Movement Sleep,0.5588235,MPNet-Personality,Pairwise,0.86522317
+Global Mental Health,Mental Health,0.625,MPNet-Personality,Pairwise,0.7431354
+Reproductive Health Care,Reproductive Health,0.8,MPNet-Personality,Pairwise,0.91611826
+Campus Mental Health Care,Mental Health Care Access,0.53846157,MPNet-Personality,Pairwise,0.7140377
+Adolescent Mental Health,Adolescent Health,0.5714286,MPNet-Personality,Pairwise,0.8470971
+Computer Linguistics,Linguistics,0.5294118,MPNet-Personality,Pairwise,0.86520195
+Recurrent Neural Networks,Neural Networks,0.5714286,MPNet-Personality,Pairwise,0.72129834
+Long Short-Term Memory Networks,Short Term Memory,0.52,MPNet-Personality,Pairwise,0.8309226
+Deep Breathing,Breathing,0.6363636,MPNet-Personality,Pairwise,0.7619525
+Positive Psychology Therapy,Positive Psychology,0.6956522,MPNet-Personality,Pairwise,0.7104138
+Positive Psychotherapy,Integrative Psychotherapy,0.5769231,MPNet-Personality,Pairwise,0.73814815
+Positive Psychotherapy,Supportive Psychotherapy,0.6,MPNet-Personality,Pairwise,0.7439089
+Transcranial Alternating Current Stimulation,Transcranial Direct Current Stimulation,0.5555556,MPNet-Personality,Pairwise,0.8347609
+South American Cultural Groups,Central American Cultural Groups,0.6451613,MPNet-Personality,Pairwise,0.87712634
+Central Asian Cultural Groups,South Asian Cultural Groups,0.60714287,MPNet-Personality,Pairwise,0.7823335
+Central Asian Cultural Groups,Southeast Asian Cultural Groups,0.53125,MPNet-Personality,Pairwise,0.7337207
+Central Asian Cultural Groups,South East Asian Cultural Groups,0.53125,MPNet-Personality,Pairwise,0.79447114
+Secondary Traumatic Stress,Traumatic Stress,0.59090906,MPNet-Personality,Pairwise,0.8769342
+Autism Spectrum Disorders (Attitudes Toward),Autism Spectrum Disorders,0.5833333,MPNet-Personality,Pairwise,0.8415637
+Type 1 Diabetes,Type 2 Diabetes,0.5714286,MPNet-Personality,Pairwise,0.809135
+Type 1 Diabetes,Type II Diabetes,0.53333336,MPNet-Personality,Pairwise,0.82752144
+Human Resource Personnel,Human Resources,0.52380955,MPNet-Personality,Pairwise,0.85311556
+Emergency Medicine Physicians,Emergency Medicine,0.625,MPNet-Personality,Pairwise,0.8281703
+Anesthesiologists,Anesthesiology,0.6875,MPNet-Personality,Pairwise,0.8503853
+Radiologists,Radiology,0.54545456,MPNet-Personality,Pairwise,0.8833448
+Neuroradiologists,Neurologists,0.5625,MPNet-Personality,Pairwise,0.76600003
+Cardiologists,Cardiology,0.5833333,MPNet-Personality,Pairwise,0.86329675
+Neuropsychologists,Neurologists,0.5294118,MPNet-Personality,Pairwise,0.81041694
+Neuropsychologists,Neuropathologists,0.55,MPNet-Personality,Pairwise,0.71336746
+Neuropsychologists,Neuropsychology,0.7058824,MPNet-Personality,Pairwise,0.8340671
+Cognitive Psychologists,Cognitive Psychology,0.7619048,MPNet-Personality,Pairwise,0.88217735
+Nutritionists,Nutrition,0.6363636,MPNet-Personality,Pairwise,0.81384027
+Forensic Psychologists,Forensic Psychology,0.75,MPNet-Personality,Pairwise,0.91761005
+Health Psychologists,Health Psychology,0.7222222,MPNet-Personality,Pairwise,0.8639047
+Epidemiologists,Epidemiology,0.64285713,MPNet-Personality,Pairwise,0.88581854
+Sport and Exercise Psychologists,Sport and Exercise Psychology,0.8214286,MPNet-Personality,Pairwise,0.95893323
+Developmental Psychologists,Developmental Psychology,0.8,MPNet-Personality,Pairwise,0.92793256
+Child and Adolescent Psychiatrists,Adolescent Psychiatry,0.5862069,MPNet-Personality,Pairwise,0.7706927
+Military Personnel Attitudes,Military Personnel,0.625,MPNet-Personality,Pairwise,0.7124087
+Flexibility (Personality),Adaptability (Personality),0.5416667,MPNet-Personality,Pairwise,0.74719775
+Gender Diversity,Gender Diverse,0.71428573,MPNet-Personality,Pairwise,0.92707294
+Mindfulness Measures,Mindfulness,0.5294118,MPNet-Personality,Pairwise,0.7772254
+Social Media Use,Social Media,0.75,MPNet-Personality,Pairwise,0.832212
+Hospitality Industry Personnel,Hospitality Industry,0.65384614,MPNet-Personality,Pairwise,0.8663614
+Mental Health Care Access,Mental Health Care Costs,0.56,MPNet-Personality,Pairwise,0.74242216
+Mental Health Care Access,Mental Health Care Policy,0.53846157,MPNet-Personality,Pairwise,0.81872714
+Transfer Learning (Machine Learning),Transfer (Learning),0.6086956,MPNet-Personality,Pairwise,0.78023773
+Law Enforcement Personnel (Attitudes Toward),Law Enforcement Personnel,0.5833333,MPNet-Personality,Pairwise,0.7307821
+Social Emotional Development,Emotional Development,0.75,MPNet-Personality,Pairwise,0.79279405
+Social Emotional Development,Social Development,0.625,MPNet-Personality,Pairwise,0.7140989
+Kinship Care,Kinship,0.5555556,MPNet-Personality,Pairwise,0.7641306
+Early Onset (Disorders),Late Onset (Disorders),0.5714286,MPNet-Personality,Pairwise,0.88216877
+Cognitive Reappraisal,Cognitive Appraisal,0.7894737,MPNet-Personality,Pairwise,0.76372814
+Positive Psychology Interventions,Positive Psychology,0.55172414,MPNet-Personality,Pairwise,0.72668254
+Self-Determination Theory,Self-Determination,0.71428573,MPNet-Personality,Pairwise,0.7469387
+Personal Growth,Personal Growth Techniques,0.54545456,MPNet-Personality,Pairwise,0.8322208
+Psychophysiological Stress Response,Physiological Stress,0.56666666,MPNet-Personality,Pairwise,0.7355914
+Type C Personality,Type D Personality,0.64705884,MPNet-Personality,Pairwise,0.77427804
+Type C Personality,Type B Personality,0.64705884,MPNet-Personality,Pairwise,0.7773975
+Type D Personality,Type A Personality,0.64705884,MPNet-Personality,Pairwise,0.73839736
+Type D Personality,Type B Personality,0.64705884,MPNet-Personality,Pairwise,0.759694
+Collective Efficacy Beliefs,Collective Efficacy Theory,0.55172414,MPNet-Personality,Pairwise,0.9183819
+Self-Efficacy Beliefs,Self-Efficacy,0.5882353,MPNet-Personality,Pairwise,0.8448279
+Substance Use Disorder Medications,Substance Use Disorder,0.64285713,MPNet-Personality,Pairwise,0.758862
+Addiction Treatment Medications,Addiction Treatment,0.6956522,MPNet-Personality,Pairwise,0.8239321
+Medications for Substance Use Disorders,Substance Use Disorder,0.5625,MPNet-Personality,Pairwise,0.74315166
+Tobacco Use Disorder Medications,Tobacco Use Disorder,0.61538464,MPNet-Personality,Pairwise,0.8012443
+Smoking Cessation Medications,Smoking Cessation,0.6363636,MPNet-Personality,Pairwise,0.7831493
+Mild Neurocognitive Disorder,Major Neurocognitive Disorder,0.6896552,MPNet-Personality,Pairwise,0.8316558
+Public Mental Health,Mental Health,0.625,MPNet-Personality,Pairwise,0.7329136
+Mental Health Care Personnel Measures,Mental Health Personnel,0.5151515,MPNet-Personality,Pairwise,0.7175469
+Test Sensitivity To Change,Test Sensitivity,0.61904764,MPNet-Personality,Pairwise,0.7688996
+Internal Validity,External Validity,0.75,MPNet-Personality,Pairwise,0.7957028
+Discriminative Validity,Discriminant Validity,0.5833333,MPNet-Personality,Pairwise,0.832512
+Patient Care,Patient Care Planning,0.5294118,MPNet-Personality,Pairwise,0.78900015
+Economically Disadvantaged,Socially Disadvantaged,0.5555556,MPNet-Personality,Pairwise,0.8536415
+Economically Disadvantaged,Culturally Disadvantaged,0.51724136,MPNet-Personality,Pairwise,0.76376677
+Socially Disadvantaged,Culturally Disadvantaged,0.6,MPNet-Personality,Pairwise,0.799925
+Socially Disadvantaged,Disadvantaged,0.57894737,MPNet-Personality,Pairwise,0.82103163
+Applied Behavior Analysis,Behavior Analysis,0.6666667,MPNet-Personality,Pairwise,0.8913784
+Behavioral Health Services,Behavioral Health,0.6363636,MPNet-Personality,Pairwise,0.8702178
+Behavioral Health Services,Mental Health Services,0.53846157,MPNet-Personality,Pairwise,0.75533336
+Persuasion,Persuasion Therapy,0.53333336,MPNet-Personality,Pairwise,0.777506
+Social Functioning,Socioemotional Functioning,0.5652174,MPNet-Personality,Pairwise,0.82638824
+Digital Health Resources,Digital Health,0.55,MPNet-Personality,Pairwise,0.8375448
+Employee Health,Employee Health Insurance,0.5714286,MPNet-Personality,Pairwise,0.73067546
+Racial Justice,Social Justice,0.6923077,MPNet-Personality,Pairwise,0.7685611
+Family Work Conflict,Family Conflict,0.5555556,MPNet-Personality,Pairwise,0.7284693
+Generation Y,Generation Gap,0.6666667,MPNet-Personality,Pairwise,0.71873194
+Aptitude,Tests (Aptitude),0.54545456,MPNet-Personality,Pairwise,0.74168664
+Talent,Talented,0.6666667,MPNet-Personality,Pairwise,0.7900771
+Scholastic Aptitude,Preliminary Scholastic Aptitude Test,0.516129,MPNet-Personality,Pairwise,0.817314
+Scholastic Aptitude,Scholastic Aptitude Test,0.8,MPNet-Personality,Pairwise,0.8631553
+Academic Overachievement,Academic Underachievement,0.65384614,MPNet-Personality,Pairwise,0.84486717
+Academic Overachievement,Underachievement (Academic),0.65384614,MPNet-Personality,Pairwise,0.79828626
+Overachievement (Academic),Academic Underachievement,0.65384614,MPNet-Personality,Pairwise,0.75564766
+Overachievement (Academic),Underachievement (Academic),0.7916667,MPNet-Personality,Pairwise,0.8365653
+Acetylcholine,Acetylcholinesterase,0.6111111,MPNet-Personality,Pairwise,0.79902345
+Achievement,Need Achievement,0.6923077,MPNet-Personality,Pairwise,0.77380586
+Acoustics,Acoustic Stimuli,0.5833333,MPNet-Personality,Pairwise,0.7475628
+Active Listening,Listening,0.53846157,MPNet-Personality,Pairwise,0.729932
+Acute Alcohol Intoxication,Chronic Alcohol Intoxication,0.60714287,MPNet-Personality,Pairwise,0.8158007
+Brief Psychotic Disorder,Shared Psychotic Disorder,0.5769231,MPNet-Personality,Pairwise,0.71084756
+Brief Reactive Psychosis,Reactive Psychosis,0.75,MPNet-Personality,Pairwise,0.91756713
+Acute Stress Disorder,Acute Stress,0.5294118,MPNet-Personality,Pairwise,0.8131536
+Adaptation,Adaptation (Social),0.5714286,MPNet-Personality,Pairwise,0.74033093
+Adaptive Behavior,Adaptive Behavior Measures,0.6363636,MPNet-Personality,Pairwise,0.76456636
+Adlerian Psychotherapy,Jungian Psychotherapy,0.6086956,MPNet-Personality,Pairwise,0.7266208
+Individual Psychotherapy (Adlerian),Individual Psychotherapy,0.7241379,MPNet-Personality,Pairwise,0.7574268
+Individual Psychotherapy (Adlerian),Psychotherapy (Individual),0.61290324,MPNet-Personality,Pairwise,0.7591895
+Adolescent Fathers,Adolescent Mothers,0.57894737,MPNet-Personality,Pairwise,0.7739936
+Adolescent Psychiatry,Adolescent Psychology,0.5652174,MPNet-Personality,Pairwise,0.7206892
+Adolescent Psychology,Adolescent Psychopathology,0.7826087,MPNet-Personality,Pairwise,0.7506443
+Adrenal Gland Secretion,Adrenal Glands,0.57894737,MPNet-Personality,Pairwise,0.8609477
+Adrenergic Drugs,Antiadrenergic Drugs,0.7647059,MPNet-Personality,Pairwise,0.8101411
+Mood Disorders,Bipolar Mood Disorder,0.5555556,MPNet-Personality,Pairwise,0.7992719
+Affective Psychosis,Reactive Psychosis,0.6315789,MPNet-Personality,Pairwise,0.7265096
+Aged (Attitudes Toward),Aging (Attitudes Toward),0.59090906,MPNet-Personality,Pairwise,0.90770984
+Alcohol Use,Alcohols,0.5555556,MPNet-Personality,Pairwise,0.7634332
+Alcohol Intoxication,Intoxication,0.5882353,MPNet-Personality,Pairwise,0.86391604
+Intoxication (Alcohol),Intoxication,0.5882353,MPNet-Personality,Pairwise,0.8273395
+Alcoholic Beverages,Beverages (Nonalcoholic),0.6666667,MPNet-Personality,Pairwise,0.71224654
+Beverages (Alcoholic),Beverages (Nonalcoholic),0.6666667,MPNet-Personality,Pairwise,0.8376309
+Ambiguity (Non-Stimulus),Stimulus Ambiguity,0.65,MPNet-Personality,Pairwise,0.81953454
+Ambiguity (Non-Stimulus),Ambiguity (Stimulus),0.65,MPNet-Personality,Pairwise,0.9127067
+Antagonists (CNS Depressant Drugs),CNS Depressant Drugs,0.61538464,MPNet-Personality,Pairwise,0.8780205
+CNS Depressant Drug Antagonists,CNS Depressant Drugs,0.5769231,MPNet-Personality,Pairwise,0.9004856
+Androgens,Antiandrogens,0.6363636,MPNet-Personality,Pairwise,0.80484796
+Animal Biological Rhythms,Human Biological Rhythms,0.5769231,MPNet-Personality,Pairwise,0.71950173
+Circadian Rhythms (Animal),Circadian Rhythms (Human),0.56,MPNet-Personality,Pairwise,0.7293147
+Animal Mate Selection,Mate Selection,0.64705884,MPNet-Personality,Pairwise,0.74104667
+Animal Maternal Behavior,Animal Paternal Behavior,0.73913044,MPNet-Personality,Pairwise,0.8627355
+Maternal Behavior (Animal),Animal Paternal Behavior,0.73913044,MPNet-Personality,Pairwise,0.8294741
+Maternal Behavior (Animal),Maternal Behavior (Human),0.56,MPNet-Personality,Pairwise,0.7430093
+Copulation (Animal),Copulation,0.5714286,MPNet-Personality,Pairwise,0.7734525
+Anterograde Amnesia,Retrograde Amnesia,0.6315789,MPNet-Personality,Pairwise,0.79056656
+Anthropologists,Anthropology,0.64285713,MPNet-Personality,Pairwise,0.8312533
+Androgen Antagonists,Estrogen Antagonists,0.7,MPNet-Personality,Pairwise,0.8002647
+Antidepressant Drugs,CNS Depressant Drugs,0.68421054,MPNet-Personality,Pairwise,0.7286019
+Antiestrogens,Estrogens,0.6363636,MPNet-Personality,Pairwise,0.7925439
+Antisocial Behavior,Antisocial Behavior Measures,0.6666667,MPNet-Personality,Pairwise,0.8222805
+Psychopath,Psychopathy,0.8888889,MPNet-Personality,Pairwise,0.7955866
+Parasympatholytic Drugs,Parasympathomimetic Drugs,0.61538464,MPNet-Personality,Pairwise,0.8959428
+Parasympatholytic Drugs,Sympatholytic Drugs,0.8,MPNet-Personality,Pairwise,0.83442885
+Word Deafness,Deafness,0.6,MPNet-Personality,Pairwise,0.7523881
+Architects,Architecture,0.6363636,MPNet-Personality,Pairwise,0.8041155
+Artificial Neural Networks,Neural Networks,0.6,MPNet-Personality,Pairwise,0.83949065
+Assertiveness,Assertiveness Training,0.57894737,MPNet-Personality,Pairwise,0.7415366
+Minimal Brain Disorders,Brain Disorders,0.6315789,MPNet-Personality,Pairwise,0.73552984
+Attitude Measures,Health Attitude Measures,0.7,MPNet-Personality,Pairwise,0.74066055
+Opinion Questionnaires,Questionnaires,0.6666667,MPNet-Personality,Pairwise,0.88097316
+Beliefs (Nonreligious),Religious Beliefs,0.6111111,MPNet-Personality,Pairwise,0.711629
+Audiometers,Audiometry,0.54545456,MPNet-Personality,Pairwise,0.73000395
+Auditory Evoked Potentials,Somatosensory Evoked Potentials,0.53125,MPNet-Personality,Pairwise,0.7138537
+Speech-to-Text Technology,Text-to-Speech Technology,0.65217394,MPNet-Personality,Pairwise,0.9246892
+Autonomic Nervous System,Autonomic Nervous System Disorders,0.6896552,MPNet-Personality,Pairwise,0.7843253
+Behavioral Inhibition,Behavioral Inhibition System,0.75,MPNet-Personality,Pairwise,0.8682661
+Behavioral Inhibition,Neural Inhibition,0.52380955,MPNet-Personality,Pairwise,0.7283178
+Biological Psychology,Medical Psychology,0.6315789,MPNet-Personality,Pairwise,0.7227067
+Biological Psychology,Physiological Psychology,0.75,MPNet-Personality,Pairwise,0.8647867
+Biopsychology,Neuropsychology,0.6,MPNet-Personality,Pairwise,0.8016051
+Benzodiazepine Agonists,Benzodiazepine Antagonists,0.7916667,MPNet-Personality,Pairwise,0.92698395
+Between Subjects Design,Within Subjects Design,0.5416667,MPNet-Personality,Pairwise,0.8441807
+Bioinformatics,Neuroinformatics,0.625,MPNet-Personality,Pairwise,0.7202643
+Bipolar I Disorder,Bipolar II Disorder,0.8125,MPNet-Personality,Pairwise,0.93864137
+Birth Control,Birth Control Attitudes,0.5263158,MPNet-Personality,Pairwise,0.7574031
+Blood Pressure,Blood Pressure Disorders,0.55,MPNet-Personality,Pairwise,0.7514297
+Blood Pressure,High Blood Pressure,0.73333335,MPNet-Personality,Pairwise,0.9096029
+Blood Sugar,High Blood Sugar,0.6666667,MPNet-Personality,Pairwise,0.8977891
+Blood Sugar,Low Blood Sugar,0.72727275,MPNet-Personality,Pairwise,0.85831726
+Blue Collar Workers,White Collar Workers,0.6315789,MPNet-Personality,Pairwise,0.7407112
+Pygmy Chimpanzees,Chimpanzees,0.64285713,MPNet-Personality,Pairwise,0.82527745
+Buddhism,Buddhists,0.625,MPNet-Personality,Pairwise,0.8382559
+Calcium Channel,Calcium Channel Blockers,0.6,MPNet-Personality,Pairwise,0.7106147
+Carbon Monoxide,Carbon Monoxide Poisoning,0.5714286,MPNet-Personality,Pairwise,0.871338
+Cellular Neuroscience,Molecular Neuroscience,0.6086956,MPNet-Personality,Pairwise,0.8664068
+Central Nervous System,Central Nervous System Disorders,0.6666667,MPNet-Personality,Pairwise,0.7674632
+Central Nervous System,Peripheral Nervous System,0.56,MPNet-Personality,Pairwise,0.74903005
+Peroneal Muscular Atrophy,Muscular Atrophy,0.61904764,MPNet-Personality,Pairwise,0.77137387
+Chemical Brain Stimulation,Electrical Brain Stimulation,0.64285713,MPNet-Personality,Pairwise,0.7584806
+Child Guidance,Child Guidance Clinics,0.6111111,MPNet-Personality,Pairwise,0.7617793
+Child Psychiatric Clinics,Child Psychiatry,0.52380955,MPNet-Personality,Pairwise,0.76908326
+Child Psychiatric Clinics,Psychiatric Clinics,0.8,MPNet-Personality,Pairwise,0.8209937
+Child Psychiatric Clinics,Outpatient Psychiatric Clinics,0.53333336,MPNet-Personality,Pairwise,0.77090126
+Childhood Development,Childhood Play Development,0.6666667,MPNet-Personality,Pairwise,0.77514946
+Infantile Psychosis,Senile Psychosis,0.5263158,MPNet-Personality,Pairwise,0.73244095
+Cholesterol,Hypercholesterolemia,0.5294118,MPNet-Personality,Pairwise,0.74786913
+Cholinolytic Drugs,Cholinomimetic Drugs,0.52380955,MPNet-Personality,Pairwise,0.92062676
+Parasympathomimetic Drugs,Sympathomimetic Drugs,0.8181818,MPNet-Personality,Pairwise,0.81197774
+Christianity,Christians,0.6363636,MPNet-Personality,Pairwise,0.8416146
+Civil Rights,Civil Rights Movement,0.5294118,MPNet-Personality,Pairwise,0.7987277
+Classroom Behavior,Classroom Behavior Modification,0.5555556,MPNet-Personality,Pairwise,0.76787376
+Clinical Judgment (Not Diagnosis),Clinical Judgment (Medical Diagnosis),0.6363636,MPNet-Personality,Pairwise,0.8740722
+Clinical Psychologists,Clinical Psychology,0.75,MPNet-Personality,Pairwise,0.83495295
+Clinical Psychologists,School Psychologists,0.5217391,MPNet-Personality,Pairwise,0.75580585
+Clinical Psychologists,Social Psychologists,0.5652174,MPNet-Personality,Pairwise,0.82837105
+Clinical Psychology,Physiological Psychology,0.5217391,MPNet-Personality,Pairwise,0.72786105
+Cognition,Cognitions,0.875,MPNet-Personality,Pairwise,0.8136077
+Executive Dysfunction,Executive Functioning,0.5652174,MPNet-Personality,Pairwise,0.75155014
+Cognitive Linguistics,Neurocognitive Linguistics,0.7826087,MPNet-Personality,Pairwise,0.7216642
+Cognitive Neuroscience,Social Cognitive Neuroscience,0.76,MPNet-Personality,Pairwise,0.7945107
+Collaboration,e-Collaboration,0.9166667,MPNet-Personality,Pairwise,0.7201242
+Undergraduates,Undergraduate Degrees,0.57894737,MPNet-Personality,Pairwise,0.8101394
+Undergraduates,Undergraduate Education,0.52380955,MPNet-Personality,Pairwise,0.78584284
+Junior Colleges,Junior College Students,0.6315789,MPNet-Personality,Pairwise,0.74490994
+Universities,Open Universities,0.71428573,MPNet-Personality,Pairwise,0.8073629
+Commissioned Officers,Officers (Noncommissioned),0.6956522,MPNet-Personality,Pairwise,0.7265197
+Officers (Commissioned),Noncommissioned Officers,0.6956522,MPNet-Personality,Pairwise,0.73173535
+Officers (Commissioned),Officers (Noncommissioned),0.6956522,MPNet-Personality,Pairwise,0.85640126
+Corpus Callosotomy,Corpus Callosum,0.5882353,MPNet-Personality,Pairwise,0.79558873
+Communication,Communication Skills,0.64705884,MPNet-Personality,Pairwise,0.7281542
+Communication Skills,Communication Skills Training,0.68,MPNet-Personality,Pairwise,0.8441153
+Community College Students,Community Colleges,0.6818182,MPNet-Personality,Pairwise,0.8067362
+Community College Students,Junior College Students,0.5185185,MPNet-Personality,Pairwise,0.80413634
+Community Mental Health,Community Mental Health Centers,0.76,MPNet-Personality,Pairwise,0.8741973
+Community Mental Health,Mental Health Centers (Community),0.6296296,MPNet-Personality,Pairwise,0.82407916
+Community Mental Health,Community Mental Health Services,0.7037037,MPNet-Personality,Pairwise,0.9246708
+Community Mental Health,Community Mental Health Training,0.7037037,MPNet-Personality,Pairwise,0.7809826
+Community Mental Health,Mental Health Training (Community),0.5862069,MPNet-Personality,Pairwise,0.7989654
+Community Mental Health,Training (Community Mental Health),0.7037037,MPNet-Personality,Pairwise,0.7740975
+Community Mental Health Centers,Community Mental Health Services,0.57575756,MPNet-Personality,Pairwise,0.94249904
+Community Mental Health Centers,Community Mental Health Training,0.57575756,MPNet-Personality,Pairwise,0.7634799
+Community Mental Health Centers,Training (Community Mental Health),0.57575756,MPNet-Personality,Pairwise,0.75583225
+Community Mental Health Services,Community Mental Health Training,0.54285717,MPNet-Personality,Pairwise,0.80389994
+Community Mental Health Services,Training (Community Mental Health),0.54285717,MPNet-Personality,Pairwise,0.792284
+Community Mental Health Services,Mental Health Service Needs,0.53125,MPNet-Personality,Pairwise,0.7487165
+Public Welfare Services,Social Welfare Services,0.52,MPNet-Personality,Pairwise,0.8838755
+Complex Regional Pain Syndrome (Type I),Complex Regional Pain Syndrome (Type II),0.9677419,MPNet-Personality,Pairwise,0.9659065
+CRPS-I,CRPS-II,0.75,MPNet-Personality,Pairwise,0.852983
+Computer Based Training,Computer Training,0.5714286,MPNet-Personality,Pairwise,0.81876993
+Digital Games,Digital Gaming,0.61538464,MPNet-Personality,Pairwise,0.86807716
+Computer Programming,Computer Programs,0.7222222,MPNet-Personality,Pairwise,0.7378443
+Confirmatory Factor Analysis,Exploratory Factor Analysis,0.5714286,MPNet-Personality,Pairwise,0.7177603
+Conformity (Personality),Nonconformity (Personality),0.85714287,MPNet-Personality,Pairwise,0.7632443
+Connective Tissue Cells,Connective Tissues,0.7,MPNet-Personality,Pairwise,0.87369794
+Conscious (Personality Factor),Unconscious (Personality Factor),0.9230769,MPNet-Personality,Pairwise,0.7417369
+Conservatism,Political Conservatism,0.5263158,MPNet-Personality,Pairwise,0.8080368
+Conservatism,Conservatism (Political),0.5263158,MPNet-Personality,Pairwise,0.8074364
+Ethical Consumerism,Consumerism,0.5625,MPNet-Personality,Pairwise,0.71993476
+Counseling Psychologists,Counseling Psychology,0.77272725,MPNet-Personality,Pairwise,0.8557304
+Counselor Education,Educational Counseling,0.5217391,MPNet-Personality,Pairwise,0.76219857
+Counselor Role,Counselors,0.5833333,MPNet-Personality,Pairwise,0.7788205
+Role (Counselor),Counselors,0.5833333,MPNet-Personality,Pairwise,0.76045775
+Covert Sensitization,Sensitization,0.64705884,MPNet-Personality,Pairwise,0.7215729
+Crisis Intervention,Crisis Intervention Services,0.6818182,MPNet-Personality,Pairwise,0.88112664
+Cross Cultural Counseling,Multicultural Counseling,0.64,MPNet-Personality,Pairwise,0.80436087
+Cross Cultural Counseling,Intercultural Counseling,0.61538464,MPNet-Personality,Pairwise,0.8684163
+Cultural Deprivation,Social Deprivation,0.52380955,MPNet-Personality,Pairwise,0.7322466
+Culturally Disadvantaged,Disadvantaged,0.52380955,MPNet-Personality,Pairwise,0.7219156
+Deep Neural Networks,Neural Networks,0.75,MPNet-Personality,Pairwise,0.7425451
+Dentistry,Dentists,0.625,MPNet-Personality,Pairwise,0.8400219
+Dependent Variables,Independent Variables,0.9411765,MPNet-Personality,Pairwise,0.7777443
+Depersonalization,Depersonalization Disorder,0.65217394,MPNet-Personality,Pairwise,0.773369
+Depolarization,Hyperpolarization,0.5882353,MPNet-Personality,Pairwise,0.7685125
+Depolarization,Spreading Depolarization,0.5714286,MPNet-Personality,Pairwise,0.8590507
+Desipramine,Imipramine,0.54545456,MPNet-Personality,Pairwise,0.7848774
+Developed Countries,Developing Countries,0.5714286,MPNet-Personality,Pairwise,0.8125937
+Diagnostic Criteria,Research Diagnostic Criteria,0.6666667,MPNet-Personality,Pairwise,0.8409075
+Diastolic Pressure,Systolic Pressure,0.7058824,MPNet-Personality,Pairwise,0.8130625
+Dichoptic Stimulation,Dichotic Stimulation,0.75,MPNet-Personality,Pairwise,0.9038646
+Digestive System,Digestive System Disorders,0.59090906,MPNet-Personality,Pairwise,0.7922188
+Dihydroxytryptamine,Hydroxytryptamine (5-),0.8333333,MPNet-Personality,Pairwise,0.7273334
+Directed Discussion Method,Nondirected Discussion Method,0.88,MPNet-Personality,Pairwise,0.7185681
+Physical Disabilities,Physical Disabilities (Attitudes Toward),0.54545456,MPNet-Personality,Pairwise,0.7848851
+Discrimination,Discrimination Laws,0.75,MPNet-Personality,Pairwise,0.8371369
+Discrimination,Anti-Discrimination Laws,0.6,MPNet-Personality,Pairwise,0.7316281
+Discrimination Laws,Job Discrimination,0.6315789,MPNet-Personality,Pairwise,0.78389096
+Discrimination Laws,Discrimination (Social),0.54545456,MPNet-Personality,Pairwise,0.7367887
+Dissocial Disorders,Dissociative Disorders,0.5714286,MPNet-Personality,Pairwise,0.84849393
+Dopamine Agonists,Dopamine Antagonists,0.7222222,MPNet-Personality,Pairwise,0.8555721
+Dorsolateral Prefrontal Cortex,Medial Prefrontal Cortex,0.53333336,MPNet-Personality,Pairwise,0.8095732
+Trisomy 21,Trisomy,0.71428573,MPNet-Personality,Pairwise,0.8416787
+Substance Abuse,Substance Abuse Prevention,0.54545456,MPNet-Personality,Pairwise,0.8003491
+Frontal Lobe Disorder,Frontal Lobe,0.5294118,MPNet-Personality,Pairwise,0.7991359
+Educational Administration,Educational Administrators,0.8695652,MPNet-Personality,Pairwise,0.90663767
+School Administration,School Administrators,0.71428573,MPNet-Personality,Pairwise,0.9047021
+School Administration,Administrators (School),0.5652174,MPNet-Personality,Pairwise,0.8718262
+Educational Program Planning,Educational Programs,0.64,MPNet-Personality,Pairwise,0.71799016
+Educational Psychologists,Educational Psychology,0.7826087,MPNet-Personality,Pairwise,0.8916536
+Educational Psychologists,Psychology Education,0.56,MPNet-Personality,Pairwise,0.7226588
+Educational Psychology,Psychology Education,0.71428573,MPNet-Personality,Pairwise,0.7380955
+EOG (Electrophysiology),EKG (Electrophysiology),0.8,MPNet-Personality,Pairwise,0.72081333
+EOG (Electrophysiology),EEG (Electrophysiology),0.8,MPNet-Personality,Pairwise,0.72714764
+EOG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Pairwise,0.76756346
+EKG (Electrophysiology),EEG (Electrophysiology),0.8,MPNet-Personality,Pairwise,0.7798025
+EKG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Pairwise,0.8030479
+EEG (Electrophysiology),EMG (Electrophysiology),0.8,MPNet-Personality,Pairwise,0.7719832
+Electrophysiology,Neurophysiology,0.5555556,MPNet-Personality,Pairwise,0.8093531
+Electrosleep Treatment,Sleep Treatment,0.6315789,MPNet-Personality,Pairwise,0.7162368
+Elementary School Students,Elementary Schools,0.71428573,MPNet-Personality,Pairwise,0.78108823
+Elementary School Students,Nursery School Students,0.53846157,MPNet-Personality,Pairwise,0.7106849
+Primary Schools,Primary School Students,0.6315789,MPNet-Personality,Pairwise,0.82591236
+Immaturity (Emotional),Insecurity (Emotional),0.54545456,MPNet-Personality,Pairwise,0.82068163
+Inferiority (Emotional),Superiority (Emotional),0.71428573,MPNet-Personality,Pairwise,0.7421229
+Emotional Instability,Emotional Stability,0.7,MPNet-Personality,Pairwise,0.83193743
+Instability (Emotional),Emotional Stability,0.7,MPNet-Personality,Pairwise,0.7317711
+Instability (Emotional),Stability (Emotional),0.8888889,MPNet-Personality,Pairwise,0.79023874
+Employee Attitudes,Employer Attitudes,0.6666667,MPNet-Personality,Pairwise,0.8126473
+Employee Characteristics,Job Characteristics,0.5416667,MPNet-Personality,Pairwise,0.78432727
+Endocrine Gland Secretion,Endocrine Glands,0.61904764,MPNet-Personality,Pairwise,0.863049
+Endocrine Gland Surgery,Endocrine Glands,0.68421054,MPNet-Personality,Pairwise,0.7256955
+Endocytosis,Exocytosis,0.54545456,MPNet-Personality,Pairwise,0.7626247
+Endogamous Marriage,Exogamous Marriage,0.7222222,MPNet-Personality,Pairwise,0.7704201
+Engineering,Engineers,0.6,MPNet-Personality,Pairwise,0.87449205
+Epinephrine,Norepinephrine,0.72727275,MPNet-Personality,Pairwise,0.7404611
+Social Equity,Social Equality,0.5714286,MPNet-Personality,Pairwise,0.82369286
+Ethyl Alcohol,Methyl Alcohol,0.90909094,MPNet-Personality,Pairwise,0.715209
+Excitatory Postsynaptic Potentials,Inhibitory Postsynaptic Potentials,0.6666667,MPNet-Personality,Pairwise,0.8868082
+Executive Function,Executive Functioning Measures,0.5769231,MPNet-Personality,Pairwise,0.71695226
+Executive Functioning,Executive Functioning Measures,0.6923077,MPNet-Personality,Pairwise,0.810796
+Expectant Fathers,Expectant Mothers,0.5555556,MPNet-Personality,Pairwise,0.8059089
+Experiment Volunteers,Experimenters,0.5263158,MPNet-Personality,Pairwise,0.73861337
+Explicit Memory,Implicit Memory,0.71428573,MPNet-Personality,Pairwise,0.7682123
+External Rewards,Internal Rewards,0.73333335,MPNet-Personality,Pairwise,0.8500852
+Externalizing Symptoms,Internalizing Symptoms,0.8095238,MPNet-Personality,Pairwise,0.7646105
+Face Perception,Form Perception,0.53333336,MPNet-Personality,Pairwise,0.7495243
+Family Planning,Family Planning Attitudes,0.5714286,MPNet-Personality,Pairwise,0.7619205
+Father Absence,Mother Absence,0.6923077,MPNet-Personality,Pairwise,0.72692174
+Father Child Communication,Mother Child Communication,0.8333333,MPNet-Personality,Pairwise,0.7967522
+Female Animals,Male Animals,0.8,MPNet-Personality,Pairwise,0.7427059
+Female Attitudes,Male Attitudes,0.84615386,MPNet-Personality,Pairwise,0.73422295
+Female Criminal Offenders,Male Criminal Offenders,0.9047619,MPNet-Personality,Pairwise,0.7566091
+Female Criminals,Male Criminals,0.84615386,MPNet-Personality,Pairwise,0.8259338
+Female Delinquency,Male Delinquency,0.8666667,MPNet-Personality,Pairwise,0.80617726
+Female Genitalia,Male Genitalia,0.84615386,MPNet-Personality,Pairwise,0.79466766
+Female Genitalia,Genitalia (Male),0.6,MPNet-Personality,Pairwise,0.77632666
+Genitalia (Female),Male Genitalia,0.6,MPNet-Personality,Pairwise,0.7421129
+Genitalia (Female),Genitalia (Male),0.6,MPNet-Personality,Pairwise,0.88284254
+Female Orgasm,Male Orgasm,0.8,MPNet-Personality,Pairwise,0.8699657
+Fertility,Infertility,0.7777778,MPNet-Personality,Pairwise,0.7162627
+Fertilization,In Vitro Fertilization,0.6111111,MPNet-Personality,Pairwise,0.7375824
+Fine Motor Skill Learning,Gross Motor Skill Learning,0.64,MPNet-Personality,Pairwise,0.8980715
+Fixed Interval Reinforcement,Variable Interval Reinforcement,0.61290324,MPNet-Personality,Pairwise,0.89724094
+Fixed Ratio Reinforcement,Variable Ratio Reinforcement,0.55172414,MPNet-Personality,Pairwise,0.9081314
+Foreign Language Education,Foreign Languages,0.5652174,MPNet-Personality,Pairwise,0.74535894
+Foreign Language Learning,Foreign Languages,0.59090906,MPNet-Personality,Pairwise,0.7474064
+Forensic Psychiatry,Forensic Psychology,0.52380955,MPNet-Personality,Pairwise,0.7778474
+Freudian Psychoanalytic School,Neopsychoanalytic School,0.60714287,MPNet-Personality,Pairwise,0.71514535
+Gamma Aminobutyric Acid,Gamma Aminobutyric Acid Antagonists,0.6333333,MPNet-Personality,Pairwise,0.79474896
+Gamma Aminobutyric Acid Agonists,Gamma Aminobutyric Acid Antagonists,0.83870965,MPNet-Personality,Pairwise,0.9373926
+GABA Agonists,GABA Antagonists,0.64285713,MPNet-Personality,Pairwise,0.7265202
+Gender Identity Disorder,Gender Identity,0.6315789,MPNet-Personality,Pairwise,0.7144487
+Gender Role Attitudes,Sex Role Attitudes,0.55,MPNet-Personality,Pairwise,0.7729086
+General Anesthetics,Local Anesthetics,0.57894737,MPNet-Personality,Pairwise,0.7424053
+Geriatric Psychiatry,Geriatric Psychotherapy,0.5217391,MPNet-Personality,Pairwise,0.78509784
+Geriatric Psychiatry,Geriatric Psychology,0.6,MPNet-Personality,Pairwise,0.76815945
+Geriatric Psychotherapy,Geriatric Psychology,0.5416667,MPNet-Personality,Pairwise,0.73439586
+Astrocytoma,Astrocytosis,0.5833333,MPNet-Personality,Pairwise,0.76061904
+Graduate Students,Postgraduate Students,0.7777778,MPNet-Personality,Pairwise,0.7632873
+Gynecologists,Gynecology,0.5833333,MPNet-Personality,Pairwise,0.8642857
+Health Attitude Measures,Health Attitudes,0.5714286,MPNet-Personality,Pairwise,0.75742394
+Health Behavior,Health Behavior Measures,0.6,MPNet-Personality,Pairwise,0.7542099
+Mental Health Care Costs,Mental Health Care Policy,0.56,MPNet-Personality,Pairwise,0.75512743
+Health Psychology,Health Psychology Assessment,0.5833333,MPNet-Personality,Pairwise,0.83916795
+Mental Health Service Needs,Mental Health Services,0.73913044,MPNet-Personality,Pairwise,0.8586688
+Heart Rate,Rapid Heart Rate,0.5833333,MPNet-Personality,Pairwise,0.8421776
+Heterozygotic Twins,Monozygotic Twins,0.57894737,MPNet-Personality,Pairwise,0.8373499
+Dizygotic Twins,Monozygotic Twins,0.625,MPNet-Personality,Pairwise,0.8795104
+High School Education,Middle School Education,0.5652174,MPNet-Personality,Pairwise,0.76671517
+High School Students,High Schools,0.5625,MPNet-Personality,Pairwise,0.76002586
+High School Students,Junior High School Students,0.72727275,MPNet-Personality,Pairwise,0.88489795
+High School Students,Middle School Students,0.54545456,MPNet-Personality,Pairwise,0.8213454
+High School Teachers,Junior High School Teachers,0.72727275,MPNet-Personality,Pairwise,0.8535304
+High School Teachers,Middle School Teachers,0.54545456,MPNet-Personality,Pairwise,0.80763483
+High Schools,Junior High Schools,0.6,MPNet-Personality,Pairwise,0.8321056
+Hospitalization,Partial Hospitalization,0.65,MPNet-Personality,Pairwise,0.80906254
+Hospitals,Hospital Staff,0.6363636,MPNet-Personality,Pairwise,0.7257661
+Hospitals,Day Hospital,0.6,MPNet-Personality,Pairwise,0.71279335
+Diurnal Variations,Seasonal Variations,0.55,MPNet-Personality,Pairwise,0.71700567
+Human Computer Interaction,Human Computer Interaction Measures,0.7241379,MPNet-Personality,Pairwise,0.71836185
+Females (Human),Males (Human),0.8,MPNet-Personality,Pairwise,0.7969079
+Humanistic Psychology,Humanistic Psychotherapy,0.56,MPNet-Personality,Pairwise,0.71941435
+Hydrocephaly,Microcephaly,0.53846157,MPNet-Personality,Pairwise,0.77275854
+High Blood Sugar,Low Blood Sugar,0.53333336,MPNet-Personality,Pairwise,0.89664674
+Hyperthyroidism,Hypothyroidism,0.5625,MPNet-Personality,Pairwise,0.75084484
+Hyperthyroidism,Hyperparathyroidism,0.57894737,MPNet-Personality,Pairwise,0.9148809
+Hypnotherapists,Hypnotherapy,0.64285713,MPNet-Personality,Pairwise,0.8450359
+Pituitary Gland Surgery,Pituitary Gland,0.6315789,MPNet-Personality,Pairwise,0.75940335
+Hypothyroidism,Hypoparathyroidism,0.5555556,MPNet-Personality,Pairwise,0.8796794
+Brief Visual Memory,Visual Memory,0.6666667,MPNet-Personality,Pairwise,0.81555843
+Drug Trafficking,Sex Trafficking,0.5625,MPNet-Personality,Pairwise,0.7462315
+Independent Living Programs,Independent Living,0.6363636,MPNet-Personality,Pairwise,0.7463842
+Individualism,Individuality,0.6923077,MPNet-Personality,Pairwise,0.86205554
+Self-Instruction,Self-Instructional Training,0.5652174,MPNet-Personality,Pairwise,0.7880725
+Industrial and Organizational Psychology,Industrial and Organizational Psychologists,0.8717949,MPNet-Personality,Pairwise,0.94697994
+Organizational Psychology,Industrial and Organizational Psychologists,0.53846157,MPNet-Personality,Pairwise,0.7421577
+Inferior Colliculus,Superior Colliculus,0.68421054,MPNet-Personality,Pairwise,0.93543863
+Insurance,Insurance Agents,0.53846157,MPNet-Personality,Pairwise,0.7597143
+Intellectual Development Disorder,Intellectual Development Disorder (Attitudes Toward),0.65909094,MPNet-Personality,Pairwise,0.8530346
+Intellectualism,Intellectualization,0.57894737,MPNet-Personality,Pairwise,0.7482924
+Intelligence,Intelligence Measures,0.5555556,MPNet-Personality,Pairwise,0.73636776
+International Students,International Study,0.75,MPNet-Personality,Pairwise,0.76968634
+Interpersonal Therapy,Personal Therapy,0.7222222,MPNet-Personality,Pairwise,0.73268074
+Intersubjectivity,Intersubjectivity (Philosophy),0.6,MPNet-Personality,Pairwise,0.88383603
+Interviewers,Interviews,0.6363636,MPNet-Personality,Pairwise,0.8168769
+Job Applicant Screening,Job Applicants,0.57894737,MPNet-Personality,Pairwise,0.72107303
+Junior High School Students,Junior High Schools,0.6818182,MPNet-Personality,Pairwise,0.8292736
+Keyboards,Keyboarding,0.6,MPNet-Personality,Pairwise,0.76154834
+Kindergarten Students,Kindergartens,0.6111111,MPNet-Personality,Pairwise,0.84539723
+Laser Irradiation,Irradiation,0.64285713,MPNet-Personality,Pairwise,0.71323323
+Law Enforcement,Law Enforcement Personnel,0.5714286,MPNet-Personality,Pairwise,0.8897963
+Left Hemisphere,Right Hemisphere,0.5625,MPNet-Personality,Pairwise,0.96991885
+Female Homosexuality,Male Homosexuality,0.88235295,MPNet-Personality,Pairwise,0.77173704
+Linear Regression,Nonlinear Regression,0.8235294,MPNet-Personality,Pairwise,0.7272254
+Lipid Metabolism,Lipid Metabolism Disorders,0.59090906,MPNet-Personality,Pairwise,0.8500719
+Long-term Potentiation,Short Term Potentiation,0.6086956,MPNet-Personality,Pairwise,0.9000499
+Long Term Potentiation,Short Term Potentiation,0.6086956,MPNet-Personality,Pairwise,0.9021528
+Lower Income Level,Upper Income Level,0.64705884,MPNet-Personality,Pairwise,0.78140634
+Majority Groups,Minority Groups,0.6,MPNet-Personality,Pairwise,0.7165984
+Marijuana,Marijuana Laws,0.6363636,MPNet-Personality,Pairwise,0.8374585
+Marital Satisfaction,Sexual Satisfaction,0.5714286,MPNet-Personality,Pairwise,0.7160388
+Masochism,Sexual Masochism,0.53846157,MPNet-Personality,Pairwise,0.8460002
+Mathematicians,Mathematics,0.5833333,MPNet-Personality,Pairwise,0.83882564
+Medical Personnel,Paramedical Personnel,0.7777778,MPNet-Personality,Pairwise,0.7514789
+Medical Psychology,Physiological Psychology,0.54545456,MPNet-Personality,Pairwise,0.7406111
+Mental Health Personnel,Mental Health Personnel Supply,0.76,MPNet-Personality,Pairwise,0.75511396
+Mental Health Program Evaluation,Mental Health Programs,0.60714287,MPNet-Personality,Pairwise,0.79381865
+Mental Health Services,Preventive Mental Health Services,0.6666667,MPNet-Personality,Pairwise,0.7217923
+Metabolism,Brain Metabolism,0.61538464,MPNet-Personality,Pairwise,0.7156427
+Methamphetamine,Methylenedioxymethamphetamine,0.52,MPNet-Personality,Pairwise,0.7948532
+Middle Level Managers,Top Level Managers,0.55,MPNet-Personality,Pairwise,0.7413227
+Middle School Students,Middle Schools,0.6111111,MPNet-Personality,Pairwise,0.7928841
+Military Psychiatry,Military Psychology,0.52380955,MPNet-Personality,Pairwise,0.7592794
+Military Psychologists,Military Psychology,0.75,MPNet-Personality,Pairwise,0.9259651
+Minor Tranquilizers,Major Tranquilizers,0.68421054,MPNet-Personality,Pairwise,0.8327344
+Monoamine Oxidase Inhibitors,Monoamine Oxidases,0.56,MPNet-Personality,Pairwise,0.8274536
+Mortality Rate,Mortality Risk,0.5714286,MPNet-Personality,Pairwise,0.77506274
+Motor Coordination,Perceptual Motor Coordination,0.6,MPNet-Personality,Pairwise,0.84805954
+Motor Learning,Perceptual Motor Learning,0.52380955,MPNet-Personality,Pairwise,0.8598403
+Motor Processes,Perceptual Motor Processes,0.54545456,MPNet-Personality,Pairwise,0.77253675
+Canonical Correlation,Statistical Correlation,0.5416667,MPNet-Personality,Pairwise,0.85034865
+Munchausen Syndrome,Munchausen Syndrome by Proxy,0.6956522,MPNet-Personality,Pairwise,0.85780793
+Muscle Relaxation,Progressive Muscle Relaxation,0.56,MPNet-Personality,Pairwise,0.91954875
+Muscle Relaxation,Muscle Relaxation Therapy,0.6666667,MPNet-Personality,Pairwise,0.85727704
+Muscular Atrophy,Muscular Dystrophy,0.5555556,MPNet-Personality,Pairwise,0.8059527
+Muscular Atrophy,Dystrophy (Muscular),0.5555556,MPNet-Personality,Pairwise,0.7907611
+Atrophy (Muscular),Muscular Dystrophy,0.5555556,MPNet-Personality,Pairwise,0.73602444
+Atrophy (Muscular),Dystrophy (Muscular),0.75,MPNet-Personality,Pairwise,0.83092403
+Muscular Disorders,Neuromuscular Disorders,0.75,MPNet-Personality,Pairwise,0.7296704
+Narcissistic Personality Disorder,Negativistic Personality Disorder,0.6111111,MPNet-Personality,Pairwise,0.7202831
+Narcotic Agonists,Narcotic Antagonists,0.7222222,MPNet-Personality,Pairwise,0.84494144
+Opiate Agonists,Opiate Antagonists,0.6875,MPNet-Personality,Pairwise,0.79373705
+Natural Language,Natural Language Processing,0.5652174,MPNet-Personality,Pairwise,0.76839757
+Negative Reinforcement,Positive Reinforcement,0.65217394,MPNet-Personality,Pairwise,0.78720236
+Negative Transfer,Positive Transfer,0.5555556,MPNet-Personality,Pairwise,0.866816
+Neonatal Development,Prenatal Development,0.7,MPNet-Personality,Pairwise,0.79162204
+Neonatal Development,Prenatal Developmental Stages,0.5185185,MPNet-Personality,Pairwise,0.75304216
+Neonatal Period,Perinatal Period,0.64285713,MPNet-Personality,Pairwise,0.77037317
+Neonatal Period,Postnatal Period,0.5625,MPNet-Personality,Pairwise,0.7635955
+Nervous System,Nervous System Disorders,0.55,MPNet-Personality,Pairwise,0.72877324
+Neurological Disorders,Functional Neurological Disorder,0.62068963,MPNet-Personality,Pairwise,0.8528115
+Neuroregeneration,Neurodegeneration,0.6666667,MPNet-Personality,Pairwise,0.9408505
+Neurodegeneration,Neurodegenerative Diseases,0.52,MPNet-Personality,Pairwise,0.84045464
+Neuroimmunology,Psychoneuroimmunology,0.68421054,MPNet-Personality,Pairwise,0.9054186
+Neurolinguistics,Psycholinguistics,0.5263158,MPNet-Personality,Pairwise,0.81895494
+Neurologists,Neurology,0.54545456,MPNet-Personality,Pairwise,0.8671412
+Neuropathologists,Neuropathology,0.6875,MPNet-Personality,Pairwise,0.88472444
+Neuropharmacology,Psychopharmacology,0.55,MPNet-Personality,Pairwise,0.8480451
+Neuropsychiatry,Neuropsychiatrists,0.7058824,MPNet-Personality,Pairwise,0.84493095
+Neuropsychological Rehabilitation,Rehabilitation Psychology,0.57575756,MPNet-Personality,Pairwise,0.7217264
+Neurosurgery,Neurosurgeons,0.61538464,MPNet-Personality,Pairwise,0.7937081
+Neurotoxicity,Neurotoxins,0.53846157,MPNet-Personality,Pairwise,0.7113887
+Neurotransmitter Transporters,Neurotransmitters,0.6818182,MPNet-Personality,Pairwise,0.7887683
+Nicotinic Acid Amide,Nicotinic Acid,0.6666667,MPNet-Personality,Pairwise,0.8911489
+Nonparametric Statistical Tests,Parametric Statistical Tests,0.8888889,MPNet-Personality,Pairwise,0.74440324
+Nonprojective Personality Measures,Projective Personality Measures,0.9,MPNet-Personality,Pairwise,0.7880648
+Nonreversal Shift Learning,Reversal Shift Learning,0.8636364,MPNet-Personality,Pairwise,0.79386646
+Nonsubstance Related Addiction Measures,Nonsubstance Related Addictions,0.7647059,MPNet-Personality,Pairwise,0.83530426
+Nonsubstance Related Addiction Measures,Substance Use and Addiction Measures,0.5609756,MPNet-Personality,Pairwise,0.7596543
+NREM Sleep,REM Sleep,0.85714287,MPNet-Personality,Pairwise,0.7270385
+Nonrapid Eye Movement Sleep,Rapid Eye Movement Sleep,0.8636364,MPNet-Personality,Pairwise,0.79900026
+Nursery School Students,Nursery Schools,0.6315789,MPNet-Personality,Pairwise,0.82058084
+Nursery School Students,Primary School Students,0.5833333,MPNet-Personality,Pairwise,0.76421195
+Objective Experience,Subjective Experience,0.84210527,MPNet-Personality,Pairwise,0.7187306
+Obsessive Compulsive Disorder,Obsessive Compulsive Personality Disorder,0.5833333,MPNet-Personality,Pairwise,0.8372514
+Obstetricians,Obstetrics,0.5833333,MPNet-Personality,Pairwise,0.83445084
+Vocational Counseling,Vocational Counselors,0.71428573,MPNet-Personality,Pairwise,0.8974321
+Occupational Health,Occupational Health Psychology,0.61538464,MPNet-Personality,Pairwise,0.79053646
+Occupational Interest Measures,Occupational Interests,0.6923077,MPNet-Personality,Pairwise,0.79552156
+Vocational Interests,Strong Vocational Interest Blank,0.5714286,MPNet-Personality,Pairwise,0.77534866
+Occupational Success,Occupational Success Prediction,0.68,MPNet-Personality,Pairwise,0.7656285
+Occupational Therapists,Occupational Therapy,0.7619048,MPNet-Personality,Pairwise,0.8955048
+Optometrists,Optometry,0.54545456,MPNet-Personality,Pairwise,0.7271192
+Learning Organizations,Organizations,0.57894737,MPNet-Personality,Pairwise,0.7488191
+Assisted Outpatient Treatment,Outpatient Treatment,0.6666667,MPNet-Personality,Pairwise,0.8496302
+Overweight,Underweight,0.54545456,MPNet-Personality,Pairwise,0.84907633
+Parathyroid Hormone,Thyroid Hormones,0.7058824,MPNet-Personality,Pairwise,0.72107834
+Pathologists,Pathology,0.54545456,MPNet-Personality,Pairwise,0.7523567
+Pediatricians,Pediatrics,0.5833333,MPNet-Personality,Pairwise,0.8719256
+Performance Tests,Test Performance,0.6875,MPNet-Personality,Pairwise,0.78838676
+Perinatal Period,Postnatal Period,0.6,MPNet-Personality,Pairwise,0.74679804
+Personality Factors,Personality Factors (Psychoanalytic),0.55172414,MPNet-Personality,Pairwise,0.7871557
+Phosphorylases,Phosphorylation,0.53333336,MPNet-Personality,Pairwise,0.73891574
+Physical Disabilities (Attitudes Toward),Sensory Disabilities (Attitudes Toward),0.625,MPNet-Personality,Pairwise,0.7251549
+Physical Health,Physical Health Assessment,0.54545456,MPNet-Personality,Pairwise,0.771047
+Physical Therapists,Physical Therapy,0.7058824,MPNet-Personality,Pairwise,0.8078288
+Physiological Stress,Psychological Stress,0.54545456,MPNet-Personality,Pairwise,0.7392791
+Pneumoencephalography,Rheoencephalography,0.6363636,MPNet-Personality,Pairwise,0.739105
+Posttraumatic Stress,Posttraumatic Stress Disorder,0.68,MPNet-Personality,Pairwise,0.90299827
+Traumatic Stress,Posttraumatic Stress Disorder,0.52,MPNet-Personality,Pairwise,0.752427
+Pragmatics,Pragmatism,0.6,MPNet-Personality,Pairwise,0.7319586
+Prediction,Prediction Errors,0.5714286,MPNet-Personality,Pairwise,0.7213651
+Prescription Drug Misuse,Prescription Drugs,0.6666667,MPNet-Personality,Pairwise,0.7912007
+Presenile Dementia,Senile Dementia,0.8,MPNet-Personality,Pairwise,0.7142148
+Dementia (Presenile),Senile Dementia,0.5882353,MPNet-Personality,Pairwise,0.7494485
+Dementia (Presenile),Dementia (Senile),0.5882353,MPNet-Personality,Pairwise,0.778497
+Early Onset Dementia,Late Onset Dementia,0.55,MPNet-Personality,Pairwise,0.9422157
+Primary Reinforcement,Secondary Reinforcement,0.5833333,MPNet-Personality,Pairwise,0.88683367
+Proactive Inhibition,Retroactive Inhibition,0.8,MPNet-Personality,Pairwise,0.7402108
+Inhibition (Proactive),Inhibition (Retroactive),0.6363636,MPNet-Personality,Pairwise,0.7951573
+Probability,Probability Judgment,0.5294118,MPNet-Personality,Pairwise,0.7188184
+Professional Ethics,Professionalism,0.5263158,MPNet-Personality,Pairwise,0.72010493
+Prospective Memory,Retrospective Memory,0.7777778,MPNet-Personality,Pairwise,0.75804174
+Protestantism,Protestants,0.6666667,MPNet-Personality,Pairwise,0.82198274
+Psychiatric Hospital Admission,Psychiatric Hospital Staff,0.5483871,MPNet-Personality,Pairwise,0.71829236
+Psychiatric Hospital Admission,Psychiatric Hospitals,0.6296296,MPNet-Personality,Pairwise,0.80526876
+Psychiatric Hospital Programs,Psychiatric Hospital Staff,0.56666666,MPNet-Personality,Pairwise,0.7428093
+Psychiatric Hospital Programs,Psychiatric Hospitalization,0.53125,MPNet-Personality,Pairwise,0.82973933
+Psychiatric Hospital Programs,Psychiatric Hospitals,0.65384614,MPNet-Personality,Pairwise,0.8976414
+Psychiatric Hospital Programs,Hospital Psychiatric Units,0.516129,MPNet-Personality,Pairwise,0.85651195
+Psychiatric Hospital Staff,Psychiatric Hospitalization,0.5862069,MPNet-Personality,Pairwise,0.71664876
+Psychiatric Hospital Staff,Psychiatric Hospitals,0.8181818,MPNet-Personality,Pairwise,0.7533328
+Psychiatric Hospital Staff,Hospital Psychiatric Units,0.51724136,MPNet-Personality,Pairwise,0.7888658
+Psychiatric Hospitalization,Psychiatric Hospitals,0.68,MPNet-Personality,Pairwise,0.850596
+Psychiatrists,Psychiatry,0.5833333,MPNet-Personality,Pairwise,0.79925406
+Psychoanalysis,Psychoanalysts,0.71428573,MPNet-Personality,Pairwise,0.7598744
+Psychoanalytic Therapy,Psychoanalytic Theory,0.6818182,MPNet-Personality,Pairwise,0.8259505
+Psychoeducation,Psychology Education,0.57894737,MPNet-Personality,Pairwise,0.7223917
+Psychological Assessment,Psychosocial Assessment,0.5185185,MPNet-Personality,Pairwise,0.74484223
+Psychologists,Psychology,0.5833333,MPNet-Personality,Pairwise,0.83348626
+Psychophysical Measurement,Psychophysiological Measures,0.6,MPNet-Personality,Pairwise,0.7282827
+Psychophysiology,Systemic Psychophysiology,0.6363636,MPNet-Personality,Pairwise,0.7483325
+Sexual Behavior,Compulsive Sexual Behavior,0.54545456,MPNet-Personality,Pairwise,0.71307003
+Psychosis,Senile Psychosis,0.53846157,MPNet-Personality,Pairwise,0.7715565
+Rehabilitation (Psychosocial),Rehabilitation Psychology,0.64285713,MPNet-Personality,Pairwise,0.75603807
+Psychotherapist Attitudes,Psychotherapists,0.5652174,MPNet-Personality,Pairwise,0.7249199
+Psychotherapists,Psychotherapist Trainees,0.59090906,MPNet-Personality,Pairwise,0.7523649
+Public Health Service Nurses,Public Health Services,0.7083333,MPNet-Personality,Pairwise,0.749997
+Public Speaking,Fear of Public Speaking,0.6666667,MPNet-Personality,Pairwise,0.76588994
+Quality of Life,Quality of Life Measures,0.57894737,MPNet-Personality,Pairwise,0.8307589
+Raven Coloured Progressive Matrices,Raven Progressive Matrices,0.625,MPNet-Personality,Pairwise,0.8753419
+Response Lag,Response Latency,0.5714286,MPNet-Personality,Pairwise,0.82409537
+Rehabilitation,Rehabilitation Centers,0.6315789,MPNet-Personality,Pairwise,0.7169246
+Rehabilitation,Rehabilitation Counseling,0.54545456,MPNet-Personality,Pairwise,0.7556548
+Rehabilitation,Rehabilitation Psychology,0.54545456,MPNet-Personality,Pairwise,0.7522662
+Rehabilitation Counseling,Rehabilitation Counselors,0.76,MPNet-Personality,Pairwise,0.8887819
+Rehabilitation Education,Rehabilitation (Vocational),0.5416667,MPNet-Personality,Pairwise,0.7197873
+Relaxation,Relaxation Therapy,0.53333336,MPNet-Personality,Pairwise,0.73523945
+Rapid Eye Movement Dreams,Rapid Eye Movement Sleep,0.56,MPNet-Personality,Pairwise,0.78822625
+Repression (Defense Mechanism),Suppression (Defense Mechanism),0.8148148,MPNet-Personality,Pairwise,0.7561835
+Repression Sensitization,Repression Sensitization Scale,0.8333333,MPNet-Personality,Pairwise,0.814703
+Sensitization Repression,Repression Sensitization Scale,0.6923077,MPNet-Personality,Pairwise,0.728738
+Sensitization Repression,Sensitization,0.55,MPNet-Personality,Pairwise,0.76821893
+Retention,Retention (School),0.53846157,MPNet-Personality,Pairwise,0.756296
+Role Playing,Role Playing Games,0.64285713,MPNet-Personality,Pairwise,0.76466954
+Single Sex Education,Sex Education,0.625,MPNet-Personality,Pairwise,0.7844293
+Schizoid Personality Disorder,Schizotypal Personality Disorder,0.65625,MPNet-Personality,Pairwise,0.953166
+School Counseling,School Counselors,0.64705884,MPNet-Personality,Pairwise,0.861859
+School Psychologists,School Psychology,0.7058824,MPNet-Personality,Pairwise,0.8438546
+School Psychologists,Social Psychologists,0.5714286,MPNet-Personality,Pairwise,0.7250449
+Screening,Screening Tests,0.5833333,MPNet-Personality,Pairwise,0.71548533
+Self-Poisoning,Poisoning,0.6363636,MPNet-Personality,Pairwise,0.77923393
+Seminarians,Seminaries,0.54545456,MPNet-Personality,Pairwise,0.85250545
+Separation Anxiety,Separation Anxiety Disorder,0.65217394,MPNet-Personality,Pairwise,0.9407404
+Serotonin Agonists,Serotonin Antagonists,0.7222222,MPNet-Personality,Pairwise,0.905203
+Serotonin Norepinephrine Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.575,MPNet-Personality,Pairwise,0.8923451
+Dual Reuptake Inhibitors,Serotonin Reuptake Inhibitors,0.55172414,MPNet-Personality,Pairwise,0.7222463
+Sex Chromosome Disorders,Sex Chromosomes,0.52380955,MPNet-Personality,Pairwise,0.78967714
+Sexual Masochism Disorder,Sexual Sadism Disorder,0.52,MPNet-Personality,Pairwise,0.8055343
+Smartphone Use,Smartphones,0.6666667,MPNet-Personality,Pairwise,0.8653668
+Tobacco (Smokeless),Tobacco Smoking,0.5294118,MPNet-Personality,Pairwise,0.7655215
+Social Anxiety,Social Anxiety Disorder,0.57894737,MPNet-Personality,Pairwise,0.90788835
+Social Casework,Social Caseworkers,0.8,MPNet-Personality,Pairwise,0.85130095
+Social Work,Social Workers,0.72727275,MPNet-Personality,Pairwise,0.8695679
+Socioeconomic Class,Socioeconomic Class Attitudes,0.64,MPNet-Personality,Pairwise,0.8020667
+Social Emotional Learning,Social Learning,0.5714286,MPNet-Personality,Pairwise,0.7993903
+Social Group Work,Social Groups,0.64285713,MPNet-Personality,Pairwise,0.78280765
+Social Psychologists,Social Psychology,0.7222222,MPNet-Personality,Pairwise,0.88186836
+Social Skills,Social Skills Training,0.5555556,MPNet-Personality,Pairwise,0.7767707
+Social Competence,Social Emotional Competence,0.6086956,MPNet-Personality,Pairwise,0.8704745
+Sociologists,Sociology,0.54545456,MPNet-Personality,Pairwise,0.79031354
+Growth Hormone Inhibitor,Growth Hormone,0.55,MPNet-Personality,Pairwise,0.7826841
+South Asian Cultural Groups,Southeast Asian Cultural Groups,0.71428573,MPNet-Personality,Pairwise,0.8603047
+South Asian Cultural Groups,South East Asian Cultural Groups,0.71428573,MPNet-Personality,Pairwise,0.9596859
+Special Education,Special Education Students,0.6363636,MPNet-Personality,Pairwise,0.81291294
+Special Education,Special Education Teachers,0.6363636,MPNet-Personality,Pairwise,0.7495483
+Speech Language Pathology,Speech-Language Pathologists,0.8,MPNet-Personality,Pairwise,0.7379668
+Speech and Language Pathology,Speech-Language Pathologists,0.6,MPNet-Personality,Pairwise,0.72857666
+Speech Therapists,Speech Therapy,0.6666667,MPNet-Personality,Pairwise,0.8507956
+Stereotyping,Stereotypy,0.6363636,MPNet-Personality,Pairwise,0.79443544
+Student Teachers,Student Teaching,0.625,MPNet-Personality,Pairwise,0.7808464
+Suicide Prevention,Suicide Prevention Centers,0.71428573,MPNet-Personality,Pairwise,0.71810323
+Sympatholytic Drugs,Sympathomimetic Drugs,0.54545456,MPNet-Personality,Pairwise,0.8867302
+Tactual Stimulation,Visual Stimulation,0.6315789,MPNet-Personality,Pairwise,0.7235641
+Teacher Effectiveness,Teacher Effectiveness Evaluation,0.64285713,MPNet-Personality,Pairwise,0.8757301
+Vocational Schools,Vocational School Students,0.6818182,MPNet-Personality,Pairwise,0.84890354
+Remote Work,Remote Workers,0.72727275,MPNet-Personality,Pairwise,0.81430966
+Telework,Teleworkers,0.6666667,MPNet-Personality,Pairwise,0.9088316
+Television,Television Viewing,0.53333336,MPNet-Personality,Pairwise,0.87649
+Therapist Role,Therapists,0.5833333,MPNet-Personality,Pairwise,0.7153138
+Transactional Leadership,Transformational Leadership,0.60714287,MPNet-Personality,Pairwise,0.7300557
+Type A Personality,Type B Personality,0.64705884,MPNet-Personality,Pairwise,0.74241406
+Type I Errors,Type II Errors,0.72727275,MPNet-Personality,Pairwise,0.8479122
+Underinsured (Health Insurance),Uninsured (Health Insurance),0.7083333,MPNet-Personality,Pairwise,0.87237966
+Vaccination,Anti-Vaccination,0.6923077,MPNet-Personality,Pairwise,0.76326275
+Vocational Education,Vocational Education Teachers,0.61904764,MPNet-Personality,Pairwise,0.7981109
+Volunteer Military Personnel,Volunteer Personnel,0.53846157,MPNet-Personality,Pairwise,0.80734843
+Wechsler Adult Intelligence Scale,Wechsler Bellevue Intelligence Scale,0.5675676,MPNet-Personality,Pairwise,0.81170136
+Wechsler Adult Intelligence Scale,Wechsler Intelligence Scale for Children,0.5121951,MPNet-Personality,Pairwise,0.8105212

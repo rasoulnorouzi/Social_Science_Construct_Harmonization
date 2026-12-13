@@ -1,3 +1,1421 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4328f722e686ed88dc6fe1f6f71c48932732e9a1e880d9f9f7c396227fc374e1
-size 98734
+term1,term2,similarity,model,technique
+Middle Eastern and North African Cultural Groups,MENA,0.6263866,SciBERT (SciVocab),Pairwise
+Middle Eastern and North African Cultural Groups,Palestinians,0.76556516,SciBERT (SciVocab),Pairwise
+MENA,North African Cultural Groups,0.6376718,SciBERT (SciVocab),Pairwise
+MENA,Palestinians,0.6492216,SciBERT (SciVocab),Pairwise
+North African Cultural Groups,Palestinians,0.78084815,SciBERT (SciVocab),Pairwise
+Illness Anxiety Disorder,Hypochondriasis,0.6960707,SciBERT (SciVocab),Pairwise
+Extreme Weather,Hurricanes,0.80499434,SciBERT (SciVocab),Pairwise
+Extreme Weather,Tornadoes,0.7627647,SciBERT (SciVocab),Pairwise
+Hurricanes,Tornadoes,0.78968906,SciBERT (SciVocab),Pairwise
+Human Displacement,Eviction,0.8133272,SciBERT (SciVocab),Pairwise
+Human Displacement,Forced Migration,0.8215239,SciBERT (SciVocab),Pairwise
+Disaster Displacement,Eviction,0.8080058,SciBERT (SciVocab),Pairwise
+Disaster Displacement,Forced Migration,0.81919926,SciBERT (SciVocab),Pairwise
+Displaced People,Eviction,0.7572215,SciBERT (SciVocab),Pairwise
+Displacement (Human),Eviction,0.78256744,SciBERT (SciVocab),Pairwise
+Displacement (Human),Forced Migration,0.7293954,SciBERT (SciVocab),Pairwise
+Pathological Grief,Persistent Complex Bereavement Disorder,0.75155705,SciBERT (SciVocab),Pairwise
+C-Reactive Protein,CRP,0.6917689,SciBERT (SciVocab),Pairwise
+C-Reactive Protein,hs-CRP,0.8117385,SciBERT (SciVocab),Pairwise
+Alcohol Withdrawal Syndrome,Delirium Tremens,0.77943903,SciBERT (SciVocab),Pairwise
+Alcoholic Hallucinosis,Delirium Tremens,0.82540196,SciBERT (SciVocab),Pairwise
+Incarcerated,Prisoners,0.7738839,SciBERT (SciVocab),Pairwise
+Hepatotoxicity,Drug Induced Liver Injury,0.7923087,SciBERT (SciVocab),Pairwise
+Drug Induced Liver Injury,Toxic Hepatitis,0.7858554,SciBERT (SciVocab),Pairwise
+Dihydroxyphenylalanine,DOPA,0.7571272,SciBERT (SciVocab),Pairwise
+Low Vision,Partially Sighted,0.75225663,SciBERT (SciVocab),Pairwise
+Prion Diseases,Transmissible Spongiform Encephalopathies,0.78564686,SciBERT (SciVocab),Pairwise
+Olfactory Disorders,Hyposmia,0.7631345,SciBERT (SciVocab),Pairwise
+Hyposmia,Olfactory Dysfunction,0.76097196,SciBERT (SciVocab),Pairwise
+Hyposmia,Olfactory Impairment,0.76138455,SciBERT (SciVocab),Pairwise
+Americans with Disabilities Act,ADA,0.6165206,SciBERT (SciVocab),Pairwise
+Dental Disorders,Gingivitis,0.78603494,SciBERT (SciVocab),Pairwise
+Gingivitis,Periodontal Disease,0.87022424,SciBERT (SciVocab),Pairwise
+Gingivitis,Tooth Disease,0.84478444,SciBERT (SciVocab),Pairwise
+Decision Tree Algorithms,Random Forest,0.7743856,SciBERT (SciVocab),Pairwise
+Nature-Based Interventions,Ecotherapy,0.70315206,SciBERT (SciVocab),Pairwise
+Indigenous Peoples in Canada,First Nations,0.59266937,SciBERT (SciVocab),Pairwise
+Indigenous Peoples in Canada,Métis,0.511313,SciBERT (SciVocab),Pairwise
+First Nations,Métis,0.5159004,SciBERT (SciVocab),Pairwise
+Childhood Neoplasms,Pediatric Cancer,0.8632854,SciBERT (SciVocab),Pairwise
+Childhood Malignant Neoplasms,Pediatric Cancer,0.8251829,SciBERT (SciVocab),Pairwise
+"Equity, Diversity, and Inclusion",DEI,0.47835,SciBERT (SciVocab),Pairwise
+"Equity, Diversity, and Inclusion",EDI,0.5146337,SciBERT (SciVocab),Pairwise
+DEI,EDI,0.8547191,SciBERT (SciVocab),Pairwise
+Weight-Based Discrimination,Sizeism,0.73928624,SciBERT (SciVocab),Pairwise
+Sizeism,Weight Bias,0.6678939,SciBERT (SciVocab),Pairwise
+Digestive System Neoplasms,Gastric Cancer,0.7835217,SciBERT (SciVocab),Pairwise
+Digestive System Neoplasms,Pancreatic Cancer,0.7640745,SciBERT (SciVocab),Pairwise
+Administrators,Office Personnel,0.83184475,SciBERT (SciVocab),Pairwise
+Emergency Medical Technicians,EMT,0.5699786,SciBERT (SciVocab),Pairwise
+Direct Care Workers,Certified Nursing Assistants,0.77574545,SciBERT (SciVocab),Pairwise
+Certified Nursing Assistants,Residential Care Aides,0.73943424,SciBERT (SciVocab),Pairwise
+Massive Open Online Courses,MOOC,0.65849626,SciBERT (SciVocab),Pairwise
+Black People,African Americans,0.8283346,SciBERT (SciVocab),Pairwise
+African Americans,Blacks,0.7411865,SciBERT (SciVocab),Pairwise
+White People,Caucasians,0.75081694,SciBERT (SciVocab),Pairwise
+Caucasians,Whites,0.8612932,SciBERT (SciVocab),Pairwise
+Measures,Tests,0.74047583,SciBERT (SciVocab),Pairwise
+Computed Tomography,CAT Scan,0.7962717,SciBERT (SciVocab),Pairwise
+Computed Tomography,CT Scan,0.8861089,SciBERT (SciVocab),Pairwise
+Fear of Failure,Atychiphobia,0.6802539,SciBERT (SciVocab),Pairwise
+Brain Fitness,Cognitive Health,0.70296574,SciBERT (SciVocab),Pairwise
+Macular Degeneration,Geographic Atrophy,0.7123035,SciBERT (SciVocab),Pairwise
+Age-Related Macular Degeneration,Geographic Atrophy,0.7015429,SciBERT (SciVocab),Pairwise
+Dry Macular Degeneration,Geographic Atrophy,0.77821684,SciBERT (SciVocab),Pairwise
+Geographic Atrophy,Wet Macular Degeneration,0.80192244,SciBERT (SciVocab),Pairwise
+Online Fraud,Phishing,0.8364036,SciBERT (SciVocab),Pairwise
+Tobacco Use Disorder Medications,Nicotine Replacement Therapy,0.72325146,SciBERT (SciVocab),Pairwise
+Tobacco Use Disorder Medications,Varenicline,0.62266093,SciBERT (SciVocab),Pairwise
+Nicotine Replacement Therapy,Smoking Cessation Medications,0.8422347,SciBERT (SciVocab),Pairwise
+Smoking Cessation Medications,Varenicline,0.6752988,SciBERT (SciVocab),Pairwise
+Late Adulthood,Old Age,0.8324101,SciBERT (SciVocab),Pairwise
+Middle East Respiratory Syndrome,MERS,0.6761446,SciBERT (SciVocab),Pairwise
+Affordable Care Act,ACA,0.5471028,SciBERT (SciVocab),Pairwise
+Severe Acute Respiratory Syndrome,SARS,0.52829087,SciBERT (SciVocab),Pairwise
+Employee Health,Workplace Well Being,0.793463,SciBERT (SciVocab),Pairwise
+Generational Cohorts,Baby Boomers,0.58088946,SciBERT (SciVocab),Pairwise
+Baby Boomers,Generation X,0.5849297,SciBERT (SciVocab),Pairwise
+Baby Boomers,Generation Y,0.60396665,SciBERT (SciVocab),Pairwise
+Abandonment,Desertion,0.8781664,SciBERT (SciVocab),Pairwise
+Ability,Aptitude,0.80549556,SciBERT (SciVocab),Pairwise
+Ability,Skills,0.8407744,SciBERT (SciVocab),Pairwise
+Ability,Talent,0.822639,SciBERT (SciVocab),Pairwise
+Aptitude,Skills,0.8281837,SciBERT (SciVocab),Pairwise
+Aptitude,Talent,0.81422853,SciBERT (SciVocab),Pairwise
+Skills,Talent,0.7880433,SciBERT (SciVocab),Pairwise
+Abortion (Attitudes Toward),Pro Choice,0.71842164,SciBERT (SciVocab),Pairwise
+Abortion (Attitudes Toward),Pro Life,0.7081748,SciBERT (SciVocab),Pairwise
+Gradepoint Average,Scholastic Achievement,0.7197623,SciBERT (SciVocab),Pairwise
+Gradepoint Average,School Achievement,0.7766799,SciBERT (SciVocab),Pairwise
+Academia,Educational Environment,0.7729723,SciBERT (SciVocab),Pairwise
+Academic Specialization,College Major,0.8548939,SciBERT (SciVocab),Pairwise
+College Major,Specialization (Academic),0.8070035,SciBERT (SciVocab),Pairwise
+Acceptance and Commitment Therapy,ACT,0.55798787,SciBERT (SciVocab),Pairwise
+Acetaldehyde,Ethanal,0.7847115,SciBERT (SciVocab),Pairwise
+Acetic Aldehyde,Ethanal,0.77022874,SciBERT (SciVocab),Pairwise
+Achievement,Success,0.88048935,SciBERT (SciVocab),Pairwise
+Accomplishment,Success,0.71500295,SciBERT (SciVocab),Pairwise
+Attainment (Achievement),Success,0.78603506,SciBERT (SciVocab),Pairwise
+Acoustics,Sound Waves,0.8525882,SciBERT (SciVocab),Pairwise
+Adipocytes,Fat Cells,0.7700783,SciBERT (SciVocab),Pairwise
+Fat Cells,Lipocytes,0.807584,SciBERT (SciVocab),Pairwise
+Adjudication,Sentencing,0.7139531,SciBERT (SciVocab),Pairwise
+Sentencing,Verdict Determination,0.74642074,SciBERT (SciVocab),Pairwise
+Adult Education,High School Equivalency,0.8358521,SciBERT (SciVocab),Pairwise
+Adult Offspring,Grown Children,0.7279821,SciBERT (SciVocab),Pairwise
+Advance Directives,DNR,0.7327641,SciBERT (SciVocab),Pairwise
+Advance Directives,Do Not Resuscitate,0.654959,SciBERT (SciVocab),Pairwise
+Advance Directives,Living Wills,0.7047443,SciBERT (SciVocab),Pairwise
+DNR,Do Not Resuscitate,0.6361163,SciBERT (SciVocab),Pairwise
+DNR,Living Wills,0.65298104,SciBERT (SciVocab),Pairwise
+Do Not Resuscitate,Living Wills,0.63942236,SciBERT (SciVocab),Pairwise
+Advance Organizers,Structured Overview,0.7197848,SciBERT (SciVocab),Pairwise
+Affection,Liking,0.8091866,SciBERT (SciVocab),Pairwise
+Affective Computing,Emotion AI,0.70392334,SciBERT (SciVocab),Pairwise
+Afterimage,Successive Contrast,0.8504144,SciBERT (SciVocab),Pairwise
+Aggressive Behavior,Fighting,0.5896386,SciBERT (SciVocab),Pairwise
+Agonistic Behavior,Fighting,0.61739844,SciBERT (SciVocab),Pairwise
+Aggressive Driving Behavior,Road Rage,0.67026365,SciBERT (SciVocab),Pairwise
+Agriculture,Farming,0.77713937,SciBERT (SciVocab),Pairwise
+Agricultural Science,Farming,0.6585137,SciBERT (SciVocab),Pairwise
+Farming,Industrial Agriculture,0.70829433,SciBERT (SciVocab),Pairwise
+Farming,Organic Agriculture,0.728256,SciBERT (SciVocab),Pairwise
+Farming,Sustainable Agriculture,0.72028613,SciBERT (SciVocab),Pairwise
+AIDS,Acquired Immune Deficiency Syndrome,0.6679984,SciBERT (SciVocab),Pairwise
+AIDS Dementia Complex,HIV-Associated Neurocognitive Disorder,0.77260673,SciBERT (SciVocab),Pairwise
+Aviators,Pilots (Aircraft),0.823806,SciBERT (SciVocab),Pairwise
+Alcohol Abuse,Problem Drinking,0.81455386,SciBERT (SciVocab),Pairwise
+Alcohol Intoxication,Drunkenness,0.6507111,SciBERT (SciVocab),Pairwise
+Drunkenness,Intoxication (Alcohol),0.68077135,SciBERT (SciVocab),Pairwise
+Alcohol Treatment,Alanon,0.6234187,SciBERT (SciVocab),Pairwise
+Alcohol Treatment,Alateen,0.5925133,SciBERT (SciVocab),Pairwise
+Alanon,Alcohol Rehabilitation,0.6497814,SciBERT (SciVocab),Pairwise
+Alateen,Alcohol Rehabilitation,0.6289805,SciBERT (SciVocab),Pairwise
+Alexia,Word Blindness,0.7663839,SciBERT (SciVocab),Pairwise
+Acquired Dyslexia,Word Blindness,0.71907955,SciBERT (SciVocab),Pairwise
+Alkaloids,Homatropine,0.7187741,SciBERT (SciVocab),Pairwise
+Alkaloids,Quinidine,0.852309,SciBERT (SciVocab),Pairwise
+Alkaloids,Rauwolfia,0.6483063,SciBERT (SciVocab),Pairwise
+Homatropine,Rauwolfia,0.71939594,SciBERT (SciVocab),Pairwise
+Quinidine,Rauwolfia,0.6885956,SciBERT (SciVocab),Pairwise
+Alopecia,Baldness,0.7656177,SciBERT (SciVocab),Pairwise
+Alopecia,Hair Loss,0.79200506,SciBERT (SciVocab),Pairwise
+Baldness,Hair Loss,0.8318473,SciBERT (SciVocab),Pairwise
+American Psychological Association,APA,0.47560033,SciBERT (SciVocab),Pairwise
+Amitriptyline,Elavil,0.67238164,SciBERT (SciVocab),Pairwise
+AMPA,Alpha-Amino-3-Hydroxy-5-Methyl-4-Isoxazolepropionic Acid,0.5066622,SciBERT (SciVocab),Pairwise
+Amyloid Precursor Protein,ABPP,0.71804345,SciBERT (SciVocab),Pairwise
+Amyloid Precursor Protein,APP,0.64999616,SciBERT (SciVocab),Pairwise
+ABPP,APP,0.80058026,SciBERT (SciVocab),Pairwise
+ABPP,Amyloid-beta Precusor Protein,0.69454426,SciBERT (SciVocab),Pairwise
+ABPP,Beta-amyloid Precursor Protein,0.70331985,SciBERT (SciVocab),Pairwise
+APP,Amyloid-beta Precusor Protein,0.6578367,SciBERT (SciVocab),Pairwise
+APP,Beta-amyloid Precursor Protein,0.65117294,SciBERT (SciVocab),Pairwise
+Amyotrophic Lateral Sclerosis,Lou Gehrig's Disease,0.6961161,SciBERT (SciVocab),Pairwise
+ALS,Lou Gehrig's Disease,0.61112523,SciBERT (SciVocab),Pairwise
+Analgesic Drugs,Anodynes,0.64849263,SciBERT (SciVocab),Pairwise
+Anodynes,Pain Relieving Drugs,0.616083,SciBERT (SciVocab),Pairwise
+Analysis of Variance,ANOVA (Statistics),0.7793432,SciBERT (SciVocab),Pairwise
+Anaphylactic Shock,Protein Sensitization,0.794581,SciBERT (SciVocab),Pairwise
+Anaphylactic Shock,Sensitization (Protein),0.7496641,SciBERT (SciVocab),Pairwise
+Anaphylaxis,Protein Sensitization,0.7811786,SciBERT (SciVocab),Pairwise
+Anaphylaxis,Sensitization (Protein),0.74777186,SciBERT (SciVocab),Pairwise
+Ancestors,Great Grandparents,0.7029933,SciBERT (SciVocab),Pairwise
+Anger,Rage,0.65828323,SciBERT (SciVocab),Pairwise
+Animal Captivity,Zoo Environment,0.7394378,SciBERT (SciVocab),Pairwise
+Captivity (Animal),Zoo Environment,0.7965058,SciBERT (SciVocab),Pairwise
+Animal Dominance,Pecking Order,0.8179184,SciBERT (SciVocab),Pairwise
+Dominance (Animal),Pecking Order,0.76101124,SciBERT (SciVocab),Pairwise
+Animal Limb,Paw,0.6611707,SciBERT (SciVocab),Pairwise
+Animal Limb,Wing,0.6156208,SciBERT (SciVocab),Pairwise
+Paw,Wing,0.8409512,SciBERT (SciVocab),Pairwise
+Anoxia,Suffocation,0.8116389,SciBERT (SciVocab),Pairwise
+Asphyxia,Suffocation,0.76658326,SciBERT (SciVocab),Pairwise
+Hypoxia,Suffocation,0.806236,SciBERT (SciVocab),Pairwise
+Anticonvulsive Drugs,Paraldehyde,0.6893415,SciBERT (SciVocab),Pairwise
+Antiepileptic Drugs,Paraldehyde,0.6505682,SciBERT (SciVocab),Pairwise
+Antidepressant Drugs,Deanol,0.6775501,SciBERT (SciVocab),Pairwise
+Antihypertensive Drugs,Hydralazine,0.73150104,SciBERT (SciVocab),Pairwise
+Deviant Behavior,Sociopathology,0.73500353,SciBERT (SciVocab),Pairwise
+Antisocial Personality Disorder,Psychopath,0.63853407,SciBERT (SciVocab),Pairwise
+Anxiety,Angst,0.73195696,SciBERT (SciVocab),Pairwise
+Anxiety,Apprehension,0.7221104,SciBERT (SciVocab),Pairwise
+Anxiety,Worry,0.79362345,SciBERT (SciVocab),Pairwise
+Angst,Anxiousness,0.8033141,SciBERT (SciVocab),Pairwise
+Angst,Apprehension,0.76926017,SciBERT (SciVocab),Pairwise
+Angst,Worry,0.7677008,SciBERT (SciVocab),Pairwise
+Anxiousness,Apprehension,0.7513662,SciBERT (SciVocab),Pairwise
+Anxiousness,Worry,0.76123405,SciBERT (SciVocab),Pairwise
+Apprehension,Worry,0.8315212,SciBERT (SciVocab),Pairwise
+Apathy,Indifference,0.7159567,SciBERT (SciVocab),Pairwise
+Aphasia,Agrammatism,0.83547086,SciBERT (SciVocab),Pairwise
+Aphasia,Word Deafness,0.8507292,SciBERT (SciVocab),Pairwise
+Agrammatism,Word Deafness,0.7971958,SciBERT (SciVocab),Pairwise
+Apoptosis,Programmed Cell Death,0.78580606,SciBERT (SciVocab),Pairwise
+Apparatus,Devices (Experimental),0.7132486,SciBERT (SciVocab),Pairwise
+Apparatus,Equipment,0.78484946,SciBERT (SciVocab),Pairwise
+Apparatus,Volt Meters,0.6515955,SciBERT (SciVocab),Pairwise
+Devices (Experimental),Volt Meters,0.7574706,SciBERT (SciVocab),Pairwise
+Equipment,Transistors (Apparatus),0.7604116,SciBERT (SciVocab),Pairwise
+Equipment,Volt Meters,0.7668386,SciBERT (SciVocab),Pairwise
+Experimental Apparatus,Volt Meters,0.59873605,SciBERT (SciVocab),Pairwise
+Transistors (Apparatus),Volt Meters,0.79096276,SciBERT (SciVocab),Pairwise
+Apraxia,Akinesia,0.83191615,SciBERT (SciVocab),Pairwise
+Arachnida,Spiders,0.7374301,SciBERT (SciVocab),Pairwise
+Armed Services Vocational Aptitude Battery,ASVAB,0.6067716,SciBERT (SciVocab),Pairwise
+Arteries (Anatomy),Coronary Vessels,0.76111734,SciBERT (SciVocab),Pairwise
+Arteries (Anatomy),Retinal Vessels,0.75328755,SciBERT (SciVocab),Pairwise
+Artificial Respiration,Mechanical Ventilators,0.80203176,SciBERT (SciVocab),Pairwise
+Ascorbic Acid,Vitamin C,0.8281473,SciBERT (SciVocab),Pairwise
+Aspirin,Acetylsalicylic Acid,0.74076545,SciBERT (SciVocab),Pairwise
+Ataxia,Dysmetria,0.75693053,SciBERT (SciVocab),Pairwise
+Atmospheric Conditions,Wind Speed,0.7584092,SciBERT (SciVocab),Pairwise
+Barometric Pressure,Weather,0.714968,SciBERT (SciVocab),Pairwise
+Barometric Pressure,Wind Speed,0.7497114,SciBERT (SciVocab),Pairwise
+Weather,Wind Speed,0.8077002,SciBERT (SciVocab),Pairwise
+Attention Deficit Disorder with Hyperactivity,ADHD,0.6783887,SciBERT (SciVocab),Pairwise
+ADHD,Minimal Brain Disorders,0.66058266,SciBERT (SciVocab),Pairwise
+Allport Vernon Lindzey Study Values,Wilson Patterson Conservatism Scale,0.7358419,SciBERT (SciVocab),Pairwise
+Attitude Measurement,Opinion Questionnaires,0.8110271,SciBERT (SciVocab),Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Questionnaires,0.70556,SciBERT (SciVocab),Pairwise
+Minnesota Teacher Attitude Inventory,Opinion Surveys,0.7069636,SciBERT (SciVocab),Pairwise
+Opinion Questionnaires,Wilson Patterson Conservatism Scale,0.6849888,SciBERT (SciVocab),Pairwise
+Attitudes,Beliefs (Nonreligious),0.72216827,SciBERT (SciVocab),Pairwise
+Attitudes,Opinions,0.8399251,SciBERT (SciVocab),Pairwise
+Beliefs (Nonreligious),Opinions,0.6705221,SciBERT (SciVocab),Pairwise
+Attorneys,Lawyers,0.77757657,SciBERT (SciVocab),Pairwise
+Auditory Perception,Listening,0.7908567,SciBERT (SciVocab),Pairwise
+Audition,Listening,0.8096999,SciBERT (SciVocab),Pairwise
+Auditory Stimulation,Noise (Sound),0.76248264,SciBERT (SciVocab),Pairwise
+Auditory Stimulation,Sound,0.7930943,SciBERT (SciVocab),Pairwise
+Acoustic Stimuli,Noise (Sound),0.71227825,SciBERT (SciVocab),Pairwise
+Acoustic Stimuli,Sound,0.7079379,SciBERT (SciVocab),Pairwise
+Authoritarianism,Domination,0.8466559,SciBERT (SciVocab),Pairwise
+Aspergers Syndrome,Autism,0.71553385,SciBERT (SciVocab),Pairwise
+Aspergers Syndrome,Autistic Children,0.8037619,SciBERT (SciVocab),Pairwise
+Aspergers Syndrome,Autistic Psychopathy,0.8361528,SciBERT (SciVocab),Pairwise
+Aspergers Syndrome,Early Infantile Autism,0.8332408,SciBERT (SciVocab),Pairwise
+Autism,Pervasive Developmental Disorders,0.681192,SciBERT (SciVocab),Pairwise
+Autistic Children,Pervasive Developmental Disorders,0.81867194,SciBERT (SciVocab),Pairwise
+Autistic Psychopathy,Pervasive Developmental Disorders,0.7725289,SciBERT (SciVocab),Pairwise
+Early Infantile Autism,Pervasive Developmental Disorders,0.75405836,SciBERT (SciVocab),Pairwise
+Autonomic Ganglia,Hypogastric Plexus,0.78305805,SciBERT (SciVocab),Pairwise
+Autonomic Ganglia,Myenteric Plexus,0.73879504,SciBERT (SciVocab),Pairwise
+Autonomic Ganglia,Submucous Plexus,0.7382575,SciBERT (SciVocab),Pairwise
+Celiac Plexus,Postganglionic Autonomic Fibers,0.7846565,SciBERT (SciVocab),Pairwise
+Celiac Plexus,Preganglionic Autonomic Fibers,0.8055121,SciBERT (SciVocab),Pairwise
+Celiac Plexus,Stellate Ganglion,0.85282254,SciBERT (SciVocab),Pairwise
+Hypogastric Plexus,Postganglionic Autonomic Fibers,0.8135215,SciBERT (SciVocab),Pairwise
+Hypogastric Plexus,Preganglionic Autonomic Fibers,0.82310396,SciBERT (SciVocab),Pairwise
+Hypogastric Plexus,Stellate Ganglion,0.812847,SciBERT (SciVocab),Pairwise
+Myenteric Plexus,Postganglionic Autonomic Fibers,0.81155086,SciBERT (SciVocab),Pairwise
+Myenteric Plexus,Preganglionic Autonomic Fibers,0.8309258,SciBERT (SciVocab),Pairwise
+Myenteric Plexus,Stellate Ganglion,0.8556266,SciBERT (SciVocab),Pairwise
+Postganglionic Autonomic Fibers,Submucous Plexus,0.7601038,SciBERT (SciVocab),Pairwise
+Preganglionic Autonomic Fibers,Submucous Plexus,0.7769707,SciBERT (SciVocab),Pairwise
+Stellate Ganglion,Submucous Plexus,0.83575875,SciBERT (SciVocab),Pairwise
+Aversion,Antipathy,0.73522174,SciBERT (SciVocab),Pairwise
+Aversion,Dislike,0.75972617,SciBERT (SciVocab),Pairwise
+Antipathy,Dislike,0.71168786,SciBERT (SciVocab),Pairwise
+Aviation Personnel,Aircraft Crew,0.8657851,SciBERT (SciVocab),Pairwise
+Aviation Personnel,Flight Attendants,0.84305894,SciBERT (SciVocab),Pairwise
+Aircraft Crew,Flight Attendants,0.8255799,SciBERT (SciVocab),Pairwise
+Flight Attendants,Navigators (Aircraft),0.78872913,SciBERT (SciVocab),Pairwise
+Avoidance,Escape,0.89873284,SciBERT (SciVocab),Pairwise
+Awards (Merit),Honors,0.7687325,SciBERT (SciVocab),Pairwise
+Awareness,Sentience,0.8268429,SciBERT (SciVocab),Pairwise
+Basal Ganglia,Corpus Striatum,0.7941959,SciBERT (SciVocab),Pairwise
+Basal Ganglia,Ventral Striatum,0.8542,SciBERT (SciVocab),Pairwise
+Bats,Chiroptera,0.6307817,SciBERT (SciVocab),Pairwise
+Behavior Problems,Misconduct,0.46991074,SciBERT (SciVocab),Pairwise
+Disruptive Behavior,Misconduct,0.5191589,SciBERT (SciVocab),Pairwise
+Behavioral Neuroscience,Biological Psychology,0.76449156,SciBERT (SciVocab),Pairwise
+Behavioral Neuroscience,Biopsychology,0.6496634,SciBERT (SciVocab),Pairwise
+Bereavement,Mourning,0.732065,SciBERT (SciVocab),Pairwise
+Beverages (Nonalcoholic),Coffee,0.7189349,SciBERT (SciVocab),Pairwise
+Beverages (Nonalcoholic),Tea,0.6919265,SciBERT (SciVocab),Pairwise
+Coffee,Tea,0.8992718,SciBERT (SciVocab),Pairwise
+Biological Family,Birth Parents,0.7834671,SciBERT (SciVocab),Pairwise
+Birth Parents,Natural Family,0.77605164,SciBERT (SciVocab),Pairwise
+Biological Symbiosis,Parasitism,0.84151167,SciBERT (SciVocab),Pairwise
+Parasitism,Symbiosis (Biological),0.76238525,SciBERT (SciVocab),Pairwise
+Biosynthesis,Anabolism,0.8084298,SciBERT (SciVocab),Pairwise
+Bipolar Disorder,Manic Depression,0.8832408,SciBERT (SciVocab),Pairwise
+Bipolar Disorder,Manic Depressive Psychosis,0.877916,SciBERT (SciVocab),Pairwise
+Bipolar Affective Disorder,Manic Depression,0.8885873,SciBERT (SciVocab),Pairwise
+Bipolar Mood Disorder,Manic Depression,0.8811381,SciBERT (SciVocab),Pairwise
+Bipolar Mood Disorder,Manic Depressive Psychosis,0.8839693,SciBERT (SciVocab),Pairwise
+Birds,Fowl,0.78274035,SciBERT (SciVocab),Pairwise
+Birth,Parturition,0.69707936,SciBERT (SciVocab),Pairwise
+Childbirth,Parturition,0.6486219,SciBERT (SciVocab),Pairwise
+Birth Control,Rhythm Method,0.68239826,SciBERT (SciVocab),Pairwise
+Contraception,Rhythm Method,0.7207884,SciBERT (SciVocab),Pairwise
+Population Control,Rhythm Method,0.74565965,SciBERT (SciVocab),Pairwise
+Body Fat,Adipose Tissue,0.7574208,SciBERT (SciVocab),Pairwise
+Body Language,Kinesics,0.7341748,SciBERT (SciVocab),Pairwise
+Body Modification,Piercings,0.75166136,SciBERT (SciVocab),Pairwise
+Body Modification,Tattoos,0.69902885,SciBERT (SciVocab),Pairwise
+Body Art,Piercings,0.79400706,SciBERT (SciVocab),Pairwise
+Body Art,Tattoos,0.75286806,SciBERT (SciVocab),Pairwise
+Piercings,Tattoos,0.8263416,SciBERT (SciVocab),Pairwise
+Bonobos,Pygmy Chimpanzees,0.7515806,SciBERT (SciVocab),Pairwise
+Brain Derived Neurotrophic Factor,BDNF,0.66585726,SciBERT (SciVocab),Pairwise
+Bruxism,Nocturnal Teeth Grinding,0.77951294,SciBERT (SciVocab),Pairwise
+Bruxism,Teeth Grinding,0.7209481,SciBERT (SciVocab),Pairwise
+Bruxism,Temporomandibular Disorder,0.64577967,SciBERT (SciVocab),Pairwise
+Business,Manufacturing,0.8795223,SciBERT (SciVocab),Pairwise
+Industry,Manufacturing,0.86312747,SciBERT (SciVocab),Pairwise
+Companies,Corporations,0.87213653,SciBERT (SciVocab),Pairwise
+Cabaser,Dostinex,0.80265766,SciBERT (SciVocab),Pairwise
+Cachexia,Wasting Syndrome,0.7707268,SciBERT (SciVocab),Pairwise
+Caesarean Birth,C-Section,0.57713145,SciBERT (SciVocab),Pairwise
+Canids,Coyotes,0.75036705,SciBERT (SciVocab),Pairwise
+Capital Punishment,Death Penalty,0.82873243,SciBERT (SciVocab),Pairwise
+Death Penalty,Punishment (Capital),0.7429511,SciBERT (SciVocab),Pairwise
+Coronary Disorders,Vasculitis,0.7753154,SciBERT (SciVocab),Pairwise
+Raynauds Disease,Vasculitis,0.6551854,SciBERT (SciVocab),Pairwise
+Career Transitions,Management Development,0.70744276,SciBERT (SciVocab),Pairwise
+Catharsis,Abreaction,0.6769296,SciBERT (SciVocab),Pairwise
+Cattle,Bulls,0.69392824,SciBERT (SciVocab),Pairwise
+Bulls,Cows,0.7225649,SciBERT (SciVocab),Pairwise
+Celiac Disease,Gluten Enteropathy,0.79360855,SciBERT (SciVocab),Pairwise
+Celiac Disease,Gluten-Sensitive Enteropathy,0.78175235,SciBERT (SciVocab),Pairwise
+Celiac Disease,Nontropical Sprue,0.74595225,SciBERT (SciVocab),Pairwise
+Celiac Disease,Sprue,0.6759031,SciBERT (SciVocab),Pairwise
+Celiac Sprue,Gluten Enteropathy,0.83751035,SciBERT (SciVocab),Pairwise
+Celiac Sprue,Gluten-Sensitive Enteropathy,0.8081092,SciBERT (SciVocab),Pairwise
+Gluten Enteropathy,Sprue,0.7068506,SciBERT (SciVocab),Pairwise
+Gluten-Sensitive Enteropathy,Sprue,0.67152655,SciBERT (SciVocab),Pairwise
+Central Pattern Generator,CPG,0.6639757,SciBERT (SciVocab),Pairwise
+Cerebral Ventricles,Choroid Plexus,0.8614474,SciBERT (SciVocab),Pairwise
+Cerebral Ventricles,Ependyma,0.7424097,SciBERT (SciVocab),Pairwise
+Cerebral Aqueduct,Choroid Plexus,0.79847234,SciBERT (SciVocab),Pairwise
+Cerebral Aqueduct,Ependyma,0.69579226,SciBERT (SciVocab),Pairwise
+Choroid Plexus,Ependyma,0.7530181,SciBERT (SciVocab),Pairwise
+Choroid Plexus,Ventricles (Cerebral),0.73467153,SciBERT (SciVocab),Pairwise
+Ependyma,Ventricles (Cerebral),0.67173576,SciBERT (SciVocab),Pairwise
+Cerebrovascular Accidents,Apoplexy,0.67192173,SciBERT (SciVocab),Pairwise
+Apoplexy,Stroke (Cerebrum),0.73172927,SciBERT (SciVocab),Pairwise
+Cerebrum,Telencephalon,0.7093579,SciBERT (SciVocab),Pairwise
+Chance (Fortune),Luck,0.7820245,SciBERT (SciVocab),Pairwise
+Charcot-Marie-Tooth Disease,Hereditary Motor and Sensory Neuropathy,0.7512484,SciBERT (SciVocab),Pairwise
+Charcot-Marie-Tooth Disease,Peroneal Muscular Atrophy,0.73860365,SciBERT (SciVocab),Pairwise
+Charitable Behavior,Donations,0.6796932,SciBERT (SciVocab),Pairwise
+Charitable Behavior,Generosity,0.7084349,SciBERT (SciVocab),Pairwise
+Charitable Behavior,Philanthropy,0.7520539,SciBERT (SciVocab),Pairwise
+Donations,Generosity,0.80667967,SciBERT (SciVocab),Pairwise
+Donations,Philanthropy,0.71977377,SciBERT (SciVocab),Pairwise
+Generosity,Philanthropy,0.75738263,SciBERT (SciVocab),Pairwise
+Chewing,Mastication,0.8044817,SciBERT (SciVocab),Pairwise
+Child Care,Babysitting,0.6527126,SciBERT (SciVocab),Pairwise
+Chlordiazepoxide,Librium,0.6640715,SciBERT (SciVocab),Pairwise
+Cholecystokinin,Pancreozymin,0.76368815,SciBERT (SciVocab),Pairwise
+Karyotype Disorders,Mosaicism,0.8180774,SciBERT (SciVocab),Pairwise
+Chronic Obstructive Pulmonary Disease,COPD,0.70958924,SciBERT (SciVocab),Pairwise
+Clerical Personnel,Typists,0.64506054,SciBERT (SciVocab),Pairwise
+Keypunch Operators,Typists,0.7176123,SciBERT (SciVocab),Pairwise
+Client Education,Pretraining (Therapy),0.73562175,SciBERT (SciVocab),Pairwise
+Patient Education,Pretraining (Therapy),0.71236396,SciBERT (SciVocab),Pairwise
+Client Records,HIPAA,0.7555226,SciBERT (SciVocab),Pairwise
+HIPAA,Patient Records,0.73508257,SciBERT (SciVocab),Pairwise
+Clients,Counselees,0.84231234,SciBERT (SciVocab),Pairwise
+CNS Stimulating Drugs,Pipradrol,0.6922408,SciBERT (SciVocab),Pairwise
+Pipradrol,Psychostimulant Drugs,0.64057285,SciBERT (SciVocab),Pairwise
+Pipradrol,Stimulants of CNS,0.67650574,SciBERT (SciVocab),Pairwise
+Cochlea,Organ of Corti,0.6816405,SciBERT (SciVocab),Pairwise
+Code Switching,Language Alternation,0.7438964,SciBERT (SciVocab),Pairwise
+Cognitions,Thought Content,0.7827176,SciBERT (SciVocab),Pairwise
+College Entrance Examination Board Scholastic Aptitude Test,SAT,0.5537694,SciBERT (SciVocab),Pairwise
+Preliminary Scholastic Aptitude Test,SAT,0.562901,SciBERT (SciVocab),Pairwise
+SAT,Scholastic Aptitude Test,0.5809002,SciBERT (SciVocab),Pairwise
+College Students,Coeds,0.6451428,SciBERT (SciVocab),Pairwise
+College Students,Undergraduates,0.88230443,SciBERT (SciVocab),Pairwise
+Coeds,Undergraduates,0.5986659,SciBERT (SciVocab),Pairwise
+College Teachers,Professors,0.8234826,SciBERT (SciVocab),Pairwise
+Color Perception,Spectral Sensitivity,0.80767983,SciBERT (SciVocab),Pairwise
+Coma,Persistent Vegetative State,0.7469419,SciBERT (SciVocab),Pairwise
+Commerce,Exchange (Business),0.79904854,SciBERT (SciVocab),Pairwise
+Commerce,Trade (Business),0.79537475,SciBERT (SciVocab),Pairwise
+Corpus Callosotomy,Split Brain,0.7457553,SciBERT (SciVocab),Pairwise
+Community Involvement,Citizen Participation,0.8174265,SciBERT (SciVocab),Pairwise
+Community Involvement,Civic Behavior,0.71554,SciBERT (SciVocab),Pairwise
+Citizen Participation,Civic Behavior,0.7281226,SciBERT (SciVocab),Pairwise
+Complex Regional Pain Syndrome (Type I),CRPS-I,0.70392317,SciBERT (SciVocab),Pairwise
+CRPS-I,Reflex Sympathetic Dystrophy,0.6887846,SciBERT (SciVocab),Pairwise
+Comprehension,Understanding,0.85812473,SciBERT (SciVocab),Pairwise
+Compulsive Shopping,Oniomania,0.6574722,SciBERT (SciVocab),Pairwise
+Compulsive Buying,Oniomania,0.60963744,SciBERT (SciVocab),Pairwise
+Compulsive Buying,Shopaholism,0.64905965,SciBERT (SciVocab),Pairwise
+Oniomania,Pathological Shopping,0.7563299,SciBERT (SciVocab),Pairwise
+Oniomania,Shopaholism,0.75100636,SciBERT (SciVocab),Pairwise
+Oniomania,Shopping Addiction,0.73901093,SciBERT (SciVocab),Pairwise
+Computer Assisted Language Learning,CALL,0.5433744,SciBERT (SciVocab),Pairwise
+Computer Mediated Communication,Email,0.60108733,SciBERT (SciVocab),Pairwise
+Computer Programming Languages,FORTRAN,0.66950417,SciBERT (SciVocab),Pairwise
+FORTRAN,Programming Languages (Computer),0.7303416,SciBERT (SciVocab),Pairwise
+Congenital Disorders,Birth Defects,0.83764327,SciBERT (SciVocab),Pairwise
+Birth Defects,Congenital Abnormalities,0.8305749,SciBERT (SciVocab),Pairwise
+Birth Defects,Congenitally Handicapped,0.7229352,SciBERT (SciVocab),Pairwise
+Conservation (Ecological Behavior),Recycling,0.76982695,SciBERT (SciVocab),Pairwise
+Consumer Behavior,Buying,0.66796094,SciBERT (SciVocab),Pairwise
+Ethical Shopping,Green Consumerism,0.5745312,SciBERT (SciVocab),Pairwise
+Cornelia De Lange Syndrome,Amsterdam Dwarfism,0.6509157,SciBERT (SciVocab),Pairwise
+Amsterdam Dwarfism,Bushy Syndrome,0.7541004,SciBERT (SciVocab),Pairwise
+Corticobasal Degeneration,CBD,0.6272384,SciBERT (SciVocab),Pairwise
+CBD,Corticobasal Ganglia Degeneration,0.608226,SciBERT (SciVocab),Pairwise
+CBD,Corticobasal Ganglionic Degeneration,0.63316894,SciBERT (SciVocab),Pairwise
+Corticotropin,ACTH (Hormone),0.8076982,SciBERT (SciVocab),Pairwise
+ACTH (Hormone),Adrenocorticotropin,0.7780404,SciBERT (SciVocab),Pairwise
+Costs and Cost Analysis,Price,0.69981635,SciBERT (SciVocab),Pairwise
+Cost Effectiveness,Price,0.6700441,SciBERT (SciVocab),Pairwise
+Couples Therapy,Relationship Education,0.8121893,SciBERT (SciVocab),Pairwise
+Courage,Bravery,0.7683698,SciBERT (SciVocab),Pairwise
+CPR,Cardiopulmonary Resuscitation,0.7172422,SciBERT (SciVocab),Pairwise
+Innovativeness,Originality,0.61413336,SciBERT (SciVocab),Pairwise
+CREB Activation,cAMP-response Element Binding Protein,0.73164564,SciBERT (SciVocab),Pairwise
+CREB Pathway,cAMP-response Element Binding Protein,0.70584863,SciBERT (SciVocab),Pairwise
+Crime,Felonies,0.6684837,SciBERT (SciVocab),Pairwise
+Crime,Misdemeanors,0.7570035,SciBERT (SciVocab),Pairwise
+Felonies,Misdemeanors,0.71934557,SciBERT (SciVocab),Pairwise
+Criminals,Offenders (Adult),0.77920973,SciBERT (SciVocab),Pairwise
+Criminal History,Prison Record,0.8074334,SciBERT (SciVocab),Pairwise
+Crocodilians,Alligators,0.702096,SciBERT (SciVocab),Pairwise
+Cushings Syndrome,Hypercortisolism,0.82427883,SciBERT (SciVocab),Pairwise
+Customer Relationship Management,CRM,0.63796437,SciBERT (SciVocab),Pairwise
+Cutaneous Receptive Fields,Dermatomes,0.6358626,SciBERT (SciVocab),Pairwise
+Cutaneous Sense,Haptic Perception,0.8254638,SciBERT (SciVocab),Pairwise
+Dance,Ballet,0.8268073,SciBERT (SciVocab),Pairwise
+Death and Dying,Mortality,0.6034047,SciBERT (SciVocab),Pairwise
+Dying,Mortality,0.63492495,SciBERT (SciVocab),Pairwise
+Death Education,Thanatology,0.72214556,SciBERT (SciVocab),Pairwise
+Death Instinct,Thanatos,0.64786106,SciBERT (SciVocab),Pairwise
+Death Rites,Funerals,0.7692779,SciBERT (SciVocab),Pairwise
+Deception,Lying,0.7562196,SciBERT (SciVocab),Pairwise
+Deep Neural Networks,Multilayer Perceptron,0.81769574,SciBERT (SciVocab),Pairwise
+Deep Learning,Multilayer Perceptron,0.7134768,SciBERT (SciVocab),Pairwise
+Dementia,Major Neurocognitive Disorder,0.75994325,SciBERT (SciVocab),Pairwise
+Development,Growth,0.8546665,SciBERT (SciVocab),Pairwise
+Development,Ontogeny,0.8167691,SciBERT (SciVocab),Pairwise
+Growth,Ontogeny,0.7823984,SciBERT (SciVocab),Pairwise
+Developmental Coordination Disorder,Clumsy Child Syndrome,0.76711893,SciBERT (SciVocab),Pairwise
+Developmental Coordination Disorder,Dyspraxia,0.7467642,SciBERT (SciVocab),Pairwise
+Clumsy Child Syndrome,Developmental Dyspraxia,0.8016105,SciBERT (SciVocab),Pairwise
+Clumsy Child Syndrome,Dyspraxia,0.7479475,SciBERT (SciVocab),Pairwise
+Diagnosis Related Groups,DRGs,0.8043532,SciBERT (SciVocab),Pairwise
+Diagnostic and Statistical Manual,DSM,0.55970484,SciBERT (SciVocab),Pairwise
+Diazepam,Valium,0.7732693,SciBERT (SciVocab),Pairwise
+Diffusion Tensor Imaging,DTI,0.6768678,SciBERT (SciVocab),Pairwise
+Digital Images,Selfie,0.7115691,SciBERT (SciVocab),Pairwise
+Digital Health Services,Internet-Based Treatment,0.73398304,SciBERT (SciVocab),Pairwise
+Digital Therapeutics,Internet-Based Treatment,0.68100774,SciBERT (SciVocab),Pairwise
+Digital Therapeutics,Web-Based Interventions,0.70911646,SciBERT (SciVocab),Pairwise
+Dihydroxyphenylacetic Acid,DOPAC,0.74860674,SciBERT (SciVocab),Pairwise
+Diphenhydramine,Benadryl,0.7029507,SciBERT (SciVocab),Pairwise
+Dilantin,Phenytoin,0.7579086,SciBERT (SciVocab),Pairwise
+Diptera,Flies,0.64855003,SciBERT (SciVocab),Pairwise
+Disabilities,Exceptional Children (Handicapped),0.77161807,SciBERT (SciVocab),Pairwise
+Disabilities,Handicaps,0.786298,SciBERT (SciVocab),Pairwise
+Disability Discrimination,Ableism,0.7108949,SciBERT (SciVocab),Pairwise
+Dissociative Neurosis,Ganser Syndrome,0.7120581,SciBERT (SciVocab),Pairwise
+Dissociative Patterns,Ganser Syndrome,0.6771563,SciBERT (SciVocab),Pairwise
+Ganser Syndrome,Hysterical Neurosis (Dissociation),0.7183376,SciBERT (SciVocab),Pairwise
+Distress,Anguish,0.7831412,SciBERT (SciVocab),Pairwise
+Disulfiram,Antabuse,0.7109914,SciBERT (SciVocab),Pairwise
+DNA,Deoxyribonucleic Acid,0.663146,SciBERT (SciVocab),Pairwise
+Domestic Service Personnel,Maids,0.6725366,SciBERT (SciVocab),Pairwise
+Dormitories,Residence Halls,0.861972,SciBERT (SciVocab),Pairwise
+Down's Syndrome,Mongolism,0.61248916,SciBERT (SciVocab),Pairwise
+Down's Syndrome,Trisomy 21,0.7538141,SciBERT (SciVocab),Pairwise
+Down Syndrome,Mongolism,0.6913513,SciBERT (SciVocab),Pairwise
+Down Syndrome,Trisomy 21,0.85198575,SciBERT (SciVocab),Pairwise
+Downs Syndrome,Mongolism,0.70293856,SciBERT (SciVocab),Pairwise
+Downs Syndrome,Trisomy 21,0.762331,SciBERT (SciVocab),Pairwise
+Mongolism,Trisomy 21,0.6841983,SciBERT (SciVocab),Pairwise
+Drosophila,Fruit Fly,0.8555072,SciBERT (SciVocab),Pairwise
+Drug Dependency,Toxicomania,0.77209866,SciBERT (SciVocab),Pairwise
+Dependency (Drug),Toxicomania,0.69758695,SciBERT (SciVocab),Pairwise
+Drug Therapy,Medication,0.7560394,SciBERT (SciVocab),Pairwise
+Medication,Pharmacotherapy,0.76648396,SciBERT (SciVocab),Pairwise
+Medication,Therapy (Drug),0.7805967,SciBERT (SciVocab),Pairwise
+Dualism,Mind Body,0.72516304,SciBERT (SciVocab),Pairwise
+Dysexecutive Syndrome,Frontal Lobe Disorder,0.812959,SciBERT (SciVocab),Pairwise
+Dyspepsia,Indigestion,0.77308685,SciBERT (SciVocab),Pairwise
+Dysphonia,Voice Disorders,0.820049,SciBERT (SciVocab),Pairwise
+Ear Disorders,Otosclerosis,0.73548186,SciBERT (SciVocab),Pairwise
+Echinodermata,Starfish,0.6700878,SciBERT (SciVocab),Pairwise
+Ecological Momentary Assessment,Experience Sampling,0.7413836,SciBERT (SciVocab),Pairwise
+Edema,Dropsy,0.7557337,SciBERT (SciVocab),Pairwise
+Educational Financial Assistance,Scholarships,0.7387502,SciBERT (SciVocab),Pairwise
+Educational Financial Assistance,Stipends,0.7388586,SciBERT (SciVocab),Pairwise
+Financial Assistance (Educational),Scholarships,0.7246835,SciBERT (SciVocab),Pairwise
+Financial Assistance (Educational),Stipends,0.72037697,SciBERT (SciVocab),Pairwise
+Scholarships,Stipends,0.7928665,SciBERT (SciVocab),Pairwise
+School Federal Aid,Stipends,0.63966846,SciBERT (SciVocab),Pairwise
+School Financial Assistance,Stipends,0.75555176,SciBERT (SciVocab),Pairwise
+Educational Measures,School and College Ability Test,0.8014588,SciBERT (SciVocab),Pairwise
+Educational Personnel,Faculty,0.8270543,SciBERT (SciVocab),Pairwise
+Eidetic Imagery,Photographic Memory,0.82290196,SciBERT (SciVocab),Pairwise
+Electrolytes,Ions,0.74910957,SciBERT (SciVocab),Pairwise
+Electronic Cigarettes,Personal Vaporizer,0.7327656,SciBERT (SciVocab),Pairwise
+Electronic Nicotine Delivery System,Personal Vaporizer,0.75844437,SciBERT (SciVocab),Pairwise
+Electronic Nicotine Delivery System,e-Cig,0.6578949,SciBERT (SciVocab),Pairwise
+Electronic Nicotine Delivery System,e-Cigarette,0.78517807,SciBERT (SciVocab),Pairwise
+Personal Vaporizer,e-Cig,0.67664105,SciBERT (SciVocab),Pairwise
+Personal Vaporizer,e-Cigarette,0.7261953,SciBERT (SciVocab),Pairwise
+Electronic Commerce,Internet Shopping,0.84491014,SciBERT (SciVocab),Pairwise
+Electronic Commerce,Online Shopping,0.7764271,SciBERT (SciVocab),Pairwise
+Electronic Commerce,Virtual Markets,0.84355533,SciBERT (SciVocab),Pairwise
+E-Commerce,Internet Shopping,0.76571023,SciBERT (SciVocab),Pairwise
+E-Commerce,Online Shopping,0.7448676,SciBERT (SciVocab),Pairwise
+E-Commerce,Virtual Markets,0.79332006,SciBERT (SciVocab),Pairwise
+Online Shopping,Virtual Markets,0.7290244,SciBERT (SciVocab),Pairwise
+Electronic Learning,Online Education,0.8968213,SciBERT (SciVocab),Pairwise
+Online Education,Web-Based Learning,0.76964563,SciBERT (SciVocab),Pairwise
+Online Education,e-Learning,0.8327731,SciBERT (SciVocab),Pairwise
+Emergency Dispatchers,9-1-1 Telecommunicators,0.7482578,SciBERT (SciVocab),Pairwise
+Emergency Dispatchers,Public Safety Telecommunicators,0.81849635,SciBERT (SciVocab),Pairwise
+Emotional States,Moods,0.8411641,SciBERT (SciVocab),Pairwise
+Emotions,Feelings,0.862201,SciBERT (SciVocab),Pairwise
+Annual Leave,Vacation Benefits,0.724715,SciBERT (SciVocab),Pairwise
+Sick Leave,Vacation Benefits,0.7473719,SciBERT (SciVocab),Pairwise
+Empty Nest,Return to Home,0.6615432,SciBERT (SciVocab),Pairwise
+Energy Expenditure,Effort,0.6778576,SciBERT (SciVocab),Pairwise
+English as Second Language,ESL,0.6421756,SciBERT (SciVocab),Pairwise
+Enthusiasm,Eagerness,0.6703353,SciBERT (SciVocab),Pairwise
+Enzymes,Aldolases,0.82652915,SciBERT (SciVocab),Pairwise
+Enzymes,Carbonic Anhydrase,0.7652926,SciBERT (SciVocab),Pairwise
+Equilibrium,Balance (Motor Processes),0.78133327,SciBERT (SciVocab),Pairwise
+Erectile Dysfunction,Impotence,0.70938045,SciBERT (SciVocab),Pairwise
+Errors,Mistakes,0.8929344,SciBERT (SciVocab),Pairwise
+Erythrocytes,Red Blood Cells,0.83544016,SciBERT (SciVocab),Pairwise
+Ethanol,Alcohol (Grain),0.7957383,SciBERT (SciVocab),Pairwise
+Aetiology,Pathogenesis,0.8625456,SciBERT (SciVocab),Pairwise
+Etymology,Word Origins,0.68783855,SciBERT (SciVocab),Pairwise
+Euthanasia,Mercy Killing,0.747817,SciBERT (SciVocab),Pairwise
+Excitatory Postsynaptic Potentials,EPSPs,0.78738344,SciBERT (SciVocab),Pairwise
+Executive Function,Higher Order Processes,0.58465827,SciBERT (SciVocab),Pairwise
+Executive Functioning,Higher Order Processes,0.60977525,SciBERT (SciVocab),Pairwise
+Expatriates,Foreign Nationals,0.84794205,SciBERT (SciVocab),Pairwise
+Experimental Attrition,Research Dropouts,0.7362218,SciBERT (SciVocab),Pairwise
+Attrition (Experimental),Research Dropouts,0.80061775,SciBERT (SciVocab),Pairwise
+Experiment Volunteers,Research Subjects,0.822287,SciBERT (SciVocab),Pairwise
+Research Subjects,Volunteers (Experiment),0.6830479,SciBERT (SciVocab),Pairwise
+Experimentation,Research,0.8210932,SciBERT (SciVocab),Pairwise
+Investigation,Research,0.8085644,SciBERT (SciVocab),Pairwise
+Extramarital Intercourse,Affairs (Sexual),0.7013445,SciBERT (SciVocab),Pairwise
+Extramarital Intercourse,Mate Swapping,0.6396329,SciBERT (SciVocab),Pairwise
+Adultery,Affairs (Sexual),0.7642254,SciBERT (SciVocab),Pairwise
+Adultery,Mate Swapping,0.7310983,SciBERT (SciVocab),Pairwise
+Affairs (Sexual),Mate Swapping,0.69199854,SciBERT (SciVocab),Pairwise
+Extrasensory Perception,ESP (Parapsychology),0.70255655,SciBERT (SciVocab),Pairwise
+Eye (Anatomy),Choroid,0.72397363,SciBERT (SciVocab),Pairwise
+Eye (Anatomy),Sclera,0.76208717,SciBERT (SciVocab),Pairwise
+Choroid,Sclera,0.7815016,SciBERT (SciVocab),Pairwise
+Eye Fixation,Gazing,0.6999476,SciBERT (SciVocab),Pairwise
+Gazing,Ocular Fixation,0.64732015,SciBERT (SciVocab),Pairwise
+Gazing,Visual Fixation,0.6868827,SciBERT (SciVocab),Pairwise
+Eye Movement Desensitization Therapy,EMDR,0.6549164,SciBERT (SciVocab),Pairwise
+Eye Movements,Oculomotor Response,0.842813,SciBERT (SciVocab),Pairwise
+Oculomotor Response,Saccadic Eye Movements,0.860307,SciBERT (SciVocab),Pairwise
+Facilities,Buildings,0.80796576,SciBERT (SciVocab),Pairwise
+Fame,Celebrity,0.7593926,SciBERT (SciVocab),Pairwise
+Fatigue,Exhaustion,0.87607527,SciBERT (SciVocab),Pairwise
+Fatigue,Tiredness,0.77304834,SciBERT (SciVocab),Pairwise
+Exhaustion,Tiredness,0.7806986,SciBERT (SciVocab),Pairwise
+Felids,Lions,0.67542815,SciBERT (SciVocab),Pairwise
+Felids,Tigers,0.70082486,SciBERT (SciVocab),Pairwise
+Lions,Tigers,0.8084207,SciBERT (SciVocab),Pairwise
+Female Sexual Dysfunction,Frigidity,0.63851994,SciBERT (SciVocab),Pairwise
+Figurative Language,Simile,0.6713408,SciBERT (SciVocab),Pairwise
+Figures of Speech,Simile,0.61928433,SciBERT (SciVocab),Pairwise
+Films,Cinema,0.7340153,SciBERT (SciVocab),Pairwise
+Films,Motion Pictures,0.7435781,SciBERT (SciVocab),Pairwise
+Films,Movies,0.854859,SciBERT (SciVocab),Pairwise
+Cinema,Motion Pictures,0.7413899,SciBERT (SciVocab),Pairwise
+Cinema,Movies,0.7428813,SciBERT (SciVocab),Pairwise
+Motion Pictures,Movies,0.7898411,SciBERT (SciVocab),Pairwise
+Financial Strain,Debt,0.6163246,SciBERT (SciVocab),Pairwise
+Debt,Financial Instability,0.84036213,SciBERT (SciVocab),Pairwise
+Debt,Financial Problems,0.8056258,SciBERT (SciVocab),Pairwise
+Debt,Financial Stress,0.8174308,SciBERT (SciVocab),Pairwise
+Firearms,Guns,0.7556182,SciBERT (SciVocab),Pairwise
+Flunitrazepam,Rohypnol,0.65380216,SciBERT (SciVocab),Pairwise
+Fluoxetine,Prozac,0.665659,SciBERT (SciVocab),Pairwise
+Fluphenazine,Prolixin,0.7443168,SciBERT (SciVocab),Pairwise
+Folklore,Fairy Tales,0.6119352,SciBERT (SciVocab),Pairwise
+Food Preparation,Cooking,0.7155923,SciBERT (SciVocab),Pairwise
+Cooking,Meal Preparation,0.70366454,SciBERT (SciVocab),Pairwise
+Forebrain,Prosencephalon,0.7767769,SciBERT (SciVocab),Pairwise
+Form and Shape Perception,Contour,0.69513357,SciBERT (SciVocab),Pairwise
+Contour,Form Perception,0.73560524,SciBERT (SciVocab),Pairwise
+Contour,Shape Perception,0.72795933,SciBERT (SciVocab),Pairwise
+Fornix,Hippocampal Commissure,0.60329926,SciBERT (SciVocab),Pairwise
+Fornix,Trigonum Cerebrale,0.6111178,SciBERT (SciVocab),Pairwise
+Hippocampal Commissure,Trigonum Cerebrale,0.71584374,SciBERT (SciVocab),Pairwise
+Functional Magnetic Resonance Imaging,fMRI,0.7083289,SciBERT (SciVocab),Pairwise
+Fundamental Interpersonal Relation Orientation Behavior Ques,FIRO-B,0.65535676,SciBERT (SciVocab),Pairwise
+Funding,Grants,0.79735816,SciBERT (SciVocab),Pairwise
+Fundraising,Monetary Contributions,0.7421124,SciBERT (SciVocab),Pairwise
+Galvanic Skin Response,GSR (Electrophysiology),0.75130266,SciBERT (SciVocab),Pairwise
+Electrodermal Response,Psychogalvanic Reflex,0.7720569,SciBERT (SciVocab),Pairwise
+GSR (Electrophysiology),Psychogalvanic Reflex,0.7452401,SciBERT (SciVocab),Pairwise
+Gamma Hydroxybutyrate,GHB,0.7323041,SciBERT (SciVocab),Pairwise
+GHB,Sodium Oxybate,0.7282438,SciBERT (SciVocab),Pairwise
+Gender Reassignment,Sex Change,0.7813689,SciBERT (SciVocab),Pairwise
+Genetics,Heredity,0.804664,SciBERT (SciVocab),Pairwise
+Gifted,Geniuses,0.71655464,SciBERT (SciVocab),Pairwise
+Exceptional Children (Gifted),Geniuses,0.7343362,SciBERT (SciVocab),Pairwise
+Geniuses,Intellectually Gifted,0.55594695,SciBERT (SciVocab),Pairwise
+Geniuses,Talented,0.6767449,SciBERT (SciVocab),Pairwise
+Goals,Objectives,0.6953262,SciBERT (SciVocab),Pairwise
+Gossip,Rumors,0.8119392,SciBERT (SciVocab),Pairwise
+Government Personnel,Civil Servants,0.846487,SciBERT (SciVocab),Pairwise
+Gratitude,Thankfulness,0.84139454,SciBERT (SciVocab),Pairwise
+Gray Matter,Substantia Grisea,0.71677715,SciBERT (SciVocab),Pairwise
+Gray Substance,Grey Matter,0.8206385,SciBERT (SciVocab),Pairwise
+Grey Matter,Substantia Grisea,0.7154257,SciBERT (SciVocab),Pairwise
+Greed,Avarice,0.77914184,SciBERT (SciVocab),Pairwise
+Groupware,Computer Supported Cooperative Work,0.7249187,SciBERT (SciVocab),Pairwise
+Guided Imagery,Directed Reverie Therapy,0.8044208,SciBERT (SciVocab),Pairwise
+Directed Reverie Therapy,Guided Fantasy,0.78368956,SciBERT (SciVocab),Pairwise
+Guillain-Barre Syndrome,Acute Polyneuropathy,0.6920154,SciBERT (SciVocab),Pairwise
+Guillain-Barre Syndrome,Ascending Paralysis,0.61734587,SciBERT (SciVocab),Pairwise
+Acute Polyneuropathy,Ascending Paralysis,0.7925887,SciBERT (SciVocab),Pairwise
+Gun Violence,Mass Shootings,0.79229814,SciBERT (SciVocab),Pairwise
+Habits,Mannerisms,0.7920744,SciBERT (SciVocab),Pairwise
+Handedness,Ambidexterity,0.6825007,SciBERT (SciVocab),Pairwise
+Handwriting,Graphology,0.78016305,SciBERT (SciVocab),Pairwise
+Graphology,Writing (Handwriting),0.68796974,SciBERT (SciVocab),Pairwise
+Happiness,Joy,0.8666424,SciBERT (SciVocab),Pairwise
+Hay Fever,Seasonal Allergic Rhinitis,0.7956538,SciBERT (SciVocab),Pairwise
+Hazardous Materials,Asbestos,0.7155678,SciBERT (SciVocab),Pairwise
+Hazardous Materials,Toxic Waste,0.8776763,SciBERT (SciVocab),Pairwise
+Asbestos,Toxic Waste,0.731023,SciBERT (SciVocab),Pairwise
+Head Injuries,Craniocerebral Trauma,0.8089921,SciBERT (SciVocab),Pairwise
+Closed Head Injuries,Craniocerebral Trauma,0.8427722,SciBERT (SciVocab),Pairwise
+Health,Wellness,0.7791922,SciBERT (SciVocab),Pairwise
+Health Impairments,Frail,0.6940638,SciBERT (SciVocab),Pairwise
+Health Maintenance Organizations,HMO,0.5969909,SciBERT (SciVocab),Pairwise
+Group Health Plans,HMO,0.67591184,SciBERT (SciVocab),Pairwise
+Hearing Disorders,Aurally Handicapped,0.7652916,SciBERT (SciVocab),Pairwise
+Heart Disorders,Cardiac Arrest,0.7746502,SciBERT (SciVocab),Pairwise
+Heart Disorders,Cardiomyopathy,0.7716318,SciBERT (SciVocab),Pairwise
+Cardiac Rate,Heart Beat,0.8121043,SciBERT (SciVocab),Pairwise
+Cardiac Rate,Heartbeat,0.7703618,SciBERT (SciVocab),Pairwise
+Heroin,Diacetylmorphine,0.8235843,SciBERT (SciVocab),Pairwise
+Hindbrain,Rhombencephalon,0.824662,SciBERT (SciVocab),Pairwise
+HIV,Human Immunodeficiency Virus,0.65268123,SciBERT (SciVocab),Pairwise
+Homemakers,Housewives,0.76939255,SciBERT (SciVocab),Pairwise
+Homeostasis,Autoregulation,0.8437518,SciBERT (SciVocab),Pairwise
+Homicide,Murder,0.87686783,SciBERT (SciVocab),Pairwise
+LGBTQ (Attitudes Toward),Heterosexism,0.6903205,SciBERT (SciVocab),Pairwise
+LGBTQ (Attitudes Toward),Homophobia,0.7676726,SciBERT (SciVocab),Pairwise
+Heterosexism,Homophobia,0.83758587,SciBERT (SciVocab),Pairwise
+Hospitals,Infirmaries,0.6834247,SciBERT (SciVocab),Pairwise
+Hostility,Antagonism,0.7468846,SciBERT (SciVocab),Pairwise
+Hostility,Resentment,0.71469146,SciBERT (SciVocab),Pairwise
+Antagonism,Resentment,0.6876121,SciBERT (SciVocab),Pairwise
+Household Management,Homemaking,0.78308743,SciBERT (SciVocab),Pairwise
+Homemaking,Housework,0.7790799,SciBERT (SciVocab),Pairwise
+Human Biological Rhythms,Diurnal Variations,0.7729627,SciBERT (SciVocab),Pairwise
+Circadian Rhythms (Human),Diurnal Variations,0.7552612,SciBERT (SciVocab),Pairwise
+Human Development,Maturation,0.75580484,SciBERT (SciVocab),Pairwise
+Human Factors Engineering,Ergonomics,0.77802557,SciBERT (SciVocab),Pairwise
+Human Factors Engineering,Usability (Systems),0.6651021,SciBERT (SciVocab),Pairwise
+Ergonomics,Usability (Systems),0.7292306,SciBERT (SciVocab),Pairwise
+Human Females,Girls,0.78468084,SciBERT (SciVocab),Pairwise
+Human Females,Women,0.78837407,SciBERT (SciVocab),Pairwise
+Females (Human),Girls,0.7683801,SciBERT (SciVocab),Pairwise
+Females (Human),Women,0.77834433,SciBERT (SciVocab),Pairwise
+Girls,Women,0.88771045,SciBERT (SciVocab),Pairwise
+Human Information Storage,Decoding,0.7127856,SciBERT (SciVocab),Pairwise
+Human Information Storage,Encoding,0.72173077,SciBERT (SciVocab),Pairwise
+Decoding,Information Storage (Human),0.76594955,SciBERT (SciVocab),Pairwise
+Encoding,Information Storage (Human),0.7665994,SciBERT (SciVocab),Pairwise
+Human Males,Boys,0.7768089,SciBERT (SciVocab),Pairwise
+Human Males,Men,0.74802065,SciBERT (SciVocab),Pairwise
+Boys,Males (Human),0.7589193,SciBERT (SciVocab),Pairwise
+Boys,Men,0.82602596,SciBERT (SciVocab),Pairwise
+Males (Human),Men,0.74768007,SciBERT (SciVocab),Pairwise
+Human Papillomavirus,HPV,0.65888137,SciBERT (SciVocab),Pairwise
+Human Potential Movement,Personal Growth Techniques,0.7662895,SciBERT (SciVocab),Pairwise
+Human Relations Training,T Groups,0.64435923,SciBERT (SciVocab),Pairwise
+Hydroxyindoleacetic Acid (5-),5-HIAA,0.7735339,SciBERT (SciVocab),Pairwise
+Hyperglycemia,High Blood Sugar,0.8086468,SciBERT (SciVocab),Pairwise
+Hypericum Perforatum,Saint John's Wort,0.62414455,SciBERT (SciVocab),Pairwise
+Hypericum Perforatum,St. John's Wort,0.60450727,SciBERT (SciVocab),Pairwise
+Hypertension,High Blood Pressure,0.8110851,SciBERT (SciVocab),Pairwise
+Hyperthermia,Fever,0.80009866,SciBERT (SciVocab),Pairwise
+Hypnotic Drugs,Chloralose,0.73924774,SciBERT (SciVocab),Pairwise
+Hypoglycemia,Low Blood Sugar,0.8099294,SciBERT (SciVocab),Pairwise
+Hypophysectomy,Pituitary Gland Surgery,0.84244514,SciBERT (SciVocab),Pairwise
+HPA Axis,Hypothalamo Pituitary Adrenal System,0.89860505,SciBERT (SciVocab),Pairwise
+Hypothyroidism,Myxedema,0.7878249,SciBERT (SciVocab),Pairwise
+Functional Visual Symptoms,Hysterical Blindness,0.7127763,SciBERT (SciVocab),Pairwise
+Illumination,Light,0.8786403,SciBERT (SciVocab),Pairwise
+Imagery,Visualization,0.82074744,SciBERT (SciVocab),Pairwise
+Imipramine,Tofranil,0.7487822,SciBERT (SciVocab),Pairwise
+Individual Education Programs,IEP,0.6308409,SciBERT (SciVocab),Pairwise
+IEP,Individualized Educational Plans,0.6058278,SciBERT (SciVocab),Pairwise
+Individualized Instruction,Self-Directed Learning,0.82673967,SciBERT (SciVocab),Pairwise
+Independent Study,Self-Directed Learning,0.70372415,SciBERT (SciVocab),Pairwise
+Independent Study,Self-Instruction,0.74554515,SciBERT (SciVocab),Pairwise
+Inductive Logic Programming,ILP,0.66568637,SciBERT (SciVocab),Pairwise
+Infant Vocalization,Babbling,0.8041644,SciBERT (SciVocab),Pairwise
+Babbling,Vocalization (Infant),0.7868352,SciBERT (SciVocab),Pairwise
+Communicable Diseases,Infections,0.65611625,SciBERT (SciVocab),Pairwise
+Informants,Whistleblowing,0.6063529,SciBERT (SciVocab),Pairwise
+Information and Communication Technology,ICT,0.5882958,SciBERT (SciVocab),Pairwise
+ICT,Information Technology,0.6722009,SciBERT (SciVocab),Pairwise
+Ingestion,Cecotrophy,0.7959917,SciBERT (SciVocab),Pairwise
+Ingestion,Coprophagia,0.75488,SciBERT (SciVocab),Pairwise
+Inhibitory Postsynaptic Potentials,IPSPs,0.68637663,SciBERT (SciVocab),Pairwise
+Injuries,Physical Trauma,0.8572294,SciBERT (SciVocab),Pairwise
+Injuries,Trauma (Physical),0.8040429,SciBERT (SciVocab),Pairwise
+Insecticides,Dieldrin,0.6678535,SciBERT (SciVocab),Pairwise
+DDT (Insecticide),Dieldrin,0.6662672,SciBERT (SciVocab),Pairwise
+Insomnia,Sleeplessness,0.87658936,SciBERT (SciVocab),Pairwise
+Insomnia Disorder,Sleeplessness,0.8411046,SciBERT (SciVocab),Pairwise
+Insula,Central Lobe,0.7606238,SciBERT (SciVocab),Pairwise
+Insula,Island of Reil,0.60681486,SciBERT (SciVocab),Pairwise
+Central Lobe,Insular Cortex,0.82321864,SciBERT (SciVocab),Pairwise
+Central Lobe,Island of Reil,0.64408875,SciBERT (SciVocab),Pairwise
+Insular Cortex,Island of Reil,0.56859505,SciBERT (SciVocab),Pairwise
+Insulin-like Growth Factor,Somatomedin,0.7455297,SciBERT (SciVocab),Pairwise
+Intellectual Development Disorder,Oligophrenia,0.76075417,SciBERT (SciVocab),Pairwise
+Intellectual Development Disorder,Slow Learners,0.7434248,SciBERT (SciVocab),Pairwise
+Borderline Mental Retardation,Intellectual Disability,0.8753063,SciBERT (SciVocab),Pairwise
+Borderline Mental Retardation,Oligophrenia,0.7347027,SciBERT (SciVocab),Pairwise
+Borderline Mental Retardation,Slow Learners,0.70441246,SciBERT (SciVocab),Pairwise
+Educable Mentally Retarded,Intellectual Disability,0.8049344,SciBERT (SciVocab),Pairwise
+Educable Mentally Retarded,Oligophrenia,0.68265724,SciBERT (SciVocab),Pairwise
+Educable Mentally Retarded,Slow Learners,0.7219345,SciBERT (SciVocab),Pairwise
+Home Reared Mentally Retarded,Intellectual Disability,0.79249144,SciBERT (SciVocab),Pairwise
+Home Reared Mentally Retarded,Oligophrenia,0.6786421,SciBERT (SciVocab),Pairwise
+Institutionalized Mentally Retarded,Intellectual Disability,0.8015051,SciBERT (SciVocab),Pairwise
+Institutionalized Mentally Retarded,Oligophrenia,0.66446817,SciBERT (SciVocab),Pairwise
+Institutionalized Mentally Retarded,Slow Learners,0.7017918,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Mental Retardation,0.8978652,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Mild Mental Retardation,0.8963793,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Moderate Mental Retardation,0.863322,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Oligophrenia,0.7108334,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Profound Mental Retardation,0.84220815,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Psychosocial Mental Retardation,0.8391179,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Retardation (Mental),0.7614827,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Severe Mental Retardation,0.85880566,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Slow Learners,0.6821784,SciBERT (SciVocab),Pairwise
+Intellectual Disability,Trainable Mentally Retarded,0.7882873,SciBERT (SciVocab),Pairwise
+Mental Retardation,Oligophrenia,0.75922656,SciBERT (SciVocab),Pairwise
+Mental Retardation,Slow Learners,0.72668636,SciBERT (SciVocab),Pairwise
+Mild Mental Retardation,Oligophrenia,0.7574725,SciBERT (SciVocab),Pairwise
+Mild Mental Retardation,Slow Learners,0.7179768,SciBERT (SciVocab),Pairwise
+Moderate Mental Retardation,Oligophrenia,0.7464317,SciBERT (SciVocab),Pairwise
+Moderate Mental Retardation,Slow Learners,0.7143681,SciBERT (SciVocab),Pairwise
+Oligophrenia,Profound Mental Retardation,0.7983449,SciBERT (SciVocab),Pairwise
+Oligophrenia,Psychosocial Mental Retardation,0.66785824,SciBERT (SciVocab),Pairwise
+Oligophrenia,Retardation (Mental),0.7253316,SciBERT (SciVocab),Pairwise
+Oligophrenia,Severe Mental Retardation,0.7723843,SciBERT (SciVocab),Pairwise
+Oligophrenia,Slow Learners,0.6776535,SciBERT (SciVocab),Pairwise
+Oligophrenia,Trainable Mentally Retarded,0.6999754,SciBERT (SciVocab),Pairwise
+Profound Mental Retardation,Slow Learners,0.75901216,SciBERT (SciVocab),Pairwise
+Psychosocial Mental Retardation,Slow Learners,0.6635613,SciBERT (SciVocab),Pairwise
+Retardation (Mental),Slow Learners,0.74103874,SciBERT (SciVocab),Pairwise
+Severe Mental Retardation,Slow Learners,0.7360589,SciBERT (SciVocab),Pairwise
+Slow Learners,Trainable Mentally Retarded,0.7625927,SciBERT (SciVocab),Pairwise
+Henmon Nelson Tests of Mental Ability,Temporal Spatial Concept Scale,0.60605145,SciBERT (SciVocab),Pairwise
+Temporal Spatial Concept Scale,Vane Kindergarten Test,0.62662804,SciBERT (SciVocab),Pairwise
+Incorporation (Psychological),Internalizing Problems,0.5799477,SciBERT (SciVocab),Pairwise
+International Classification of Diseases,ICD,0.5385856,SciBERT (SciVocab),Pairwise
+Internet,World Wide Web (WWW),0.7368381,SciBERT (SciVocab),Pairwise
+Interpersonal Control,Power,0.6389772,SciBERT (SciVocab),Pairwise
+Interpersonal Interaction,Rapport,0.7109298,SciBERT (SciVocab),Pairwise
+Interaction (Interpersonal),Rapport,0.7106968,SciBERT (SciVocab),Pairwise
+Intestines,Duodenum,0.8889966,SciBERT (SciVocab),Pairwise
+Intestines,Ileum,0.8697642,SciBERT (SciVocab),Pairwise
+Inuit,Eskimos,0.80440694,SciBERT (SciVocab),Pairwise
+Item Response Theory,Logistic Models,0.6662567,SciBERT (SciVocab),Pairwise
+Item Response Theory,Rasch Model,0.704549,SciBERT (SciVocab),Pairwise
+Latent Trait Theory,Logistic Models,0.63129044,SciBERT (SciVocab),Pairwise
+Latent Trait Theory,Rasch Model,0.6706923,SciBERT (SciVocab),Pairwise
+Jaw,Mandibula,0.67492056,SciBERT (SciVocab),Pairwise
+Jaw,Maxilla,0.77578336,SciBERT (SciVocab),Pairwise
+Mandibula,Maxilla,0.797508,SciBERT (SciVocab),Pairwise
+Jealousy,Envy,0.78556377,SciBERT (SciVocab),Pairwise
+Journal Writing,Diaries,0.7359296,SciBERT (SciVocab),Pairwise
+Journal Writing,Diary Method,0.72142565,SciBERT (SciVocab),Pairwise
+Diaries,Journaling,0.73972106,SciBERT (SciVocab),Pairwise
+Diary Method,Journaling,0.77490425,SciBERT (SciVocab),Pairwise
+Kidnapping,Child Abduction,0.6563716,SciBERT (SciVocab),Pairwise
+Labyrinth (Anatomy),Inner Ear,0.7235025,SciBERT (SciVocab),Pairwise
+Latent Class Analysis,Growth Mixture Modeling,0.7811841,SciBERT (SciVocab),Pairwise
+Lateral Dominance,Hemispheric Specialization,0.8239693,SciBERT (SciVocab),Pairwise
+Latinos/Latinas,Cuban Americans,0.7501992,SciBERT (SciVocab),Pairwise
+Latinos/Latinas,Hispanics,0.73165894,SciBERT (SciVocab),Pairwise
+Latinos/Latinas,Puerto Rican Americans,0.7751704,SciBERT (SciVocab),Pairwise
+Latinos/Latinas,Spanish Americans,0.6943957,SciBERT (SciVocab),Pairwise
+Cuban Americans,Hispanics,0.79797107,SciBERT (SciVocab),Pairwise
+Cuban Americans,Latinx,0.7046775,SciBERT (SciVocab),Pairwise
+Hispanics,Latinx,0.70382905,SciBERT (SciVocab),Pairwise
+Hispanics,Puerto Rican Americans,0.80576307,SciBERT (SciVocab),Pairwise
+Latinx,Puerto Rican Americans,0.68382263,SciBERT (SciVocab),Pairwise
+Latinx,Spanish Americans,0.6983489,SciBERT (SciVocab),Pairwise
+Law (Government),Jurisprudence,0.66613495,SciBERT (SciVocab),Pairwise
+Lesbianism,Female Homosexuality,0.79302406,SciBERT (SciVocab),Pairwise
+Leucocytes,White Blood Cells,0.7654537,SciBERT (SciVocab),Pairwise
+Leukocytes,White Blood Cells,0.7256108,SciBERT (SciVocab),Pairwise
+Leukoencephalopathy,Multifocal Demyelinating Disease,0.8206817,SciBERT (SciVocab),Pairwise
+Leukoencephalopathies,Multifocal Demyelinating Disease,0.78256464,SciBERT (SciVocab),Pairwise
+LGBTQ,Gender Questioning,0.7242255,SciBERT (SciVocab),Pairwise
+LGBTQ,Queer,0.71820694,SciBERT (SciVocab),Pairwise
+Gender Questioning,LGBTQIA+,0.606867,SciBERT (SciVocab),Pairwise
+LGBTQIA+,Queer,0.631234,SciBERT (SciVocab),Pairwise
+Life Expectancy,Longevity,0.7433641,SciBERT (SciVocab),Pairwise
+Literature,Fiction,0.7209324,SciBERT (SciVocab),Pairwise
+Litigation,Lawsuits,0.8797152,SciBERT (SciVocab),Pairwise
+Living Arrangements,Household Structure,0.8069886,SciBERT (SciVocab),Pairwise
+Logical Thinking,Ratiocination,0.71165276,SciBERT (SciVocab),Pairwise
+Lysergic Acid Diethylamide,LSD (Drug),0.7341955,SciBERT (SciVocab),Pairwise
+Magnetic Resonance Imaging,MRI,0.84264827,SciBERT (SciVocab),Pairwise
+Major Depression,Dysphoria,0.8240175,SciBERT (SciVocab),Pairwise
+Major Depression,Melancholia,0.7867404,SciBERT (SciVocab),Pairwise
+Agitated Depression,Dysphoria,0.8033434,SciBERT (SciVocab),Pairwise
+Agitated Depression,Melancholia,0.84970975,SciBERT (SciVocab),Pairwise
+Depressive Reaction (Neurotic),Dysphoria,0.78686833,SciBERT (SciVocab),Pairwise
+Depressive Reaction (Neurotic),Melancholia,0.7781229,SciBERT (SciVocab),Pairwise
+Dysphoria,Major Depressive Disorder,0.7885208,SciBERT (SciVocab),Pairwise
+Dysphoria,Major Depressive Episode,0.8079922,SciBERT (SciVocab),Pairwise
+Dysphoria,Melancholia,0.82225144,SciBERT (SciVocab),Pairwise
+Dysphoria,Neurotic Depressive Reaction,0.8322576,SciBERT (SciVocab),Pairwise
+Dysphoria,Psychotic Depressive Reaction,0.8044662,SciBERT (SciVocab),Pairwise
+Dysphoria,Unipolar Depression,0.77893114,SciBERT (SciVocab),Pairwise
+Major Depressive Disorder,Melancholia,0.7706965,SciBERT (SciVocab),Pairwise
+Major Depressive Episode,Melancholia,0.76225364,SciBERT (SciVocab),Pairwise
+Melancholia,Neurotic Depressive Reaction,0.84026116,SciBERT (SciVocab),Pairwise
+Melancholia,Unipolar Depression,0.8141959,SciBERT (SciVocab),Pairwise
+Male Orgasm,Ejaculation,0.7727703,SciBERT (SciVocab),Pairwise
+Martial Arts,Karate,0.6292418,SciBERT (SciVocab),Pairwise
+Collective Hysteria,Mass Psychogenic Illness,0.848475,SciBERT (SciVocab),Pairwise
+Epidemic Hysteria,Mass Psychogenic Illness,0.8428819,SciBERT (SciVocab),Pairwise
+Mazes,Labyrinth (Apparatus),0.7224769,SciBERT (SciVocab),Pairwise
+Medical Personnel,Hospital Staff,0.8906946,SciBERT (SciVocab),Pairwise
+MELAS,"Mitochondrial Encephalopathy, Lactic Acidosis, and Stroke-like Episodes",0.58009106,SciBERT (SciVocab),Pairwise
+Memory,Deja Vu,0.559034,SciBERT (SciVocab),Pairwise
+Mental Disorders,Insanity,0.6721178,SciBERT (SciVocab),Pairwise
+Mental Disorders,Nervous Breakdown,0.6827648,SciBERT (SciVocab),Pairwise
+Insanity,Mental Illness,0.73081326,SciBERT (SciVocab),Pairwise
+Insanity,Nervous Breakdown,0.7109435,SciBERT (SciVocab),Pairwise
+Insanity,Psychiatric Disorders,0.6696156,SciBERT (SciVocab),Pairwise
+Mental Illness,Nervous Breakdown,0.71165764,SciBERT (SciVocab),Pairwise
+Mental Illness,Psychiatric Disorders,0.8851706,SciBERT (SciVocab),Pairwise
+Nervous Breakdown,Psychiatric Disorders,0.69980085,SciBERT (SciVocab),Pairwise
+Mesencephalon,Midbrain,0.89356905,SciBERT (SciVocab),Pairwise
+Mesencephalon,Red Nucleus,0.7472844,SciBERT (SciVocab),Pairwise
+Midbrain,Red Nucleus,0.8125285,SciBERT (SciVocab),Pairwise
+Meta Analysis,Data Pooling,0.7230066,SciBERT (SciVocab),Pairwise
+Metabolism Disorders,Hypercholesterolemia,0.752467,SciBERT (SciVocab),Pairwise
+"Methoxyhydroxyphenylglycol (3,4)",MHPG,0.6676069,SciBERT (SciVocab),Pairwise
+Methylenedioxymethamphetamine,Ecstasy (Drug),0.74116856,SciBERT (SciVocab),Pairwise
+Methylenedioxymethamphetamine,MDMA,0.71979374,SciBERT (SciVocab),Pairwise
+Ecstasy (Drug),MDMA,0.7818498,SciBERT (SciVocab),Pairwise
+Methylphenidate,Ritalin,0.7460921,SciBERT (SciVocab),Pairwise
+Methylphenyltetrahydropyridine,MPTP,0.6759945,SciBERT (SciVocab),Pairwise
+Microorganisms,Fungi,0.8646363,SciBERT (SciVocab),Pairwise
+Microorganisms,Viruses,0.8371083,SciBERT (SciVocab),Pairwise
+Bacteria,Single Cell Organisms,0.7486368,SciBERT (SciVocab),Pairwise
+Bacteria,Viruses,0.88454306,SciBERT (SciVocab),Pairwise
+Fungi,Single Cell Organisms,0.72136134,SciBERT (SciVocab),Pairwise
+Fungi,Viruses,0.874596,SciBERT (SciVocab),Pairwise
+Single Cell Organisms,Viruses,0.73453534,SciBERT (SciVocab),Pairwise
+Middle Ear,Eustachian Tube,0.7000387,SciBERT (SciVocab),Pairwise
+Middle Ear,Tympanic Membrane,0.8366992,SciBERT (SciVocab),Pairwise
+Ear Ossicles,Eustachian Tube,0.70526063,SciBERT (SciVocab),Pairwise
+Ear Ossicles,Tympanic Membrane,0.8465246,SciBERT (SciVocab),Pairwise
+Eustachian Tube,Tympanic Membrane,0.7524424,SciBERT (SciVocab),Pairwise
+Active Duty,Military Reserves,0.7624156,SciBERT (SciVocab),Pairwise
+Mind,Psyche,0.7815828,SciBERT (SciVocab),Pairwise
+Ministers (Religion),Pastors,0.7660949,SciBERT (SciVocab),Pairwise
+Minnesota Multiphasic Personality Inventory,MMPI,0.6692124,SciBERT (SciVocab),Pairwise
+Mismatch Negativity,MMF,0.73241925,SciBERT (SciVocab),Pairwise
+Mismatch Negativity,MMN,0.6946145,SciBERT (SciVocab),Pairwise
+MMF,Mismatch Field,0.8144265,SciBERT (SciVocab),Pairwise
+MMF,Mismatched Negativity Response,0.6359874,SciBERT (SciVocab),Pairwise
+MMN,Mismatch Field,0.72924566,SciBERT (SciVocab),Pairwise
+MMN,Mismatched Negativity Response,0.61069256,SciBERT (SciVocab),Pairwise
+Mitogen Activated Protein Kinase,MAPK,0.63977104,SciBERT (SciVocab),Pairwise
+Mobility Aids,Tactual Maps,0.7107959,SciBERT (SciVocab),Pairwise
+Mobility Aids,Wheelchairs,0.863213,SciBERT (SciVocab),Pairwise
+Tactual Maps,Wheelchairs,0.7031902,SciBERT (SciVocab),Pairwise
+Mollusca,Gastropods,0.75118303,SciBERT (SciVocab),Pairwise
+Monoamine Oxidases,MAOs,0.8172361,SciBERT (SciVocab),Pairwise
+Monogamy,Marital Fidelity,0.6682488,SciBERT (SciVocab),Pairwise
+Mood Stabilizers,Antimanic Drugs,0.78441006,SciBERT (SciVocab),Pairwise
+Mood Stabilizers,Bipolar Drugs,0.8575477,SciBERT (SciVocab),Pairwise
+Mother Child Relations,Maternal Behavior (Human),0.7077335,SciBERT (SciVocab),Pairwise
+Motivation,Drive,0.65861326,SciBERT (SciVocab),Pairwise
+Motor Vehicles,Buses,0.81355035,SciBERT (SciVocab),Pairwise
+Motor Vehicles,Trucks,0.86334074,SciBERT (SciVocab),Pairwise
+Buses,Motorcycles,0.81373227,SciBERT (SciVocab),Pairwise
+Buses,Trucks,0.83810145,SciBERT (SciVocab),Pairwise
+Multiple System Atrophy,Neurologic Orthostatic Hypotension,0.7461478,SciBERT (SciVocab),Pairwise
+Multiple System Atrophy,Parkinsons Plus Syndrome,0.82444084,SciBERT (SciVocab),Pairwise
+Multiple System Atrophy,Shy-Drager Syndrome,0.7157733,SciBERT (SciVocab),Pairwise
+Multiple System Atrophy,Shy-McGee-Drager Syndrome,0.7054417,SciBERT (SciVocab),Pairwise
+Multisystem Atrophy,Neurologic Orthostatic Hypotension,0.7732329,SciBERT (SciVocab),Pairwise
+Multisystem Atrophy,Parkinsons Plus Syndrome,0.8326165,SciBERT (SciVocab),Pairwise
+Multisystem Atrophy,Shy-Drager Syndrome,0.7492772,SciBERT (SciVocab),Pairwise
+Multisystem Atrophy,Shy-McGee-Drager Syndrome,0.7359189,SciBERT (SciVocab),Pairwise
+Neurologic Orthostatic Hypotension,Parkinsons Plus Syndrome,0.7067586,SciBERT (SciVocab),Pairwise
+Neurologic Orthostatic Hypotension,Shy-Drager Syndrome,0.64969015,SciBERT (SciVocab),Pairwise
+Neurologic Orthostatic Hypotension,Shy-McGee-Drager Syndrome,0.6521201,SciBERT (SciVocab),Pairwise
+Parkinsons Plus Syndrome,Sporadic Olivopontocerebellar Atrophy,0.74336356,SciBERT (SciVocab),Pairwise
+Shy-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.7161813,SciBERT (SciVocab),Pairwise
+Shy-McGee-Drager Syndrome,Sporadic Olivopontocerebellar Atrophy,0.69896007,SciBERT (SciVocab),Pairwise
+Multivariate Analysis,Canonical Correlation,0.7216085,SciBERT (SciVocab),Pairwise
+Muricide,Mouse Killing,0.7565478,SciBERT (SciVocab),Pairwise
+Muscimol,Pantherine,0.7374478,SciBERT (SciVocab),Pairwise
+Muscle Relaxing Drugs,Mephenesin,0.7145418,SciBERT (SciVocab),Pairwise
+Muscle Relaxing Drugs,Methyldiphenylhydramine,0.66474694,SciBERT (SciVocab),Pairwise
+Muscle Relaxing Drugs,Orphenadrine,0.70169204,SciBERT (SciVocab),Pairwise
+Mephenesin,Neuromuscular Blocking Drugs,0.7421699,SciBERT (SciVocab),Pairwise
+Methyldiphenylhydramine,Neuromuscular Blocking Drugs,0.70519924,SciBERT (SciVocab),Pairwise
+Neuromuscular Blocking Drugs,Orphenadrine,0.7638072,SciBERT (SciVocab),Pairwise
+Muscular Disorders,Dystonia,0.8648262,SciBERT (SciVocab),Pairwise
+Cramps (Muscle),Duchennes Disease,0.6253185,SciBERT (SciVocab),Pairwise
+Cramps (Muscle),Dystonia,0.79115725,SciBERT (SciVocab),Pairwise
+Duchennes Disease,Dystonia,0.6971936,SciBERT (SciVocab),Pairwise
+Duchennes Disease,Muscle Cramps,0.69260776,SciBERT (SciVocab),Pairwise
+Dystonia,Muscle Cramps,0.79555815,SciBERT (SciVocab),Pairwise
+Musculoskeletal Disorders,Temporomandibular Joint Syndrome,0.62699187,SciBERT (SciVocab),Pairwise
+Music,Songs,0.8411071,SciBERT (SciVocab),Pairwise
+Musical Instruments,Piano,0.64880764,SciBERT (SciVocab),Pairwise
+Muslims,Moslems,0.7076368,SciBERT (SciVocab),Pairwise
+Mutations,Genetic Variants,0.85169995,SciBERT (SciVocab),Pairwise
+Myocardial Infarctions,Heart Attacks,0.83598125,SciBERT (SciVocab),Pairwise
+Heart Attacks,Infarctions (Myocardial),0.73427427,SciBERT (SciVocab),Pairwise
+Myopia,Nearsightedness,0.7087606,SciBERT (SciVocab),Pairwise
+N-Methyl-D-Aspartate,NMDA,0.5287061,SciBERT (SciVocab),Pairwise
+Narcolepsy,Paroxysmal Sleep,0.8170432,SciBERT (SciVocab),Pairwise
+Natural Disasters,Earthquakes,0.76516366,SciBERT (SciVocab),Pairwise
+Natural Disasters,Tsunami,0.6883672,SciBERT (SciVocab),Pairwise
+Earthquakes,Tsunami,0.73722386,SciBERT (SciVocab),Pairwise
+Navigation Technology,GPS,0.7785118,SciBERT (SciVocab),Pairwise
+Necrosis,Gangrene,0.7684968,SciBERT (SciVocab),Pairwise
+Isocortex,Neopallium,0.68291014,SciBERT (SciVocab),Pairwise
+Neonatal Intensive Care,NICU,0.7391143,SciBERT (SciVocab),Pairwise
+Neoplasms,Carcinomas,0.8805257,SciBERT (SciVocab),Pairwise
+Neoplasms,Sarcomas,0.8578882,SciBERT (SciVocab),Pairwise
+Cancers,Malignant Neoplasms,0.7940494,SciBERT (SciVocab),Pairwise
+Cancers,Sarcomas,0.79305714,SciBERT (SciVocab),Pairwise
+Cancers,Tumors,0.8882338,SciBERT (SciVocab),Pairwise
+Carcinomas,Malignant Neoplasms,0.7598422,SciBERT (SciVocab),Pairwise
+Carcinomas,Tumors,0.8648448,SciBERT (SciVocab),Pairwise
+Malignant Neoplasms,Sarcomas,0.8706182,SciBERT (SciVocab),Pairwise
+Malignant Neoplasms,Tumors,0.8352067,SciBERT (SciVocab),Pairwise
+Sarcomas,Tumors,0.8088991,SciBERT (SciVocab),Pairwise
+Nervous System Disorders,Neuroinfections,0.7737352,SciBERT (SciVocab),Pairwise
+Neuralgia,CRPS-II,0.62131983,SciBERT (SciVocab),Pairwise
+Neuralgia,Complex Regional Pain Syndrome (Type II),0.72921735,SciBERT (SciVocab),Pairwise
+CRPS-II,Causalgia,0.68960047,SciBERT (SciVocab),Pairwise
+CRPS-II,Complex Regional Pain Syndrome (Type II),0.7089452,SciBERT (SciVocab),Pairwise
+Causalgia,Complex Regional Pain Syndrome (Type II),0.7033183,SciBERT (SciVocab),Pairwise
+Neurochemistry,Brain Metabolism,0.8097871,SciBERT (SciVocab),Pairwise
+Neuroleptic Drugs,Major Tranquilizers,0.76390874,SciBERT (SciVocab),Pairwise
+Antipsychotic Drugs,Major Tranquilizers,0.75444263,SciBERT (SciVocab),Pairwise
+Antischizophrenic Drugs,Major Tranquilizers,0.7903182,SciBERT (SciVocab),Pairwise
+Neurons,Nerve Cells,0.740266,SciBERT (SciVocab),Pairwise
+Neurotherapy,EEG Biofeedback,0.7801874,SciBERT (SciVocab),Pairwise
+Nicotine,Tobacco (Drug),0.8071167,SciBERT (SciVocab),Pairwise
+Nonsuicidal Self-Injury,Autotomy,0.57535726,SciBERT (SciVocab),Pairwise
+Autotomy,Mutilation (Self),0.73318493,SciBERT (SciVocab),Pairwise
+Autotomy,Nonsuicidal Self-Injury Disorder,0.5778155,SciBERT (SciVocab),Pairwise
+Autotomy,Self-Injurious Behavior,0.59129775,SciBERT (SciVocab),Pairwise
+Autotomy,Self-Mutilation,0.70008904,SciBERT (SciVocab),Pairwise
+Nonprojective Personality Measures,Authoritarianism Rebellion Scale,0.7160587,SciBERT (SciVocab),Pairwise
+Nonprojective Personality Measures,White Betz A B Scale,0.6193755,SciBERT (SciVocab),Pairwise
+Authoritarianism Rebellion Scale,Differential Personality Inventory,0.7340257,SciBERT (SciVocab),Pairwise
+Authoritarianism Rebellion Scale,Mooney Problem Check List,0.6527068,SciBERT (SciVocab),Pairwise
+Differential Personality Inventory,Mooney Problem Check List,0.6665343,SciBERT (SciVocab),Pairwise
+Differential Personality Inventory,White Betz A B Scale,0.6563736,SciBERT (SciVocab),Pairwise
+Edwards Social Desirability Scale,Kirton Adaption Innovation Inventory,0.71691734,SciBERT (SciVocab),Pairwise
+Edwards Social Desirability Scale,Mooney Problem Check List,0.6604252,SciBERT (SciVocab),Pairwise
+Kirton Adaption Innovation Inventory,Mooney Problem Check List,0.7554897,SciBERT (SciVocab),Pairwise
+Kirton Adaption Innovation Inventory,White Betz A B Scale,0.7382704,SciBERT (SciVocab),Pairwise
+Kupfer Detre Self Rating Scale,Mooney Problem Check List,0.72192013,SciBERT (SciVocab),Pairwise
+Mooney Problem Check List,White Betz A B Scale,0.6990299,SciBERT (SciVocab),Pairwise
+Nontraditional Education,Magnet Schools,0.78158796,SciBERT (SciVocab),Pairwise
+Magnet Schools,Open Universities,0.7304508,SciBERT (SciVocab),Pairwise
+Numbers (Numerals),Digits (Mathematics),0.8856414,SciBERT (SciVocab),Pairwise
+Obedience,Submissiveness,0.738345,SciBERT (SciVocab),Pairwise
+Object Relations,Fairbairnian Theory,0.6970185,SciBERT (SciVocab),Pairwise
+Object Relations,Winnicottian Theory,0.71246463,SciBERT (SciVocab),Pairwise
+Observation Methods,Field Experiment,0.78946686,SciBERT (SciVocab),Pairwise
+Field Experiment,Naturalistic Observation,0.79376984,SciBERT (SciVocab),Pairwise
+Obstetrical Complications,Erythroblastosis Fetalis,0.6710671,SciBERT (SciVocab),Pairwise
+Erythroblastosis Fetalis,Incompatibility (Rh),0.6625005,SciBERT (SciVocab),Pairwise
+Erythroblastosis Fetalis,Rh Incompatibility,0.7148251,SciBERT (SciVocab),Pairwise
+Occupational Aspirations,Career Goals,0.81263256,SciBERT (SciVocab),Pairwise
+Career Goals,Vocational Aspirations,0.8455757,SciBERT (SciVocab),Pairwise
+Career Choice,Job Selection,0.8486076,SciBERT (SciVocab),Pairwise
+Occupational Guidance,Career Counseling,0.8311529,SciBERT (SciVocab),Pairwise
+Career Counseling,Guidance (Occupational),0.750472,SciBERT (SciVocab),Pairwise
+Career Counseling,Vocational Guidance,0.85902053,SciBERT (SciVocab),Pairwise
+Career Guidance,Vocational Counseling,0.82393897,SciBERT (SciVocab),Pairwise
+Job Status,Prestige (Occupational),0.7513917,SciBERT (SciVocab),Pairwise
+Occupations,Careers,0.8012835,SciBERT (SciVocab),Pairwise
+Occupations,Jobs,0.89038765,SciBERT (SciVocab),Pairwise
+Careers,Jobs,0.7511491,SciBERT (SciVocab),Pairwise
+Careers,Vocations,0.77959466,SciBERT (SciVocab),Pairwise
+Jobs,Vocations,0.81953853,SciBERT (SciVocab),Pairwise
+Eye Accommodation,Focusing (Visual),0.77892196,SciBERT (SciVocab),Pairwise
+Cybercounseling,E-Therapy,0.7529161,SciBERT (SciVocab),Pairwise
+Cybercounseling,Teletherapy,0.8117701,SciBERT (SciVocab),Pairwise
+E-Therapy,Internet Counseling,0.8072454,SciBERT (SciVocab),Pairwise
+Internet Counseling,Teletherapy,0.7814168,SciBERT (SciVocab),Pairwise
+Optical Aids,Corrective Lenses,0.8625637,SciBERT (SciVocab),Pairwise
+Oral Communication,Speech,0.70942456,SciBERT (SciVocab),Pairwise
+Speech,Verbalization,0.7084901,SciBERT (SciVocab),Pairwise
+Organizations,Agencies (Groups),0.80607337,SciBERT (SciVocab),Pairwise
+Orgasm,Climax (Sexual),0.7494382,SciBERT (SciVocab),Pairwise
+Outpatient Treatment,Ambulatory Care,0.72682345,SciBERT (SciVocab),Pairwise
+Ownership,Possession,0.8707628,SciBERT (SciVocab),Pairwise
+Ownership,Property,0.72306085,SciBERT (SciVocab),Pairwise
+Possession,Property,0.75252277,SciBERT (SciVocab),Pairwise
+P300,P3,0.6927629,SciBERT (SciVocab),Pairwise
+Pacific Islanders,Māori,0.77834636,SciBERT (SciVocab),Pairwise
+Pain,Aches,0.7647591,SciBERT (SciVocab),Pairwise
+Paradoxical Techniques,Reframing,0.8058768,SciBERT (SciVocab),Pairwise
+Paradoxical Techniques,Symptom Prescription,0.7574809,SciBERT (SciVocab),Pairwise
+Paradigmatic Techniques,Reframing,0.8119206,SciBERT (SciVocab),Pairwise
+Paradigmatic Techniques,Symptom Prescription,0.7626436,SciBERT (SciVocab),Pairwise
+Paradoxical Interventions,Reframing,0.8271796,SciBERT (SciVocab),Pairwise
+Reframing,Symptom Prescription,0.7652339,SciBERT (SciVocab),Pairwise
+Parallel Distributed Processing,PDP,0.68202007,SciBERT (SciVocab),Pairwise
+Paralysis,Palsy,0.88710725,SciBERT (SciVocab),Pairwise
+Paraphilias,Deviations (Sexual),0.7002138,SciBERT (SciVocab),Pairwise
+Paraphilias,Sexual Deviations,0.7076815,SciBERT (SciVocab),Pairwise
+Parent School Relationship,PTA,0.6973916,SciBERT (SciVocab),Pairwise
+Partial Hospitalization,Day Care (Treatment),0.7989966,SciBERT (SciVocab),Pairwise
+Participative Management,Quality Circles,0.76208115,SciBERT (SciVocab),Pairwise
+Patient Safety,Healthcare Errors,0.70722854,SciBERT (SciVocab),Pairwise
+Patient Safety,Medical Errors,0.7077867,SciBERT (SciVocab),Pairwise
+Adverse Healthcare Events,Medical Errors,0.6673413,SciBERT (SciVocab),Pairwise
+Peptides,Galanin,0.83373886,SciBERT (SciVocab),Pairwise
+Peripheral Nerve Disorders,Polyneuropathy,0.84657496,SciBERT (SciVocab),Pairwise
+Personality,Character,0.7538445,SciBERT (SciVocab),Pairwise
+Personality,Disposition,0.8088317,SciBERT (SciVocab),Pairwise
+Character,Disposition,0.8720573,SciBERT (SciVocab),Pairwise
+Character,Temperament,0.8179123,SciBERT (SciVocab),Pairwise
+Disposition,Temperament,0.8584655,SciBERT (SciVocab),Pairwise
+Personality Development,Character Formation,0.73120165,SciBERT (SciVocab),Pairwise
+Personnel,Employees,0.89425963,SciBERT (SciVocab),Pairwise
+Personnel Selection,Hiring,0.8055538,SciBERT (SciVocab),Pairwise
+Employee Selection,Hiring,0.8368443,SciBERT (SciVocab),Pairwise
+Hiring,Selection (Personnel),0.77173674,SciBERT (SciVocab),Pairwise
+Personnel Supply,Manpower,0.86068416,SciBERT (SciVocab),Pairwise
+Personnel Supply,Workforce Availability,0.8810116,SciBERT (SciVocab),Pairwise
+Manpower,Workforce Availability,0.8271555,SciBERT (SciVocab),Pairwise
+Job Training,Personnel Development,0.8551128,SciBERT (SciVocab),Pairwise
+Job Training,Personnel Education,0.8813829,SciBERT (SciVocab),Pairwise
+Personnel Development,Workplace Training,0.83515567,SciBERT (SciVocab),Pairwise
+Personnel Education,Workplace Training,0.86100215,SciBERT (SciVocab),Pairwise
+Pets,Companion Animals,0.6936509,SciBERT (SciVocab),Pairwise
+Phencyclidine,PCP,0.70155853,SciBERT (SciVocab),Pairwise
+Phenylketonuria,PKU (Hereditary Disorder),0.72718424,SciBERT (SciVocab),Pairwise
+Oligophrenia (Phenylpyruvic),PKU (Hereditary Disorder),0.88891643,SciBERT (SciVocab),Pairwise
+Physical Contact,Touching,0.6160978,SciBERT (SciVocab),Pairwise
+Physical Treatment Methods,Organic Therapies,0.80346954,SciBERT (SciVocab),Pairwise
+Organic Therapies,Treatment Methods (Physical),0.7932349,SciBERT (SciVocab),Pairwise
+Piperazines,MCPP,0.7157852,SciBERT (SciVocab),Pairwise
+Chlorophenylpiperazine,MCPP,0.73428005,SciBERT (SciVocab),Pairwise
+Pleasure,Enjoyment,0.7680212,SciBERT (SciVocab),Pairwise
+Poliomyelitis,Infantile Paralysis,0.75691015,SciBERT (SciVocab),Pairwise
+Poliomyelitis,Paralysis (Infantile),0.75494915,SciBERT (SciVocab),Pairwise
+Polyphenol,Flavonoids,0.82443714,SciBERT (SciVocab),Pairwise
+Polyphenol,Tannins,0.87399894,SciBERT (SciVocab),Pairwise
+Flavonoids,Polyhydroxlphenols,0.6807231,SciBERT (SciVocab),Pairwise
+Flavonoids,Polyphenols,0.8644265,SciBERT (SciVocab),Pairwise
+Flavonoids,Tannins,0.86433536,SciBERT (SciVocab),Pairwise
+Polyhydroxlphenols,Tannins,0.7162404,SciBERT (SciVocab),Pairwise
+Polysomnography,Sleep Monitoring,0.8174373,SciBERT (SciVocab),Pairwise
+Pornography,X Rated Materials,0.6491083,SciBERT (SciVocab),Pairwise
+Positron Emission Tomography,PET Imaging,0.8849383,SciBERT (SciVocab),Pairwise
+Positron Emission Tomography,PET Scan,0.8475341,SciBERT (SciVocab),Pairwise
+Posttraumatic Stress Disorder,PTSD,0.6498217,SciBERT (SciVocab),Pairwise
+Posttraumatic Stress Disorder,Shell Shock,0.58678734,SciBERT (SciVocab),Pairwise
+PTSD,Shell Shock,0.7916795,SciBERT (SciVocab),Pairwise
+Posttreatment Followup,Catamnesis,0.6775273,SciBERT (SciVocab),Pairwise
+Catamnesis,Followup (Posttreatment),0.6885785,SciBERT (SciVocab),Pairwise
+Practice,Rehearsal,0.74175614,SciBERT (SciVocab),Pairwise
+Experience (Practice),Rehearsal,0.7578997,SciBERT (SciVocab),Pairwise
+Practice Effects,Rehearsal,0.7549952,SciBERT (SciVocab),Pairwise
+Preeclampsia,Toxemia,0.83682656,SciBERT (SciVocab),Pairwise
+Pregnancy,Gestation,0.88660747,SciBERT (SciVocab),Pairwise
+Premenstrual Syndrome,PMS,0.57893306,SciBERT (SciVocab),Pairwise
+PMS,Premenstrual Tension,0.6141601,SciBERT (SciVocab),Pairwise
+Primates (Nonhuman),Apes,0.7178333,SciBERT (SciVocab),Pairwise
+Primates (Nonhuman),Bush Babies,0.5753907,SciBERT (SciVocab),Pairwise
+Apes,Bush Babies,0.57683706,SciBERT (SciVocab),Pairwise
+Prisons,Jails,0.87732667,SciBERT (SciVocab),Pairwise
+Prisons,Penitentiaries,0.7874865,SciBERT (SciVocab),Pairwise
+Jails,Penitentiaries,0.7390443,SciBERT (SciVocab),Pairwise
+Professional Liability,Malpractice,0.76932114,SciBERT (SciVocab),Pairwise
+Professional Liability,Medical Malpractice,0.7265539,SciBERT (SciVocab),Pairwise
+Legal Liability (Professional),Malpractice,0.7738355,SciBERT (SciVocab),Pairwise
+Legal Liability (Professional),Medical Malpractice,0.73567843,SciBERT (SciVocab),Pairwise
+Projective Personality Measures,Color Pyramid Test,0.66106963,SciBERT (SciVocab),Pairwise
+Projective Personality Measures,Onomatopoeia and Images Test,0.65840304,SciBERT (SciVocab),Pairwise
+Prostheses,Artificial Limbs,0.8088312,SciBERT (SciVocab),Pairwise
+Sex Work,Prostitution,0.68886524,SciBERT (SciVocab),Pairwise
+Commerical Sex,Prostitution,0.7423445,SciBERT (SciVocab),Pairwise
+Protein Deficiency Disorders,Kwashiorkor,0.7399,SciBERT (SciVocab),Pairwise
+Protestants,Baptists,0.7438139,SciBERT (SciVocab),Pairwise
+Protestants,Episcopalians,0.7857152,SciBERT (SciVocab),Pairwise
+Protestants,Lutherans,0.695865,SciBERT (SciVocab),Pairwise
+Protestants,Methodists,0.6153064,SciBERT (SciVocab),Pairwise
+Protestants,Presbyterians,0.7443148,SciBERT (SciVocab),Pairwise
+Baptists,Episcopalians,0.77459216,SciBERT (SciVocab),Pairwise
+Baptists,Lutherans,0.6394366,SciBERT (SciVocab),Pairwise
+Baptists,Presbyterians,0.7933986,SciBERT (SciVocab),Pairwise
+Episcopalians,Methodists,0.7020127,SciBERT (SciVocab),Pairwise
+Lutherans,Methodists,0.5462995,SciBERT (SciVocab),Pairwise
+Methodists,Presbyterians,0.67254233,SciBERT (SciVocab),Pairwise
+Pruritus,Itching,0.7740602,SciBERT (SciVocab),Pairwise
+Pseudocyesis,False Pregnancy,0.8213974,SciBERT (SciVocab),Pairwise
+Pseudocyesis,Pregnancy (False),0.740184,SciBERT (SciVocab),Pairwise
+Psychedelic Drugs,Ibogaine,0.73724854,SciBERT (SciVocab),Pairwise
+Hallucinogenic Drugs,Ibogaine,0.7290713,SciBERT (SciVocab),Pairwise
+Psychiatric Hospitals,Asylums,0.6836891,SciBERT (SciVocab),Pairwise
+Asylums,Mental Hospitals,0.66495377,SciBERT (SciVocab),Pairwise
+Asylums,State Hospitals,0.6699879,SciBERT (SciVocab),Pairwise
+Psychosexual Behavior,Apotemnophilia,0.6049671,SciBERT (SciVocab),Pairwise
+Apotemnophilia,Sexual Behavior,0.60690874,SciBERT (SciVocab),Pairwise
+Psychosurgery,Leukotomy,0.7779922,SciBERT (SciVocab),Pairwise
+Psychosurgery,Lobectomy,0.64953655,SciBERT (SciVocab),Pairwise
+Psychosurgery,Lobotomy,0.672578,SciBERT (SciVocab),Pairwise
+Pyromania,Firesetting,0.7522618,SciBERT (SciVocab),Pairwise
+Rank Difference Correlation,Spearman Rho,0.7925015,SciBERT (SciVocab),Pairwise
+Rapid Eye Movement,REM,0.6245727,SciBERT (SciVocab),Pairwise
+Reaction Time,RT (Response),0.76476985,SciBERT (SciVocab),Pairwise
+Reaction Time,Response Lag,0.823267,SciBERT (SciVocab),Pairwise
+Reaction Time,Response Speed,0.8057489,SciBERT (SciVocab),Pairwise
+Reaction Time,Speed (Response),0.74418795,SciBERT (SciVocab),Pairwise
+Recreation,Play,0.67427623,SciBERT (SciVocab),Pairwise
+Regret,Remorse,0.6191581,SciBERT (SciVocab),Pairwise
+Reintegration,Reentry,0.8355133,SciBERT (SciVocab),Pairwise
+Religious Buildings,Churches,0.84324723,SciBERT (SciVocab),Pairwise
+Religious Practices,Worship,0.73514354,SciBERT (SciVocab),Pairwise
+Rites (Religion),Worship,0.80167,SciBERT (SciVocab),Pairwise
+Rituals (Religion),Worship,0.7980298,SciBERT (SciVocab),Pairwise
+Repeated Measures,Within Subjects Design,0.81063616,SciBERT (SciVocab),Pairwise
+Reporting Standards,JARS,0.55515563,SciBERT (SciVocab),Pairwise
+JARS,Journal Article Reporting Standards,0.48696262,SciBERT (SciVocab),Pairwise
+Reproductive Technology,Artificial Insemination,0.7432563,SciBERT (SciVocab),Pairwise
+Reproductive Technology,In Vitro Fertilization,0.8535343,SciBERT (SciVocab),Pairwise
+Reproductive Technology,Test Tube Babies,0.71457916,SciBERT (SciVocab),Pairwise
+Artificial Insemination,Assisted Reproductive Technology,0.7523159,SciBERT (SciVocab),Pairwise
+Artificial Insemination,Test Tube Babies,0.6801187,SciBERT (SciVocab),Pairwise
+Assisted Reproductive Technology,In Vitro Fertilization,0.86122066,SciBERT (SciVocab),Pairwise
+Assisted Reproductive Technology,Test Tube Babies,0.6913103,SciBERT (SciVocab),Pairwise
+In Vitro Fertilization,Test Tube Babies,0.72923917,SciBERT (SciVocab),Pairwise
+Research Diagnostic Criteria,RDC,0.65559417,SciBERT (SciVocab),Pairwise
+Research Setting,Experimental Environment,0.71626097,SciBERT (SciVocab),Pairwise
+Resilience (Psychological),Hardiness,0.70455563,SciBERT (SciVocab),Pairwise
+Emotional Resilience,Hardiness,0.63930035,SciBERT (SciVocab),Pairwise
+Respiration,Breathing,0.8463115,SciBERT (SciVocab),Pairwise
+Retaliation,Revenge,0.8097552,SciBERT (SciVocab),Pairwise
+Retention,Remembering,0.7267166,SciBERT (SciVocab),Pairwise
+Roentgenography,X Ray Diagnosis,0.72866327,SciBERT (SciVocab),Pairwise
+Radiography,X Ray Diagnosis,0.87129503,SciBERT (SciVocab),Pairwise
+Role Playing Games,RPG,0.6485069,SciBERT (SciVocab),Pairwise
+Gipsies,Roma,0.6745581,SciBERT (SciVocab),Pairwise
+Gipsies,Romanis,0.7694459,SciBERT (SciVocab),Pairwise
+Gipsies,Romany,0.76798,SciBERT (SciVocab),Pairwise
+Gypsies,Roma,0.6609894,SciBERT (SciVocab),Pairwise
+Gypsies,Romanis,0.7604172,SciBERT (SciVocab),Pairwise
+Gypsies,Romany,0.7466103,SciBERT (SciVocab),Pairwise
+Rubella,German Measles,0.65854365,SciBERT (SciVocab),Pairwise
+Sadness,Melancholy,0.80781806,SciBERT (SciVocab),Pairwise
+Safety Devices,Helmets,0.8054268,SciBERT (SciVocab),Pairwise
+Salaries,Pay,0.72526413,SciBERT (SciVocab),Pairwise
+Salaries,Wages,0.8094228,SciBERT (SciVocab),Pairwise
+Pay,Salary,0.8749712,SciBERT (SciVocab),Pairwise
+Pay,Wages,0.8552748,SciBERT (SciVocab),Pairwise
+Sales Personnel,Insurance Agents,0.8008231,SciBERT (SciVocab),Pairwise
+Insurance Agents,Retail Personnel,0.77856636,SciBERT (SciVocab),Pairwise
+Satisfaction,Fulfillment,0.59866714,SciBERT (SciVocab),Pairwise
+Schema,Scripts,0.82472587,SciBERT (SciVocab),Pairwise
+Schizophrenia,Dementia Praecox,0.73536134,SciBERT (SciVocab),Pairwise
+Chronic Schizophrenia,Dementia Praecox,0.74707985,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Pseudopsychopathic Schizophrenia,0.7692817,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Reactive Schizophrenia,0.7320202,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Schizophrenia (Residual Type),0.757374,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Schizophrenia Spectrum Disorders,0.70382965,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Schizophrenogenic Family,0.76483065,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Schizophrenogenic Mothers,0.7360611,SciBERT (SciVocab),Pairwise
+Dementia Praecox,Simple Schizophrenia,0.74318904,SciBERT (SciVocab),Pairwise
+School Enrollment,Matriculation,0.6758896,SciBERT (SciVocab),Pairwise
+Enrollment (School),Matriculation,0.7165087,SciBERT (SciVocab),Pairwise
+Seasonal Affective Disorder,SAD,0.7329591,SciBERT (SciVocab),Pairwise
+SAD,Seasonal Depression,0.76157355,SciBERT (SciVocab),Pairwise
+SAD,Winter Depression,0.7683868,SciBERT (SciVocab),Pairwise
+Sedatives,Glutethimide,0.6700852,SciBERT (SciVocab),Pairwise
+Sedatives,Phenaglycodol,0.73617345,SciBERT (SciVocab),Pairwise
+Glutethimide,Phenaglycodol,0.72529113,SciBERT (SciVocab),Pairwise
+Seizures,Convulsions,0.8236483,SciBERT (SciVocab),Pairwise
+Self-Care Skills,Independent Living,0.71805704,SciBERT (SciVocab),Pairwise
+Self-Concept,Identity (Personal),0.71356285,SciBERT (SciVocab),Pairwise
+Identity (Personal),Self-Image,0.78036183,SciBERT (SciVocab),Pairwise
+Self-Control,Willpower,0.6763052,SciBERT (SciVocab),Pairwise
+Control (Self),Willpower,0.71783924,SciBERT (SciVocab),Pairwise
+Self-Fulfilling Prophecies,Pygmalion Effect,0.6631052,SciBERT (SciVocab),Pairwise
+Self-Preservation,Survival Instinct,0.75149024,SciBERT (SciVocab),Pairwise
+Self-Talk,Inner Speech,0.76081586,SciBERT (SciVocab),Pairwise
+Late Onset Dementia,Senile Psychosis,0.87312746,SciBERT (SciVocab),Pairwise
+Sequelae,Complications (Disorders),0.81336284,SciBERT (SciVocab),Pairwise
+Serotonin,Hydroxytryptamine (5-),0.6239447,SciBERT (SciVocab),Pairwise
+Serotonin Norepinephrine Reuptake Inhibitors,SNRI,0.5820876,SciBERT (SciVocab),Pairwise
+Dual Reuptake Inhibitors,SNRI,0.5964718,SciBERT (SciVocab),Pairwise
+Serotonin Reuptake Inhibitors,SSRI,0.5751598,SciBERT (SciVocab),Pairwise
+SSRI,Selective Serotonin Reuptake Inhibitors,0.63476235,SciBERT (SciVocab),Pairwise
+Service Animals,Seeing Eye Dogs,0.6259806,SciBERT (SciVocab),Pairwise
+Emotional Support Animals,Seeing Eye Dogs,0.63459784,SciBERT (SciVocab),Pairwise
+Seeing Eye Dogs,Support Animals,0.53912354,SciBERT (SciVocab),Pairwise
+Seeing Eye Dogs,Therapy Animals,0.61940193,SciBERT (SciVocab),Pairwise
+Sexual Abstinence,Celibacy,0.72461,SciBERT (SciVocab),Pairwise
+Abstinence (Sexual),Celibacy,0.714412,SciBERT (SciVocab),Pairwise
+Sexual Addiction,Nymphomania,0.7273019,SciBERT (SciVocab),Pairwise
+Compulsive Sexual Behavior,Nymphomania,0.68439674,SciBERT (SciVocab),Pairwise
+Hypersexuality,Nymphomania,0.7630916,SciBERT (SciVocab),Pairwise
+Nymphomania,Sexual Compulsivity,0.73915076,SciBERT (SciVocab),Pairwise
+Sexual Aids,Vibrators,0.6775268,SciBERT (SciVocab),Pairwise
+Sex Toys,Vibrators,0.76587003,SciBERT (SciVocab),Pairwise
+Sexual Development,Pubescence,0.71951574,SciBERT (SciVocab),Pairwise
+Sexual Intercourse (Human),Coitus,0.7079748,SciBERT (SciVocab),Pairwise
+Sexual Intercourse (Human),Copulation,0.7519786,SciBERT (SciVocab),Pairwise
+Coitus,Copulation,0.72697943,SciBERT (SciVocab),Pairwise
+Coitus,Intercourse (Sexual),0.68018234,SciBERT (SciVocab),Pairwise
+Copulation,Intercourse (Sexual),0.7353769,SciBERT (SciVocab),Pairwise
+Shared Paranoid Disorder,Folie A Deux,0.52801114,SciBERT (SciVocab),Pairwise
+Folie A Deux,Shared Psychotic Disorder,0.5118873,SciBERT (SciVocab),Pairwise
+Sildenafil,Viagra,0.6846917,SciBERT (SciVocab),Pairwise
+Simulation,Modeling,0.8961547,SciBERT (SciVocab),Pairwise
+Modeling,Simulators,0.8613309,SciBERT (SciVocab),Pairwise
+Sincerity,Genuineness,0.7897705,SciBERT (SciVocab),Pairwise
+Single Photon Emission Computed Tomography,SPECT,0.6387382,SciBERT (SciVocab),Pairwise
+Skin (Anatomy),Endothelium,0.7734855,SciBERT (SciVocab),Pairwise
+Skin (Anatomy),Epithelium,0.76013386,SciBERT (SciVocab),Pairwise
+Sleepwalking,Somnambulism,0.6920066,SciBERT (SciVocab),Pairwise
+Smokeless Tobacco,Snuff,0.7195711,SciBERT (SciVocab),Pairwise
+Chewing Tobacco,Snuff,0.75626636,SciBERT (SciVocab),Pairwise
+Snuff,Tobacco (Smokeless),0.6645008,SciBERT (SciVocab),Pairwise
+Snails,Aplysia,0.7377459,SciBERT (SciVocab),Pairwise
+Sobriety,Alcohol Abstinence,0.71697307,SciBERT (SciVocab),Pairwise
+Social Demonstrations,Picketing,0.70243806,SciBERT (SciVocab),Pairwise
+Demonstrations (Social),Picketing,0.6872494,SciBERT (SciVocab),Pairwise
+Social Groups,Cadres,0.50888824,SciBERT (SciVocab),Pairwise
+Social Groups,Cliques,0.72969097,SciBERT (SciVocab),Pairwise
+Cadres,Cliques,0.5391448,SciBERT (SciVocab),Pairwise
+Cadres,Groups (Social),0.52864116,SciBERT (SciVocab),Pairwise
+Cliques,Groups (Social),0.7710688,SciBERT (SciVocab),Pairwise
+Social Isolation,Ostracism,0.80735886,SciBERT (SciVocab),Pairwise
+Isolation (Social),Ostracism,0.71936584,SciBERT (SciVocab),Pairwise
+Social Skills,Interpersonal Competence,0.8418008,SciBERT (SciVocab),Pairwise
+Socioeconomic Status,Material Wealth,0.67581457,SciBERT (SciVocab),Pairwise
+Somatosensory Disorders,Hyperalgesia,0.77955246,SciBERT (SciVocab),Pairwise
+Somatosensory Disorders,Hyperesthesia,0.81883734,SciBERT (SciVocab),Pairwise
+Somatosensory Disorders,Hypesthesia,0.82482994,SciBERT (SciVocab),Pairwise
+Somatosensory Disorders,Paresthesia,0.7697775,SciBERT (SciVocab),Pairwise
+Somatostatin,Growth Hormone Inhibitor,0.8585847,SciBERT (SciVocab),Pairwise
+Specific Language Impairment,SLI,0.6158364,SciBERT (SciVocab),Pairwise
+Speech Anxiety,Communication Apprehension,0.77071977,SciBERT (SciVocab),Pairwise
+Communication Apprehension,Fear of Public Speaking,0.7615626,SciBERT (SciVocab),Pairwise
+Spina Bifida,Meningomyelocele,0.77610165,SciBERT (SciVocab),Pairwise
+Spina Bifida,Myelomeningocele,0.7214148,SciBERT (SciVocab),Pairwise
+Spinal Nerves,Brachial Plexus,0.87130624,SciBERT (SciVocab),Pairwise
+Spinal Nerves,Lumbrosacral Plexus,0.82007295,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Cauda Equina,0.80001813,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Femoral Nerve,0.8974258,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Median Nerve,0.89704716,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Musculocutaneous Nerve,0.8178563,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Nerves (Spinal),0.7839221,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Obturator Nerve,0.81401193,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Phrenic Nerve,0.8700773,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Sciatic Nerve,0.8517548,SciBERT (SciVocab),Pairwise
+Brachial Plexus,Ulnar Nerve,0.85621303,SciBERT (SciVocab),Pairwise
+Cauda Equina,Cervical Plexus,0.82019925,SciBERT (SciVocab),Pairwise
+Cauda Equina,Femoral Nerve,0.7851395,SciBERT (SciVocab),Pairwise
+Cauda Equina,Lumbrosacral Plexus,0.7890955,SciBERT (SciVocab),Pairwise
+Cauda Equina,Median Nerve,0.77075493,SciBERT (SciVocab),Pairwise
+Cauda Equina,Musculocutaneous Nerve,0.75427735,SciBERT (SciVocab),Pairwise
+Cauda Equina,Obturator Nerve,0.74960953,SciBERT (SciVocab),Pairwise
+Cauda Equina,Phrenic Nerve,0.78037834,SciBERT (SciVocab),Pairwise
+Cauda Equina,Radial Nerve,0.77364707,SciBERT (SciVocab),Pairwise
+Cauda Equina,Sciatic Nerve,0.8037826,SciBERT (SciVocab),Pairwise
+Cauda Equina,Thoracic Nerves,0.803352,SciBERT (SciVocab),Pairwise
+Cauda Equina,Ulnar Nerve,0.7655591,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Median Nerve,0.81066287,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Musculocutaneous Nerve,0.80043525,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Nerves (Spinal),0.7208346,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Obturator Nerve,0.842969,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Phrenic Nerve,0.8401618,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Radial Nerve,0.7988828,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Sciatic Nerve,0.7933018,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Thoracic Nerves,0.8228029,SciBERT (SciVocab),Pairwise
+Lumbrosacral Plexus,Ulnar Nerve,0.7695038,SciBERT (SciVocab),Pairwise
+Spontaneous Abortion,Miscarriage,0.8751508,SciBERT (SciVocab),Pairwise
+Abortion (Spontaneous),Miscarriage,0.7632073,SciBERT (SciVocab),Pairwise
+Spouses,Married Couples,0.879074,SciBERT (SciVocab),Pairwise
+Spouses,Mates (Humans),0.7893769,SciBERT (SciVocab),Pairwise
+Married Couples,Mates (Humans),0.7775586,SciBERT (SciVocab),Pairwise
+Standard Scores,Deviation IQ,0.71844083,SciBERT (SciVocab),Pairwise
+Deviation IQ,Stanines,0.6591215,SciBERT (SciVocab),Pairwise
+Deviation IQ,Z Scores,0.7328232,SciBERT (SciVocab),Pairwise
+Stanines,Z Scores,0.7646526,SciBERT (SciVocab),Pairwise
+State Dependent Learning,Drug Dissociation,0.79325163,SciBERT (SciVocab),Pairwise
+Statins,Hydroxymethylglutaryl-CoA Reductase Inhibitors,0.55139077,SciBERT (SciVocab),Pairwise
+Status Epilepticus,Prolonged Seizures,0.8380932,SciBERT (SciVocab),Pairwise
+Status Epilepticus,Serial Seizures,0.8461327,SciBERT (SciVocab),Pairwise
+Stereotaxic Atlas,Brain Mapping,0.79706466,SciBERT (SciVocab),Pairwise
+Stereotaxic Atlas,Brain Maps,0.8016063,SciBERT (SciVocab),Pairwise
+Stereotyped Behavior,Punding,0.71624726,SciBERT (SciVocab),Pairwise
+Punding,Stereotypy,0.8007724,SciBERT (SciVocab),Pairwise
+Strabismus,Crossed Eyes,0.7087524,SciBERT (SciVocab),Pairwise
+Structured Clinical Interview,SCID,0.5794156,SciBERT (SciVocab),Pairwise
+Stuttering,Childhood Onset Fluency Disorder,0.7538676,SciBERT (SciVocab),Pairwise
+Childhood Onset Fluency Disorder,Developmental Stuttering,0.7835397,SciBERT (SciVocab),Pairwise
+Childhood Onset Fluency Disorder,Stammering,0.65493965,SciBERT (SciVocab),Pairwise
+Subculture (Anthropological),Hippies,0.716102,SciBERT (SciVocab),Pairwise
+Substance Use Treatment,Drug Rehabilitation,0.7752335,SciBERT (SciVocab),Pairwise
+Substance Use Treatment,Rehabilitation (Drug),0.6743646,SciBERT (SciVocab),Pairwise
+Subthalamic Nucleus,STN,0.6111257,SciBERT (SciVocab),Pairwise
+Supervisors,First Line Managers,0.7361777,SciBERT (SciVocab),Pairwise
+Suprachiasmatic Nucleus,SCN,0.62620574,SciBERT (SciVocab),Pairwise
+Suspicion,Distrust,0.7400064,SciBERT (SciVocab),Pairwise
+Swallowing,Deglutition,0.7019701,SciBERT (SciVocab),Pairwise
+Sweat,Perspiration,0.74491805,SciBERT (SciVocab),Pairwise
+Syncope,Fainting,0.7626404,SciBERT (SciVocab),Pairwise
+Tablet Computers,iPads,0.87254494,SciBERT (SciVocab),Pairwise
+Tachycardia,Rapid Heart Rate,0.8237507,SciBERT (SciVocab),Pairwise
+Tactual Perception,Touch,0.7758627,SciBERT (SciVocab),Pairwise
+Tactual Discrimination,Touch,0.7888053,SciBERT (SciVocab),Pairwise
+Taste Perception,Bitterness,0.6727924,SciBERT (SciVocab),Pairwise
+Taste Perception,Saltiness,0.78891253,SciBERT (SciVocab),Pairwise
+Taste Perception,Sourness,0.77920336,SciBERT (SciVocab),Pairwise
+Taste Perception,Sweetness,0.7866008,SciBERT (SciVocab),Pairwise
+Bitterness,Gustatory Perception,0.6699338,SciBERT (SciVocab),Pairwise
+Bitterness,Taste Discrimination,0.68241024,SciBERT (SciVocab),Pairwise
+Gustatory Perception,Saltiness,0.70197296,SciBERT (SciVocab),Pairwise
+Gustatory Perception,Sourness,0.72339386,SciBERT (SciVocab),Pairwise
+Gustatory Perception,Sweetness,0.6968279,SciBERT (SciVocab),Pairwise
+Saltiness,Taste Discrimination,0.77114326,SciBERT (SciVocab),Pairwise
+Sourness,Taste Discrimination,0.7675981,SciBERT (SciVocab),Pairwise
+Sweetness,Taste Discrimination,0.77074724,SciBERT (SciVocab),Pairwise
+Taxonomies,Classification Systems,0.848902,SciBERT (SciVocab),Pairwise
+Classification Systems,Typologies (General),0.7833493,SciBERT (SciVocab),Pairwise
+Teachers,Tutors,0.8312989,SciBERT (SciVocab),Pairwise
+Classroom Teachers,Instructors,0.8455799,SciBERT (SciVocab),Pairwise
+Classroom Teachers,Tutors,0.80554414,SciBERT (SciVocab),Pairwise
+Teaching,Classroom Instruction,0.8632393,SciBERT (SciVocab),Pairwise
+Teaching,Pedagogy,0.87758654,SciBERT (SciVocab),Pairwise
+Classroom Instruction,Pedagogy,0.86114216,SciBERT (SciVocab),Pairwise
+Instruction,Pedagogy,0.84001786,SciBERT (SciVocab),Pairwise
+Telecommuting,Remote Work,0.7457316,SciBERT (SciVocab),Pairwise
+Telecommuting,Work at Home,0.6090433,SciBERT (SciVocab),Pairwise
+Television Advertising,Commercials,0.7534598,SciBERT (SciVocab),Pairwise
+Temperature Effects,Thermal Factors,0.8457,SciBERT (SciVocab),Pairwise
+Territoriality,Habitat Selection,0.7103897,SciBERT (SciVocab),Pairwise
+Test Specificity,True Negative Rate,0.7424024,SciBERT (SciVocab),Pairwise
+Theatre,Stage Plays,0.73220056,SciBERT (SciVocab),Pairwise
+Theft,Robbery,0.7216995,SciBERT (SciVocab),Pairwise
+Theft,Stealing,0.7613322,SciBERT (SciVocab),Pairwise
+Robbery,Stealing,0.81952554,SciBERT (SciVocab),Pairwise
+Eclectic Psychology,Professional Orientation,0.6641888,SciBERT (SciVocab),Pairwise
+Thioridazine,Mellaril,0.7644176,SciBERT (SciVocab),Pairwise
+Thorax,Chest,0.8573328,SciBERT (SciVocab),Pairwise
+Thresholds,Differential Limen,0.7094738,SciBERT (SciVocab),Pairwise
+Thresholds,Limen,0.69000393,SciBERT (SciVocab),Pairwise
+Timidity,Shyness,0.7480528,SciBERT (SciVocab),Pairwise
+Top Level Managers,Executives,0.7408994,SciBERT (SciVocab),Pairwise
+Torticollis,Wryneck,0.5303574,SciBERT (SciVocab),Pairwise
+Barbiturate Poisoning,Intoxication,0.8392388,SciBERT (SciVocab),Pairwise
+Intoxication,Poisoning,0.8355986,SciBERT (SciVocab),Pairwise
+Intoxication,Substance Induced Disorders,0.8041952,SciBERT (SciVocab),Pairwise
+Toxins,Poisons,0.77507395,SciBERT (SciVocab),Pairwise
+Traditions,Customs,0.8023436,SciBERT (SciVocab),Pairwise
+Transtheoretical Model,Maintenance Stage,0.6593355,SciBERT (SciVocab),Pairwise
+Transvestism,Cross Dressing,0.7086982,SciBERT (SciVocab),Pairwise
+Treatment Duration,Length of Stay,0.7042268,SciBERT (SciVocab),Pairwise
+Triazolam,Halcion,0.6177574,SciBERT (SciVocab),Pairwise
+Trichotillomania,Hair Pulling,0.6935128,SciBERT (SciVocab),Pairwise
+Trigeminal Neuralgia,Tic Doloureux,0.62258,SciBERT (SciVocab),Pairwise
+Turtles,Tortoises,0.7895152,SciBERT (SciVocab),Pairwise
+Twelve Step Programs,Gamblers Anonymous,0.70547754,SciBERT (SciVocab),Pairwise
+Twelve Step Programs,Narcotics Anonymous,0.7018989,SciBERT (SciVocab),Pairwise
+Urban Environments,Cities,0.81513214,SciBERT (SciVocab),Pairwise
+Urban Environments,Inner City,0.76711124,SciBERT (SciVocab),Pairwise
+Urinary Incontinence,Enuresis,0.6592834,SciBERT (SciVocab),Pairwise
+Bedwetting,Enuresis,0.67541176,SciBERT (SciVocab),Pairwise
+Enuresis,Incontinence (Urinary),0.66676944,SciBERT (SciVocab),Pairwise
+Values,Mores,0.6913574,SciBERT (SciVocab),Pairwise
+Velocity,Speed,0.89128745,SciBERT (SciVocab),Pairwise
+Vertigo,Dizziness,0.77067596,SciBERT (SciVocab),Pairwise
+Vibration,Resonance,0.8272318,SciBERT (SciVocab),Pairwise
+Video Displays,CRT,0.6876085,SciBERT (SciVocab),Pairwise
+Video Displays,Cathode Ray Tubes,0.7402459,SciBERT (SciVocab),Pairwise
+CRT,Cathode Ray Tubes,0.67888737,SciBERT (SciVocab),Pairwise
+Vomiting,Regurgitation,0.75849634,SciBERT (SciVocab),Pairwise
+Whiplash,Cervical Sprain Syndrome,0.8055416,SciBERT (SciVocab),Pairwise
+Wilderness Experience,Outward Bound,0.6385112,SciBERT (SciVocab),Pairwise
+Outward Bound,Wilderness Programs,0.610894,SciBERT (SciVocab),Pairwise
+Working Conditions,Factory Environments,0.73411566,SciBERT (SciVocab),Pairwise
+Working Conditions,Office Environment,0.73000735,SciBERT (SciVocab),Pairwise
+World View,Philosophy of Life,0.71432966,SciBERT (SciVocab),Pairwise
+Writers,Authors,0.74132323,SciBERT (SciVocab),Pairwise
+Zidovudine,AZT,0.6327314,SciBERT (SciVocab),Pairwise
+AZT,Azidothymidine,0.718471,SciBERT (SciVocab),Pairwise
+Nonsteroidal Anti Inflammatory Drugs,Ibuprofen,0.7610188,SciBERT (SciVocab),Pairwise
+Nonsteroidal Anti Inflammatory Drugs,NSAID,0.6870583,SciBERT (SciVocab),Pairwise
+Ibuprofen,NSAID,0.73439246,SciBERT (SciVocab),Pairwise
+Anti-Asthmatic Drugs,Bronchodilators,0.81657255,SciBERT (SciVocab),Pairwise
