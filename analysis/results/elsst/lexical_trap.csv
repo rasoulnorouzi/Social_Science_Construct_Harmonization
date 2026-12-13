@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ee5f1681bd181a5b07b15dcbc48aa98ee5ec64cd8ef34304ff152f527438d28d
-size 1019
+technique,model,hard_neg_fpr,easy_neg_fpr,delta_fpr,retention_rate,n_hard,fp_hard,n_easy,fp_easy
+clustering,All-MPNet-Base-v2,0.2044,0.0002,0.2042,0.0008,137,28,1454151,241
+clustering,MPNet-Personality,0.2701,0.0001,0.2699,0.0005,137,37,1454151,206
+clustering,SciBERT (SciVocab),0.1095,0.0002,0.1093,0.0017,137,15,1454151,263
+clustering,BERT Base,0.2482,0.0003,0.2478,0.0014,137,34,1454151,507
+pairwise,All-MPNet-Base-v2,0.2482,0.0,0.2482,0.0001,137,34,1454151,21
+pairwise,MPNet-Personality,0.2263,0.0,0.2263,0.0001,137,31,1454151,18
+pairwise,SciBERT (SciVocab),0.1241,0.0001,0.1239,0.0011,137,17,1454151,206
+pairwise,BERT Base,0.0949,0.0002,0.0946,0.0026,137,13,1454151,363
+pairwise,Character 3-gram (baseline),1.0,0.0,1.0,0.0000,137,137,1454151,0
+seeded,All-MPNet-Base-v2,0.2044,0.0,0.2044,0.0001,137,28,1454151,23
+seeded,MPNet-Personality,0.1971,0.0,0.1971,0.0000,137,27,1454151,7
+seeded,SciBERT (SciVocab),0.146,0.0003,0.1457,0.0022,137,20,1454151,461
+seeded,BERT Base,0.1095,0.0005,0.109,0.0047,137,15,1454151,742

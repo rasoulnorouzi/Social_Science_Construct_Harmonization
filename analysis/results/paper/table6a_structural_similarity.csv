@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8d8756951ffdc0330f77f8ca1887177a55009ab10186481ee68fa4e9175ec457
-size 187
+Model,rho ELSST,rho APA
+All-MPNet-Base-v2,-0.221,-0.249
+MPNet-Personality,-0.134,-0.162
+SciBERT (SciVocab),-0.150,-0.174
+BERT Base,-0.180,-0.275
+Character 3-gram (baseline),-0.029,-0.085
