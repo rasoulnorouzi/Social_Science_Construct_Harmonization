@@ -8,18 +8,19 @@ const MATRIX_THRESHOLD = 300;  // skip matrix render above this
 const WEBGL_THRESHOLD  = 200;  // switch to scattergl above this
 
 // ─── Model registry (mirrors config.py MODELS) ───────────────────────────────
+// threshold = BEST_PAIRWISE_THRESHOLDS in config.py (calibrated on the ELSST calibration split).
+// MPNet-Personality (dwulff/mpnet-personality) is not offered: it has no ONNX weights, which
+// transformers.js needs, and base MPNet is not a substitute for it.
 const MODEL_MAP = {
     'Xenova/all-mpnet-base-v2': {
         displayName: 'All-MPNet-Base-v2',
-        hint: 'General-purpose sentence embeddings · config: all-mpnet-base-v2'
-    },
-    'Xenova/mpnet-base': {
-        displayName: 'MPNet-Personality',
-        hint: 'MPNet architecture (personality constructs) · config: dwulff/mpnet-personality'
+        hint: 'General-purpose sentence embeddings · config: all-mpnet-base-v2',
+        threshold: 0.74
     },
     'Xenova/bert-base-uncased': {
         displayName: 'BERT Base Uncased',
-        hint: 'Token embeddings, mean pooling · config: bert-base-uncased'
+        hint: 'Token embeddings, mean pooling · config: bert-base-uncased',
+        threshold: 0.91
     }
 };
 
@@ -106,9 +107,17 @@ document.getElementById('umap-nc').addEventListener('change', e => {
     document.getElementById('v-umap-nc').textContent = (+e.target.value === 0) ? 'None' : e.target.value;
 });
 
-// Model hint
-modelSelect.addEventListener('change', () => { modelHint.textContent = MODEL_MAP[modelSelect.value]?.hint ?? ''; });
-modelHint.textContent = MODEL_MAP[modelSelect.value]?.hint ?? '';
+// Model hint and the model's calibrated pairwise threshold as default
+function applyModelDefaults() {
+    const info = MODEL_MAP[modelSelect.value];
+    modelHint.textContent = info?.hint ?? '';
+    if (info?.threshold !== undefined) {
+        document.getElementById('threshold-input').value = info.threshold;
+        document.getElementById('v-threshold').textContent = info.threshold.toFixed(2);
+    }
+}
+modelSelect.addEventListener('change', applyModelDefaults);
+applyModelDefaults();
 
 // Concept counter
 function updateCount() {

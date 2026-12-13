@@ -23,7 +23,6 @@
             <div class="param-section-title">Embedding Model</div>
             <select id="model-select" class="full-select">
                 <option value="Xenova/all-mpnet-base-v2">All-MPNet-Base-v2</option>
-                <option value="Xenova/mpnet-base">MPNet-Personality</option>
                 <option value="Xenova/bert-base-uncased">BERT Base Uncased</option>
             </select>
             <div class="hint" id="model-hint"></div>
@@ -45,10 +44,10 @@
 
             <label class="param-label">
                 Similarity Threshold
-                <span class="param-value" id="v-threshold">0.65</span>
+                <span class="param-value" id="v-threshold">0.74</span>
             </label>
-            <input type="range" id="threshold-input" class="slider" min="0.10" max="0.99" step="0.01" value="0.65">
-            <div class="hint">Links pairs with cosine sim &ge; threshold, then finds connected components.</div>
+            <input type="range" id="threshold-input" class="slider" min="0.10" max="0.99" step="0.01" value="0.74">
+            <div class="hint">Links pairs with cosine sim &ge; threshold, then finds connected components. The default is the threshold calibrated for the selected model.</div>
         </div>
 
         <!-- ── HDBSCAN PARAMS ───────────────────────── -->
