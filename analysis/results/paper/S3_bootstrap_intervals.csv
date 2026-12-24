@@ -1,0 +1,183 @@
+Dataset,Technique,Model,Metric,Estimate,95% CI,N pairs
+ELSST,Clustering,All-MPNet-Base-v2,Precision,0.513,"[0.453, 0.578]",
+ELSST,Clustering,All-MPNet-Base-v2,Recall,0.503,"[0.453, 0.550]",
+ELSST,Clustering,All-MPNet-Base-v2,"FPR, hard negatives",0.204,"[0.094, 0.354]",137
+ELSST,Clustering,All-MPNet-Base-v2,"Recall, easy positives",0.868,"[0.796, 0.933]",152
+ELSST,Clustering,All-MPNet-Base-v2,"Recall, hard positives",0.271,"[0.219, 0.331]",517
+ELSST,Clustering,All-MPNet-Base-v2,"Recall, common pairs",0.462,"[0.353, 0.596]",156
+ELSST,Clustering,All-MPNet-Base-v2,"Recall, rare pairs",0.410,"[0.272, 0.581]",156
+ELSST,Clustering,MPNet-Personality,Precision,0.481,"[0.424, 0.544]",
+ELSST,Clustering,MPNet-Personality,Recall,0.492,"[0.440, 0.543]",
+ELSST,Clustering,MPNet-Personality,"FPR, hard negatives",0.270,"[0.139, 0.437]",137
+ELSST,Clustering,MPNet-Personality,"Recall, easy positives",0.882,"[0.814, 0.941]",152
+ELSST,Clustering,MPNet-Personality,"Recall, hard positives",0.250,"[0.191, 0.313]",517
+ELSST,Clustering,MPNet-Personality,"Recall, common pairs",0.474,"[0.352, 0.621]",156
+ELSST,Clustering,MPNet-Personality,"Recall, rare pairs",0.391,"[0.245, 0.574]",156
+ELSST,Clustering,SciBERT (SciVocab),Precision,0.372,"[0.317, 0.433]",
+ELSST,Clustering,SciBERT (SciVocab),Recall,0.292,"[0.251, 0.337]",
+ELSST,Clustering,SciBERT (SciVocab),"FPR, hard negatives",0.109,"[0.035, 0.221]",137
+ELSST,Clustering,SciBERT (SciVocab),"Recall, easy positives",0.645,"[0.558, 0.727]",152
+ELSST,Clustering,SciBERT (SciVocab),"Recall, hard positives",0.060,"[0.032, 0.094]",517
+ELSST,Clustering,SciBERT (SciVocab),"Recall, common pairs",0.263,"[0.185, 0.357]",156
+ELSST,Clustering,SciBERT (SciVocab),"Recall, rare pairs",0.205,"[0.104, 0.341]",156
+ELSST,Clustering,BERT Base,Precision,0.290,"[0.233, 0.359]",
+ELSST,Clustering,BERT Base,Recall,0.283,"[0.252, 0.318]",
+ELSST,Clustering,BERT Base,"FPR, hard negatives",0.248,"[0.118, 0.429]",137
+ELSST,Clustering,BERT Base,"Recall, easy positives",0.605,"[0.521, 0.685]",152
+ELSST,Clustering,BERT Base,"Recall, hard positives",0.081,"[0.053, 0.119]",517
+ELSST,Clustering,BERT Base,"Recall, common pairs",0.333,"[0.248, 0.420]",156
+ELSST,Clustering,BERT Base,"Recall, rare pairs",0.173,"[0.094, 0.294]",156
+ELSST,Pairwise,All-MPNet-Base-v2,Precision,0.695,"[0.620, 0.773]",
+ELSST,Pairwise,All-MPNet-Base-v2,Recall,0.370,"[0.326, 0.413]",
+ELSST,Pairwise,All-MPNet-Base-v2,"FPR, hard negatives",0.248,"[0.107, 0.426]",137
+ELSST,Pairwise,All-MPNet-Base-v2,"Recall, easy positives",0.862,"[0.794, 0.920]",152
+ELSST,Pairwise,All-MPNet-Base-v2,"Recall, hard positives",0.091,"[0.062, 0.125]",517
+ELSST,Pairwise,All-MPNet-Base-v2,"Recall, common pairs",0.391,"[0.296, 0.496]",156
+ELSST,Pairwise,All-MPNet-Base-v2,"Recall, rare pairs",0.250,"[0.139, 0.402]",156
+ELSST,Pairwise,MPNet-Personality,Precision,0.653,"[0.573, 0.730]",
+ELSST,Pairwise,MPNet-Personality,Recall,0.347,"[0.311, 0.388]",
+ELSST,Pairwise,MPNet-Personality,"FPR, hard negatives",0.226,"[0.101, 0.371]",137
+ELSST,Pairwise,MPNet-Personality,"Recall, easy positives",0.855,"[0.788, 0.914]",152
+ELSST,Pairwise,MPNet-Personality,"Recall, hard positives",0.072,"[0.048, 0.098]",517
+ELSST,Pairwise,MPNet-Personality,"Recall, common pairs",0.372,"[0.282, 0.477]",156
+ELSST,Pairwise,MPNet-Personality,"Recall, rare pairs",0.224,"[0.120, 0.361]",156
+ELSST,Pairwise,SciBERT (SciVocab),Precision,0.354,"[0.286, 0.424]",
+ELSST,Pairwise,SciBERT (SciVocab),Recall,0.220,"[0.188, 0.257]",
+ELSST,Pairwise,SciBERT (SciVocab),"FPR, hard negatives",0.124,"[0.037, 0.239]",137
+ELSST,Pairwise,SciBERT (SciVocab),"Recall, easy positives",0.533,"[0.452, 0.619]",152
+ELSST,Pairwise,SciBERT (SciVocab),"Recall, hard positives",0.025,"[0.008, 0.051]",517
+ELSST,Pairwise,SciBERT (SciVocab),"Recall, common pairs",0.192,"[0.129, 0.258]",156
+ELSST,Pairwise,SciBERT (SciVocab),"Recall, rare pairs",0.128,"[0.053, 0.235]",156
+ELSST,Pairwise,BERT Base,Precision,0.273,"[0.183, 0.425]",
+ELSST,Pairwise,BERT Base,Recall,0.114,"[0.095, 0.132]",
+ELSST,Pairwise,BERT Base,"FPR, hard negatives",0.095,"[0.020, 0.195]",137
+ELSST,Pairwise,BERT Base,"Recall, easy positives",0.336,"[0.250, 0.420]",152
+ELSST,Pairwise,BERT Base,"Recall, hard positives",0.037,"[0.015, 0.063]",517
+ELSST,Pairwise,BERT Base,"Recall, common pairs",0.115,"[0.062, 0.181]",156
+ELSST,Pairwise,BERT Base,"Recall, rare pairs",0.064,"[0.017, 0.141]",156
+ELSST,Pairwise,Character 3-gram (baseline),Precision,0.394,"[0.324, 0.469]",
+ELSST,Pairwise,Character 3-gram (baseline),Recall,0.137,"[0.115, 0.163]",
+ELSST,Pairwise,Character 3-gram (baseline),"FPR, hard negatives",1.000,"[1.000, 1.000]",137
+ELSST,Pairwise,Character 3-gram (baseline),"Recall, easy positives",1.000,"[1.000, 1.000]",152
+ELSST,Pairwise,Character 3-gram (baseline),"Recall, hard positives",0.000,"[0.000, 0.000]",517
+ELSST,Pairwise,Character 3-gram (baseline),"Recall, common pairs",0.263,"[0.180, 0.357]",156
+ELSST,Pairwise,Character 3-gram (baseline),"Recall, rare pairs",0.141,"[0.075, 0.243]",156
+ELSST,Seeded,All-MPNet-Base-v2,Precision,0.690,"[0.598, 0.786]",
+ELSST,Seeded,All-MPNet-Base-v2,Recall,0.335,"[0.290, 0.386]",
+ELSST,Seeded,All-MPNet-Base-v2,"FPR, hard negatives",0.204,"[0.056, 0.401]",137
+ELSST,Seeded,All-MPNet-Base-v2,"Recall, easy positives",0.789,"[0.711, 0.862]",152
+ELSST,Seeded,All-MPNet-Base-v2,"Recall, hard positives",0.089,"[0.059, 0.125]",517
+ELSST,Seeded,All-MPNet-Base-v2,"Recall, common pairs",0.353,"[0.259, 0.460]",156
+ELSST,Seeded,All-MPNet-Base-v2,"Recall, rare pairs",0.231,"[0.127, 0.383]",156
+ELSST,Seeded,MPNet-Personality,Precision,0.667,"[0.562, 0.766]",
+ELSST,Seeded,MPNet-Personality,Recall,0.277,"[0.242, 0.316]",
+ELSST,Seeded,MPNet-Personality,"FPR, hard negatives",0.197,"[0.062, 0.384]",137
+ELSST,Seeded,MPNet-Personality,"Recall, easy positives",0.816,"[0.745, 0.883]",152
+ELSST,Seeded,MPNet-Personality,"Recall, hard positives",0.046,"[0.025, 0.072]",517
+ELSST,Seeded,MPNet-Personality,"Recall, common pairs",0.327,"[0.240, 0.431]",156
+ELSST,Seeded,MPNet-Personality,"Recall, rare pairs",0.186,"[0.090, 0.319]",156
+ELSST,Seeded,SciBERT (SciVocab),Precision,0.244,"[0.189, 0.312]",
+ELSST,Seeded,SciBERT (SciVocab),Recall,0.187,"[0.157, 0.221]",
+ELSST,Seeded,SciBERT (SciVocab),"FPR, hard negatives",0.146,"[0.049, 0.268]",137
+ELSST,Seeded,SciBERT (SciVocab),"Recall, easy positives",0.447,"[0.373, 0.526]",152
+ELSST,Seeded,SciBERT (SciVocab),"Recall, hard positives",0.025,"[0.009, 0.046]",517
+ELSST,Seeded,SciBERT (SciVocab),"Recall, common pairs",0.160,"[0.102, 0.233]",156
+ELSST,Seeded,SciBERT (SciVocab),"Recall, rare pairs",0.083,"[0.032, 0.157]",156
+ELSST,Seeded,BERT Base,Precision,0.183,"[0.125, 0.279]",
+ELSST,Seeded,BERT Base,Recall,0.136,"[0.116, 0.158]",
+ELSST,Seeded,BERT Base,"FPR, hard negatives",0.109,"[0.024, 0.227]",137
+ELSST,Seeded,BERT Base,"Recall, easy positives",0.355,"[0.263, 0.447]",152
+ELSST,Seeded,BERT Base,"Recall, hard positives",0.037,"[0.017, 0.064]",517
+ELSST,Seeded,BERT Base,"Recall, common pairs",0.135,"[0.078, 0.210]",156
+ELSST,Seeded,BERT Base,"Recall, rare pairs",0.071,"[0.017, 0.163]",156
+APA,Clustering,All-MPNet-Base-v2,Precision,0.320,"[0.301, 0.340]",
+APA,Clustering,All-MPNet-Base-v2,Recall,0.395,"[0.367, 0.422]",
+APA,Clustering,All-MPNet-Base-v2,"FPR, hard negatives",0.170,"[0.144, 0.199]","3,018"
+APA,Clustering,All-MPNet-Base-v2,"Recall, easy positives",0.844,"[0.809, 0.875]","1,086"
+APA,Clustering,All-MPNet-Base-v2,"Recall, hard positives",0.097,"[0.077, 0.121]","1,447"
+APA,Clustering,All-MPNet-Base-v2,"Recall, common pairs",0.533,"[0.478, 0.589]",565
+APA,Clustering,All-MPNet-Base-v2,"Recall, rare pairs",0.226,"[0.186, 0.272]",567
+APA,Clustering,MPNet-Personality,Precision,0.324,"[0.301, 0.346]",
+APA,Clustering,MPNet-Personality,Recall,0.396,"[0.370, 0.420]",
+APA,Clustering,MPNet-Personality,"FPR, hard negatives",0.172,"[0.147, 0.202]","3,018"
+APA,Clustering,MPNet-Personality,"Recall, easy positives",0.860,"[0.834, 0.884]","1,086"
+APA,Clustering,MPNet-Personality,"Recall, hard positives",0.104,"[0.082, 0.127]","1,447"
+APA,Clustering,MPNet-Personality,"Recall, common pairs",0.531,"[0.476, 0.585]",565
+APA,Clustering,MPNet-Personality,"Recall, rare pairs",0.219,"[0.179, 0.264]",567
+APA,Clustering,SciBERT (SciVocab),Precision,0.134,"[0.119, 0.148]",
+APA,Clustering,SciBERT (SciVocab),Recall,0.189,"[0.175, 0.203]",
+APA,Clustering,SciBERT (SciVocab),"FPR, hard negatives",0.212,"[0.181, 0.245]","3,018"
+APA,Clustering,SciBERT (SciVocab),"Recall, easy positives",0.325,"[0.291, 0.358]","1,086"
+APA,Clustering,SciBERT (SciVocab),"Recall, hard positives",0.026,"[0.014, 0.038]","1,447"
+APA,Clustering,SciBERT (SciVocab),"Recall, common pairs",0.265,"[0.218, 0.307]",565
+APA,Clustering,SciBERT (SciVocab),"Recall, rare pairs",0.143,"[0.112, 0.181]",567
+APA,Clustering,BERT Base,Precision,0.121,"[0.108, 0.135]",
+APA,Clustering,BERT Base,Recall,0.173,"[0.158, 0.187]",
+APA,Clustering,BERT Base,"FPR, hard negatives",0.200,"[0.169, 0.232]","3,018"
+APA,Clustering,BERT Base,"Recall, easy positives",0.377,"[0.340, 0.412]","1,086"
+APA,Clustering,BERT Base,"Recall, hard positives",0.025,"[0.017, 0.035]","1,447"
+APA,Clustering,BERT Base,"Recall, common pairs",0.221,"[0.179, 0.264]",565
+APA,Clustering,BERT Base,"Recall, rare pairs",0.169,"[0.133, 0.208]",567
+APA,Pairwise,All-MPNet-Base-v2,Precision,0.324,"[0.301, 0.346]",
+APA,Pairwise,All-MPNet-Base-v2,Recall,0.407,"[0.383, 0.431]",
+APA,Pairwise,All-MPNet-Base-v2,"FPR, hard negatives",0.229,"[0.197, 0.264]","3,018"
+APA,Pairwise,All-MPNet-Base-v2,"Recall, easy positives",0.879,"[0.855, 0.903]","1,086"
+APA,Pairwise,All-MPNet-Base-v2,"Recall, hard positives",0.090,"[0.069, 0.112]","1,447"
+APA,Pairwise,All-MPNet-Base-v2,"Recall, common pairs",0.545,"[0.492, 0.600]",565
+APA,Pairwise,All-MPNet-Base-v2,"Recall, rare pairs",0.201,"[0.162, 0.247]",567
+APA,Pairwise,MPNet-Personality,Precision,0.328,"[0.304, 0.352]",
+APA,Pairwise,MPNet-Personality,Recall,0.374,"[0.351, 0.396]",
+APA,Pairwise,MPNet-Personality,"FPR, hard negatives",0.213,"[0.182, 0.247]","3,018"
+APA,Pairwise,MPNet-Personality,"Recall, easy positives",0.850,"[0.824, 0.877]","1,086"
+APA,Pairwise,MPNet-Personality,"Recall, hard positives",0.060,"[0.045, 0.077]","1,447"
+APA,Pairwise,MPNet-Personality,"Recall, common pairs",0.485,"[0.432, 0.537]",565
+APA,Pairwise,MPNet-Personality,"Recall, rare pairs",0.173,"[0.138, 0.214]",567
+APA,Pairwise,SciBERT (SciVocab),Precision,0.017,"[0.014, 0.020]",
+APA,Pairwise,SciBERT (SciVocab),Recall,0.195,"[0.182, 0.208]",
+APA,Pairwise,SciBERT (SciVocab),"FPR, hard negatives",0.262,"[0.228, 0.300]","3,018"
+APA,Pairwise,SciBERT (SciVocab),"Recall, easy positives",0.330,"[0.297, 0.364]","1,086"
+APA,Pairwise,SciBERT (SciVocab),"Recall, hard positives",0.019,"[0.012, 0.027]","1,447"
+APA,Pairwise,SciBERT (SciVocab),"Recall, common pairs",0.262,"[0.218, 0.301]",565
+APA,Pairwise,SciBERT (SciVocab),"Recall, rare pairs",0.138,"[0.107, 0.175]",567
+APA,Pairwise,BERT Base,Precision,0.032,"[0.026, 0.040]",
+APA,Pairwise,BERT Base,Recall,0.096,"[0.086, 0.106]",
+APA,Pairwise,BERT Base,"FPR, hard negatives",0.145,"[0.120, 0.173]","3,018"
+APA,Pairwise,BERT Base,"Recall, easy positives",0.238,"[0.211, 0.267]","1,086"
+APA,Pairwise,BERT Base,"Recall, hard positives",0.019,"[0.012, 0.027]","1,447"
+APA,Pairwise,BERT Base,"Recall, common pairs",0.143,"[0.112, 0.178]",565
+APA,Pairwise,BERT Base,"Recall, rare pairs",0.072,"[0.050, 0.101]",567
+APA,Pairwise,Character 3-gram (baseline),Precision,0.152,"[0.138, 0.167]",
+APA,Pairwise,Character 3-gram (baseline),Recall,0.230,"[0.215, 0.246]",
+APA,Pairwise,Character 3-gram (baseline),"FPR, hard negatives",1.000,"[1.000, 1.000]","3,018"
+APA,Pairwise,Character 3-gram (baseline),"Recall, easy positives",1.000,"[1.000, 1.000]","1,086"
+APA,Pairwise,Character 3-gram (baseline),"Recall, hard positives",0.000,"[0.000, 0.000]","1,447"
+APA,Pairwise,Character 3-gram (baseline),"Recall, common pairs",0.315,"[0.270, 0.360]",565
+APA,Pairwise,Character 3-gram (baseline),"Recall, rare pairs",0.190,"[0.151, 0.236]",567
+APA,Seeded,All-MPNet-Base-v2,Precision,0.269,"[0.245, 0.294]",
+APA,Seeded,All-MPNet-Base-v2,Recall,0.352,"[0.330, 0.374]",
+APA,Seeded,All-MPNet-Base-v2,"FPR, hard negatives",0.167,"[0.139, 0.199]","3,018"
+APA,Seeded,All-MPNet-Base-v2,"Recall, easy positives",0.815,"[0.785, 0.843]","1,086"
+APA,Seeded,All-MPNet-Base-v2,"Recall, hard positives",0.055,"[0.041, 0.072]","1,447"
+APA,Seeded,All-MPNet-Base-v2,"Recall, common pairs",0.465,"[0.410, 0.526]",565
+APA,Seeded,All-MPNet-Base-v2,"Recall, rare pairs",0.166,"[0.129, 0.208]",567
+APA,Seeded,MPNet-Personality,Precision,0.348,"[0.313, 0.385]",
+APA,Seeded,MPNet-Personality,Recall,0.287,"[0.267, 0.306]",
+APA,Seeded,MPNet-Personality,"FPR, hard negatives",0.139,"[0.114, 0.166]","3,018"
+APA,Seeded,MPNet-Personality,"Recall, easy positives",0.738,"[0.709, 0.768]","1,086"
+APA,Seeded,MPNet-Personality,"Recall, hard positives",0.027,"[0.017, 0.038]","1,447"
+APA,Seeded,MPNet-Personality,"Recall, common pairs",0.395,"[0.343, 0.450]",565
+APA,Seeded,MPNet-Personality,"Recall, rare pairs",0.120,"[0.088, 0.154]",567
+APA,Seeded,SciBERT (SciVocab),Precision,0.017,"[0.015, 0.019]",
+APA,Seeded,SciBERT (SciVocab),Recall,0.170,"[0.157, 0.183]",
+APA,Seeded,SciBERT (SciVocab),"FPR, hard negatives",0.232,"[0.199, 0.269]","3,018"
+APA,Seeded,SciBERT (SciVocab),"Recall, easy positives",0.297,"[0.266, 0.331]","1,086"
+APA,Seeded,SciBERT (SciVocab),"Recall, hard positives",0.020,"[0.011, 0.032]","1,447"
+APA,Seeded,SciBERT (SciVocab),"Recall, common pairs",0.223,"[0.181, 0.260]",565
+APA,Seeded,SciBERT (SciVocab),"Recall, rare pairs",0.134,"[0.103, 0.172]",567
+APA,Seeded,BERT Base,Precision,0.014,"[0.012, 0.017]",
+APA,Seeded,BERT Base,Recall,0.105,"[0.095, 0.116]",
+APA,Seeded,BERT Base,"FPR, hard negatives",0.170,"[0.141, 0.200]","3,018"
+APA,Seeded,BERT Base,"Recall, easy positives",0.242,"[0.212, 0.277]","1,086"
+APA,Seeded,BERT Base,"Recall, hard positives",0.016,"[0.010, 0.022]","1,447"
+APA,Seeded,BERT Base,"Recall, common pairs",0.154,"[0.122, 0.187]",565
+APA,Seeded,BERT Base,"Recall, rare pairs",0.088,"[0.062, 0.121]",567

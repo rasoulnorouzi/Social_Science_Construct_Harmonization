@@ -1,0 +1,38 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{Broader/narrower pairs predicted as synonyms. Merged: share of the pairs predicted as synonyms (\%), by number of broader steps between the two concepts (depth 1 = direct parent). Ratio: depth-1 merge rate divided by the false positive rate on the benchmark negatives. Precision, merges as errors: precision if every merged pair counted as a false positive. Seeded clustering: median-F1 seed draw.}
+\label{tab:S1_broader_narrower}
+\begin{tabular}{lllrrrrrrr}
+\toprule
+Dataset & Technique & Model & Merged, depth 1 & Depth 2 & Depth 3+ & All depths & Ratio & Precision & Precision, merges as errors \\
+\midrule
+ELSST & Clustering & All-MPNet-Base-v2 & 15.7 & 1.8 & 0.4 & 6.7 & 371.2 & 0.513 & 0.462 \\
+ELSST & Clustering & MPNet-Personality & 13.3 & 2.8 & 0.6 & 6.1 & 282.6 & 0.481 & 0.439 \\
+ELSST & Clustering & SciBERT (SciVocab) & 7.0 & 0.7 & 0.0 & 2.9 & 159.7 & 0.372 & 0.351 \\
+ELSST & Clustering & BERT Base & 8.2 & 2.2 & 0.2 & 3.9 & 133.2 & 0.290 & 0.272 \\
+ELSST & Pairwise & All-MPNet-Base-v2 & 9.8 & 0.6 & 0.1 & 4.0 & 682.3 & 0.695 & 0.619 \\
+ELSST & Pairwise & MPNet-Personality & 8.4 & 0.1 & 0.1 & 3.4 & 512.9 & 0.653 & 0.592 \\
+ELSST & Pairwise & SciBERT (SciVocab) & 5.2 & 0.4 & 0.1 & 2.2 & 145.0 & 0.354 & 0.335 \\
+ELSST & Pairwise & BERT Base & 2.7 & 0.6 & 0.0 & 1.2 & 102.0 & 0.273 & 0.261 \\
+ELSST & Pairwise & Character 3-gram (baseline) & 5.9 & 2.2 & 1.5 & 3.4 & 315.6 & 0.394 & 0.340 \\
+ELSST & Seeded & All-MPNet-Base-v2 & 9.2 & 1.0 & 0.1 & 3.9 & 692.1 & 0.690 & 0.611 \\
+ELSST & Seeded & MPNet-Personality & 5.7 & 0.4 & 0.0 & 2.3 & 461.4 & 0.667 & 0.611 \\
+ELSST & Seeded & SciBERT (SciVocab) & 4.8 & 0.9 & 0.5 & 2.3 & 92.5 & 0.244 & 0.232 \\
+ELSST & Seeded & BERT Base & 4.6 & 1.2 & 0.1 & 2.1 & 84.7 & 0.183 & 0.175 \\
+APA & Clustering & All-MPNet-Base-v2 & 6.1 & 0.8 & 0.1 & 2.2 & 777.6 & 0.320 & 0.255 \\
+APA & Clustering & MPNet-Personality & 5.7 & 0.6 & 0.1 & 2.0 & 735.6 & 0.324 & 0.263 \\
+APA & Clustering & SciBERT (SciVocab) & 4.2 & 0.5 & 0.1 & 1.5 & 366.2 & 0.134 & 0.116 \\
+APA & Clustering & BERT Base & 3.5 & 0.4 & 0.1 & 1.2 & 294.5 & 0.121 & 0.107 \\
+APA & Pairwise & All-MPNet-Base-v2 & 7.6 & 1.0 & 0.1 & 2.8 & 958.1 & 0.324 & 0.246 \\
+APA & Pairwise & MPNet-Personality & 6.7 & 0.8 & 0.1 & 2.4 & 935.9 & 0.328 & 0.252 \\
+APA & Pairwise & SciBERT (SciVocab) & 5.5 & 0.8 & 0.2 & 2.1 & 52.3 & 0.017 & 0.016 \\
+APA & Pairwise & BERT Base & 2.1 & 0.3 & 0.1 & 0.8 & 77.3 & 0.032 & 0.031 \\
+APA & Pairwise & Character 3-gram (baseline) & 7.2 & 1.8 & 0.5 & 3.0 & 598.4 & 0.152 & 0.118 \\
+APA & Seeded & All-MPNet-Base-v2 & 6.2 & 0.9 & 0.2 & 2.3 & 700.7 & 0.269 & 0.215 \\
+APA & Seeded & MPNet-Personality & 4.1 & 0.6 & 0.1 & 1.5 & 816.2 & 0.348 & 0.277 \\
+APA & Seeded & SciBERT (SciVocab) & 5.7 & 1.2 & 0.4 & 2.3 & 60.9 & 0.017 & 0.016 \\
+APA & Seeded & BERT Base & 3.0 & 0.7 & 0.2 & 1.2 & 44.5 & 0.014 & 0.014 \\
+\bottomrule
+\end{tabular}
+\end{table}

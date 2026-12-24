@@ -1,0 +1,14 @@
+technique,model,tp,fp,fn,tn
+Clustering,All-MPNet-Base-v2,2227,4728,3412,60557897
+Clustering,MPNet-Personality,2232,4664,3407,60557961
+Clustering,SciBERT (SciVocab),1064,6878,4575,60555747
+Clustering,BERT Base,974,7095,4665,60555530
+Pairwise,All-MPNet-Base-v2,2296,4797,3343,60557828
+Pairwise,MPNet-Personality,2109,4320,3530,60558305
+Pairwise,SciBERT (SciVocab),1098,64049,4541,60498576
+Pairwise,BERT Base,539,16278,5100,60546347
+Pairwise,Character 3-gram (baseline),1297,7262,4342,60555363
+Seeded,All-MPNet-Base-v2,1984,5386,3655,60557239
+Seeded,MPNet-Personality,1618,3030,4021,60559595
+Seeded,SciBERT (SciVocab),957,56803,4682,60505822
+Seeded,BERT Base,591,40595,5048,60522030

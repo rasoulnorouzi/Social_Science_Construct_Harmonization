@@ -15,7 +15,7 @@ This version describes the revised pipeline. The code and settings behind the in
 | Dataset | Role | Terms | Pair Source |
 |---------|------|-------|-------------|
 | **ELSST** | Calibration (train split, 4,270 terms) + held-out test (test split, 1,876 terms) | 6,146 unique | `datasets/processed_datasets/elsst/` |
-| **APA**   | Unseen thesaurus (never used in calibration) | 11,014 unique | `datasets/processed_datasets/apa/` |
+| **APA** (release file dated 4 February 2026) | Unseen thesaurus (never used in calibration) | 11,014 unique | `datasets/processed_datasets/apa/` |
 
 Pairs are built by `scripts/process_dataset.py`. Each dataset is represented as a collection of **labelled term pairs**:
 
@@ -374,7 +374,7 @@ unique_terms
 
 ## 7. Results
 
-The diagnostic notebooks write all result tables to `analysis/results/elsst/` and `analysis/results/apa/` (primary performance with FPR and F1 at the reference prevalence, seed draws, stability, lexical trap, rare-word bias with and without overlap bands, semantic decay, structural alignment parts A and B, broader/narrower merge rates, bootstrap intervals and F1 differences, top-k recall and correct matches per reviewed candidates). Results of the initially submitted version are kept under the git tag `v1.0-submission`.
+The diagnostic notebooks write all result tables to `analysis/results/elsst/` and `analysis/results/apa/` (primary performance with FPR and F1 at the reference prevalence, seed draws, stability, lexical trap, rare-word bias with and without overlap bands, semantic decay, structural alignment parts A and B, broader/narrower merge rates, bootstrap intervals and F1 differences, top-k recall and correct matches per reviewed candidates). The APA folder has numbers only; files that list APA term pairs are written to `analysis/results/apa_pairs_local/`, which is not shared. `paper_tables.ipynb` builds the tables of the paper and the numbers in Figure 2 from these files. It also computes the two columns "Ratio" and "Precision, merges as errors" of Supplementary Table S1, and Supplementary Table S4 (APA scores at the ELSST prevalence and lexical mix). Results of the initially submitted version are kept under the git tag `v1.0-submission`.
 
 ---
 
