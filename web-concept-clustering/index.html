@@ -30,7 +30,7 @@
 
         <!-- Clustering Method -->
         <div class="param-section">
-            <div class="param-section-title">Clustering Method</div>
+            <div class="param-section-title">Method</div>
             <div class="method-toggle" id="method-toggle">
                 <button class="method-btn active" data-method="pairwise">Pairwise</button>
                 <button class="method-btn" data-method="hdbscan">HDBSCAN</button>
@@ -47,13 +47,13 @@
                 <span class="param-value" id="v-threshold">0.74</span>
             </label>
             <input type="range" id="threshold-input" class="slider" min="0.10" max="0.99" step="0.01" value="0.74">
-            <div class="hint">Links pairs with cosine sim &ge; threshold, then finds connected components. The default is the threshold calibrated for the selected model.</div>
+            <div class="hint">Returns every pair with a cosine similarity above the threshold. Pairs are not merged into groups. The default is the threshold calibrated for the selected model.</div>
         </div>
 
         <!-- ── HDBSCAN PARAMS ───────────────────────── -->
         <div id="params-hdbscan" class="param-section param-panel" style="display:none">
             <div class="param-section-title">UMAP Hyperparameters</div>
-            <div class="hint mb4">Applied before clustering to reduce noise. Matches <code>config.py CLUSTERING_PARAMS</code>.</div>
+            <div class="hint mb4">Off by default, as in the paper: the calibrated setting clusters the raw embeddings.</div>
 
             <label class="param-label">
                 n_neighbors
@@ -90,7 +90,7 @@
                 <span class="param-value" id="v-eps">0.00</span>
             </label>
             <input type="range" id="eps-input" class="slider" min="0.00" max="0.99" step="0.01" value="0.00">
-            <div class="hint">Optional density floor for cluster selection (0 = disabled, i.e. pure EOM). Equivalent to sklearn&apos;s <code>cluster_selection_epsilon</code>.</div>
+            <div class="hint">Optional density floor for cluster selection. The paper uses 0 (disabled); other values were not evaluated.</div>
 
             <label class="param-label mt8">
                 min_cluster_size
@@ -110,7 +110,7 @@
         <!-- ── ELSST LOOKUP PARAMS ─────────────────── -->
         <div id="params-elsst" class="param-section param-panel" style="display:none">
             <div class="param-section-title">ELSST Hierarchy Lookup</div>
-            <div class="hint mb4">Search the ELSST thesaurus hierarchy. Each concept’s root→leaf path is embedded using a selectable <strong>strategy</strong>. Returns the most similar <strong>leaf</strong> concepts. Duplicate leaves are collapsed to the best-scoring path.</div>
+            <div class="hint mb4">Search the ELSST thesaurus hierarchy. This search was not evaluated in the paper. Each concept’s root→leaf path is embedded using a selectable <strong>strategy</strong>. Returns the most similar <strong>leaf</strong> concepts. Duplicate leaves are collapsed to the best-scoring path.</div>
 
             <label class="param-label mt8">ELSST Model</label>
             <select id="elsst-model-select" class="full-select">

@@ -1,4 +1,5 @@
 import { pipeline, env, AutoTokenizer, AutoModelForSequenceClassification } from 'https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.1';
+import { l2Normalize, buildSimMatrix, scorePairs, clusterHDBSCAN } from './clustering.js';
 
 env.allowLocalModels = false;
 
@@ -177,36 +178,6 @@ function hideProgress(msg = 'Done.') {
     }, 600);
 }
 
-// ─── Math helpers ─────────────────────────────────────────────────────────────
-function l2Normalize(vec) {
-    let norm = 0;
-    for (const v of vec) norm += v * v;
-    norm = Math.sqrt(norm);
-    return norm === 0 ? vec.slice() : vec.map(v => v / norm);
-}
-
-function dotProduct(a, b) {
-    let d = 0;
-    for (let i = 0; i < a.length; i++) d += a[i] * b[i];
-    return d;
-}
-
-// Build similarity matrix (Float32Array rows for memory efficiency)
-function buildSimMatrix(embeddings, onProgress) {
-    const n = embeddings.length;
-    const sim = Array.from({ length: n }, () => new Float32Array(n));
-    for (let i = 0; i < n; i++) {
-        sim[i][i] = 1;
-        for (let j = i + 1; j < n; j++) {
-            const s = Math.max(-1, Math.min(1, dotProduct(embeddings[i], embeddings[j])));
-            sim[i][j] = s;
-            sim[j][i] = s;
-        }
-        if (onProgress && i % 50 === 0) onProgress(i / n);
-    }
-    return sim;
-}
-
 // ─── Seeded PRNG (mulberry32) — matches project SEED = 42 ────────────────────
 // UMAP is stochastic by default; without a fixed seed every run gives different
 // layouts and therefore different HDBSCAN distances → non-reproducible clusters.
@@ -236,289 +207,41 @@ function runUMAPSync(embeddings, nComponents, nNeighbors, minDist) {
     return umap.fit(embeddings);
 }
 
-// ─── Clustering: Pairwise connected-components ────────────────────────────────
-function clusterPairwise(concepts, simMatrix, threshold) {
-    const n = concepts.length;
-    const pairs = [];
-    const adj   = Array.from({ length: n }, () => []);
-
-    for (let i = 0; i < n; i++) {
-        for (let j = i + 1; j < n; j++) {
-            const s = simMatrix[i][j];
-            if (s >= threshold) {
-                pairs.push({ concept1: concepts[i], concept2: concepts[j], similarity: s });
-                adj[i].push(j); adj[j].push(i);
-            }
-        }
-    }
-    pairs.sort((a, b) => b.similarity - a.similarity);
-
-    const visited = new Array(n).fill(false);
-    const clusters = [];
-    for (let i = 0; i < n; i++) {
-        if (visited[i]) continue;
-        const cluster = [], queue = [i];
-        visited[i] = true;
-        while (queue.length) {
-            const c = queue.shift();
-            cluster.push(concepts[c]);
-            for (const nb of adj[c]) { if (!visited[nb]) { visited[nb] = true; queue.push(nb); } }
-        }
-        clusters.push(cluster);
-    }
-    clusters.sort((a, b) => b.length - a.length);
-    return { clusters, pairs };
-}
-
-// ─── True HDBSCAN ────────────────────────────────────────────────────────────
-// Algorithm: mutual reachability distances → Prim MST → single-linkage
-//            → condensed tree (minClusterSize) → EOM stability extraction
-// Fully independent of pairwise parameters.
-// Parameters:
-//   minSamples          = core distance neighbour count (sklearn convention)
-//   minClusterSize      = smallest acceptable cluster in condensed tree
-//   clusterSelectionEps = optional density floor for cluster selection (0 = pure EOM)
-//   preEmbeddings       = optional UMAP-reduced coords (Euclidean dist); else cosine dist
-function clusterHDBSCAN(concepts, simMatrix, minClusterSize, minSamples, clusterSelectionEps, preEmbeddings) {
-    const n = concepts.length;
-    if (n < 2) return { clusters: concepts.map(c => [c]), pairs: [] };
-
-    // ── Build pairwise distance matrix ────────────────────────────────────
-    const dist = Array.from({ length: n }, (_, i) => {
-        const row = new Float32Array(n);
-        for (let j = 0; j < n; j++) {
-            if (i === j) { row[j] = 0; continue; }
-            if (preEmbeddings) {
-                let d = 0;
-                for (let k = 0; k < preEmbeddings[i].length; k++) {
-                    const diff = preEmbeddings[i][k] - preEmbeddings[j][k];
-                    d += diff * diff;
-                }
-                row[j] = Math.sqrt(d);
-            } else {
-                row[j] = Math.max(0, 1 - simMatrix[i][j]); // cosine distance [0,2]
-            }
-        }
-        return row;
-    });
-
-    // ── 1. Core distances (sklearn convention: kth neighbor including self) ─
-    // coreDist[i] = distance to the (minSamples-1)-th nearest non-self neighbor
-    // i.e. sorted dist row (self=0 at index 0), coreDist = sorted[minSamples-1]
-    const coreDist = new Float32Array(n);
-    for (let i = 0; i < n; i++) {
-        const sorted = Array.from(dist[i]).sort((a, b) => a - b);
-        coreDist[i] = sorted[Math.min(minSamples - 1, n - 1)];
-    }
-
-    // ── 2. Minimum spanning tree on mutual reachability (Prim's O(n²)) ────
-    // mrd(u,v) = max(coreDist[u], coreDist[v], dist[u][v])
-    const inMST = new Uint8Array(n);
-    const key   = new Float64Array(n).fill(Infinity);
-    const par   = new Int32Array(n).fill(-1);
-    key[0] = 0;
-    const mstEdges = [];
-    for (let iter = 0; iter < n; iter++) {
-        let u = -1;
-        for (let i = 0; i < n; i++) if (!inMST[i] && (u < 0 || key[i] < key[u])) u = i;
-        inMST[u] = 1;
-        if (par[u] >= 0) mstEdges.push({ u: par[u], v: u, w: key[u] });
-        for (let v = 0; v < n; v++) {
-            if (inMST[v]) continue;
-            const mrd = Math.max(coreDist[u], coreDist[v], dist[u][v]);
-            if (mrd < key[v]) { key[v] = mrd; par[v] = u; }
-        }
-    }
-    mstEdges.sort((a, b) => a.w - b.w); // ascending weight = increasing merge distance
-
-    // ── 3. Single-linkage dendrogram via union-find ────────────────────────
-    const uf = Array.from({ length: 2 * n }, (_, i) => i);
-    const sz = new Int32Array(2 * n).fill(1);
-    function find(x) { while (uf[x] !== x) { uf[x] = uf[uf[x]]; x = uf[x]; } return x; }
-    let nextNode = n;
-    const dendCh = new Map(); // dendNode → { left, right, lambda, szL, szR }
-    for (const { u, v, w } of mstEdges) {
-        const ru = find(u), rv = find(v);
-        if (ru === rv) continue;
-        const szL = sz[ru], szR = sz[rv];
-        const nd  = nextNode++;
-        sz[nd] = szL + szR;
-        uf[ru] = nd; uf[rv] = nd;
-        dendCh.set(nd, { left: ru, right: rv, lambda: w > 0 ? 1.0 / w : 1e9, szL, szR });
-    }
-    const dendRoot = nextNode - 1;
-    if (dendRoot < n) return { clusters: concepts.map(c => [c]), pairs: [] };
-
-    // ── 4. Condensed tree traversal ───────────────────────────────────────
-    // KEY FIX: when only ONE side ≥ minClusterSize → same condensed cluster
-    // CONTINUES (birth unchanged); do NOT create a new condensed node.
-    // Only a REAL SPLIT (both ≥ minClusterSize) births two new clusters.
-    // nodeCluster[i] for i < n tracks which condensed cluster leaf i belongs to.
-
-    const nodeCluster = new Int32Array(n).fill(-1);  // leaf → condensed cluster id
-
-    // Per-condensed-cluster tables
-    const clStability = [];   // accumulated EOM stability
-    const clBirth     = [];   // birth lambda of this condensed cluster
-    const clParentCl  = [];   // parent condensed cluster index (-1 = none)
-    const clChildCl   = [];   // child condensed cluster indices (only real splits)
-
-    function newCluster(birth, parent) {
-        const ci = clStability.length;
-        clStability.push(0); clBirth.push(birth);
-        clParentCl.push(parent); clChildCl.push([]);
-        return ci;
-    }
-
-    // Iterative leaf collector (avoids call-stack overflow for large n)
-    function getLeaves(dendNode) {
-        if (dendNode < n) return [dendNode];
-        const stack = [dendNode], result = [];
-        while (stack.length) {
-            const cur = stack.pop();
-            if (cur < n) { result.push(cur); continue; }
-            const m = dendCh.get(cur);
-            if (m) { stack.push(m.left, m.right); }
-        }
-        return result;
-    }
-
-    // condenseFrom: dendNode ∈ single-linkage tree, ci = current condensed cluster,
-    // clusterBirth = lambda at which ci was born (used for stability accumulation).
-    function condenseFrom(dendNode, ci, clusterBirth) {
-        if (dendNode < n) {
-            // Raw leaf — permanently belongs to condensed cluster ci
-            nodeCluster[dendNode] = ci;
-            return;
-        }
-        const m = dendCh.get(dendNode);
-        if (!m) { nodeCluster[dendNode] = ci; return; }
-        const { left, right, lambda, szL, szR } = m;
-        const leftBig  = szL >= minClusterSize;
-        const rightBig = szR >= minClusterSize;
-
-        if (leftBig && rightBig) {
-            // ── Real split → two new condensed clusters born at this lambda ──
-            const cL = newCluster(lambda, ci);
-            const cR = newCluster(lambda, ci);
-            clChildCl[ci].push(cL, cR);
-            condenseFrom(left,  cL, lambda);
-            condenseFrom(right, cR, lambda);
-
-        } else if (leftBig) {
-            // Right too small → right points fall OUT of ci at this lambda.
-            // They are still members of ci (their fall-out lambda = lambda here).
-            const fallen = getLeaves(right);
-            clStability[ci] += fallen.length * (lambda - clusterBirth);
-            for (const leaf of fallen) nodeCluster[leaf] = ci; // track membership
-            // Left continues as THE SAME cluster ci (birth unchanged)
-            condenseFrom(left, ci, clusterBirth);
-
-        } else if (rightBig) {
-            // Left too small → left points fall out
-            const fallen = getLeaves(left);
-            clStability[ci] += fallen.length * (lambda - clusterBirth);
-            for (const leaf of fallen) nodeCluster[leaf] = ci; // track membership
-            condenseFrom(right, ci, clusterBirth);
-
-        } else {
-            // Both too small → cluster ci ends here; all remaining points fall out
-            const allLeaves = getLeaves(dendNode);
-            clStability[ci] += allLeaves.length * (lambda - clusterBirth);
-            for (const leaf of allLeaves) nodeCluster[leaf] = ci;
-        }
-    }
-
-    const rootCl = newCluster(0, -1);
-    condenseFrom(dendRoot, rootCl, 0);
-
-    // ── 5. Excess-of-Mass cluster selection ──────────────────────────────
-    const selectedCl = new Set();
-
-    function selectEOM(ci) {
-        if (clChildCl[ci].length === 0) {
-            // Leaf condensed cluster (no further splits) → always candidate
-            selectedCl.add(ci);
-            return clStability[ci];
-        }
-        const childSum = clChildCl[ci].reduce((s, c) => s + selectEOM(c), 0);
-        if (clStability[ci] >= childSum) {
-            // This cluster beats its children → absorb them
-            function deselAll(c) { selectedCl.delete(c); clChildCl[c].forEach(deselAll); }
-            clChildCl[ci].forEach(deselAll);
-            selectedCl.add(ci);
-            return clStability[ci];
-        }
-        return childSum; // children win
-    }
-    selectEOM(rootCl);
-
-    // Optional cluster_selection_epsilon: drop clusters born at too-low density
-    if (clusterSelectionEps > 0) {
-        const minLambda = 1.0 / clusterSelectionEps;
-        for (const ci of [...selectedCl]) {
-            if (clBirth[ci] < minLambda) selectedCl.delete(ci);
-        }
-    }
-
-    // ── 6. Label leaf points ──────────────────────────────────────────────
-    // Walk each leaf's condensed cluster ancestry to find the selected ancestor.
-    // This correctly handles cases where a leaf's condensed cluster was not
-    // selected but an ancestor was (e.g. root absorbs its children via EOM).
-    function findSelected(ci) {
-        let c = ci;
-        while (c >= 0) { if (selectedCl.has(c)) return c; c = clParentCl[c]; }
-        return -1;
-    }
-
-    const labels   = new Int32Array(n).fill(-1);
-    const clIdxMap = new Map();   // selected condensed cluster → output integer label
-    let   nextLabel = 0;
-
-    for (let i = 0; i < n; i++) {
-        const ci = nodeCluster[i];
-        if (ci < 0) continue;
-        const selCi = findSelected(ci);
-        if (selCi < 0) continue;
-        if (!clIdxMap.has(selCi)) clIdxMap.set(selCi, nextLabel++);
-        labels[i] = clIdxMap.get(selCi);
-    }
-
-    // Enforce minClusterSize on final counts (safety net)
-    const labelCounts = new Map();
-    for (let i = 0; i < n; i++) if (labels[i] >= 0) labelCounts.set(labels[i], (labelCounts.get(labels[i]) || 0) + 1);
-    for (let i = 0; i < n; i++) {
-        if (labels[i] >= 0 && (labelCounts.get(labels[i]) || 0) < minClusterSize) labels[i] = -1;
-    }
-
-    // ── 7. Build output ───────────────────────────────────────────────────
-    const clusterMap = new Map();
-    for (let i = 0; i < n; i++) {
-        const lbl = labels[i] >= 0 ? labels[i] : 'noise';
-        if (!clusterMap.has(lbl)) clusterMap.set(lbl, []);
-        clusterMap.get(lbl).push(concepts[i]);
-    }
-    const clusters = [];
-    for (const [lbl, members] of clusterMap) { if (lbl !== 'noise') clusters.push(members); }
-    const noise = clusterMap.get('noise') || [];
-    for (const c of noise) clusters.push([c]);
-    clusters.sort((a, b) => b.length - a.length);
-
-    // Pairs: same-cluster concept pairs sorted by cosine similarity
-    const pairs = [];
-    for (let i = 0; i < n; i++) {
-        for (let j = i + 1; j < n; j++) {
-            if (labels[i] >= 0 && labels[i] === labels[j]) {
-                pairs.push({ concept1: concepts[i], concept2: concepts[j], similarity: simMatrix[i][j] });
-            }
-        }
-    }
-    pairs.sort((a, b) => b.similarity - a.similarity);
-    return { clusters, pairs };
-}
-
 // ─── Visualization (WebGL + scalable) ────────────────────────────────────────
-function renderVisualization(concepts, xy, clusters, method, params) {
+// Pairwise scoring: one point per concept and one line per matching pair, no groups.
+function renderPairPlot(concepts, xy, pairs, params) {
+    const n          = concepts.length;
+    const showLabels = n <= LABEL_THRESHOLD;
+    const type       = n > WEBGL_THRESHOLD ? 'scattergl' : 'scatter';
+    const position   = new Map(concepts.map((c, i) => [c, xy[i]]));
+    const matched    = new Set(pairs.flatMap(p => [p.concept1, p.concept2]));
+
+    const lineX = [], lineY = [];
+    pairs.forEach(p => {
+        const a = position.get(p.concept1), b = position.get(p.concept2);
+        lineX.push(a[0], b[0], null);
+        lineY.push(a[1], b[1], null);
+    });
+    const points = (list, name, color) => ({
+        x: list.map(c => position.get(c)[0]),
+        y: list.map(c => position.get(c)[1]),
+        text: list, customdata: list, name, type,
+        mode: showLabels ? 'markers+text' : 'markers',
+        textposition: 'top center',
+        textfont: { size: 10 },
+        hovertemplate: '<b>%{customdata}</b><extra></extra>',
+        marker: { size: n > 500 ? 5 : 9, color, opacity: 0.85 }
+    });
+    Plotly.newPlot('plot-container', [
+        { x: lineX, y: lineY, type, mode: 'lines', name: `Matching pairs (${pairs.length})`,
+          line: { color: '#94a3b8', width: 1.5 }, hoverinfo: 'skip' },
+        points(concepts.filter(c => matched.has(c)), 'In at least one pair', '#2563eb'),
+        points(concepts.filter(c => !matched.has(c)), 'No match', '#cbd5e1')
+    ], { ...buildLayout('pairwise', params, n), showlegend: true }, { responsive: true });
+}
+
+function renderVisualization(concepts, xy, clusters, pairs, method, params) {
+    if (method === 'pairwise') { renderPairPlot(concepts, xy, pairs, params); return; }
     const n          = concepts.length;
     const showLabels = n <= LABEL_THRESHOLD;
     const useWebGL   = n > WEBGL_THRESHOLD;
@@ -647,24 +370,30 @@ function renderMatrix(concepts, simMatrix) {
 // ─── Data Report ──────────────────────────────────────────────────────────────
 let _lastReport = null;
 
-function renderReport(clusters, pairs, method, modelName, params) {
+function renderReport(concepts, clusters, pairs, method, modelName, params) {
     const clustersDiv = document.getElementById('clusters-report');
     const pairsDiv    = document.getElementById('pairs-report');
-    const real  = clusters.filter(c => c.length > 1);
-    const noise = clusters.filter(c => c.length === 1).map(c => c[0]);
+    const matched = new Set(pairs.flatMap(p => [p.concept1, p.concept2]));
+    const real  = clusters ? clusters.filter(c => c.length > 1) : [];
+    const noise = clusters ? clusters.filter(c => c.length === 1).map(c => c[0]) : concepts.filter(c => !matched.has(c));
 
     const paramStr = method === 'hdbscan'
         ? `min_cluster_size = ${params.mcs}  ·  min_samples = ${params.ms}  ·  sel_eps = ${params.eps}  ·  umap_n_neighbors = ${params.nn}  ·  umap_min_dist = ${params.md}  ·  umap_n_components = ${params.nc}`
         : `similarity threshold = ${params.threshold}`;
 
     let html = `<div class="report-section">
-        <h3>Clusters &nbsp;<small>${method === 'hdbscan' ? 'HDBSCAN' : 'Pairwise'} &middot; ${modelName}</small></h3>
+        <h3>${clusters ? 'Clusters' : 'Pairwise scoring'} &nbsp;<small>${clusters ? 'HDBSCAN &middot; ' : ''}${modelName}</small></h3>
         <div class="param-pill">${paramStr}</div>
         <div class="cluster-summary">
-            <span class="sum-badge">${real.length} cluster${real.length !== 1 ? 's' : ''}</span>
-            <span class="sum-badge">${real.reduce((s, c) => s + c.length, 0)} clustered</span>
-            <span class="sum-badge muted">${noise.length} unclustered</span>
+            ${clusters
+                ? `<span class="sum-badge">${real.length} cluster${real.length !== 1 ? 's' : ''}</span>
+                   <span class="sum-badge">${real.reduce((s, c) => s + c.length, 0)} clustered</span>`
+                : `<span class="sum-badge">${pairs.length} matching pair${pairs.length !== 1 ? 's' : ''}</span>`}
+            <span class="sum-badge muted">${noise.length} ${clusters ? 'unclustered' : 'without a match'}</span>
         </div>`;
+    if (!clusters) {
+        html += '<p class="hint">Each pair is scored on its own. If A matches B and B matches C, A and C are a match only when they are listed as a pair.</p>';
+    }
 
     real.forEach((cluster, i) => {
         html += `<div class="cluster-item">
@@ -678,7 +407,7 @@ function renderReport(clusters, pairs, method, modelName, params) {
 
     if (noise.length) {
         html += `<details class="noise-details">
-            <summary>Unclustered / Noise (${noise.length})</summary>
+            <summary>${clusters ? 'Unclustered / Noise' : 'Without a match'} (${noise.length})</summary>
             <div class="concept-tags">${noise.map(c => `<span class="concept-tag muted">${c}</span>`).join('')}</div>
         </details>`;
     }
@@ -688,9 +417,9 @@ function renderReport(clusters, pairs, method, modelName, params) {
     // Pairs (virtual list capped at 500 for performance)
     const MAX_SHOWN = 500;
     let pHtml = `<div class="report-section">
-        <h3>Pairs Above Threshold &nbsp;<small>${pairs.length} total</small></h3>`;
+        <h3>${clusters ? 'Pairs in the Same Cluster' : 'Pairs Above Threshold'} &nbsp;<small>${pairs.length} total</small></h3>`;
     if (pairs.length === 0) {
-        pHtml += '<p class="hint">No pairs found. Try lowering the threshold / epsilon.</p>';
+        pHtml += `<p class="hint">No pairs found.${clusters ? '' : ' A lower threshold returns more pairs, but it is no longer the calibrated one.'}</p>`;
     } else {
         pHtml += '<div class="pairs-list">';
         pairs.slice(0, MAX_SHOWN).forEach(p => {
@@ -713,7 +442,9 @@ function renderReport(clusters, pairs, method, modelName, params) {
 
     _lastReport = {
         method, model: modelName, params,
-        clusters: clusters.map((c, i) => ({ id: c.length > 1 ? `C${i + 1}` : 'noise', concepts: c })),
+        ...(clusters
+            ? { clusters: clusters.map((c, i) => ({ id: c.length > 1 ? `C${i + 1}` : 'noise', concepts: c })) }
+            : { unmatched: noise }),
         pairs: pairs.map(p => ({ ...p, similarity: +p.similarity.toFixed(4) }))
     };
     exportBtn.style.display = '';
@@ -759,8 +490,9 @@ async function processConcepts() {
         showProgress(`Loading ${modelInfo.displayName}…`);
 
         // 1. Load embedding model
-        setProgress(3, `Loading ${modelInfo.displayName}… (first run may take 30–120 s)`);
-        const extractor = await pipeline('feature-extraction', modelKey);
+        setProgress(3, `Loading ${modelInfo.displayName}… (first run downloads about 440 MB)`);
+        // quantized: false → full-precision weights, as evaluated. The library's default is 8-bit.
+        const extractor = await pipeline('feature-extraction', modelKey, { quantized: false });
 
         // 2. Embed all concepts with progress reporting
         const embeddings = [];
@@ -777,11 +509,11 @@ async function processConcepts() {
         );
 
         // 4. Cluster
-        setProgress(62, 'Running clustering…');
+        setProgress(62, 'Comparing concepts…');
         let clusters, pairs, preEmbeddings = null;
 
         if (method === 'hdbscan') {
-            // UMAP pre-reduction before HDBSCAN (matches config.py CLUSTERING_PARAMS approach)
+            // Optional UMAP pre-reduction. Off by default: the calibrated setting uses the raw embeddings.
             if (umapNC && umapNC < embeddings[0].length) {
                 setProgress(64, `UMAP pre-reduction → ${umapNC}D (nn=${umapNN}, min_dist=${umapMD})…`);
                 try {
@@ -794,7 +526,8 @@ async function processConcepts() {
             ({ clusters, pairs } = clusterHDBSCAN(concepts, simMatrix, mcs, ms, eps, preEmbeddings));
         } else {
             setProgress(70, `Pairwise threshold (τ=${threshold})…`);
-            ({ clusters, pairs } = clusterPairwise(concepts, simMatrix, threshold));
+            pairs = scorePairs(concepts, simMatrix, threshold);
+            clusters = null;   // pairwise scoring decides on pairs and forms no groups
         }
 
         // 5. UMAP 2D for visualization (always 2 components for display)
@@ -809,12 +542,13 @@ async function processConcepts() {
 
         // 6. Render all panels
         setProgress(92, 'Rendering…');
-        renderVisualization(concepts, xy, clusters, method, paramSummary);
+        renderVisualization(concepts, xy, clusters, pairs, method, paramSummary);
         renderMatrix(concepts, simMatrix);
-        renderReport(clusters, pairs, method, modelInfo.displayName, paramSummary);
+        renderReport(concepts, clusters, pairs, method, modelInfo.displayName, paramSummary);
 
-        const nReal = clusters.filter(c => c.length > 1).length;
-        hideProgress(`Done · ${nReal} cluster${nReal !== 1 ? 's' : ''} · ${pairs.length} pairs · ${n} concepts`);
+        const nReal = clusters ? clusters.filter(c => c.length > 1).length : 0;
+        const clusterText = clusters ? `${nReal} cluster${nReal !== 1 ? 's' : ''} · ` : '';
+        hideProgress(`Done · ${clusterText}${pairs.length} pair${pairs.length !== 1 ? 's' : ''} · ${n} concepts`);
     } catch (err) {
         console.error(err);
         hideProgress(`Error: ${err.message}`);
