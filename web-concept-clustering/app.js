@@ -12,15 +12,40 @@ const WEBGL_THRESHOLD  = 200;  // switch to scattergl above this
 // threshold = BEST_PAIRWISE_THRESHOLDS in config.py (calibrated on the ELSST calibration split).
 // MPNet-Personality (dwulff/mpnet-personality) is not offered: it has no ONNX weights, which
 // transformers.js needs, and base MPNet is not a substitute for it.
+// quantized: false → full-precision weights, as evaluated in the paper.
+// quantized: true  → compressed 8-bit weights, not evaluated. They start at the threshold of
+//                    the full model, because no threshold was calibrated for them.
 const MODEL_MAP = {
     'Xenova/all-mpnet-base-v2': {
+        repo: 'Xenova/all-mpnet-base-v2',
+        quantized: false,
+        size: '440 MB',
         displayName: 'All-MPNet-Base-v2',
         hint: 'General-purpose sentence embeddings · config: all-mpnet-base-v2',
         threshold: 0.74
     },
     'Xenova/bert-base-uncased': {
+        repo: 'Xenova/bert-base-uncased',
+        quantized: false,
+        size: '440 MB',
         displayName: 'BERT Base Uncased',
         hint: 'Token embeddings, mean pooling · config: bert-base-uncased',
+        threshold: 0.91
+    },
+    'Xenova/all-mpnet-base-v2#small': {
+        repo: 'Xenova/all-mpnet-base-v2',
+        quantized: true,
+        size: '110 MB',
+        displayName: 'All-MPNet-Base-v2 (compressed, 8-bit)',
+        hint: 'Smaller download (110 MB). Compressed version, not evaluated in the paper. Results can differ from the full model.',
+        threshold: 0.74
+    },
+    'Xenova/bert-base-uncased#small': {
+        repo: 'Xenova/bert-base-uncased',
+        quantized: true,
+        size: '110 MB',
+        displayName: 'BERT Base Uncased (compressed, 8-bit)',
+        hint: 'Smaller download (110 MB). Compressed version, not evaluated in the paper. Results can differ from the full model.',
         threshold: 0.91
     }
 };
@@ -116,6 +141,9 @@ function applyModelDefaults() {
         document.getElementById('threshold-input').value = info.threshold;
         document.getElementById('v-threshold').textContent = info.threshold.toFixed(2);
     }
+    document.getElementById('threshold-hint').textContent = info.quantized
+        ? 'The default was calibrated for the full model, not for this compressed one.'
+        : 'The default is the threshold calibrated for the selected model.';
 }
 modelSelect.addEventListener('change', applyModelDefaults);
 applyModelDefaults();
@@ -490,9 +518,8 @@ async function processConcepts() {
         showProgress(`Loading ${modelInfo.displayName}…`);
 
         // 1. Load embedding model
-        setProgress(3, `Loading ${modelInfo.displayName}… (first run downloads about 440 MB)`);
-        // quantized: false → full-precision weights, as evaluated. The library's default is 8-bit.
-        const extractor = await pipeline('feature-extraction', modelKey, { quantized: false });
+        setProgress(3, `Loading ${modelInfo.displayName}… (first run downloads about ${modelInfo.size})`);
+        const extractor = await pipeline('feature-extraction', modelInfo.repo, { quantized: modelInfo.quantized });
 
         // 2. Embed all concepts with progress reporting
         const embeddings = [];

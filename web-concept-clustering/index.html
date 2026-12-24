@@ -22,8 +22,14 @@
         <div class="param-section">
             <div class="param-section-title">Embedding Model</div>
             <select id="model-select" class="full-select">
-                <option value="Xenova/all-mpnet-base-v2">All-MPNet-Base-v2</option>
-                <option value="Xenova/bert-base-uncased">BERT Base Uncased</option>
+                <optgroup label="Full models, as in the paper (440 MB)">
+                    <option value="Xenova/all-mpnet-base-v2" selected>All-MPNet-Base-v2</option>
+                    <option value="Xenova/bert-base-uncased">BERT Base Uncased</option>
+                </optgroup>
+                <optgroup label="Compressed models, not in the paper (110 MB)">
+                    <option value="Xenova/all-mpnet-base-v2#small">All-MPNet-Base-v2 (compressed)</option>
+                    <option value="Xenova/bert-base-uncased#small">BERT Base Uncased (compressed)</option>
+                </optgroup>
             </select>
             <div class="hint" id="model-hint"></div>
         </div>
@@ -47,7 +53,7 @@
                 <span class="param-value" id="v-threshold">0.74</span>
             </label>
             <input type="range" id="threshold-input" class="slider" min="0.10" max="0.99" step="0.01" value="0.74">
-            <div class="hint">Returns every pair with a cosine similarity above the threshold. Pairs are not merged into groups. The default is the threshold calibrated for the selected model.</div>
+            <div class="hint">Returns every pair with a cosine similarity above the threshold. Pairs are not merged into groups. <span id="threshold-hint"></span></div>
         </div>
 
         <!-- ── HDBSCAN PARAMS ───────────────────────── -->
