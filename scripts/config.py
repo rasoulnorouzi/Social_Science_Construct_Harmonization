@@ -23,12 +23,21 @@ DATASETS = {
     "elsst_train": {"folder": PROCESSED_DIR / "elsst", "prefix": "train_"},  # calibration only
     "elsst_test":  {"folder": PROCESSED_DIR / "elsst", "prefix": "test_"},   # held-out evaluation
     "apa":         {"folder": PROCESSED_DIR / "apa",   "prefix": ""},        # unseen thesaurus, full set
+    "own":         {"folder": PROCESSED_DIR / "own",   "prefix": ""},        # your own vocabulary (see README)
 }
 
 # Output folders
 RESULTS_DIRS = {
     "elsst": PROJECT_ROOT / "analysis/results/elsst",
     "apa": PROJECT_ROOT / "analysis/results/apa",
+    "own": PROJECT_ROOT / "analysis/results/own",
+}
+# Folders for files that list term pairs. The APA terms are licensed and cannot be shared,
+# so their pair lists go to a separate folder that git ignores.
+PAIRS_DIRS = {
+    "elsst": RESULTS_DIRS["elsst"],
+    "apa": PROJECT_ROOT / "analysis/results/apa_pairs_local",
+    "own": RESULTS_DIRS["own"],
 }
 CALIBRATION_DIR = PROJECT_ROOT / "analysis/results/elsst/callibrations_results"
 CALIBRATION_PLOTS_DIR = PROJECT_ROOT / "analysis/results/elsst/plots"

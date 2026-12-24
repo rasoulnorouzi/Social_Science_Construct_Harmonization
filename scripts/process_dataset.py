@@ -3,9 +3,10 @@ Unified Dataset Processor: ELSST (RDF/SKOS) & APA (Zthes XML) -> Benchmark Pairs
 =================================================================================
 Converts raw taxonomy files into term pairs for benchmarking.
 
-Supports two formats:
+Supports three formats:
   - "elsst" : SKOS/RDF  (prefLabel, altLabel, broader, narrower, related)
   - "apa"   : Zthes XML (PT terms with UF synonyms, BT/NT/RT relations)
+  - "own"   : CSV file with your own vocabulary (columns concept, label, parent; see README)
 
 Pair construction:
   - Positive pairs: every combination of two labels of the same concept.
@@ -20,7 +21,7 @@ Pair construction:
   - Pairs are stored as integer term ids in Parquet files; the strings are in a
     separate terms file (APA has about 60 million negative pairs).
 
-Output files per split (prefix "train_" / "test_" for ELSST, "" for APA):
+Output files per split (prefix "train_" / "test_" for ELSST, "" for APA and own):
   {prefix}terms.parquet            term_id, term
   {prefix}concepts.parquet         concept_id, uri, pref_label
   {prefix}positive_pairs.parquet   idx1, idx2, concept1, concept2, label, shortest_path, pair_type
@@ -31,6 +32,7 @@ idx1 / idx2 are row numbers in the terms file. pair_type: 0 = preferred-preferre
 
 Usage:
   python scripts/process_dataset.py               # build ELSST (70/30 split) and APA (full)
+  python scripts/process_dataset.py own           # build the pairs of your own vocabulary
   python scripts/process_dataset.py --count-only  # print the counts, write nothing
 """
 
@@ -63,11 +65,13 @@ DEFAULT_TRAIN_RATIO = 0.70
 DEFAULT_INPUT_PATHS = {
     "elsst": str(PROJECT_ROOT / "datasets/raw_datasets/ELSST_R5.rdf"),
     "apa": str(PROJECT_ROOT / "datasets/raw_datasets/APA.xml"),
+    "own": str(PROJECT_ROOT / "datasets/raw_datasets/own_vocabulary.csv"),
 }
 
 DEFAULT_OUTPUT_DIRS = {
     "elsst": str(PROJECT_ROOT / "datasets/processed_datasets/elsst"),
     "apa": str(PROJECT_ROOT / "datasets/processed_datasets/apa"),
+    "own": str(PROJECT_ROOT / "datasets/processed_datasets/own"),
 }
 
 # Negatives config
@@ -309,6 +313,53 @@ def _load_apa(xml_path: str) -> Tuple[List[ConceptData], Dict[int, Set[int]]]:
     gc.collect()
 
     return final_concepts, adj
+
+
+# =========================
+# CSV PARSER (YOUR OWN VOCABULARY)
+# =========================
+
+def _load_own(csv_path: str) -> Tuple[List[ConceptData], Dict[int, Set[int]]]:
+    """
+    Reads a CSV file with one row per label and returns the same as the parsers above.
+
+    Columns:
+      - concept : id of the concept; rows with the same id are synonyms
+      - label   : the term; the first label of a concept is its preferred label
+      - parent  : id of the broader concept (can be empty)
+    """
+    print("[OWN] Reading CSV...")
+    table = pd.read_csv(csv_path, dtype=str, keep_default_na=False)
+    for col in ["concept", "label", "parent"]:
+        if col not in table.columns:
+            raise ValueError(f"Column '{col}' is missing in {csv_path}.")
+        table[col] = table[col].str.strip()
+    if (table["concept"] == "").any() or (table["label"] == "").any():
+        raise ValueError("Every row needs a concept id and a label.")
+
+    # One concept per id, in the order of the file
+    concept_names = list(table["concept"].unique())
+    number = {name: i for i, name in enumerate(concept_names)}
+
+    concepts = []
+    for name, rows in table.groupby("concept", sort=False):
+        labels = list(rows["label"])
+        parents = [p for p in rows["parent"].unique() if p != ""]
+        for p in parents:
+            if p not in number:
+                raise ValueError(f"Parent '{p}' of concept '{name}' is not in the concept column.")
+        concepts.append(ConceptData(uri=name, pref=labels[0], alts=labels[1:],
+                                    broader=[number[p] for p in parents]))
+
+    # Links between a concept and its parents, in both directions
+    adj: Dict[int, Set[int]] = defaultdict(set)
+    for i, c in enumerate(concepts):
+        for p in c.broader:
+            concepts[p].narrower.append(i)
+            adj[i].add(p)
+            adj[p].add(i)
+
+    return concepts, adj
 
 
 # =========================
@@ -842,9 +893,9 @@ def process_dataset(
 
     Parameters
     ----------
-    dataset : "elsst" or "apa".
+    dataset : "elsst", "apa" or "own".
     input_path, output_dir : default paths are used when None.
-    train_ratio : fraction of concepts for training (ELSST: 0.70). None = one full set (APA).
+    train_ratio : fraction of concepts for training (ELSST: 0.70). None = one full set (APA, own).
     seed : random seed for the concept split.
     exclude_related_from_negatives : also exclude skos:related / RT links from negatives.
     count_only : print the counts and write nothing.
@@ -853,8 +904,8 @@ def process_dataset(
     EXCLUDE_SKOS_RELATED_FROM_NEGATIVES = exclude_related_from_negatives
 
     dataset = dataset.lower()
-    if dataset not in ("elsst", "apa"):
-        raise ValueError(f"Unknown dataset '{dataset}'. Use 'elsst' or 'apa'.")
+    if dataset not in ("elsst", "apa", "own"):
+        raise ValueError(f"Unknown dataset '{dataset}'. Use 'elsst', 'apa' or 'own'.")
     input_path = input_path or DEFAULT_INPUT_PATHS[dataset]
     output_dir = output_dir or DEFAULT_OUTPUT_DIRS[dataset]
 
@@ -871,8 +922,10 @@ def process_dataset(
     # 1. Load concepts
     if dataset == "elsst":
         concepts, adj = _load_elsst(input_path)
-    else:
+    elif dataset == "apa":
         concepts, adj = _load_apa(input_path)
+    else:
+        concepts, adj = _load_own(input_path)
     print(f"Loaded {len(concepts)} concepts.")
 
     # 2. Hierarchy closures + exclusion sets (self, all ancestors, all descendants)
@@ -937,10 +990,10 @@ def process_dataset(
 
 
 if __name__ == "__main__":
-    # Usage: python scripts/process_dataset.py [elsst|apa] [--count-only]
-    # Without a dataset name both are processed.
+    # Usage: python scripts/process_dataset.py [elsst|apa|own] [--count-only]
+    # Without a dataset name ELSST and APA are processed.
     count_only = "--count-only" in sys.argv
-    names = [a for a in sys.argv[1:] if a in ("elsst", "apa")] or ["elsst", "apa"]
+    names = [a for a in sys.argv[1:] if a in ("elsst", "apa", "own")] or ["elsst", "apa"]
 
     if "elsst" in names:
         # ELSST: 70/30 concept split, seed 42 (calibration on train, evaluation on test)
@@ -949,3 +1002,7 @@ if __name__ == "__main__":
     if "apa" in names:
         # APA: one full set, no split (evaluation only, never used for calibration)
         process_dataset(dataset="apa", train_ratio=None, seed=42, count_only=count_only)
+
+    if "own" in names:
+        # Your own vocabulary: one full set, no split
+        process_dataset(dataset="own", train_ratio=None, seed=42, count_only=count_only)

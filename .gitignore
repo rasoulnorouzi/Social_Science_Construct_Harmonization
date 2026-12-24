@@ -1,7 +1,15 @@
 logs/
 datasets/raw_datasets/APA*.xml
-# Contains terms from the licensed APA Thesaurus, keep local
-analysis/results/apa/
+# Lists of pairs from the licensed APA Thesaurus, keep local
+analysis/results/apa_pairs_local/
+analysis/results/apa/s11_*
+analysis/results/apa/s12_*
+analysis/results/apa/s14_*
+analysis/results/apa/s15_*
+analysis/results/apa/s18_error_overlap_irreducible.csv
+# Your own vocabulary (see README)
+datasets/raw_datasets/own_vocabulary.csv
+analysis/results/own/
 datasets/processed_datasets/*
 !datasets/processed_datasets/elsst/
 datasets/processed_datasets/elsst/*

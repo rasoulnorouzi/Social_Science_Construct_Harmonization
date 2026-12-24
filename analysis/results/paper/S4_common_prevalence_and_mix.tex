@@ -1,0 +1,25 @@
+\begin{table}[ht]
+\centering
+\small
+\caption{Transfer from ELSST to APA at a common prevalence and lexical mix. Change in F1 = F1, APA at both minus F1, ELSST. Seeded clustering: median-F1 seed draw, so its ELSST F1 differs slightly from the mean in Table 1. Point estimates without intervals.}
+\label{tab:S4_common_prevalence_and_mix}
+\begin{tabular}{llrrrrr}
+\toprule
+Technique & Model & Precision, APA at ELSST prevalence & Recall, APA at ELSST lexical mix & F1, ELSST & F1, APA at both & Change in F1 \\
+\midrule
+Clustering & All-MPNet-Base-v2 & 0.818 & 0.329 & 0.508 & 0.465 & -0.043 \\
+Clustering & MPNet-Personality & 0.820 & 0.329 & 0.487 & 0.465 & -0.022 \\
+Clustering & SciBERT (SciVocab) & 0.596 & 0.164 & 0.327 & 0.254 & -0.073 \\
+Clustering & BERT Base & 0.567 & 0.142 & 0.286 & 0.223 & -0.063 \\
+Pairwise & All-MPNet-Base-v2 & 0.820 & 0.338 & 0.483 & 0.474 & -0.009 \\
+Pairwise & MPNet-Personality & 0.823 & 0.305 & 0.453 & 0.440 & -0.013 \\
+Pairwise & SciBERT (SciVocab) & 0.140 & 0.169 & 0.272 & 0.143 & -0.128 \\
+Pairwise & BERT Base & 0.240 & 0.076 & 0.161 & 0.110 & -0.050 \\
+Pairwise & Character 3-gram (baseline) & 0.630 & 0.136 & 0.203 & 0.214 & +0.011 \\
+Seeded & All-MPNet-Base-v2 & 0.778 & 0.285 & 0.451 & 0.412 & -0.040 \\
+Seeded & MPNet-Personality & 0.836 & 0.224 & 0.392 & 0.350 & -0.042 \\
+Seeded & SciBERT (SciVocab) & 0.138 & 0.147 & 0.211 & 0.133 & -0.078 \\
+Seeded & BERT Base & 0.122 & 0.085 & 0.156 & 0.092 & -0.064 \\
+\bottomrule
+\end{tabular}
+\end{table}

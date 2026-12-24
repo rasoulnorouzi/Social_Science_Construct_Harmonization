@@ -534,7 +534,7 @@ def correct_in_top(scores, labels, budgets, seed=42):
     N pairs, for every N in budgets. Ties at the cut-off are broken at random (fixed seed).
     Returns {N: number of correct matches among the top N}.
     """
-    n_top = max(budgets)
+    n_top = min(max(budgets), len(scores))             # a small vocabulary can have fewer pairs
     kth_score = np.partition(scores, len(scores) - n_top)[len(scores) - n_top]
     candidates = np.flatnonzero(scores >= kth_score)
     rng = np.random.default_rng(seed)
