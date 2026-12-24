@@ -1,5 +1,7 @@
 logs/
 datasets/raw_datasets/APA*.xml
+# Contains terms from the licensed APA Thesaurus, keep local
+analysis/results/apa/
 datasets/processed_datasets/*
 !datasets/processed_datasets/elsst/
 datasets/processed_datasets/elsst/*
