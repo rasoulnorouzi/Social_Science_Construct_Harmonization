@@ -21,7 +21,7 @@ git checkout main              # revised manuscript
 | Dataset | Role | Licence / access |
 |---------|------|------------------|
 | ELSST (European Language Social Science Thesaurus), release used: `ELSST_R5.rdf` | Calibration (train split) and held-out test (test split) | CC BY-SA 4.0, included in `datasets/raw_datasets/`; also at https://elsst.cessda.eu |
-| APA Thesaurus of Psychological Index Terms (Zthes XML), release file dated 4 February 2026 | Out-of-distribution evaluation only; never used for calibration | Rights belong to the American Psychological Association. Not redistributed here. Request access from psycinfo@apa.org |
+| APA Thesaurus of Psychological Index Terms (Zthes XML), release file dated 4 February 2026 | Out-of-distribution evaluation only; never used for calibration | Rights belong to the American Psychological Association. Not redistributed here. Request access from psycdatabases@apa.org |
 
 The processed ELSST pairs used in the paper are included in `datasets/processed_datasets/elsst/` (Parquet, CC BY-SA 4.0), so the ELSST analyses can start at step 3 below. To reproduce the APA analyses, place the APA Zthes export at `datasets/raw_datasets/APA.xml` and run step 2.
 
