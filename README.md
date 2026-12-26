@@ -9,13 +9,13 @@ The calibration of HDBSCAN also tested a UMAP reduction of the embeddings. The b
 | Tag | Commit | Corresponds to |
 |-----|--------|----------------|
 | `v1.0-submission` | `1db82da` | Results reported in the initial submission to *Communications Psychology* (archived on Zenodo, doi:10.5281/zenodo.24355576) |
-| (follows) | `main` branch | Results reported in the revised manuscript: revised pair construction, seed sampler, character 3-gram baseline and diagnostics. The tag and the Zenodo DOI are added here with the release. |
+| `v2.1` | (this tag) | Results reported in the revised manuscript: revised pair construction, seed sampler, character 3-gram baseline and diagnostics (archived on Zenodo, doi:10.5281/zenodo.25670028) |
 
 Check out a tag to obtain the exact code, settings and results behind a manuscript version:
 
 ```bash
 git checkout v1.0-submission   # initial submission
-git checkout main              # revised manuscript
+git checkout v2.1              # revised manuscript
 ```
 
 ## Data
@@ -92,6 +92,10 @@ Three things to keep in mind:
 ## Interactive demo
 
 `web-concept-clustering/` is a [browser app](https://rasoulnorouzi.github.io/Social_Science_Construct_Harmonization/) that harmonizes your own list of labels with pairwise thresholding or HDBSCAN clustering. The defaults are the calibrated settings of the paper. It runs with All-MPNet-Base-v2 and BERT Base; the compressed versions of these models were not evaluated. It can also search ELSST for the closest matches to a concept or short phrase; this search was not evaluated either.
+
+## Citation
+
+Norouzi, R., Kleinberg, B., Vermunt, J., & Van Lissa, C. J. (2026). *A Performance Evaluation and Error Mode Analysis of Psychological Concept Harmonization via Text Embeddings* (Version v2.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25670028
 
 ## Licence
 

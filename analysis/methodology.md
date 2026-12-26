@@ -4,7 +4,7 @@
 
 This document describes the technical methodology used to evaluate machine-learning models for the task of **concept harmonisation** in social science thesauri. The evaluation is conducted across two independent datasets — **ELSST** (European Language Social Science Thesaurus) and **APA** (American Psychological Association Thesaurus) — using three harmonisation techniques, a character n-gram baseline without a language model, and five diagnostic tests.
 
-This version describes the revised pipeline. The code and settings behind the initially submitted results are available under the git tag `v1.0-submission`.
+This version describes the revised pipeline (git tag `v2.1`). The code and settings behind the initially submitted results are available under the git tag `v1.0-submission`.
 
 ---
 
@@ -84,13 +84,13 @@ The cache stores both the raw (unnormalised) embeddings and the normalised versi
 
 Three independent harmonisation techniques are evaluated. Each produces a binary prediction $\hat{y} \in \{0, 1\}$ for every term pair, where $\hat{y} = 1$ means "harmonically equivalent."
 
-### 3.1 Technique 1 — UMAP + HDBSCAN Clustering
+### 3.1 Technique 1 — HDBSCAN Clustering
 
 **Concept:** Terms that belong to the same semantic cluster are predicted to be harmonically equivalent.
 
 **Pipeline:**
 
-**Step 1 — Dimensionality Reduction (UMAP)**
+**Step 1 — Dimensionality Reduction (UMAP), tested in calibration only**
 
 If the best `n_components` parameter is smaller than 768, the embedding matrix is projected from 768 to a lower-dimensional space using Uniform Manifold Approximation and Projection (UMAP):
 
@@ -340,7 +340,7 @@ unique_terms
     ▼
 [Model Encoding] ──────────────────────── embedding_cache (per model)
     │                                           │
-    ├──► [UMAP + HDBSCAN] ──────────────────────┤
+    ├──► [HDBSCAN Clustering] ──────────────────┤
     │                                           │
     ├──► [Pairwise Cosine > τ] ─────────────────┤──► preds_store
     │                                           │
