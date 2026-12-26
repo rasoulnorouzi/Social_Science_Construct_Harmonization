@@ -1,6 +1,8 @@
 # Social Science Construct Harmonization
 
-This project benchmarks machine learning models for concept harmonization: merging heterogeneous social science terms (e.g., "Insomnia" and "Sleeping Disorders") into unified constructs. A factorial design crosses four embedding models with three harmonization strategies (UMAP + HDBSCAN clustering, pairwise cosine thresholding, seeded clustering), next to a character 3-gram baseline without a language model. Each pipeline is evaluated on two expert thesauri and five diagnostic tests (embedding stability, lexical trap, rare-word bias, semantic decay, structural alignment).
+This project benchmarks machine learning models for concept harmonization: merging heterogeneous social science terms (e.g., "Insomnia" and "Sleeping Disorders") into unified constructs. A factorial design crosses four embedding models with three harmonization strategies (HDBSCAN clustering, pairwise cosine thresholding, seeded clustering), next to a character 3-gram baseline without a language model. Each pipeline is evaluated on two expert thesauri and five diagnostic tests (embedding stability, lexical trap, rare-word bias, semantic decay, structural alignment).
+
+The calibration of HDBSCAN also tested a UMAP reduction of the embeddings. The best F1 came without it for all four models, so the reported results cluster the full embeddings.
 
 ## Versions
 
@@ -89,7 +91,7 @@ Three things to keep in mind:
 
 ## Interactive demo
 
-`web-concept-clustering/` is a browser app, deployed to GitHub Pages, that clusters user-supplied terms against precomputed ELSST embeddings.
+`web-concept-clustering/` is a [browser app](https://rasoulnorouzi.github.io/Social_Science_Construct_Harmonization/) that harmonizes your own list of labels with pairwise thresholding or HDBSCAN clustering. The defaults are the calibrated settings of the paper. It runs with All-MPNet-Base-v2 and BERT Base; the compressed versions of these models were not evaluated. It can also search ELSST for the closest matches to a concept or short phrase; this search was not evaluated either.
 
 ## Licence
 
