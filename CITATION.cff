@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "A Performance Evaluation and Error Mode Analysis of Psychological Concept Harmonization via Text Embeddings"
+version: v2.1
+date-released: "2026-12-26"
+doi: 10.5281/zenodo.25670028
+license: GPL-3.0-only
+repository-code: "https://github.com/rasoulnorouzi/Social_Science_Construct_Harmonization"
+authors:
+  - family-names: Norouzi
+    given-names: Rasoul
+    affiliation: "Methodology and Statistics, Tilburg University, Netherlands"
+  - family-names: Kleinberg
+    given-names: Bennett
+    affiliation: "Methodology and Statistics, Tilburg University, Netherlands; Department of Security and Crime Science, University College London, UK"
+  - family-names: Vermunt
+    given-names: Jeroen
+    affiliation: "Methodology and Statistics, Tilburg University, Netherlands"
+  - family-names: Van Lissa
+    given-names: Caspar J.
+    affiliation: "Methodology and Statistics, Tilburg University, Netherlands"
